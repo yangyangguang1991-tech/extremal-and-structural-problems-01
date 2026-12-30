@@ -1,0 +1,188 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,amsmath,amssymb,booktabs,geometry,xcolor,hyperref,fancyhdr}
+\geometry{left=25mm,right=25mm,top=27mm,bottom=26mm,headheight=15pt}
+\definecolor{ink}{HTML}{14344B}
+\definecolor{teal}{HTML}{006960}
+\hypersetup{pdfauthor={Yang-Guang Yang},pdftitle={Two slopes and two free endpoints in balanced Steinhaus triangles},colorlinks=true,urlcolor=teal,linkcolor=teal}
+\ifdefined\pdfinfoomitdate\pdfinfoomitdate=1\fi
+\ifdefined\pdftrailerid\pdftrailerid{}\fi
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{ink}Extremal and Structural Problems}
+\fancyhead[R]{\small\sffamily\color{teal}ESP-01 \quad 009}
+\fancyfoot[L]{\small\color{ink}Yang-Guang Yang}
+\fancyfoot[R]{\small\thepage}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\newcommand{\Z}{\mathbb Z}
+\begin{document}
+{\color{teal}\sffamily\bfseries FINITE CLASSIFICATION \quad / \quad STEINHAUS TRIANGLES\par}
+{\color{ink}\LARGE\bfseries\raggedright Two slopes and two free endpoints\\in balanced Steinhaus triangles\par}
+\href{https://orcid.org/0000-0001-9236-7544}{Yang-Guang Yang}
+
+\textbf{Abstract.}
+Consider all odd moduli greater than one. For side lengths divisible by three and congruent to minus one modulo the modulus, we classify a two-slope family with arbitrary zero-sum offsets and two free endpoint changes. The family admits four normalized parameter sets at modulus five and three at modulus seven. No composite modulus occurs. We exclude large prime factors by two degree-eleven moment identities. The argument allows slopes for which some fibers are constant. The conclusion concerns this family alone.
+
+\section*{1. The family and the result}
+A word of length $n$ over $\Z/m\Z$ generates a triangle by replacing each adjacent pair by its sum until one entry remains. Balance means that every residue occurs $n(n+1)/(2m)$ times. Throughout,
+\[
+ m>1,\quad m\ \text{odd},\qquad 3\mid n,\qquad m\mid n+1.
+\]
+In particular $3\nmid m$. Use nonnegative coordinates $i+j+k=n-1$, with $i$ the depth and $j$ the position from the left. Write
+\[
+ h=k-j\bmod 3,\qquad f=(j-k,k-i,i-j),\qquad d=(-2C,C+A,C-A).
+\]
+Index these triples cyclically from zero. The unmodified value at a cell is
+\[
+        X(i,j,k)=(-1)^i\big(Lf_h+Rf_{h+1}+d_h\big).
+\]
+Take $X(0,j,k)$ as the top word, adding $U$ at $j=0$ and $V$ at $k=0$. All six parameters are arbitrary residues. The offset triple ranges over all triples of sum zero since two is invertible.
+
+\textbf{Theorem.} The triangle is balanced precisely in the following cases, up to multiplying the six parameters by a common unit. Here $n_0$ is the positive residue of $n$ modulo $6m$.
+\begin{center}
+\begin{tabular}{rr|rrrrrr}
+\toprule
+$m$&$n_0$&$L$&$R$&$A$&$C$&$U$&$V$\\\midrule
+5&9&0&1&2&4&3&3\\
+5&9&1&1&3&4&3&3\\
+5&24&0&1&4&1&0&4\\
+5&24&1&1&1&1&4&0\\\midrule
+7&6&1&0&3&0&1&6\\
+7&6&1&0&6&0&1&6\\
+7&27&1&0&6&0&1&6\\
+\bottomrule
+\end{tabular}
+\end{center}
+\newpage
+\section*{2. The recurrence and the total}
+The parents have coordinates $(i-1,j,k+1)$ and $(i-1,j+1,k)$, with indices $h+1$ and $h-1$. Their triples of differences are $f+(-1,2,-1)$ and $f+(1,1,-2)$. For each cyclic shift of the index, the two selected increments sum to zero, and the two selected original differences sum to the negative of the third one. The same identity holds for the offsets. This proves the recurrence for $X$. Endpoint corrections propagate down the respective edges with coefficient one. The bottom receives both corrections.
+
+Write $\delta=n\bmod2$. The total of the $L$ part and the $A$ part vanishes by reflection $j\leftrightarrow k$. For a row of length $\ell$, the index is $\ell-1+j$ modulo three. Removing the common sign $(-1)^{n-\ell}$, the contributions per unit of $R$ and of $C$ are
+\[
+\begin{array}{c|rr}
+ \ell\bmod 3&R&C\\\hline
+ 0&-\ell&0\\
+ 1&2\ell-1-n&-2\\
+ 2&n-\ell+1&2
+\end{array}
+\]
+Indeed the three possible summands for $R$ in order of $h$ are $2\ell-1-n-j$, $n-\ell-j$ and $2j-\ell+1$. In consecutive blocks of three positions they sum to $-3,3,0$ respectively for the three row types in the table. The remaining one or two positions give the displayed totals. Grouping lengths $3t+1,3t+2,3t+3$ with the signs restored gives $(-1)^{n-3t-1}(6t-1-2n)$ for $R$. Summing over $0\le t<n/3$ gives $n$ for even $n$ and $-n-4$ for odd $n$. The corresponding sum for $C$ is $-4\delta$.
+
+Since all residues sum to zero for odd $m$ and the total correction is $n(U+V)$, a necessary condition is
+\[
+                U+V=-(1+2\delta)R-4\delta C\pmod m.              \tag{1}
+\]
+Balance descends to every divisor since each residue has equally many preimages.
+
+\section*{3. The zero pair of slopes}
+Let $p$ be a prime divisor of $m$ and reduce modulo $p$. If $L=R=0$, the unmodified triangle uses at most six residues and only $2n-1$ cells can change. For $p\ge11$ we have $n\ge12$. Then $(5/11)n(n+1)/2>2n-1$, so the missing residues cannot receive their quotas.
+
+For $p=5,7$ a zero offset leaves at most three symbols, since the offsets sum to zero. The missing quota $(1-3/p)n(n+1)/2$ exceeds $2n-1$ starting at the least possible lengths $9,6$ respectively. Without a zero offset the whole quota for zero must be supplied by the changes. The inequality $n(n+1)/(2p)>2n-1$ holds from lengths $24,27$ respectively. The only remaining lengths are $9$ and $6$. Direct enumeration of $A,C,U,V$ there gives no solution with zero slopes.
+\newpage
+\section*{4. Controlling all side lengths}
+Let $P=6m$ and $n=n_0+qP$, where $0<n_0<P$ and $q\ge0$. Write $D_x(q)$ for the multiplicity of $x$ minus its quota. We use two facts.
+\begin{enumerate}
+\item For a prime modulus with $(L,R)\ne(0,0)$, each $D_x$ is affine in $q$.
+\item For any allowed modulus, if $2L-R$, $L+R$ and $2R-L$ are all units, each $D_x$ is constant in $q$.
+\end{enumerate}
+
+First omit the two endpoint changes. Reduce the three coordinates to representatives $r,s,t$ in $[0,P)$ with $r+s+t\equiv n_0-1\pmod P$. Put $g=(n_0-1-r-s-t)/P$. The unmodified letter depends only on this triple. Its number of lifts at $q$ is
+\[
+             \frac{(q+g+1)(q+g+2)}2.
+\]
+Indeed the three translation indices are nonnegative with sum $q+g$. Since $-2\le g\le0$, the formula is still valid if there are no lifts.
+
+At a fixed pair of residues $r,s$ modulo six the sign and index are fixed. Varying $r,s$ independently by six gives all pairs modulo $m$. For a fixed index the three coordinate coefficients of $Lf_h+Rf_{h+1}$ are a cyclic permutation of $(-R,L,R-L)$. They are all equal modulo a prime divisor only when both slopes vanish there, since their sum is zero and three is a unit. Consequently the $m^2$ pairs give each residue equally often over a prime field with nonzero slope pair. The quadratic coefficient of each multiplicity is common to every residue.
+
+If the three displayed quantities are units, then fixing any one of $r,s,t$ and varying another by six runs through every letter, since the remaining coordinate moves by minus six and all coefficient differences are units. Thus the sum of each of $r,s,t$ over a letter class is independent of that letter. So is the sum of $g$. This also equalizes the linear coefficient. Summing multiplicities over all letters gives the total number of cells, so common coefficients disappear after subtracting the quota.
+
+The changed left and right edges, excluding the common bottom, are parameterized by $1\le k<n$ and $1\le j<n$ respectively. Each extra period adds the same multiset of original letters to each respective edge as the preceding period, by the residue formula. Translating that multiset by the corresponding increment changes each count by a constant per period. This preserves affinity. Under the three unit conditions each edge period is uniform by the same coefficient-difference test, hence the net change per period is zero. The bottom has fixed original and corrected values. This proves both facts.
+\newpage
+\section*{5. Why large primes cannot occur}
+Suppose a prime $p>31$ divides $m$ and reduce the triangle modulo $p$. Following the moment method of \href{https://hexagonmath.org/pdf/2612.01894v1\#page=68}{Lin, Supplement S1.2}, we keep both changes of endpoint throughout. Put
+\[
+ e=n\bmod 2,\quad n=6s+3e,\qquad
+ x=L-R/2,\quad y=R/2,\quad a=A,\quad b=C,\quad t=(U-V)/2.
+\]
+Equation (1) forces $U=-(1+2e)y-2eb+t$ and $V=-(1+2e)y-2eb-t$. With $\sigma=(-1)^i$ and $z=[j=0]+[k=0]$, the coefficients of a cell in the order $x,y,a,b,t$ are
+\[
+ \big(\sigma f_h,\ \sigma(f_h+2f_{h+1})-(1+2e)z,\
+ \sigma(0,1,-1)_h,\ \sigma(-2,1,1)_h-2ez,\ [j=0]-[k=0]\big).
+\]
+Reflection interchanges $j$ and $k$ and reverses just the first, third and fifth coefficients. For $1\le d\le11$ write $S_d$ for the sum of the $d$th powers of these linear forms. Balance implies $S_d=0$ in the field. Indeed, multiplication by a unit whose $d$th power differs from one permutes all residues. Such a unit exists since $d<p-1$.
+
+\textbf{Interpolation.} For fixed $e$ each coefficient in $S_d$ is a polynomial in $s$ of degree at most $d+2$ for $s\ge1$. First take the uncorrected forms and fix the three residues of $i,j,k$ modulo six, represented between zero and five. The sign and index are fixed. For compatible residues the remaining three nonnegative coordinates sum to $M=s+c$ for an integer $c\ge-2$. The coefficient has degree at most $d$ in these coordinates. For $r$ coordinates use
+\[
+ \sum_{u_1+\cdots+u_r=M}\prod_{\nu=1}^r\binom{u_\nu}{v_\nu}
+ =\binom{M+r-1}{v_1+\cdots+v_r+r-1}.
+\]
+It follows by multiplying the series $z^v/(1-z)^{v+1}$. Products of binomial polynomials span the required space. Here $r=3$, and even at $M=-1$ the right side vanishes.
+
+Add the changes in the powers on each edge separately. For each edge the same calculation uses $r=2$ and $c\ge-1$. At the bottom with original value $w$, also add
+\[
+ (w+U+V)^d-(w+U)^d-(w+V)^d+w^d .
+\]
+This polynomial has degree at most $d$ in $s$, since the sign and index at the bottom are fixed. This proves the bound. The binomial denominators have no prime factor above 13.
+
+Evaluate each moment polynomial at $s=(-1-3e)/6$. This gives a homogeneous form $F_d$ of degree $d$ over the rationals. Its reduction modulo $p$ equals the required moment because $n\equiv-1\pmod p$. Fourteen consecutive positive nodes determine the polynomials. Interpolation introduces only differences of nodes and powers of six in denominators.
+\newpage
+\section*{6. An integer certificate for the two slopes}
+Assign weights three to $t$, two to $b$ and zero to $x,y,a$. Use $F_2$ to eliminate $t^2$, then the reduced $F_3$ to eliminate $b^3$. The program \texttt{moments.cjs} clears denominators and verifies that the leading coefficients in this order are $-12,2$ for $e=0$ and $-12,20$ for $e=1$. All other terms in each rule have smaller weight. Substitution terminates and is valid modulo every $p>31$.
+
+Use degree-eleven monomials with $t$-exponent at most one and $b$-exponent at most two as columns. Take as rows the reduced products of $F_d$, for $4\le d\le11$, by every monomial of degree $11-d$ with these same restrictions. Clear denominators. Every row gives an equation valid at a common zero of the moments. Reflection splits rows and columns by the parity of the sum of the exponents of $x,a,t$.
+
+\textbf{Claim.} In each block the coordinate vector of the displayed target belongs to the row span over every prime field of characteristic above 31.
+\begin{center}
+\begin{tabular}{ccrrrr}
+\toprule
+$e$&Target&Rows&Columns&Minor order&Residual divisor\\\midrule
+0&$y^{11}$&216&177&168&139\\
+0&$x^{11}$&219&188&176&139\\
+1&$y^{11}$&216&177&176&1\\
+1&$x^{11}$&219&188&186&67\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+For each block the integer program interpolates at $1,\ldots,14$. Two orders of the rows give two nonzero minors of the indicated order. For each, augment the minor by the target row and any one remaining column. All these determinants vanish. The program computes them by \href{https://doi.org/10.1090/S0025-5718-1968-0226829-0}{Bareiss elimination}, checking every division for exactness. Thus, in any characteristic in which that minor is invertible, the combination determined on its columns agrees with the target in every column. No assumption on maximal rank is needed.
+
+The last column removes all prime factors at most 31 from the gcd of the two absolute determinants. For each remaining prime, direct elimination in that field reduces the target to zero. This proves the claim.
+
+A second certificate, \texttt{independent.py}, builds the cells by adjacent addition and interpolates at $2,\ldots,15$. It solves for rational row combinations and checks the full vector equalities. For each target, the common divisors of the two resulting denominators have no prime factor greater than 31. Hence one identity always reduces modulo $p$.
+
+At a balanced parameter vector we now have $x^{11}=y^{11}=0$, so $x=y=0$ in the field. This gives $L=R=0$, contrary to Section 3. Every prime divisor of $m$ is therefore at most 31.
+\newpage
+\section*{7. Finite exhaustion}
+For each prime $5\le p\le31$, normalize $(L,R)$ to $(l,1)$ for $0\le l<p$, or to $(1,0)$. For each of the two possible values of $n_0$ enumerate $A,C,U$ and obtain $V$ by (1). This gives $2(p+1)p^3$ cases. For every residue form $b_x=D_x(0)$ and $a_x=D_x(1)-D_x(0)$. For nonexceptional slopes one may set $a_x=0$ directly by Section 4. If any $a_x=0$ with $b_x\ne0$ the candidate fails. Otherwise every nonzero $a_x$ must give the same nonnegative integer $-b_x/a_x$. When all coefficients vanish the entire class survives.
+
+\begin{center}
+\begin{tabular}{r|rrrrr}
+\toprule
+$p$&5&7&11&13&17\\\midrule
+Trials&1,500&5,488&31,944&61,516&176,868\\
+Surviving classes&4&3&0&0&0\\\bottomrule
+\end{tabular}
+
+\begin{tabular}{r|rrrr}
+\toprule
+$p$&19&23&29&31\\\midrule
+Trials&274,360&584,016&1,463,340&1,906,624\\
+Surviving classes&0&0&0&0\\\bottomrule
+\end{tabular}
+\end{center}
+None of the $4{,}505{,}656$ cases gives an isolated value of $q$. For the seven surviving classes the three unit tests hold. In particular each displayed solution persists at every indicated length.
+
+It remains to rule out the divisors $25,49,35$. At $p^2$ the coordinate normalized to one at $p$ is still a unit. Normalize it to one again. Lift the other slope and $A,C,U$ by multiples of $p$, and obtain $V$ from (1). The representative $n_0$ modulo $6p^2$ is uniquely determined by parity, divisibility by three and $n_0\equiv-1\pmod{p^2}$. The three unit tests persist so one side suffices. The $4\cdot5^4=2500$ and $3\cdot7^4=7203$ lifts give no balance.
+
+At $35$ the two scalings can be imposed simultaneously by the Chinese remainder theorem. Pair only classes of the same parity. This leaves $2\cdot2+2\cdot1=6$ choices. Lift each parameter with coefficients $21$ and $15$ for its residues modulo five and seven. Again all three differences are units, so one length per choice suffices. All six fail. Every composite made from five and seven has one of these three divisors. This proves the theorem.
+
+\section*{8. Scope and reproducibility}
+With $U=V=0$ the family is precisely that of \href{https://hexagonmath.org/pdf/2612.01894v1\#page=68}{Hanfeng Lin, Theorem S3, equation (S3)}. Rotate $(i,j,k)$ left by $h$ places to get $(x,y,z)$. Then
+\[
+ Lf_h+Rf_{h+1}=(L-R/2)(y-z)+(R/2)(y+z-2x).
+\]
+Lin excludes balance without endpoint changes. Here both changes are free. We count the \href{https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/tree/main/entries/PC-ESP-01-009/offsets}{fixed-slope subfamily} $R=0$ again. For example, the first row of our table gives $244011131$ modulo five. We make no priority claim about existence at five or seven. Other word families are outside the classification.
+
+The accompanying programs implement the moments, the histogram test, the adjacent-sum recurrence and the lifts. Instructions and expected outputs are included with the paper.
+\end{document}

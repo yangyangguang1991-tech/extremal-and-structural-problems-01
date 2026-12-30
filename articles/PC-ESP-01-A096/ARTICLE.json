@@ -1,0 +1,67 @@
+{
+  "id": "PC-ESP-01-A096",
+  "title": "A recursive lower bound and a three-term expansion for a fixed number of colors",
+  "type": "Research note",
+  "summary": "An exact test determines when a recursive coloring avoids the prescribed sums. A polynomial density argument identifies the first three asymptotic terms of the forcing length for each of three restrictions.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Collier Gaiser. Restricted generalized Schur numbers (arXiv 2608.08789)",
+      "url": "https://arxiv.org/abs/2608.08789",
+      "identifier": "arXiv 2608.08789"
+    },
+    {
+      "name": "trureturing. A seven-block colouring refutes the proposed eventual equality. Restricted Schur numbers, proof blueprint",
+      "url": "https://the-omega-institute.github.io/trureturing-mdbook/Blueprint/D5/S3/Combinatorics/RestrictedSchur/RestrictedSchur.html",
+      "identifier": "trureturing-mdbook/Blueprint/D5/S3/Combinatorics/RestrictedSchur/RestrictedSchur.html"
+    },
+    {
+      "name": "Yanyan Song, Yaping Mao. On two conjectures for generalized off-diagonal Schur numbers (arXiv 2604.11030)",
+      "url": "https://arxiv.org/abs/2604.11030",
+      "identifier": "arXiv 2604.11030"
+    },
+    {
+      "name": "Amir Khamseh and Mohammad Hassan Safareh. A 33-polynomial proof of a three-color Rado number formula",
+      "url": "https://arxiv.org/abs/2611.01714",
+      "identifier": "arXiv 2611.01714"
+    },
+    {
+      "name": "Folkman's theorem. Western Washington University, finite sums lecture note",
+      "url": "https://faculty.sarkara.wwu.edu/Folkman.pdf",
+      "identifier": "Folkman.pdf"
+    },
+    {
+      "name": "Yuan Chang, Jesus A. De Loera and William J. Wesley. Rado Numbers and SAT Computations",
+      "url": "https://arxiv.org/pdf/2210.03262#page=12",
+      "identifier": "10.1145/3476446.3535494"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A096/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-020",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "An exact test determines when a recursive coloring avoids the prescribed sums. A polynomial density argument identifies the first three asymptotic terms of the forcing length for each of three restrictions."
+    }
+  ],
+  "subjects": [
+    "Restricted monochromatic sums"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O011"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F011"
+  ],
+  "references_path": "articles/PC-ESP-01-A096/references.bib",
+  "proof": "articles/PC-ESP-01-A096/paper.md",
+  "pdf": "articles/PC-ESP-01-A096/article.pdf",
+  "tex": "articles/PC-ESP-01-A096/article.tex",
+  "code": "articles/PC-ESP-01-A096/code/README.md"
+}

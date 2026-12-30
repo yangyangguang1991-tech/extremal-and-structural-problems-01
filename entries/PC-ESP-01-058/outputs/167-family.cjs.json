@@ -1,0 +1,12 @@
+{
+  "program": "167-family.cjs",
+  "args": [],
+  "runtime": "v24.12.0",
+  "exit": 0,
+  "script_sha256": "f536a2f1fff2e5bf2b452dd5f7cf0282464aa6b68f92709e5f55733a422b7b7d",
+  "stdout_sha256": "4c530482e8a204e4406a0ac58f8bc93177d4773b88d2b8e78f68cdcf9fe9193b",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "comparison": "pre-existing JSON",
+  "observation": "one run",
+  "seconds": 235.2
+}

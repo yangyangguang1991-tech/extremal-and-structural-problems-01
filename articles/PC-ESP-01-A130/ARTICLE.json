@@ -1,0 +1,64 @@
+{
+  "id": "PC-ESP-01-A130",
+  "title": "A finite scalar formula for Lee's constant in order three between exponents one and two",
+  "type": "Research note",
+  "summary": "The order-three optimum is the largest value from finitely many attainable scalar triples. Definability gives a uniform finite bound on the number of triples as the exponent varies.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Jean-Christophe Bourin and Teng Zhang. Matrix Triangle Inequalities. Past, Present, and Future",
+      "url": "https://arxiv.org/pdf/2610.30538#page=17",
+      "identifier": "arXiv 2610.30538"
+    },
+    {
+      "name": "Evidence Press. Lee's Schatten-norm constant grows strictly with the dimension when 1 < p < 2",
+      "url": "https://evidencepress.org/releases/schatten-strict-dimension-growth/",
+      "identifier": "releases/schatten-strict-dimension-growth"
+    },
+    {
+      "name": "Alex J. Wilkie. O-minimal structures, Theorem 5.2",
+      "url": "https://smf.emath.fr/system/files/2017-08/smf_ast_326_131-142.pdf#page=11",
+      "identifier": "system/files/2017-08/smf_ast_326_131-142.pdf"
+    },
+    {
+      "name": "Hongsen Qiu. Sharp Quasi-Reverse Minkowski Inequality for Schatten Norms",
+      "url": "https://arxiv.org/pdf/2608.17565#page=12"
+    },
+    {
+      "name": "Evidence Press. Sharp constants for sums of matrix moduli when 1 < p < 2",
+      "url": "https://evidencepress.org/releases/schatten-sum-of-moduli-constants/"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A129 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A129/paper.md"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A130/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-028",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "The order-three optimum is the largest value from finitely many attainable scalar triples. Definability gives a uniform finite bound on the number of triples as the exponent varies."
+    }
+  ],
+  "subjects": [
+    "Sharp Schatten norm comparisons"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O016"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F016"
+  ],
+  "references_path": "articles/PC-ESP-01-A130/references.bib",
+  "proof": "articles/PC-ESP-01-A130/paper.md",
+  "pdf": "articles/PC-ESP-01-A130/article.pdf",
+  "tex": "articles/PC-ESP-01-A130/article.tex",
+  "code": "articles/PC-ESP-01-A130/code/README.md"
+}

@@ -1,0 +1,12 @@
+{
+  "program": "213-matrices.py",
+  "args": [],
+  "runtime": "3.11.9",
+  "exit": 0,
+  "script_sha256": "dde12c65f8ea3cc44e28d2b5c6b609dfe19f7797c59f5569e193f5f9350b1902",
+  "stdout_sha256": "da2a0ddb5f48c18488fae84f152aa263e4eb3d469c1bf9352905ecccd23b837f",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "comparison": "pre-existing JSON",
+  "observation": "one run",
+  "seconds": 2.33
+}

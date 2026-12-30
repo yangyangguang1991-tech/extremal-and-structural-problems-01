@@ -1,0 +1,30 @@
+auxiliary derivative below 7/2500 with positive margin in millionths 111
+time change below 11/1000 with positive margin in millionths 301
+axis forcing below 7/500 with positive margin in millionths 612
+raw velocity below 17/50 with positive margin in millionths 866
+normalized velocity below 681/1000 with positive margin in millionths 2281
+gradient below 7/5000 with positive margin in millionths 58
+axis derivative below 17/1000 with positive margin in millionths 923
+weighted mixed derivative below 503/1000 with positive margin in millionths 325
+radius below 1/1000 with positive margin in millionths 69
+solution divided by amplitude below 44 with positive margin in millionths 4870978
+time divided by amplitude below 59 with positive margin in millionths 333333
+position divided by amplitude below 118 with positive margin in millionths 615040
+primitive divided by squared amplitude below 2700 with positive margin in millionths 108310274
+physical error constant below 4600 with positive margin in millionths 45714285
+mode loss below 1/2 with positive margin in millionths 408000
+momentum displacement below 1/200 with positive margin in millionths 910
+Difference harmonics in the potential and kinetic terms 2 -2
+far displacement plus velocity variation below 1/40 with positive margin in millionths 6520
+transverse loss below 1/4 with positive margin in millionths 247360
+initial inverse distance below 127/1000 with positive margin in millionths 240
+axis coefficient below 7 with positive margin in millionths 317455
+profile derivative below 17/500 with positive margin in millionths 1656
+transport exponent below 9/1000 with positive margin in millionths 885
+transport maximum below 101/100 with positive margin in millionths 1819
+transport minimum loss below 1/100 with positive margin in millionths 1885
+inner level below 1/100 with positive margin in millionths 1787
+outer level deficit below 1824877911787261662267/59290485820068359375000 with positive margin in millionths 738
+negative squared width below 1/10000 with positive margin in millionths 18
+trapped displacement below 1/8 with positive margin in millionths 112360
+Volume coefficients multiplied by pi 16 -32/3

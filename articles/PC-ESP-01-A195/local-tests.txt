@@ -1,0 +1,16 @@
+Points 9 partitions 280 orbits 2
+Third orbits 8 stabilizer 8
+width 2 orbit 162 candidates 60 nodes 1 8 0 0 0 0 0
+Third orbits 0 stabilizer 24
+width 3 orbit 54 candidates 0 nodes 1 0 0 0 0 0 0
+No completion on 9 points.
+Points 12 partitions 15400 orbits 4
+Third orbits 7 stabilizer 216
+width 3 orbit 144 candidates 1188 nodes 1 7 634 18345 90287 31121 67 0 0 0
+Third orbits 195 stabilizer 8
+width 2 orbit 3888 candidates 3280 nodes 1 195 9658 118836 194077 9490 1 0 0 0
+Third orbits 120 stabilizer 8
+width 3 orbit 3888 candidates 928 nodes 1 120 7312 139695 465633 108089 160 0 0 0
+Third orbits 24 stabilizer 48
+width 3 orbit 648 candidates 996 nodes 1 24 1694 35104 135584 37605 52 0 0 0
+No completion on 12 points.

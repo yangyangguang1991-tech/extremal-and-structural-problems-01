@@ -1,0 +1,5 @@
+Verified 330 84 164 rational witnesses
+Two degree-five expansions passed.
+Sample purity 1975422437/2197265625 and logarithmic constants passed.
+Plane systems 30 nonzero coefficient differences 2360
+Complete comparisons for tied colors 3840

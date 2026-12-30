@@ -1,0 +1,11 @@
+Eligible vectors 975 words 325 columns 65
+Pairs by agreement count [(1, 650), (3, 52000)]
+Triples by witness multiplicity [(1, 41600), (5, 2080)]
+3 64 16 21 65 325 2
+5 1024 64 337 1025 21525 14
+7 16384 256 5441 16385 1392725 62
+Triples unique to an incident pair per row [(256, 325)]
+Field 64 modulus 0x43 triple counts by multiplicity [(1, 41600), (5, 2080)]
+Field 1024 modulus 0x409 triple counts by multiplicity [(1, 167936000), (5, 10496000), (21, 524800)]
+Field 16384 modulus 0x4021 triple counts by multiplicity [(1, 687236710400), (5, 42952294400), (21, 2684518400), (85, 134225920)]
+Field 262144 modulus 0x40009 triple counts by multiplicity [(1, 2814760504524800), (5, 175922531532800), (21, 10995158220800), (85, 687197388800), (341, 34359869440)]

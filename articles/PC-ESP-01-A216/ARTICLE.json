@@ -1,0 +1,46 @@
+{
+  "id": "PC-ESP-01-A216",
+  "title": "Certificates for binomial moments, covering radii and residue restrictions",
+  "type": "Research note",
+  "summary": "Explicit interpolation and separation certificates give 2,048 interval optima and 42 residue tests for limited independence.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Louay Bazzi. On the tightness of Tietavainen's bound for distributions with limited independence",
+      "url": "https://arxiv.org/pdf/1707.00552#page=19"
+    },
+    {
+      "name": "Peter Boyvalenkov, Ferruh Ozbudak and Maya Stoyanova. New bounds on the covering radius of orthogonal arrays of even strength",
+      "url": "https://arxiv.org/abs/2605.03589"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A216/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-041",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "Explicit interpolation and separation certificates give 2,048 interval optima and 42 residue tests for limited independence."
+    }
+  ],
+  "subjects": [
+    "Moment problems for limited independence"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Computer Science"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O022"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F022"
+  ],
+  "code": "articles/PC-ESP-01-A216/code/README.md",
+  "proof": "articles/PC-ESP-01-A216/paper.md",
+  "pdf": "articles/PC-ESP-01-A216/article.pdf",
+  "tex": "articles/PC-ESP-01-A216/article.tex",
+  "references_path": "articles/PC-ESP-01-A216/references.bib"
+}

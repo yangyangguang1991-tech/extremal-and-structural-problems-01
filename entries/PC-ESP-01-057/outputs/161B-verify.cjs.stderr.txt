@@ -1,0 +1,1 @@
+{"first":3,"last":8192,"analytic":5992,"modular":2198,"oddColumns":10200804,"modularColumns":2288780,"numBlocks":642754,"maxP":35313601,"maxBlock":729,"extraPrimes":0}

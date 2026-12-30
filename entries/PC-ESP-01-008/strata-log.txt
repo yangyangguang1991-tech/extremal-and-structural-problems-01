@@ -1,0 +1,13 @@
+q d r, spaces, empty, uniform, constant, high 2 2 3 155 307 358 1158 78
+q d r, spaces, empty, uniform, constant, high 2 3 3 1395 10108 12930 22750 1752
+q d r, spaces, empty, uniform, constant, high 2 4 2 651 3225 8267 7854 334
+q d r, spaces, empty, uniform, constant, high 3 2 2 130 128 209 564 9
+q d r, spaces, empty, uniform, constant, high 3 3 2 1210 3310 6951 9807 153
+q d r, spaces, empty, uniform, constant, high 5 2 2 806 864 1377 3750 15
+Pivot, target, size and feasible rank combinations 4058648
+Finite polynomial example, codes and separating prime 64 97
+Ordered index pairs including rounding ties 430347
+d r, places, exponent 7 7 91 26756
+d r, places, exponent 7 8 104 34946
+d r, places, exponent 8 7 98 32930
+d r, places, exponent 10 10 190 114002

@@ -1,0 +1,2 @@
+tested 999 even sizes [4, 6, 8, 11, 12, 14, 16, 19, 21]
+all admissible target series modulo 32 2048

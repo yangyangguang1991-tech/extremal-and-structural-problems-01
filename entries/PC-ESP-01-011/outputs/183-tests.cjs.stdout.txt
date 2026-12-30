@@ -1,0 +1,6 @@
+{
+  "sets": 65535,
+  "noncommuting": 1260,
+  "commuting": 11354,
+  "clamp": 80440
+}

@@ -1,0 +1,16 @@
+{ D: 2, c: 74, h: 74, edges: 169, cols: 344, rank: 344, free: 0 }
+{ D: 3, c: 99, h: 99, edges: 226, cols: 460, rank: 460, free: 0 }
+{ D: 5, c: 149, h: 149, edges: 340, cols: 692, rank: 692, free: 0 }
+{ D: 17, c: 274, h: 274, edges: 625, cols: 1272, rank: 1272, free: 0 }
+{ D: 97, c: 449, h: 449, edges: 1024, cols: 2084, rank: 2084, free: 0 }
+{
+  D: 65537,
+  c: 849,
+  h: 849,
+  edges: 1936,
+  cols: 3940,
+  rank: 3940,
+  free: 0
+}
+{ D: 3, c: 32, h: 32, edges: 73, cols: 148, rank: 146, free: 2 }
+{ total: 68842, min: 0, max: 6 }

@@ -1,0 +1,27 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb,graphicx,geometry,xcolor,fancyhdr}
+\geometry{left=24mm,right=24mm,top=26mm,bottom=27mm,headheight=15pt}
+\usepackage[unicode,colorlinks=true,linkcolor=teal,urlcolor=teal,hypertexnames=false]{hyperref}
+\hypersetup{pdfauthor={Yang-Guang Yang},pdftitle={Extremal and Structural Problems}}
+\ifdefined\pdfinfoomitdate\pdfinfoomitdate=1\fi
+\ifdefined\pdftrailerid\pdftrailerid{}\fi
+\definecolor{deep}{HTML}{172C40}
+\definecolor{accent}{HTML}{00665C}
+\setlength{\parindent}{0pt}\setlength{\parskip}{4pt plus 1pt}
+\setlength{\emergencystretch}{3em}
+\clubpenalty=8500\widowpenalty=8500\raggedbottom
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\small\color{accent}\articleid}
+\fancyhead[R]{\sffamily\small\color{deep}Extremal and Structural Problems\quad /\quad ESP I}
+\fancyfoot[L]{\sffamily\small Yang-Guang Yang\quad / \quad CC BY 4.0}
+\fancyfoot[R]{\sffamily\small \thepage}
+\renewcommand{\headrulewidth}{0.35pt}
+\newsavebox{\formbox}
+\newcommand{\equbox}[1]{\par\begin{center}\sbox{\formbox}{$\displaystyle #1$}\ifdim\wd\formbox>\linewidth\resizebox{\linewidth}{!}{\usebox{\formbox}}\else\usebox{\formbox}\fi\end{center}}
+\providecommand{\articleid}{ESP-01}
+\begin{document}
+
+\input{paper.tex}
+\end{document}

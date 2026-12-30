@@ -1,0 +1,23 @@
+Row cutoff 3 7 6280/6321
+Row cutoff 4 17 331295607/389094860
+Row cutoff 5 33 308846446136/316153477255
+Row cutoff 6 730 13371498861941963486580628856423/15115573117413882057565661559240
+Row cutoff 7 2188 369117648800060075291941819960693223814721/370730889478424023420897361819094184865880
+Binary period and covered positions 63 63
+Binary period and covered positions 127 127
+Binary period and covered positions 255 255
+Binary period and covered positions 511 511
+Candidate periods, largest 8 (2, 3, 4) 309 65537
+Field and exact order 20000573 37
+Field and exact order 20000161 129
+Strict gap in billionths 37 2405549
+Strict gap in billionths 129 589473
+No double 21 [4, 5, 8, 10]
+No double 25 [3, 4, 6, 7]
+No double 27 [4, 5, 7, 8]
+No double 33 [4, 5, 7, 8]
+Candidate periods, largest 9 (2, 3) 190 19684
+Candidate periods, largest 9 (2, 3, 4) 441 262145
+Candidate periods, largest 9 (2, 3, 4) 563 262145
+Periods including the short scan, cycle and singleton seeds 563 141122
+Deduplicated normalized seeds 16802

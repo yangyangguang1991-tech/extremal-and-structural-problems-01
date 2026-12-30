@@ -1,0 +1,90 @@
+{
+  "id": "PC-ESP-01-A321",
+  "title": "Finite optimal dimension on Gaussian trees and weak correlation on three vertices",
+  "type": "Research note",
+  "summary": "The only nonconstant failure of finite attainment is a matching of positive edges with complementary endpoint masses. At half masses the weak-edge law gives an explicit growth constant.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Steven Heilman. Low correlation noise stability of symmetric sets",
+      "url": "https://arxiv.org/pdf/1511.00382#page=4"
+    },
+    {
+      "name": "Joe Neeman. A multidimensional version of noise stability",
+      "url": "https://arxiv.org/pdf/1307.8082#page=2"
+    },
+    {
+      "name": "Elchanan Mossel and Joe Neeman. Robust optimality of Gaussian noise stability",
+      "url": "https://arxiv.org/pdf/1210.4126#page=4"
+    },
+    {
+      "name": "Aziz LMoudden and Eric Marchand. Bayesian estimation and prediction for certain type of mixtures, Example 1.1",
+      "url": "https://www.usherbrooke.ca/mathematiques/fileadmin/sites/mathematiques/documents/Recherche/Publications/Rapports_de_recherche/rr171.pdf#page=2"
+    },
+    {
+      "name": "Allan Pinkus. Totally positive matrices, chapter 5. Eigenvalues and eigenvectors",
+      "url": "https://www.cambridge.org/core/books/abs/totally-positive-matrices/eigenvalues-and-eigenvectors/934B1F09D83484611D468626096798B9"
+    },
+    {
+      "name": "Javier Segura. Monotonicity properties for ratios and products of modified Bessel functions and sharp trigonometric bounds",
+      "url": "https://arxiv.org/abs/2105.02524"
+    },
+    {
+      "name": "Christian Berg and Henrik L. Pedersen. The Chen-Rubin conjecture in a continuous setting",
+      "url": "https://arxiv.org/pdf/math/0411282#page=2"
+    },
+    {
+      "name": "Christian Berg and Henrik L. Pedersen. Convexity of the median in the gamma distribution",
+      "url": "https://arxiv.org/pdf/math/0609442#page=1"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A317 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A317/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A318 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A318/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A320 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A320/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A313 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A313/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A314 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A314/paper.md"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A321/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-056",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "The only nonconstant failure of finite attainment is a matching of positive edges with complementary endpoint masses. At half masses the weak-edge law gives an explicit growth constant."
+    }
+  ],
+  "subjects": [
+    "Symmetric Gaussian noise stability"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O029"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F029"
+  ],
+  "code": "articles/PC-ESP-01-A321/code/README.md",
+  "proof": "articles/PC-ESP-01-A321/paper.md",
+  "pdf": "articles/PC-ESP-01-A321/article.pdf",
+  "tex": "articles/PC-ESP-01-A321/article.tex",
+  "references_path": "articles/PC-ESP-01-A321/references.bib"
+}

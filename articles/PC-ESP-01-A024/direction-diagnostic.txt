@@ -1,0 +1,8 @@
+Moment 0.450558291
+Signed direction 0.478436245
+Quadratic weight 2.161737564
+Quarter loss 2.202693688
+Imaginary envelope 0.044313396
+Moderate height 400 0.000186923
+Local margin 0.009104625
+Local margin 0.000564549

@@ -1,0 +1,4 @@
+Cells 262144 finite upper in millionths 46556 tail upper 1051
+Variance ceiling in millionths 917779
+Small-height margin in millionths 7948
+All increment checks passed.

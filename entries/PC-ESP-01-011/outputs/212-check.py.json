@@ -1,0 +1,12 @@
+{
+  "program": "212-check.py",
+  "args": [],
+  "runtime": "3.11.9",
+  "exit": 0,
+  "script_sha256": "cb18ad2d9f5863c11cb448c9e469a50ba014f0d22271a88e27ea9fa172336b2e",
+  "stdout_sha256": "3d11c0725f5d2a69f78f79c446b91e045254b8c87f326c0ab4ac4f283cdb2c8a",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "comparison": "pre-existing JSON",
+  "observation": "one run",
+  "seconds": 0.2
+}

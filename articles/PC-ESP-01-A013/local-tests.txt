@@ -1,0 +1,7 @@
+Sinc nodes 19 periods 64 cells per period 224
+Projection 1000 2859 300 1
+Projection 500 750 330 2
+Projection 750 900 310 2
+Projection 900 960 294 2
+Projection 960 1000 290 2
+Beta-function endpoints 10 and density gap verified

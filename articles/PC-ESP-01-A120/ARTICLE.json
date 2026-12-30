@@ -1,0 +1,65 @@
+{
+  "id": "PC-ESP-01-A120",
+  "title": "Repeated marks and degree reduction for rooted Ising cumulants in finite covers",
+  "type": "Research note",
+  "summary": "A positive recurrence transfers the rooted comparison from distinct to repeated labels. Degree reduction handles cacti and all bases of cycle rank at most two.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Yusuke Watanabe. A Covering Conjecture for the First Lee-Yang Zero of the Ferromagnetic Ising Model",
+      "url": "https://arxiv.org/pdf/2612.02542",
+      "identifier": "arXiv 2612.02542"
+    },
+    {
+      "name": "Federico Camia, Jianping Jiang and Charles M. Newman. Monotonicity of Ursell functions in the Ising model",
+      "url": "https://arxiv.org/pdf/2207.12247",
+      "identifier": "arXiv 2207.12247"
+    },
+    {
+      "name": "Federico Camia, Jianping Jiang and Charles M. Newman. Erratum to Monotonicity of Ursell functions in the Ising model",
+      "url": "https://arxiv.org/pdf/2611.09151",
+      "identifier": "arXiv 2611.09151"
+    },
+    {
+      "name": "Yusuke Watanabe. A Covering Conjecture for the First Lee-Yang Zero of the Ferromagnetic Ising Model",
+      "url": "https://arxiv.org/pdf/2612.02542#page=131"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A117 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A117/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A122 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A122/paper.md"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A120/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-027",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "A positive recurrence transfers the rooted comparison from distinct to repeated labels. Degree reduction handles cacti and all bases of cycle rank at most two."
+    }
+  ],
+  "subjects": [
+    "Ferromagnetic graph covers"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O015"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F015"
+  ],
+  "code": "articles/PC-ESP-01-A120/code/README.md",
+  "references_path": "articles/PC-ESP-01-A120/references.bib",
+  "proof": "articles/PC-ESP-01-A120/paper.md",
+  "pdf": "articles/PC-ESP-01-A120/article.pdf",
+  "tex": "articles/PC-ESP-01-A120/article.tex"
+}

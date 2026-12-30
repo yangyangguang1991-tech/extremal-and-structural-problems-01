@@ -1,0 +1,38 @@
+[
+  {
+    "task": "174-desc",
+    "name": "174-desc.ps1",
+    "command": "& ./174-desc.ps1",
+    "inputs": {
+      "174-desc.ps1": "51dea71a872350484768e73e98f9a91c3826572b9f8f980a69d73ad0e230e602",
+      "174-desc.cs": "ca121b5b0fbe9ef61cf946322d20a56dce4128ef5eba72876209ae5fc0ea5be0"
+    },
+    "file": "174-desc.jsonl",
+    "seconds": 94.52,
+    "count": 4090,
+    "exit": 0,
+    "reference_sha256": "2c91dd636fdeb193a3f1b13eae698279265414a4f797d4446ec0b0c961371393",
+    "generated_sha256": "2c91dd636fdeb193a3f1b13eae698279265414a4f797d4446ec0b0c961371393",
+    "canonical": "12631c6b182393b7d161161e77e47ff0166541823c06a09494f525a85be9d54e",
+    "equal": true,
+    "runtime": "7.7.0"
+  },
+  {
+    "task": "178-small",
+    "name": "178-small.ps1",
+    "command": "& ./178-small.ps1",
+    "inputs": {
+      "178-small.ps1": "e1d221ec16318ef442cb4ded28639c1e45800095c8c9f765e32c6bcf074bcd38",
+      "176-joint.cs": "c591fa8ee4b8c2036724316c389a05baef6c5a88821df3ecc478320ec3dcea32"
+    },
+    "file": "178-small.jsonl",
+    "seconds": 14.75,
+    "count": 682,
+    "exit": 0,
+    "reference_sha256": "8abea179fcf45c1abeab2b8300120b5a2a1b6f745d268631b4440cf9a51ebdaf",
+    "generated_sha256": "8abea179fcf45c1abeab2b8300120b5a2a1b6f745d268631b4440cf9a51ebdaf",
+    "canonical": "0a1a85b0c8c1f9bd5f5fa8bd895bf11f1f10a8d10923f57522732579200ac3cd",
+    "equal": true,
+    "runtime": "7.7.0"
+  }
+]

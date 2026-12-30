@@ -1,0 +1,52 @@
+{
+  "id": "PC-ESP-01-A220",
+  "title": "Uniqueness and strong convergence for multivariate L1 Nikolskii extremizers",
+  "type": "Research note",
+  "summary": "The normalized multivariate bandlimited L1 minimizer is unique among complex functions. Near minimizers converge strongly even for spectral sets squeezed between nearby balls.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Dmitry Gorbachev. Sharp Bernstein-Nikolskii inequalities for polynomials and entire functions of exponential type",
+      "url": "https://arxiv.org/pdf/2609.32072#page=37",
+      "identifier": "arXiv 2609.32072"
+    },
+    {
+      "name": "Dmitry Gorbachev. The Nikolskii Constant in Arbitrary Dimension",
+      "url": "https://arxiv.org/pdf/2608.22578#page=1",
+      "identifier": "arXiv 2608.22578"
+    },
+    {
+      "name": "Feng Dai, Dmitry Gorbachev and Sergey Tikhonov. Estimates of the asymptotic Nikolskii constants for spherical polynomials",
+      "url": "https://arxiv.org/pdf/1907.03832#page=11",
+      "identifier": "arXiv 1907.03832"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A220/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-042",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "The normalized multivariate bandlimited L1 minimizer is unique among complex functions. Near minimizers converge strongly even for spectral sets squeezed between nearby balls."
+    }
+  ],
+  "subjects": [
+    "Extremal inequalities for entire functions"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O023"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F023"
+  ],
+  "references_path": "articles/PC-ESP-01-A220/references.bib",
+  "proof": "articles/PC-ESP-01-A220/paper.md",
+  "pdf": "articles/PC-ESP-01-A220/article.pdf",
+  "tex": "articles/PC-ESP-01-A220/article.tex",
+  "code": "articles/PC-ESP-01-A220/code/README.md"
+}

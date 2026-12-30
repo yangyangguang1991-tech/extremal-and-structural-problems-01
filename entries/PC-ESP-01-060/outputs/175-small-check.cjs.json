@@ -1,0 +1,14 @@
+{
+  "program": "175-small-check.cjs",
+  "args": [],
+  "runtime": "v24.12.0",
+  "exit": 0,
+  "script_sha256": "88ecd98de85c9d5a16c6bb901b4e03aa15de354f430b38d503c28ea0347d8cdf",
+  "stdout_sha256": "0ff8075acd8a69ed8551c23b49d2e27be2480f3281cac6e2b5217ff469e63488",
+  "stderr_sha256": "656914ec01cb00b73535b7c5279cb97f80fc78a9501f695e571f55c08fb1516e",
+  "comparison": "pre-existing JSON",
+  "observation": "isolated repeat matched",
+  "seconds": 50.22,
+  "repeat_seconds": 723.05,
+  "repeat_stdout_sha256": "0ff8075acd8a69ed8551c23b49d2e27be2480f3281cac6e2b5217ff469e63488"
+}

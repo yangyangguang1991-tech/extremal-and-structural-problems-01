@@ -1,0 +1,126 @@
+{
+  "id": "PC-ESP-01-A074",
+  "title": "Sorting three qubit pairs and a rotation of two Schmidt vectors",
+  "type": "Research note",
+  "summary": "Sorting is optimal for three rank-two pairs in arbitrary registers. For any number of pairs an explicit coordinate transposition gives a quantitative strict gain when a suffix inequality fails.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Piotr Sierant. Spectral geometry of nonlocal stabilizer entropy",
+      "url": "https://arxiv.org/pdf/2609.13106",
+      "identifier": "arXiv 2609.13106"
+    },
+    {
+      "name": "Open Quantum Problems. E27, computational-basis optimality of nonlocal stabilizer entropy",
+      "url": "https://openquantumproblems.com/p/E27",
+      "identifier": "p/E27"
+    },
+    {
+      "name": "Daegeon Kang. Computational-basis optimality of nonlocal stabilizer entropy for two three-qubit registers",
+      "url": "https://github.com/d3741141-arch/e27-stabilizer-entropy"
+    },
+    {
+      "name": "Piotr Sierant. Spectral geometry of nonlocal stabilizer entropy",
+      "url": "https://arxiv.org/pdf/2609.13106#page=3"
+    },
+    {
+      "name": "Raghav G. Jha, Dengyao Luo, Alexander F. Kemper and Bojko N. Bakalov. Nonlocal magic of fermions is bounded by entanglement fluctuations and is logarithmic for free fermions",
+      "url": "https://arxiv.org/pdf/2611.07003#page=7"
+    },
+    {
+      "name": "Raghav G. Jha, Dengyao Luo, Alexander F. Kemper and Bojko N. Bakalov. Nonlocal magic of fermions is bounded by entanglement fluctuations and is logarithmic for free fermions",
+      "url": "https://arxiv.org/pdf/2611.07003#page=17"
+    },
+    {
+      "name": "Chenhuan Wu. Entanglement distillation, nonlocal magic, and state sharing in an isospectral non-Hermitian bipartite model",
+      "url": "https://arxiv.org/pdf/2611.21490#page=20"
+    },
+    {
+      "name": "Jaime Nistal. Computational-basis ordering of Schmidt spectra, an exact Renyi-index dichotomy",
+      "url": "https://raw.githubusercontent.com/n1stal/conjecture-lab/7dca1f9cd67dd76c19b86631da162b494a3bd705/research/schmidt-reference-renyi/README.md"
+    },
+    {
+      "name": "Piotr Sierant. Spectral geometry of nonlocal stabilizer entropy",
+      "url": "https://arxiv.org/pdf/2609.13106#page=4"
+    },
+    {
+      "name": "Piotr Sierant. Spectral geometry of nonlocal stabilizer entropy",
+      "url": "https://arxiv.org/pdf/2609.13106#page=9"
+    },
+    {
+      "name": "Piotr Sierant. Spectral geometry of nonlocal stabilizer entropy",
+      "url": "https://arxiv.org/pdf/2609.13106#page=34"
+    },
+    {
+      "name": "Aryan Singh, project direction. Computational-basis optimality of nonlocal stabilizer entropy for rank-seven spectra and two exceptional amplitudes",
+      "url": "https://research.shunyaekam.com/papers/schmidt-rank-seven/"
+    },
+    {
+      "name": "Piotr Sierant. Spectral geometry of nonlocal stabilizer entropy",
+      "url": "https://arxiv.org/pdf/2609.13106#page=28"
+    },
+    {
+      "name": "Piotr Sierant. Spectral geometry of nonlocal stabilizer entropy",
+      "url": "https://arxiv.org/pdf/2609.13106#page=23"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A075 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A075/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A073 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A073/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A058 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A058/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A057 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A057/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A046 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A046/paper.md"
+    },
+    {
+      "name": "Saturnboots. Computational-basis optimality of nonlocal stabilizer entropy at Schmidt rank at most eight",
+      "url": "https://github.com/Saturnboots/quantum-research-notes/blob/c604ee71155751bda9935ba11f2447eb79ee8b4a/E27-rank-eight/paper.pdf",
+      "identifier": "Saturnboots/quantum-research-notes"
+    },
+    {
+      "name": "ChunJun Cao, Gong Cheng, Alioscia Hamma, Lorenzo Leone, William Munizzi and S. F. E. Oliviero. Gravitational Backreaction Is Magical. Theorem 4 and Appendix D.1",
+      "url": "https://arxiv.org/pdf/2403.07056v4#page=10",
+      "identifier": "arXiv 2403.07056v4"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A074/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-013",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "Sorting is optimal for three rank-two pairs in arbitrary registers. For any number of pairs an explicit coordinate transposition gives a quantitative strict gain when a suffix inequality fails."
+    }
+  ],
+  "subjects": [
+    "Optimization of nonlocal stabilizer entropy"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O007"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F007"
+  ],
+  "code": "articles/PC-ESP-01-A074/code/README.md",
+  "references_path": "articles/PC-ESP-01-A074/references.bib",
+  "proof": "articles/PC-ESP-01-A074/paper.md",
+  "pdf": "articles/PC-ESP-01-A074/article.pdf",
+  "tex": "articles/PC-ESP-01-A074/article.tex"
+}

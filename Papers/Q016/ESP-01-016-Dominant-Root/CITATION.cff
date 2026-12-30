@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Please cite the paper using the preferred citation below."
+title: "A first-deviation bound with an explicit gap for polynomials with a dominant root"
+type: dataset
+authors:
+  - family-names: Yang
+    given-names: Yang-Guang
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+version: "1.0.0"
+license:
+  - CC-BY-4.0
+  - MIT
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Yang
+      given-names: Yang-Guang
+      orcid: "https://orcid.org/0000-0001-9236-7544"
+  title: "A first-deviation bound with an explicit gap for polynomials with a dominant root"

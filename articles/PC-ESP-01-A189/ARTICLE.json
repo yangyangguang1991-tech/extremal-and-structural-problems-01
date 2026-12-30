@@ -1,0 +1,56 @@
+{
+  "id": "PC-ESP-01-A189",
+  "title": "A qutrit witness for eight parties and three losses under a rectangle condition",
+  "type": "Research note",
+  "summary": "A projective qutrit array gives a strongly resistant state of eight sites at three losses by excluding crossed support words.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Zicheng Han, Wanchen Zhang, Xiande Zhang. A five-qubit 1-resistant graph state and stabilizer marginal certificates (arXiv 2606.08561)",
+      "url": "https://arxiv.org/abs/2606.08561",
+      "identifier": "arXiv 2606.08561"
+    },
+    {
+      "name": "Wanchen Zhang, Zicheng Han, Fei Shi, Xiande Zhang. New constructions of multipartite entanglement resistant to particle loss (arXiv 2505.06567)",
+      "url": "https://arxiv.org/pdf/2505.06567#page=3"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A199 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A199/paper.md"
+    },
+    {
+      "name": "Wanchen Zhang, Zicheng Han, Fei Shi, Xiande Zhang. New constructions of multipartite entanglement resistant to particle loss (arXiv 2505.06567)",
+      "url": "https://arxiv.org/html/2505.06567v1",
+      "identifier": "2505.06567"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A189/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-036",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "A projective qutrit array gives a strongly resistant state of eight sites at three losses by excluding crossed support words."
+    }
+  ],
+  "subjects": [
+    "Robustness of multipartite entanglement"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O019"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F019"
+  ],
+  "references_path": "articles/PC-ESP-01-A189/references.bib",
+  "proof": "articles/PC-ESP-01-A189/paper.md",
+  "pdf": "articles/PC-ESP-01-A189/article.pdf",
+  "tex": "articles/PC-ESP-01-A189/article.tex",
+  "code": "articles/PC-ESP-01-A189/code/README.md"
+}

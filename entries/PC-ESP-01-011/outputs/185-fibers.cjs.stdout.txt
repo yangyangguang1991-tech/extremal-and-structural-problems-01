@@ -1,0 +1,6 @@
+{
+  "tuples": 65792,
+  "fiberComparisons": 394240,
+  "ratioComparisons": 394240,
+  "rectangles": 1033984
+}

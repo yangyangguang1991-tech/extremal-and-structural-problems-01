@@ -1,0 +1,50 @@
+{
+  "id": "PC-ESP-01-A278",
+  "title": "A weighted variation bound for maximal directional moments",
+  "type": "Research note",
+  "summary": "Directional harmonic multiplication and the exact degree-two weights force maximal second moment above 0.44 or 0.368 in dimensions three or four, respectively.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Yuxuan Zhou and Wenming Zou. Improved Sobolev and Moser-Trudinger-Onofri inequalities under constraints, sharpness and quantitative remainders",
+      "url": "https://arxiv.org/pdf/2610.26691#page=7",
+      "identifier": "arXiv 2610.26691"
+    },
+    {
+      "name": "Changfeng Gui, Tuoxin Li, Juncheng Wei and Zikai Ye. A positive answer to the generalized Chang-Yang conjecture on the sphere",
+      "url": "https://arxiv.org/pdf/2608.13497#page=13"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A277 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A277/paper.md"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A278/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-052",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "Directional harmonic multiplication and the exact degree-two weights force maximal second moment above 0.44 or 0.368 in dimensions three or four, respectively."
+    }
+  ],
+  "subjects": [
+    "Sharp inequalities on spheres"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O028"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F028"
+  ],
+  "code": "articles/PC-ESP-01-A278/code/README.md",
+  "references_path": "articles/PC-ESP-01-A278/references.bib",
+  "proof": "articles/PC-ESP-01-A278/paper.md",
+  "pdf": "articles/PC-ESP-01-A278/article.pdf",
+  "tex": "articles/PC-ESP-01-A278/article.tex"
+}

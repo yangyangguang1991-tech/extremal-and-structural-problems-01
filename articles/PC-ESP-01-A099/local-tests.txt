@@ -1,0 +1,4 @@
+Threshold for squared overlap 16251/20000
+Margins for double compression, averaged denominator and trace 63717941/1750600000000 32763897941/5251800000000 1799/14170000
+Polynomial signs 223983753/8000000000000 -3305084351/125000000000000
+Base discriminant -562004

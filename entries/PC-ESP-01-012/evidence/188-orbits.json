@@ -1,0 +1,653 @@
+{
+  "permutations": 40320,
+  "affine": 1344,
+  "systems": 30,
+  "coefficientChecks": 9900,
+  "strictWords": 2360,
+  "patterns": 128,
+  "orbitTests": 3840,
+  "equalSystemsAcrossPatterns": 1405,
+  "equalPermutationsAcrossPatterns": 1888320,
+  "details": [
+    {
+      "blocks": "00000000",
+      "systems": 30,
+      "permutations": 40320
+    },
+    {
+      "blocks": "01111111",
+      "systems": 30,
+      "permutations": 40320
+    },
+    {
+      "blocks": "00111111",
+      "systems": 30,
+      "permutations": 40320
+    },
+    {
+      "blocks": "01222222",
+      "systems": 30,
+      "permutations": 40320
+    },
+    {
+      "blocks": "00011111",
+      "systems": 30,
+      "permutations": 40320
+    },
+    {
+      "blocks": "01122222",
+      "systems": 30,
+      "permutations": 40320
+    },
+    {
+      "blocks": "00122222",
+      "systems": 30,
+      "permutations": 40320
+    },
+    {
+      "blocks": "01233333",
+      "systems": 30,
+      "permutations": 40320
+    },
+    {
+      "blocks": "00001111",
+      "systems": 6,
+      "permutations": 8064
+    },
+    {
+      "blocks": "01112222",
+      "systems": 6,
+      "permutations": 8064
+    },
+    {
+      "blocks": "00112222",
+      "systems": 6,
+      "permutations": 8064
+    },
+    {
+      "blocks": "01223333",
+      "systems": 6,
+      "permutations": 8064
+    },
+    {
+      "blocks": "00012222",
+      "systems": 6,
+      "permutations": 8064
+    },
+    {
+      "blocks": "01123333",
+      "systems": 6,
+      "permutations": 8064
+    },
+    {
+      "blocks": "00123333",
+      "systems": 6,
+      "permutations": 8064
+    },
+    {
+      "blocks": "01234444",
+      "systems": 6,
+      "permutations": 8064
+    },
+    {
+      "blocks": "00000111",
+      "systems": 30,
+      "permutations": 40320
+    },
+    {
+      "blocks": "01111222",
+      "systems": 24,
+      "permutations": 32256
+    },
+    {
+      "blocks": "00111222",
+      "systems": 18,
+      "permutations": 24192
+    },
+    {
+      "blocks": "01222333",
+      "systems": 18,
+      "permutations": 24192
+    },
+    {
+      "blocks": "00011222",
+      "systems": 12,
+      "permutations": 16128
+    },
+    {
+      "blocks": "01122333",
+      "systems": 12,
+      "permutations": 16128
+    },
+    {
+      "blocks": "00122333",
+      "systems": 12,
+      "permutations": 16128
+    },
+    {
+      "blocks": "01233444",
+      "systems": 12,
+      "permutations": 16128
+    },
+    {
+      "blocks": "00001222",
+      "systems": 6,
+      "permutations": 8064
+    },
+    {
+      "blocks": "01112333",
+      "systems": 6,
+      "permutations": 8064
+    },
+    {
+      "blocks": "00112333",
+      "systems": 6,
+      "permutations": 8064
+    },
+    {
+      "blocks": "01223444",
+      "systems": 6,
+      "permutations": 8064
+    },
+    {
+      "blocks": "00012333",
+      "systems": 6,
+      "permutations": 8064
+    },
+    {
+      "blocks": "01123444",
+      "systems": 6,
+      "permutations": 8064
+    },
+    {
+      "blocks": "00123444",
+      "systems": 6,
+      "permutations": 8064
+    },
+    {
+      "blocks": "01234555",
+      "systems": 6,
+      "permutations": 8064
+    },
+    {
+      "blocks": "00000011",
+      "systems": 30,
+      "permutations": 40320
+    },
+    {
+      "blocks": "01111122",
+      "systems": 30,
+      "permutations": 40320
+    },
+    {
+      "blocks": "00111122",
+      "systems": 6,
+      "permutations": 8064
+    },
+    {
+      "blocks": "01222233",
+      "systems": 6,
+      "permutations": 8064
+    },
+    {
+      "blocks": "00011122",
+      "systems": 18,
+      "permutations": 24192
+    },
+    {
+      "blocks": "01122233",
+      "systems": 12,
+      "permutations": 16128
+    },
+    {
+      "blocks": "00122233",
+      "systems": 6,
+      "permutations": 8064
+    },
+    {
+      "blocks": "01233344",
+      "systems": 6,
+      "permutations": 8064
+    },
+    {
+      "blocks": "00001122",
+      "systems": 6,
+      "permutations": 8064
+    },
+    {
+      "blocks": "01112233",
+      "systems": 6,
+      "permutations": 8064
+    },
+    {
+      "blocks": "00112233",
+      "systems": 2,
+      "permutations": 2688
+    },
+    {
+      "blocks": "01223344",
+      "systems": 2,
+      "permutations": 2688
+    },
+    {
+      "blocks": "00012233",
+      "systems": 6,
+      "permutations": 8064
+    },
+    {
+      "blocks": "01123344",
+      "systems": 4,
+      "permutations": 5376
+    },
+    {
+      "blocks": "00123344",
+      "systems": 2,
+      "permutations": 2688
+    },
+    {
+      "blocks": "01234455",
+      "systems": 2,
+      "permutations": 2688
+    },
+    {
+      "blocks": "00000122",
+      "systems": 30,
+      "permutations": 40320
+    },
+    {
+      "blocks": "01111233",
+      "systems": 24,
+      "permutations": 32256
+    },
+    {
+      "blocks": "00111233",
+      "systems": 6,
+      "permutations": 8064
+    },
+    {
+      "blocks": "01222344",
+      "systems": 6,
+      "permutations": 8064
+    },
+    {
+      "blocks": "00011233",
+      "systems": 12,
+      "permutations": 16128
+    },
+    {
+      "blocks": "01122344",
+      "systems": 8,
+      "permutations": 10752
+    },
+    {
+      "blocks": "00122344",
+      "systems": 4,
+      "permutations": 5376
+    },
+    {
+      "blocks": "01233455",
+      "systems": 4,
+      "permutations": 5376
+    },
+    {
+      "blocks": "00001233",
+      "systems": 6,
+      "permutations": 8064
+    },
+    {
+      "blocks": "01112344",
+      "systems": 6,
+      "permutations": 8064
+    },
+    {
+      "blocks": "00112344",
+      "systems": 2,
+      "permutations": 2688
+    },
+    {
+      "blocks": "01223455",
+      "systems": 2,
+      "permutations": 2688
+    },
+    {
+      "blocks": "00012344",
+      "systems": 6,
+      "permutations": 8064
+    },
+    {
+      "blocks": "01123455",
+      "systems": 4,
+      "permutations": 5376
+    },
+    {
+      "blocks": "00123455",
+      "systems": 2,
+      "permutations": 2688
+    },
+    {
+      "blocks": "01234566",
+      "systems": 2,
+      "permutations": 2688
+    },
+    {
+      "blocks": "00000001",
+      "systems": 30,
+      "permutations": 40320
+    },
+    {
+      "blocks": "01111112",
+      "systems": 30,
+      "permutations": 40320
+    },
+    {
+      "blocks": "00111112",
+      "systems": 30,
+      "permutations": 40320
+    },
+    {
+      "blocks": "01222223",
+      "systems": 30,
+      "permutations": 40320
+    },
+    {
+      "blocks": "00011112",
+      "systems": 24,
+      "permutations": 32256
+    },
+    {
+      "blocks": "01122223",
+      "systems": 24,
+      "permutations": 32256
+    },
+    {
+      "blocks": "00122223",
+      "systems": 24,
+      "permutations": 32256
+    },
+    {
+      "blocks": "01233334",
+      "systems": 24,
+      "permutations": 32256
+    },
+    {
+      "blocks": "00001112",
+      "systems": 6,
+      "permutations": 8064
+    },
+    {
+      "blocks": "01112223",
+      "systems": 6,
+      "permutations": 8064
+    },
+    {
+      "blocks": "00112223",
+      "systems": 6,
+      "permutations": 8064
+    },
+    {
+      "blocks": "01223334",
+      "systems": 6,
+      "permutations": 8064
+    },
+    {
+      "blocks": "00012223",
+      "systems": 6,
+      "permutations": 8064
+    },
+    {
+      "blocks": "01123334",
+      "systems": 6,
+      "permutations": 8064
+    },
+    {
+      "blocks": "00123334",
+      "systems": 6,
+      "permutations": 8064
+    },
+    {
+      "blocks": "01234445",
+      "systems": 6,
+      "permutations": 8064
+    },
+    {
+      "blocks": "00000112",
+      "systems": 30,
+      "permutations": 40320
+    },
+    {
+      "blocks": "01111223",
+      "systems": 24,
+      "permutations": 32256
+    },
+    {
+      "blocks": "00111223",
+      "systems": 12,
+      "permutations": 16128
+    },
+    {
+      "blocks": "01222334",
+      "systems": 12,
+      "permutations": 16128
+    },
+    {
+      "blocks": "00011223",
+      "systems": 12,
+      "permutations": 16128
+    },
+    {
+      "blocks": "01122334",
+      "systems": 4,
+      "permutations": 5376
+    },
+    {
+      "blocks": "00122334",
+      "systems": 8,
+      "permutations": 10752
+    },
+    {
+      "blocks": "01233445",
+      "systems": 4,
+      "permutations": 5376
+    },
+    {
+      "blocks": "00001223",
+      "systems": 6,
+      "permutations": 8064
+    },
+    {
+      "blocks": "01112334",
+      "systems": 6,
+      "permutations": 8064
+    },
+    {
+      "blocks": "00112334",
+      "systems": 4,
+      "permutations": 5376
+    },
+    {
+      "blocks": "01223445",
+      "systems": 4,
+      "permutations": 5376
+    },
+    {
+      "blocks": "00012334",
+      "systems": 6,
+      "permutations": 8064
+    },
+    {
+      "blocks": "01123445",
+      "systems": 2,
+      "permutations": 2688
+    },
+    {
+      "blocks": "00123445",
+      "systems": 4,
+      "permutations": 5376
+    },
+    {
+      "blocks": "01234556",
+      "systems": 2,
+      "permutations": 2688
+    },
+    {
+      "blocks": "00000012",
+      "systems": 30,
+      "permutations": 40320
+    },
+    {
+      "blocks": "01111123",
+      "systems": 30,
+      "permutations": 40320
+    },
+    {
+      "blocks": "00111123",
+      "systems": 6,
+      "permutations": 8064
+    },
+    {
+      "blocks": "01222234",
+      "systems": 6,
+      "permutations": 8064
+    },
+    {
+      "blocks": "00011123",
+      "systems": 18,
+      "permutations": 24192
+    },
+    {
+      "blocks": "01122234",
+      "systems": 12,
+      "permutations": 16128
+    },
+    {
+      "blocks": "00122234",
+      "systems": 6,
+      "permutations": 8064
+    },
+    {
+      "blocks": "01233345",
+      "systems": 6,
+      "permutations": 8064
+    },
+    {
+      "blocks": "00001123",
+      "systems": 6,
+      "permutations": 8064
+    },
+    {
+      "blocks": "01112234",
+      "systems": 6,
+      "permutations": 8064
+    },
+    {
+      "blocks": "00112234",
+      "systems": 2,
+      "permutations": 2688
+    },
+    {
+      "blocks": "01223345",
+      "systems": 2,
+      "permutations": 2688
+    },
+    {
+      "blocks": "00012234",
+      "systems": 6,
+      "permutations": 8064
+    },
+    {
+      "blocks": "01123345",
+      "systems": 4,
+      "permutations": 5376
+    },
+    {
+      "blocks": "00123345",
+      "systems": 2,
+      "permutations": 2688
+    },
+    {
+      "blocks": "01234456",
+      "systems": 2,
+      "permutations": 2688
+    },
+    {
+      "blocks": "00000123",
+      "systems": 30,
+      "permutations": 40320
+    },
+    {
+      "blocks": "01111234",
+      "systems": 24,
+      "permutations": 32256
+    },
+    {
+      "blocks": "00111234",
+      "systems": 6,
+      "permutations": 8064
+    },
+    {
+      "blocks": "01222345",
+      "systems": 6,
+      "permutations": 8064
+    },
+    {
+      "blocks": "00011234",
+      "systems": 12,
+      "permutations": 16128
+    },
+    {
+      "blocks": "01122345",
+      "systems": 4,
+      "permutations": 5376
+    },
+    {
+      "blocks": "00122345",
+      "systems": 4,
+      "permutations": 5376
+    },
+    {
+      "blocks": "01233456",
+      "systems": 2,
+      "permutations": 2688
+    },
+    {
+      "blocks": "00001234",
+      "systems": 6,
+      "permutations": 8064
+    },
+    {
+      "blocks": "01112345",
+      "systems": 6,
+      "permutations": 8064
+    },
+    {
+      "blocks": "00112345",
+      "systems": 2,
+      "permutations": 2688
+    },
+    {
+      "blocks": "01223456",
+      "systems": 2,
+      "permutations": 2688
+    },
+    {
+      "blocks": "00012345",
+      "systems": 6,
+      "permutations": 8064
+    },
+    {
+      "blocks": "01123456",
+      "systems": 2,
+      "permutations": 2688
+    },
+    {
+      "blocks": "00123456",
+      "systems": 2,
+      "permutations": 2688
+    },
+    {
+      "blocks": "01234567",
+      "systems": 1,
+      "permutations": 1344
+    }
+  ]
+}

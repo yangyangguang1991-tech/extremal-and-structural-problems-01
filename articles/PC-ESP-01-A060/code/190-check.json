@@ -1,0 +1,13 @@
+{
+  "cases": {
+    "L": 910,
+    "R": 1170
+  },
+  "systems": 2080,
+  "terms": 31443,
+  "inequalities": 1164800,
+  "budgets": 16640,
+  "strict": 594022,
+  "constantIdentities": 2080,
+  "sha256": "b94256be5922222d33a5eebafc37700ee31caaa227d52cf791a10e11285a5bbb"
+}

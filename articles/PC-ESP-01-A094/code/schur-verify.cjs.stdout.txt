@@ -1,0 +1,1 @@
+{"vertices":463,"edges":6837,"nodes":24972,"leaves":12508}

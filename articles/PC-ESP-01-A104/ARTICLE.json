@@ -1,0 +1,60 @@
+{
+  "id": "PC-ESP-01-A104",
+  "title": "Minimum copy networks for three-layer polytopes with binary line sums",
+  "type": "Research note",
+  "summary": "A minimum connected balanced copy construction reduces the grid size in the binary line-sum representation. A family of stress tests checks the embedding.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Xiyao Yu. A sharp local threshold for integer feasibility in three-way transportation polytopes",
+      "url": "https://optimization-online.org/wp-content/uploads/2026/10/local_threshold_preprint.pdf#page=22",
+      "identifier": "wp-content/uploads/2026/10/local_threshold_preprint.pdf"
+    },
+    {
+      "name": "Jesus De Loera and Shmuel Onn. All linear and integer programs are slim three-way transportation programs",
+      "url": "https://www.math.ucdavis.edu/~deloera/RECENT_WORK/universality.pdf#page=2"
+    },
+    {
+      "name": "Xiyao Yu. A sharp local threshold for integer feasibility in three-way transportation polytopes",
+      "url": "https://optimization-online.org/wp-content/uploads/2026/10/local_threshold_preprint.pdf#page=3"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A103 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A103/paper.md"
+    },
+    {
+      "name": "Xiyao Yu. A sharp local threshold for integer feasibility in three-way transportation polytopes. Optimization Online",
+      "url": "https://optimization-online.org/2026/10/a-sharp-local-threshold-for-integer-feasibility-in-three-way-transportation-polytopes/",
+      "identifier": "2026/10/a-sharp-local-threshold-for-integer-feasibility-in-three-way-transportation-polytopes"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A104/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-024",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "A minimum connected balanced copy construction reduces the grid size in the binary line-sum representation. A family of stress tests checks the embedding."
+    }
+  ],
+  "subjects": [
+    "Integer fibers and polyhedral complexity"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Computer Science"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O013"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F013"
+  ],
+  "references_path": "articles/PC-ESP-01-A104/references.bib",
+  "proof": "articles/PC-ESP-01-A104/paper.md",
+  "pdf": "articles/PC-ESP-01-A104/article.pdf",
+  "tex": "articles/PC-ESP-01-A104/article.tex",
+  "code": "articles/PC-ESP-01-A104/code/README.md"
+}

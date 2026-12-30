@@ -1,0 +1,2 @@
+Embedded states by total dimension [(8, 24), (32, 24)]
+Prefix comparisons 26112 threshold comparisons 96

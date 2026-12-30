@@ -1,0 +1,2 @@
+Cubic lower bound 123403560415542501091/6168145201025390625
+Higher-order margin lower bound 179/18375

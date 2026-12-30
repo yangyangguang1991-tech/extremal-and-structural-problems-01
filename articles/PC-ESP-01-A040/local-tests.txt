@@ -1,0 +1,10 @@
+Coefficient 63/32 roots 12
+P 32331
+branches 29271
+clamped 2021
+depth 30
+direct 17250
+maxsteps 7
+mixed 12033
+raised 85022
+Every required terminal comparison passed.

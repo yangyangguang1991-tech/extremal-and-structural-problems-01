@@ -1,0 +1,2 @@
+Fixed endpoints: both uniform. Midpoint lifts: 32768 uniform lifts: 0
+Signed difference minor: -224

@@ -1,0 +1,64 @@
+{
+  "id": "PC-ESP-01-A121",
+  "title": "Changing a double cover one block at a time and comparing marked branches",
+  "type": "Research note",
+  "summary": "Blockwise twists localize the intersection condition. A separate branch result permits unrestricted marks on trivially attached graphs by a multiaffine substitution.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Yusuke Watanabe. A Covering Conjecture for the First Lee-Yang Zero of the Ferromagnetic Ising Model",
+      "url": "https://arxiv.org/pdf/2612.02542",
+      "identifier": "arXiv 2612.02542"
+    },
+    {
+      "name": "Federico Camia, Jianping Jiang and Charles M. Newman. Erratum to Monotonicity of Ursell functions in the Ising model",
+      "url": "https://arxiv.org/pdf/2611.09151",
+      "identifier": "arXiv 2611.09151"
+    },
+    {
+      "name": "Yusuke Watanabe. A Covering Conjecture for the First Lee-Yang Zero of the Ferromagnetic Ising Model",
+      "url": "https://arxiv.org/pdf/2612.02542#page=131"
+    },
+    {
+      "name": "Federico Camia, Jianping Jiang and Charles M. Newman. Monotonicity of Ursell functions in the Ising model",
+      "url": "https://arxiv.org/pdf/2207.12247"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A117 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A117/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A118 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A118/paper.md"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A121/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-027",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "Blockwise twists localize the intersection condition. A separate branch result permits unrestricted marks on trivially attached graphs by a multiaffine substitution."
+    }
+  ],
+  "subjects": [
+    "Ferromagnetic graph covers"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O015"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F015"
+  ],
+  "code": "articles/PC-ESP-01-A121/code/README.md",
+  "references_path": "articles/PC-ESP-01-A121/references.bib",
+  "proof": "articles/PC-ESP-01-A121/paper.md",
+  "pdf": "articles/PC-ESP-01-A121/article.pdf",
+  "tex": "articles/PC-ESP-01-A121/article.tex"
+}

@@ -1,0 +1,12 @@
+{
+  "program": "verify_pauli.cjs",
+  "args": [],
+  "runtime": "v24.12.0",
+  "exit": 0,
+  "script_sha256": "4e220516f23d277904bdac00b6ebeaf3cdd0472ede96921895fceee5cbc3fab6",
+  "stdout_sha256": "3d1b0b976bf57b6466451bc4905edecdd39be0543aa0b9f8352613ddbabb75f6",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "comparison": "saved output",
+  "observation": "one run",
+  "seconds": 23.52
+}

@@ -1,0 +1,14 @@
+{
+  "program": "174-cross.cjs",
+  "args": [],
+  "runtime": "v24.12.0",
+  "exit": 0,
+  "script_sha256": "2611d282a21971852c66c441be21aa7e55935eeac1de155d925d2131eaf3dae2",
+  "stdout_sha256": "d3dd2eacecba614b6f66eb27e27d7437ac266edbb63e214e57880e505879605a",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "comparison": "pre-existing JSON",
+  "observation": "isolated repeat matched",
+  "seconds": 11.69,
+  "repeat_seconds": 71.56,
+  "repeat_stdout_sha256": "d3dd2eacecba614b6f66eb27e27d7437ac266edbb63e214e57880e505879605a"
+}

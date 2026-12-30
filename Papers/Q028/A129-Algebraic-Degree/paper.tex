@@ -1,0 +1,313 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,amsmath,amssymb,booktabs,geometry,xcolor,fancyhdr,hyperref}
+\geometry{left=24mm,right=24mm,top=26mm,bottom=24mm,headheight=15pt}
+\definecolor{ink}{HTML}{152F47}
+\definecolor{teal}{HTML}{006A60}
+\hypersetup{pdfauthor={Yang-Guang Yang},pdftitle={The algebraic degree of Lee's constant for two matrices of order three at exponent 3/2},colorlinks=true,urlcolor=teal,linkcolor=teal}
+\ifdefined\pdfinfoomitdate\pdfinfoomitdate=1\fi
+\ifdefined\pdftrailerid\pdftrailerid{}\fi
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\small\color{ink}Extremal and Structural Problems}
+\fancyhead[R]{\sffamily\small\color{teal}ESP-01\enspace / \enspace A129}
+\fancyfoot[L]{\sffamily\footnotesize Yang-Guang Yang\quad$\cdot$\quad CC BY 4.0}
+\fancyfoot[R]{\sffamily\small\thepage}
+\linespread{1.09}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+\setlength{\abovedisplayskip}{7pt}\setlength{\belowdisplayskip}{7pt}
+\newcommand{\heading}[1]{\par\medskip{\sffamily\large\bfseries\color{teal}#1}\par}
+\newcommand{\tr}{\operatorname{Tr}}
+\newcommand{\Res}{\operatorname{Res}}
+\newcommand{\diag}{\operatorname{diag}}
+\newcommand{\tagline}[1]{\par{\sffamily\bfseries\color{ink}#1}\par}
+\begin{document}
+{\sffamily\bfseries\LARGE\color{ink}The algebraic degree of Lee's constant\\[3pt]for two matrices of order three\\[3pt]at exponent $3/2$\par}
+\href{https://orcid.org/0000-0001-9236-7544}{Yang-Guang Yang}
+\hfill{\small\textsf{First edition}}
+
+\heading{1\quad A sharp constant of degree 228}
+For a complex square matrix $A$, put $|A|=(A^*A)^{1/2}$ and
+$\|A\|_p=(\tr |A|^p)^{1/p}$. Fix $p=3/2$. Let $C_n$ be the smallest
+constant for which all pairs of complex matrices of order $n$ satisfy
+\[
+ \|A_1+A_2\|_p\le C_n\,\big\|\,|A_1|+|A_2|\,\big\|_p .
+\]
+\tagline{Theorem}
+The sharp constant $C_3$ has degree $228$ over $\mathbb Q$. Its sixth
+power has degree $38$. A real pair attains the complex optimum. More precisely,
+there is a polynomial $N$ of degree $38$, given in Section 5, with just one
+root $x>3/2$. This root lies in $(11,12)$ and
+\[
+ C_3^6=\frac{(x+1)^4\big((x^2+1)(x+1)+2x^2\big)^2}
+                 {16x^3(x^2+x+1)^3}.
+\]
+In particular $1.036425091174407<C_3<1.036425091174408$. The expression
+involves only one root selection. Its derivation uses necessity at an actual
+maximum, so there is no assumption that a generic stationary point maximizes.
+
+\tagline{Context}
+This is a fixed-size case of
+\href{https://arxiv.org/pdf/2610.30538\#page=17}{Bourin and Zhang, Problem 5.9},
+attributed there to T. Zhang. See also
+\href{https://arxiv.org/pdf/2608.17565\#page=11}{Qiu's examples}.
+The anonymous Evidence Press manuscripts give
+\href{https://doi.org/10.5281/zenodo.24237738}{rank-one and square-case optima}
+and \href{https://doi.org/10.5281/zenodo.24732498}{strict dimension growth and invertibility}.
+Section 2 gives a self-contained proof of the strict growth and rank
+properties needed here for pairs. We use no rank-one optimality formula.
+
+This paper revisits the
+\href{https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A129/paper.md}{order-three calculation in A129}.
+We specialize at the outset, use a single elimination polynomial, and
+determine the degree by two finite-field reductions. All definitions,
+proofs, integer coefficients and verification routines are included here.
+
+\newpage
+\heading{2\quad Reducing to a positive definite pair}
+Normalize $\tr S^p=1$ for $S=|A_1|+|A_2|$. Both moduli are bounded by
+$S$, so the maximum is attained by compactness. Fix $S$ and the left
+unitaries in $A_j=U_j|A_j|$. On the support of $S$, the moduli have the
+form $S^{1/2}P_jS^{1/2}$ for $P_1+P_2=I$, $P_j\ge0$. A positive
+contraction is a convex combination of projections, by its spectral
+resolution. Convexity of the norm permits a maximizing pair of complementary
+projections, extended to the kernel if necessary.
+
+Set $Z=\sum_j U_jS^{1/2}P_j$, $R=Z^*Z$ and $D=R-S$. Then
+$P_jDP_j=0$. Conversely any such $R,S\ge0$ are realized by
+$A_j=R^{1/2}P_jS^{1/2}$, since $A_j^*A_j=(S^{1/2}P_jS^{1/2})^2$.
+The quotient raised to $p$ is
+\[
+ \frac{\tr M^{3/4}}{\tr S^{3/2}},\qquad M=S^{1/2}RS^{1/2}.
+\]
+Equivalently the eigenvalues of $D$ come in opposite pairs, apart from
+zeros. Indeed $P_1-P_2$ conjugates $D$ to $-D$. Conversely take sums
+and differences of paired unit eigenvectors, normalized, as bases for the
+two subspaces, assigning the kernel to either side.
+
+\tagline{No loss of rank in the sum}
+Make $T=A_1+A_2$ positive by a common left unitary. Then
+$\ker S\subseteq\ker T$. For strict inclusion take a unit vector $u$ in
+$\ker T\cap\operatorname{ran}S$ and an index $j$ with $A_ju\ne0$. Choose a
+unit vector $w$ having nonzero inner products with both $u$ and $A_j u$. Multiply $A_j$ on
+the left by $I+(e^{\pm it}-1)ww^*$. Pinching the sum to the line of $u$
+and its complement is contractive by averaging with reflection conjugation.
+The scalar block contributes $c|t|^p+o(|t|^p)$ to the norm power, with
+$c>0$. On the complement the mean of the two compressed sums is the old
+compression plus $O(t^2)$. Convexity and local Lipschitz continuity bound the
+average norm power there below by $\tr T^p-O(t^2)$. This contradicts
+maximality since $p<2$ and the denominator is unchanged.
+
+\tagline{Increasing the size}
+For the projection choice one summand has rank below $\operatorname{rank}S$.
+Take a unit vector $y\in\operatorname{ran}T$ orthogonal to its range, and
+choose $u$ with $T^{1/2}u=y$. Append a zero coordinate $e$. Extend this
+summand's polar isometry to a unitary $U$ sending $e$ to $y$. Add
+$t vv^*$ to its modulus, with $v=u+Le$, $L>0$, $t>0$. Put $d=C_n^p$.
+The derivative at zero of the numerator power minus $d$ times the denominator
+power equals $p(L-d\,u^*S^{1/2}u)$, since $y^*Uu=0$. Indeed the derivative
+at $T$ in direction $H$ is $p\operatorname{Re}\tr(T^{1/2}H)$ by applying
+trace differentiation to the Hermitian dilation and the $C^1$ function
+$|s|^p$. Large $L$ gives $C_{n+1}>C_n$. The projection pair has $R$ supported
+on $\operatorname{ran}S$ since the projections preserve this subspace.
+A singular $S$ would give the same quotient in smaller size. Thus $S,T$
+are invertible, as is $R$ since $M=T^2$. In particular $C_3>C_1=1$.
+
+\newpage
+\heading{3\quad Why a two-dimensional block suffices}
+Take $n=3$, set $d=C_3^{3/2}$, and write $G=S^{1/2}M^{-1/4}S^{1/2}$.
+The gradients of $\tr M^{3/4}$ in $R,S$ are respectively
+\[
+ \tfrac34G,\qquad \tfrac34 S^{-1/2}M^{3/4}S^{-1/2}.
+\]
+The second follows by differentiating with $R^{1/2}SR^{1/2}$ instead,
+then using the polar decomposition of $S^{1/2}R^{1/2}$. Positive definiteness
+permits small variations of either sign. Varying $D$ on its unitary orbit
+gives $[D,G]=0$. Since $d>1$, $D\ne0$. By scaling and unitary conjugation
+we may take $D=\diag(1,-1,0)$. Varying its scale shows $\tr GD=0$.
+Hence $G=\diag(g,g,g_0)$, with both numbers positive.
+
+Vary $R$ and $S$ by the same Hermitian increment. Equating the sum of
+the two gradients to $\tfrac32d S^{1/2}$ and multiplying on the left by $S$
+gives the first identity below. Commuting it with $S$ gives the second.
+\[
+ 2d S^{3/2}=SG+GS+DG,\qquad [S^2,G]+[S,DG]=0.                 \tag{1}
+\]
+In indices $+,-,0$ the second identity gives $-2gS_{+-}=0$. Thus
+$(S^2)_{i0}=(S_{ii}+S_{00})S_{i0}$ for $i=+,-$. A nonzero $S_{i0}$
+requires
+\[
+ (g_0-g)(S_{ii}+S_{00})=gD_{ii}.
+\]
+The signs exclude two such couplings. If both vanish, the zero direction
+contributes the same positive amount to numerator and denominator, so
+dropping it improves the quotient, contradicting strict growth.
+
+If only the positive endpoint couples, then $R\ge S$ on its block and
+$M\ge S^2$ there. The order reversal of $X\mapsto X^{-1/4}$ on positive
+definite matrices follows by integrating $(X+sI)^{-1}$ against a positive
+multiple of $s^{-1/4}\,ds$ on $(0,\infty)$. Thus $G\le S^{1/2}$ on that
+block. For the zero coordinate $e$, equation (1) and scalar Jensen in the
+spectral measure at $e$ would give
+\[
+ d\, e^*S^{3/2}e=g_0e^*Se\le(e^*Se)^{3/2}\le e^*S^{3/2}e,
+\]
+which is impossible. A diagonal unitary removes the remaining phase.
+Consequently
+\[
+ S=[X]\oplus S_2,\quad
+ S_2=\begin{pmatrix}t-y&z\\z&y\end{pmatrix},\quad
+ R_2=S_2-\diag(1,0),\quad X,z>0 .
+\]
+Both matrices are now real. The real projection onto $(1,1,0)/\sqrt2$ and
+its complement realize the optimum by Section 2.
+
+\newpage
+\heading{4\quad From the block to one variable}
+Write $w=\det S_2$, $h^2=\det R_2/w$ with $h>0$, and let
+$\rho^4\xi^4,\rho^4$ be the eigenvalues of $M_2$, with $\rho>0$ and $\xi>1$.
+Coincident eigenvalues would make $G_2$ a multiple of the nondiagonal
+$S_2$. Define
+\[
+ V(x)=x^2+x+1,\qquad B(x)=(x^2+1)(x+1),\qquad W(x)=V(x)^2-x^3 .
+\]
+For now evaluate $V,B,W$ at $\xi$. Interpolating $M_2^{-1/4}$ as
+$\alpha I+\beta M_2^{-1}$ gives $\alpha=V/(\rho B)$ and
+$\beta/\alpha=\rho^4\xi^3/V$. In $G_2=\alpha S_2+\beta R_2^{-1}$ the
+off-diagonal entry vanishes. Hence $\beta/\alpha=\det R_2$ and
+\[
+ G_2=\alpha\diag(t,t-1),\quad g=\alpha t,\quad
+ \tau:=g_0/g=1-1/t,\quad h=\xi/V,\quad \rho^4=w/(\xi V).
+\]
+Here $\sqrt{\det M_2}=hw=\rho^4\xi^2$. Also $y=(1-h^2)w$ since
+$\det R_2=w-y$. Put $b=t/\sqrt w$. Using $\tr(S_2R_2)=t(t-1)-2w+y$ gives
+\[
+ \tau b^2=\frac{t(t-1)}{w}
+ =1+h^2+\frac{\xi^4+1}{\xi V}=\frac{B^2}{\xi V^2}.
+\]
+Cayley--Hamilton gives $S_2^{3/2}=L(S_2-cI)$, with
+$L=(t+\sqrt w)/\sqrt{t+2\sqrt w}$ and $c=w/(t+\sqrt w)$.
+The off-diagonal and last diagonal entries in (1) now give
+$2dL=g(1+\tau)$ and $(1+\tau)(y-c)=2\tau y$.
+Thus $1+\tau=(1-h^2)(1+1/b)$. After substitution the left side minus
+the right side, times $b^2$, is $h^2(b-B/\xi)(b-B/\xi^2)$.
+
+Choose $x=\xi$ or $1/\xi$ so that $b=B(x)/x^2$. Both $h$ and $\tau b^2$
+are invariant under this replacement. Evaluating $V,B,W$ at $x$ gives
+\[
+ \tau=x^3/V^2,\quad t=V^2/W,\quad
+ \frac{z^2}{w}=t(1-h^2)-1-\frac{t^2(1-h^2)^2}{b^2}
+ =\frac{x^2(x^2+1)(x^3-x^2-x-1)}{W^2}.
+\]
+The cubic is negative through $3/2$ for $x>0$ by its derivative and endpoint
+values. Hence $x>3/2$ and $x=\xi$. Raising $g=\alpha t$ and
+$d=g(1+\tau)/(2L)$ to fourth powers and comparing with the isolated
+coordinate of $G$ and (1) yields
+\[
+ U:=\frac{V^9}{x^3W^2 B^2}=g^4=\frac{X^3}{X+1},\qquad
+ F:=\frac{(x+1)^4(B+2x^2)^2}{16x^3V^3}=d^4=\frac{(2X+1)^4}{16X^3(X+1)} .
+\]
+Indeed $g=X^{3/4}(X+1)^{-1/4}$ and $2d X^{3/2}=(2X+1)g$ by (1).
+These are necessary equations at the maximum. Section 5 eliminates $X$.
+
+\newpage
+\heading{5\quad Isolating the root}
+All factors in the expressions for $U$ and $F$ are positive for $x>0$.
+In particular $W=x^4+x^3+3x^2+2x+1$. Taking the positive square root,
+put
+\[
+ J=4\sqrt{UF}=\frac{V^3(x+1)^2(B+2x^2)}{x^3WB}.
+\]
+The isolated coordinate satisfies $X^3-U(X+1)=0$ and
+$(2X+1)^2-J(X+1)=0$. Their resultant in $X$, by the $5\times 5$
+Sylvester determinant, is
+\[
+ H=16U^2-UJ^2+20UJ+8U-J^3+3J^2-3J+1 .
+\]
+Define the integer polynomial
+\[
+ N(x)=-\frac{x^9 W^4 B^4}{x^2+1}\,H .
+\]
+The numerator after clearing the displayed denominators has degree at most
+$40$. The division is exact. For clarity the following small integer
+certificate records the signs of the coefficients $[x^i]N$.
+\begin{center}
+\begin{tabular}{lccc}
+\toprule
+$i$ & $0$ through $20$ & $21$ through $36$ & $37$ and $38$\\
+\midrule
+Sign & $+$ & $-$ & $+$\\
+\bottomrule
+\end{tabular}
+\end{center}
+The constant and leading coefficients are both $2$. The signs at
+$1,3/2,11,12$ are $+,-,-,+$, respectively. These checks can be made
+by multiplying the polynomials above. The integer implementation instead
+evaluates $-x^9W^4B^4H$ after clearing fractions at $0,\ldots,40$,
+interpolates by forward differences and divides by $x^2+1$.
+
+Descartes' rule of signs permits at most two positive roots, counted
+with multiplicity. The sign tests put one in $(1,3/2)$ and one in
+$(11,12)$. An actual maximum exists and must correspond to a root
+above $3/2$, so the second one gives its value. This also rules out
+an extraneous choice from elimination. No converse for arbitrary algebraic
+solutions was needed.
+
+\tagline{Numerical enclosure}
+Bisect $(11,12)$ at rational midpoints $250$ times using the sign of $N$.
+For the final interval $[l,u]$ write $F=A/E$ with the positive numerator
+and denominator displayed in Section 4. Both increase separately, giving
+$A(l)/E(u)\le C_3^6\le A(u)/E(l)$. The supplied comparison with sixth
+powers certifies the first $60$ decimal places without floating point.
+
+\newpage
+\heading{6\quad The degree of the optimum}
+Let $Q(t)$ be the primitive integer part, with positive leading coefficient,
+of $\Res_x(N(x),A(x)-tE(x))$. The degree in $t$ is at most $38$ since
+there are $38$ rows involving $t$ in the Sylvester matrix. Its value at
+$C_3^6$ is zero by the common root in Section 5. Computing the determinant
+at $t=0,\ldots,38$ and interpolating gives
+\[
+ \deg Q=38,\qquad [t^{38}]Q=2^{124},\qquad Q(0)=(53\cdot107)^4 .
+\]
+We give a finite certificate that $P(Y)=Q(Y^6)$ is irreducible over
+$\mathbb Q$. For a prime $s$ let $a_s(k)$ be the degree of
+$\gcd(P,Y^{s^k}-Y)$ over $\mathbb F_s$. The second polynomial contains
+exactly once every monic irreducible of degree dividing $k$, by the
+description of the subfields of $\mathbb F_{s^k}$ and separability.
+The following degrees use successive powering modulo $P$.
+\begin{center}
+\begin{tabular}{lrrrrrrrr}
+\toprule
+$k$ & 6 & 38 & 57 & 114 &&&&\\
+$a_{157}(k)$ & 0 & 0 & 0 & 228 &&&&\\
+\midrule
+$k$ & 2 & 4 & 6 & 12 & 26 & 52 & 78 & 156\\
+$a_5(k)$ & 6 & 6 & 18 & 18 & 6 & 6 & 18 & 174\\
+\bottomrule
+\end{tabular}
+\end{center}
+Modulo $157$ all factors occur once and have degrees dividing $114$.
+Every proper divisor divides $57$, $38$ or $6$. Thus both factors have
+degree $114$. Modulo $5$ the total degree of the distinct factors of
+degree exactly $156$ is
+\begin{align*}
+ a_5(156)-a_5(78)-a_5(52)-a_5(12)
+ +a_5(26)+a_5(6)+a_5(4)-a_5(2)=156 .
+\end{align*}
+This is inclusion-exclusion over the prime divisors $2,3,13$ of $156$.
+There is therefore an irreducible factor of degree $156$.
+
+Neither prime divides the leading coefficient. By Gauss's lemma any
+nontrivial rational factorization would preserve degrees in both reductions.
+Modulo $157$ the only possible split is $114+114$, while modulo $5$ neither
+factor could contain the degree-$156$ factor. This proves irreducibility.
+A factorization of $Q$ would also factor $P$, proving both degree assertions.
+
+\tagline{Verification files}
+The files \texttt{N.txt} and \texttt{Q.txt} give coefficients in increasing
+order. Run \texttt{python -B verify.py} for the integer certificate.
+The optional \texttt{symbolic.py} uses SymPy to verify interpolation
+identities, compute the two resultants directly, count real roots by Sturm's
+method and factor both modular reductions.
+\end{document}

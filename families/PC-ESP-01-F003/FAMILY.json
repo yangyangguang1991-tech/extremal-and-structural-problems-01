@@ -1,0 +1,80 @@
+{
+  "id": "PC-ESP-01-F003",
+  "title": "Prescribed periods in lattice counting",
+  "summary": "This family groups questions concerning ehrhart coefficient periods and face indices. Check least periods separately at each power, including cancellation after assembly. For an i-face the index concerns lattice points in its affine span, not just its vertices.",
+  "type": "Problem family",
+  "sources": [
+    {
+      "name": "Tyrrell B. McAllister, Hélène O. Rochais. Periods of Ehrhart coefficients of rational polytopes (arXiv 2601.22992)",
+      "url": "https://arxiv.org/pdf/2601.22992",
+      "identifier": "arXiv 2601.22992"
+    },
+    {
+      "name": "Tyrrell B. McAllister and Helene O. Rochais. Periods of Ehrhart coefficients of rational polytopes. Electronic Journal of Combinatorics 25, P1.64",
+      "url": "https://doi.org/10.37236/6059",
+      "identifier": "DOI 10.37236/6059"
+    },
+    {
+      "name": "Tyrrell B. McAllister, Kevin M. Woods. The Minimum Period of the Ehrhart Quasi-polynomial of a Rational Polytope (arXiv math/0310255)",
+      "url": "https://arxiv.org/pdf/math/0310255",
+      "identifier": "arXiv math/0310255"
+    },
+    {
+      "name": "Matthias Beck, Steven Sam, Kevin Woods. Maximal Periods of (Ehrhart) Quasi-Polynomials (arXiv math/0702242)",
+      "url": "https://arxiv.org/pdf/math/0702242",
+      "identifier": "arXiv math/0702242"
+    },
+    {
+      "name": "Tyrrell B. McAllister. Rational polytopes with Ehrhart coefficients of arbitrary period (arXiv 2002.03257)",
+      "url": "https://arxiv.org/pdf/2002.03257",
+      "identifier": "arXiv 2002.03257"
+    },
+    {
+      "name": "Yangbiao Zhou. Ehrhart Series and Transfer Matrices for Period-Two Polytopes with Consecutive Inequalities (arXiv 2611.15122)",
+      "url": "https://arxiv.org/abs/2611.15122",
+      "identifier": "arXiv 2611.15122"
+    },
+    {
+      "name": "Feihu Liu, Jinlong Tang, Sihao Tao. A polynomial time algorithm for the minimum period of an Ehrhart quasi-polynomial (arXiv 2612.08810)",
+      "url": "https://arxiv.org/abs/2612.08810",
+      "identifier": "arXiv 2612.08810"
+    },
+    {
+      "name": "Oliver Clarke. The equivariant Ehrhart theory of polytopes with order-two symmetries: Part II (arXiv 2610.17988)",
+      "url": "https://arxiv.org/abs/2610.17988",
+      "identifier": "arXiv 2610.17988"
+    },
+    {
+      "name": "Sanoli Gun, Neelam Kandhil and Patrice Philippon. On linear independence of Dirichlet L values",
+      "url": "https://arxiv.org/pdf/2212.00366#page=6",
+      "identifier": "arXiv 2212.00366"
+    },
+    {
+      "name": "Tyrrell B. McAllister, Hélène O. Rochais. Periods of Ehrhart coefficients of rational polytopes (arXiv 2601.22992)",
+      "url": "https://arxiv.org/pdf/2601.22992#page=3"
+    },
+    {
+      "name": "Fabricio Caluza Machado and Sinai Robins. Coefficients of the solid angle and Ehrhart quasi-polynomials",
+      "url": "https://arxiv.org/pdf/1912.08017#page=23"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A003 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A003/paper.md"
+    },
+    {
+      "name": "Martin Henk, Eva Linke. Lattice points in vector-dilated polytopes (arXiv 1204.6142)",
+      "url": "https://arxiv.org/pdf/1204.6142#page=4",
+      "identifier": "arXiv 1204.6142"
+    }
+  ],
+  "path": "families/PC-ESP-01-F003/README.md",
+  "subjects": [
+    "Prescribed periods in lattice counting"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O003"
+  ]
+}

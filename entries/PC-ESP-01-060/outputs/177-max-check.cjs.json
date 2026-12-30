@@ -1,0 +1,12 @@
+{
+  "program": "177-max-check.cjs",
+  "args": [],
+  "runtime": "v24.12.0",
+  "exit": 0,
+  "script_sha256": "a8fb8b0f7a39de872aaca2ee57ab37b01ea95352e9462beca2314ed93589ea1c",
+  "stdout_sha256": "38b83b5dca2c491a35015409d78124e5e201604bfbcb9da251d674d2599f37e3",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "comparison": "pre-existing JSON",
+  "observation": "one run",
+  "seconds": 3.12
+}

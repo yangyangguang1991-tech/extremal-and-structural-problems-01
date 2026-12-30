@@ -1,0 +1,4 @@
+{"scans":8813370,"reduced":515,"candidates":43}
+{"matched":973,"eligible":24,"hits":[{"q":63,"A":[1,2,4,8,16,32],"count":1},{"q":127,"A":[1,2,4,8,16,32,64],"count":1}]}
+
+{"orbits": 24, "outcomes": {"binary": 2, "consistency": 12, "pair": 4, "row": 6}, "periods": [63, 127]}

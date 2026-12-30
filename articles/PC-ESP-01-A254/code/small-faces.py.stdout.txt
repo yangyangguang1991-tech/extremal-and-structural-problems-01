@@ -1,0 +1,9 @@
+P13 [13, 29, 24, 8] indecomposable counts from dimension two: [10, 0, 1]
+P31 [31, 87, 94, 47, 11] indecomposable counts from dimension two: [20, 0, 2, 1]
+Q [16, 36, 29, 9] indecomposable counts from dimension two: [8, 0, 1]
+Q has two nonadjacent vertices outside every triangle.
+B [18, 41, 33, 10] indecomposable counts from dimension two: [9, 0, 1]
+Facet size 7 and no split triangle.
+D [29, 82, 90, 46, 11] indecomposable counts from dimension two: [24, 0, 2, 1]
+E [19, 43, 34, 10] indecomposable counts from dimension two: [9, 0, 1]
+On masks 329,646,278,282 only 278 and 282 are adjacent. No incident triangle.

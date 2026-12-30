@@ -1,0 +1,4 @@
+Residual weights [5, 10, 1, 9, 8]
+Scaled gradient weights [20, 20, 22, 22, 18]
+Global bound before sign symmetry 732374582377601433600
+Bound on retained triples 22886705699300044800

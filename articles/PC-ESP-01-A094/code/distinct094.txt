@@ -1,0 +1,2 @@
+Vertices, ordered identities, distinct unordered edges: 463 6837 6837
+All branches closed. {'internal': 38219, 'depth': 54, 'contradictions': 38242}

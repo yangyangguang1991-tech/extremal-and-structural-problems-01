@@ -1,0 +1,7 @@
+square lower in millionths 389132
+excess lower in millionths 18287
+trial 1 integral upper in billionths 936623742
+trial 9/8 integral upper in billionths 838428588
+trial 5/4 integral upper in billionths 770149932
+interval 1 9/8 ratio lower in millionths 1059449
+interval 9/8 5/4 ratio lower in millionths 1038758

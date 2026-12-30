@@ -1,0 +1,79 @@
+{
+  "id": "PC-ESP-01-A348",
+  "title": "Four approximate reciprocal sine configurations under a numerator sum bound",
+  "type": "Research note",
+  "summary": "At exponential moduli with sufficiently small relative row deficits, four positive lifts exhaust the low-sum possibilities.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Ron Graham and Kevin O'Bryant. A discrete Fourier kernel and Fraenkel's tiling conjecture",
+      "url": "https://arxiv.org/pdf/math/0407306#page=23",
+      "identifier": "arXiv math/0407306"
+    },
+    {
+      "name": "trureturing. A refutation of the ordinary residue-set interpretation of Graham and O'Bryant's Conjecture 5.2",
+      "url": "https://www.trureturing.org/research/graham-obryant-inverse-sine-conjecture52-refutation/",
+      "identifier": "research/graham-obryant-inverse-sine-conjecture52-refutation"
+    },
+    {
+      "name": "Ron Graham and Kevin O'Bryant. A discrete Fourier kernel and Fraenkel's tiling conjecture",
+      "url": "https://mathweb.ucsd.edu/~ronspubs/05_02_fraenkel_tiling.pdf#page=20"
+    },
+    {
+      "name": "Ron Graham and Kevin O'Bryant. A discrete Fourier kernel and Fraenkel's tiling conjecture",
+      "url": "https://arxiv.org/pdf/math/0407306#page=22"
+    },
+    {
+      "name": "Pietro Corvaja and Umberto Zannier. A lower bound for the height of a rational function at S-unit points",
+      "url": "https://arxiv.org/abs/math/0311030"
+    },
+    {
+      "name": "Zheng Xiao. Greatest common divisors for polynomials in almost units and applications to linear recurrence sequences",
+      "url": "https://arxiv.org/abs/2110.01751"
+    },
+    {
+      "name": "Zheng Xiao. Greatest common divisors for polynomials in almost units and applications to linear recurrence sequences",
+      "url": "https://arxiv.org/pdf/2110.01751#page=8"
+    },
+    {
+      "name": "Jan-Hendrik Evertse. The p-adic Subspace Theorem",
+      "url": "https://pub.math.leidenuniv.nl/~evertsejh/dio2011-padicsubspace.pdf#page=1"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A345 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A345/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A349 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A349/paper.md"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A348/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-059",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "At exponential moduli with sufficiently small relative row deficits, four positive lifts exhaust the low-sum possibilities."
+    }
+  ],
+  "subjects": [
+    "Vanishing sums at roots of unity"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O032"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F032"
+  ],
+  "code": "articles/PC-ESP-01-A348/code/README.md",
+  "references_path": "articles/PC-ESP-01-A348/references.bib",
+  "proof": "articles/PC-ESP-01-A348/paper.md",
+  "pdf": "articles/PC-ESP-01-A348/article.pdf",
+  "tex": "articles/PC-ESP-01-A348/article.tex"
+}

@@ -1,0 +1,59 @@
+{
+  "id": "PC-ESP-01-A089",
+  "title": "A threshold for two-color restricted Schur numbers",
+  "type": "Research note",
+  "summary": "An integer test and a quadratic root formula give a proposed threshold in the two-color question for exactly or at least a prescribed number of summand values.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Collier Gaiser. Restricted generalized Schur numbers (arXiv 2608.08789)",
+      "url": "https://arxiv.org/pdf/2608.08789#page=12",
+      "identifier": "arXiv 2608.08789"
+    },
+    {
+      "name": "Collier Gaiser. Restricted generalized Schur numbers (arXiv 2608.08789)",
+      "url": "https://arxiv.org/pdf/2608.08789",
+      "identifier": "arXiv 2608.08789"
+    },
+    {
+      "name": "Collier Gaiser. Restricted generalized Schur numbers (arXiv 2608.08789)",
+      "url": "https://arxiv.org/pdf/2608.08789#page=3"
+    },
+    {
+      "name": "T. Ahmed, L. Boza, M. P. Revuelta, M. I. Sanz. Exact values and lower bounds on the n-color weak Schur numbers for n=2,3",
+      "url": "https://doi.org/10.1007/s11139-023-00760-y"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A090 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A090/paper.md"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A089/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-019",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "An integer test and a quadratic root formula give a proposed threshold in the two-color question for exactly or at least a prescribed number of summand values."
+    }
+  ],
+  "subjects": [
+    "Restricted monochromatic sums"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O011"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F011"
+  ],
+  "references_path": "articles/PC-ESP-01-A089/references.bib",
+  "proof": "articles/PC-ESP-01-A089/paper.md",
+  "pdf": "articles/PC-ESP-01-A089/article.pdf",
+  "tex": "articles/PC-ESP-01-A089/article.tex",
+  "code": "articles/PC-ESP-01-A089/code/README.md"
+}

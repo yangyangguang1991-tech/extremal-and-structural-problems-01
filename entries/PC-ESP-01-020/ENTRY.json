@@ -1,0 +1,67 @@
+{
+  "id": "PC-ESP-01-020",
+  "title": "Three or more colors with repeated summands",
+  "type": "Question",
+  "summary": "For a fixed number of colors, how does the least unavoidable size depend on the total arity and the number of distinct summands?",
+  "origin": "Reformulation",
+  "status": "Partially Resolved",
+  "verification": [
+    "Proof Proposed",
+    "Exact Computational Evidence"
+  ],
+  "sources": [
+    {
+      "name": "Collier Gaiser. Restricted generalized Schur numbers (arXiv 2608.08789)",
+      "url": "https://arxiv.org/pdf/2608.08789#page=12",
+      "identifier": "arXiv 2608.08789"
+    },
+    {
+      "name": "trureturing. A seven-block colouring refutes the proposed eventual equality. Restricted Schur numbers, proof blueprint",
+      "url": "https://the-omega-institute.github.io/trureturing-mdbook/Blueprint/D5/S3/Combinatorics/RestrictedSchur/RestrictedSchur.html",
+      "identifier": "trureturing-mdbook/Blueprint/D5/S3/Combinatorics/RestrictedSchur/RestrictedSchur.html"
+    },
+    {
+      "name": "trureturing. The three-colour restricted Schur number exceeds the proposed cubic value. Seven-block construction",
+      "url": "https://www.trureturing.org/research/gaiser-restricted-schur-three-colours/",
+      "identifier": "research/gaiser-restricted-schur-three-colours"
+    },
+    {
+      "name": "Amir Khamseh and Mohammad Hassan Safareh. A 33-polynomial proof of a three-color Rado number formula",
+      "url": "https://arxiv.org/abs/2611.01714",
+      "identifier": "arXiv 2611.01714"
+    },
+    {
+      "name": "Folkman's theorem. Western Washington University, finite sums lecture note",
+      "url": "https://faculty.sarkara.wwu.edu/Folkman.pdf",
+      "identifier": "Folkman.pdf"
+    },
+    {
+      "name": "Collier Gaiser. Restricted generalized Schur numbers (arXiv 2608.08789)",
+      "url": "https://arxiv.org/abs/2608.08789",
+      "identifier": "arXiv 2608.08789"
+    },
+    {
+      "name": "Yanyan Song, Yaping Mao. On two conjectures for generalized off-diagonal Schur numbers (arXiv 2604.11030)",
+      "url": "https://arxiv.org/abs/2604.11030",
+      "identifier": "arXiv 2604.11030"
+    },
+    {
+      "name": "Yuan Chang, Jesus A. De Loera and William J. Wesley. Rado Numbers and SAT Computations",
+      "url": "https://arxiv.org/pdf/2210.03262#page=12",
+      "identifier": "10.1145/3476446.3535494"
+    }
+  ],
+  "path": "entries/PC-ESP-01-020/README.md",
+  "subjects": [
+    "Restricted monochromatic sums"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O011"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F011"
+  ]
+}

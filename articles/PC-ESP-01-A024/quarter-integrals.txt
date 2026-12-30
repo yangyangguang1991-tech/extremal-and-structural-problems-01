@@ -1,0 +1,3 @@
+Groups 458 intervals 326656 cutoff 2048
+Logarithmic loss upper in hundred-millionths 221824356 target 2.22
+Imaginary envelope upper in hundred-millionths 4464329 target .04465

@@ -1,0 +1,12 @@
+{
+  "program": "187-pairs-check.cjs",
+  "args": [],
+  "runtime": "v24.12.0",
+  "exit": 0,
+  "script_sha256": "4f79b9671a3a6d74e8cf8a700a5e0f7679d63ef16cb14c3728275e604d8e1673",
+  "stdout_sha256": "2e208555101efd7aee5d7516eea8be4999649d1f629c6c17882c88eacab64968",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "comparison": "pre-existing JSON",
+  "observation": "one run",
+  "seconds": 0.22
+}

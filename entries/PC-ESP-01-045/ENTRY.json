@@ -1,0 +1,141 @@
+{
+  "id": "PC-ESP-01-045",
+  "title": "Uniqueness and dependence on the exponent",
+  "type": "Question",
+  "summary": "What uniqueness and monotonicity statements for the unweighted minimizer and C_p/p survive for integrals with a power weight?",
+  "origin": "Reformulation",
+  "status": "Partially Resolved",
+  "verification": [
+    "Proof Proposed"
+  ],
+  "sources": [
+    {
+      "name": "Ole Fredrik Brevig, Andres Chirre, Joaquim Ortega-Cerda and Kristian Seip. Point evaluation in Paley-Wiener spaces",
+      "url": "https://arxiv.org/pdf/2210.13922#page=58",
+      "identifier": "arXiv 2210.13922"
+    },
+    {
+      "name": "Andriy Bondarenko, Joaquim Ortega-Cerda and Kristian Seip. The zeros of point evaluation extremals in Paley-Wiener spaces",
+      "url": "https://arxiv.org/pdf/2610.19132#page=3",
+      "identifier": "arXiv 2610.19132"
+    },
+    {
+      "name": "Sarah May Instanes. Point evaluation for polynomials on the circle",
+      "url": "https://link.springer.com/article/10.1007/s13348-026-00516-z",
+      "identifier": "article/10.1007/s13348-026-00516-z"
+    },
+    {
+      "name": "Joaquim Ortega-Cerda, Danylo Radchenko and Kristian Seip. Paley-Wiener extremals via conformal maps",
+      "identifier": "arXiv 2612.21879",
+      "url": "https://arxiv.org/pdf/2612.21879#page=4"
+    },
+    {
+      "name": "Joaquim Ortega-Cerda, Danylo Radchenko and Kristian Seip. Paley-Wiener extremals via conformal maps",
+      "url": "https://arxiv.org/pdf/2612.21879#page=2"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A220 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A220/paper.md"
+    },
+    {
+      "name": "Joaquim Ortega-Cerda. Some Fourier Extremal Problems, ICM lecture",
+      "url": "https://epubs.siam.org/doi/full/10.1137/25M1804261",
+      "identifier": "doi/full/10.1137/25M1804261"
+    },
+    {
+      "name": "Ole Fredrik Brevig, Andres Chirre, Joaquim Ortega-Cerda and Kristian Seip. Point evaluation in Paley-Wiener spaces",
+      "url": "https://arxiv.org/pdf/2210.13922#page=56",
+      "identifier": "arXiv 2210.13922"
+    },
+    {
+      "name": "Ole Fredrik Brevig, Andres Chirre, Joaquim Ortega-Cerda and Kristian Seip. Point evaluation in Paley-Wiener spaces",
+      "url": "https://arxiv.org/pdf/2210.13922#page=51",
+      "identifier": "arXiv 2210.13922"
+    },
+    {
+      "name": "Ole Fredrik Brevig, Andres Chirre, Joaquim Ortega-Cerda and Kristian Seip. Point evaluation in Paley-Wiener spaces",
+      "url": "https://arxiv.org/pdf/2210.13922#page=4"
+    },
+    {
+      "name": "Joaquim Ortega-Cerda, Danylo Radchenko and Kristian Seip. Paley-Wiener extremals via conformal maps",
+      "url": "https://arxiv.org/pdf/2612.21879#page=13"
+    },
+    {
+      "name": "Joaquim Ortega-Cerda, Danylo Radchenko and Kristian Seip. Paley-Wiener extremals via conformal maps",
+      "url": "https://arxiv.org/pdf/2612.21879#page=3"
+    },
+    {
+      "name": "Ole Fredrik Brevig, Andres Chirre, Joaquim Ortega-Cerda and Kristian Seip. Point evaluation in Paley-Wiener spaces",
+      "url": "https://arxiv.org/pdf/2210.13922#page=1"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A233 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A233/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A232 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A232/paper.md"
+    },
+    {
+      "name": "Sarah May Instanes. An Optimization Problem and Point-Evaluation in Paley-Wiener Spaces",
+      "url": "https://link.springer.com/article/10.1007/s00365-026-09777-0",
+      "identifier": "article/10.1007/s00365-026-09777-0"
+    },
+    {
+      "name": "NIST Digital Library of Mathematical Functions. Special values and extrema of Gamma and its logarithmic derivative",
+      "url": "https://dlmf.nist.gov/5.4#ii",
+      "identifier": "5.4"
+    },
+    {
+      "name": "Dmitry Gorbachev. The Nikolskii Constant in Arbitrary Dimension",
+      "url": "https://arxiv.org/abs/2608.22578",
+      "identifier": "arXiv 2608.22578"
+    },
+    {
+      "name": "Ole Fredrik Brevig, Andres Chirre, Joaquim Ortega-Cerda and Kristian Seip. Point evaluation in Paley-Wiener spaces",
+      "url": "https://arxiv.org/pdf/2210.13922#page=40"
+    },
+    {
+      "name": "NIST Digital Library of Mathematical Functions. Asymptotic expansions and ratios of Gamma functions",
+      "url": "https://dlmf.nist.gov/5.11#iii"
+    },
+    {
+      "name": "NIST Digital Library of Mathematical Functions. Integral representations of the Gamma and psi functions",
+      "url": "https://dlmf.nist.gov/5.9#ii"
+    },
+    {
+      "name": "Python-FLINT. Real numbers represented by Arb balls",
+      "url": "https://python-flint.readthedocs.io/en/latest/arb.html"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A231 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A231/paper.md"
+    },
+    {
+      "name": "D. V. Gorbachev. Exact Asymptotics of the Multidimensional Nikolskii Constant (arXiv 2609.06240)",
+      "url": "https://arxiv.org/abs/2609.06240",
+      "identifier": "arXiv 2609.06240"
+    },
+    {
+      "name": "Joaquim Ortega-Cerda, Danylo Radchenko and Kristian Seip. Paley-Wiener extremals via conformal maps",
+      "url": "https://arxiv.org/pdf/2612.21879#page=7"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A230 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A230/paper.md"
+    }
+  ],
+  "path": "entries/PC-ESP-01-045/README.md",
+  "subjects": [
+    "Real point evaluation in Paley-Wiener spaces"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O024"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F024"
+  ]
+}

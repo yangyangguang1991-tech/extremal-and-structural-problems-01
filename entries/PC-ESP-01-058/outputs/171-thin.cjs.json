@@ -1,0 +1,12 @@
+{
+  "program": "171-thin.cjs",
+  "args": [],
+  "runtime": "v24.12.0",
+  "exit": 0,
+  "script_sha256": "daef7266d63184d3f8c0b53aef6b518c1c83450a03acdfd5129a3cce0b80c944",
+  "stdout_sha256": "4c6eec650df87a84362045cc2430982aa5a8180dee3b3d0840c2c7ab6a579927",
+  "stderr_sha256": "92c0081dfa0231fa4a552e4fb4f790d9322456e73a405e06e7196fdb90f157f0",
+  "comparison": "saved output",
+  "observation": "JSON Lines and summary matched",
+  "seconds": 122.36
+}

@@ -1,0 +1,6 @@
+{
+  "gramEntries": 30000,
+  "moments": 300,
+  "nonzeroPfaffianKernels": 400,
+  "scalarTests": 101
+}

@@ -1,0 +1,3 @@
+Seven sites, positive forms 150 remaining by opposite-sign count [(10, 33), (12, 33)]
+Upper forms 10 maximum diagonal sum 5769294493
+Newton correction, inverse and initial Z verified.

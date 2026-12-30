@@ -1,0 +1,14 @@
+Incidence columns q d r spaces tests empty bad recoverable
+Incidence 2 2 2 35 191 21 25 98
+Incidence 2 3 2 155 1836 257 298 650
+Incidence 2 2 3 155 1371 185 229 650
+Incidence 3 2 2 130 784 104 70 417
+Incidence 4 2 2 357 2253 315 153 1220
+Incidence 5 2 2 806 5216 744 286 2855
+Recovery positions 7 7 84084
+Recovery positions 7 8 180180
+Recovery positions 8 7 180180
+Recovery positions 8 8 411840
+Translated equal-symbol pairs 1111940
+Carry transitions 16216
+Radix budgets 36

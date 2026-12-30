@@ -1,0 +1,198 @@
+{
+  "id": "PC-ESP-01-O026",
+  "title": "Dimensions of decomposable faces",
+  "summary": "A convex polytope is Minkowski indecomposable when every decomposition into two summands has both summands homothetic to it, allowing translations and points. Record the dimensions for which every face in that dimension decomposes.",
+  "type": "Research object",
+  "sources": [
+    {
+      "name": "Guillermo Pineda-Villavicencio. Indecomposable polytopes with decomposable faces",
+      "url": "https://arxiv.org/pdf/2612.14887#page=3",
+      "identifier": "arXiv 2612.14887"
+    },
+    {
+      "name": "Guillermo Pineda-Villavicencio. Indecomposable polytopes with decomposable faces",
+      "url": "https://arxiv.org/pdf/2612.14887#page=8",
+      "identifier": "arXiv 2612.14887"
+    },
+    {
+      "name": "Guillermo Pineda-Villavicencio. Indecomposable polytopes with decomposable faces",
+      "url": "https://arxiv.org/pdf/2612.14887#page=9",
+      "identifier": "arXiv 2612.14887"
+    },
+    {
+      "name": "Guillermo Pineda-Villavicencio. Indecomposable polytopes with decomposable faces",
+      "url": "https://arxiv.org/pdf/2612.14887#page=5",
+      "identifier": "arXiv 2612.14887"
+    },
+    {
+      "name": "AE Studio. Smaller indecomposable polytopes whose decomposable faces are exactly the three-faces. Is it solved? Computational preprint",
+      "url": "https://isitsolved.com/journal/2612.01589/smaller-indecomposable-polytopes-whose-decomposable-faces"
+    },
+    {
+      "name": "Y. Shmalo. Indecomposable polytopes whose decomposable faces are exactly the three-faces. As cited by AE Studio",
+      "url": "https://doi.org/10.5281/zenodo.25158596"
+    },
+    {
+      "name": "Guillermo Pineda-Villavicencio. Indecomposable polytopes with decomposable faces",
+      "url": "https://arxiv.org/pdf/2612.14887#page=6"
+    },
+    {
+      "name": "Krzysztof Przeslawski and David Yost. More Indecomposable Polyhedra. Extracta Mathematicae 31, 169-188",
+      "url": "https://matematicas.unex.es/~extracta/Vol-31-2/31J2Przeslawski%28color%29.pdf#page=14"
+    },
+    {
+      "name": "Guillermo Pineda-Villavicencio. Indecomposable polytopes with decomposable faces",
+      "url": "https://arxiv.org/pdf/2612.14887#page=7",
+      "identifier": "arXiv 2612.14887"
+    },
+    {
+      "name": "Guillermo Pineda-Villavicencio. Indecomposable polytopes with decomposable faces",
+      "url": "https://arxiv.org/pdf/2612.14887#page=27",
+      "identifier": "arXiv 2612.14887"
+    },
+    {
+      "name": "Guillermo Pineda-Villavicencio. Indecomposable polytopes with decomposable faces",
+      "url": "https://arxiv.org/pdf/2612.14887#page=14",
+      "identifier": "arXiv 2612.14887"
+    },
+    {
+      "name": "Guillermo Pineda-Villavicencio. Indecomposable polytopes with decomposable faces",
+      "url": "https://arxiv.org/pdf/2612.14887#page=20",
+      "identifier": "arXiv 2612.14887"
+    },
+    {
+      "name": "Guillermo Pineda-Villavicencio. Indecomposable polytopes with decomposable faces",
+      "url": "https://arxiv.org/pdf/2612.14887#page=17",
+      "identifier": "arXiv 2612.14887"
+    },
+    {
+      "name": "Guillermo Pineda-Villavicencio. Indecomposable polytopes with decomposable faces",
+      "url": "https://arxiv.org/pdf/2612.14887#page=23",
+      "identifier": "arXiv 2612.14887"
+    },
+    {
+      "name": "Guillermo Pineda-Villavicencio. Indecomposable polytopes with decomposable faces",
+      "url": "https://arxiv.org/pdf/2612.14887#page=18",
+      "identifier": "arXiv 2612.14887"
+    },
+    {
+      "name": "Guillermo Pineda-Villavicencio. Indecomposable polytopes with decomposable faces",
+      "url": "https://arxiv.org/pdf/2612.14887#page=26",
+      "identifier": "arXiv 2612.14887"
+    },
+    {
+      "name": "Guillermo Pineda-Villavicencio. Indecomposable polytopes with decomposable faces",
+      "url": "https://arxiv.org/pdf/2612.14887#page=4",
+      "identifier": "arXiv 2612.14887"
+    },
+    {
+      "name": "Guillermo Pineda-Villavicencio. Indecomposable polytopes with decomposable faces",
+      "url": "https://arxiv.org/pdf/2612.14887#page=22"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A254 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A254/paper.md"
+    },
+    {
+      "name": "Guillermo Pineda-Villavicencio. Indecomposable polytopes with decomposable faces",
+      "url": "https://arxiv.org/abs/2612.14887",
+      "identifier": "arXiv 2612.14887"
+    },
+    {
+      "name": "Guillermo Pineda-Villavicencio. Indecomposable polytopes with decomposable faces",
+      "url": "https://arxiv.org/pdf/2612.14887#page=2",
+      "identifier": "arXiv 2612.14887"
+    },
+    {
+      "name": "C. Folkerts. A counterexample to Smilansky's conjecture. Theorem 1 and formalization",
+      "url": "https://github.com/caiusdfolkerts/research/blob/450e974/cubical_indecomposability/paper.pdf",
+      "identifier": "caiusdfolkerts/research/blob/450e974/cubical_indecomposability/paper.pdf"
+    },
+    {
+      "name": "Alexander Schwartz and Gunter M. Ziegler. Construction techniques for cubical complexes, odd cubical 4-polytopes, and prescribed dual manifolds",
+      "url": "https://arxiv.org/pdf/math/0310269#page=10",
+      "identifier": "arXiv math/0310269"
+    },
+    {
+      "name": "Juliana Curtis, Grace O'Brien, Arnau Padrol and Germain Poullot. Deformation cones of 2-cubical combinatorial zonotopes",
+      "url": "https://arxiv.org/pdf/2610.13441#page=2",
+      "identifier": "arXiv 2610.13441"
+    },
+    {
+      "name": "C. Folkerts. A counterexample to Smilansky's conjecture. Theorem 1 and formalization",
+      "url": "https://raw.githubusercontent.com/caiusdfolkerts/research/main/cubical_indecomposability/README.md",
+      "identifier": "caiusdfolkerts/research/main/cubical_indecomposability/README.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A255 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A255/paper.md"
+    },
+    {
+      "name": "C. Folkerts. A counterexample to Smilansky's conjecture. Theorem 1 and formalization",
+      "url": "https://raw.githubusercontent.com/caiusdfolkerts/research/main/cubical_indecomposability/source/cubical_indecomposability.lean",
+      "identifier": "caiusdfolkerts/research/main/cubical_indecomposability/source/cubical_indecomposability.lean"
+    },
+    {
+      "name": "C. Folkerts. A counterexample to Smilansky's conjecture. Theorem 1 and formalization",
+      "url": "https://raw.githubusercontent.com/caiusdfolkerts/research/main/cubical_indecomposability/source/verification/complete.lean",
+      "identifier": "caiusdfolkerts/research/main/cubical_indecomposability/source/verification/complete.lean"
+    },
+    {
+      "name": "Guillermo Pineda-Villavicencio. Indecomposable polytopes with decomposable faces",
+      "url": "https://arxiv.org/html/2612.14887v1#S5",
+      "identifier": "2612.14887"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A259 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A259/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A258 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A258/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A257 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A257/paper.md"
+    },
+    {
+      "name": "Jesus A. De Loera, Ethan X. Fang, Shengtao Guo, Junwei Lu and Hailun Zheng. On Unavoidable Faces of High-Dimensional Polytopes",
+      "url": "https://arxiv.org/pdf/2609.00397#page=2",
+      "identifier": "arXiv 2609.00397"
+    },
+    {
+      "name": "Jesus A. De Loera, Ethan X. Fang, Shengtao Guo, Junwei Lu and Hailun Zheng. On Unavoidable Faces of High-Dimensional Polytopes",
+      "url": "https://arxiv.org/abs/2609.00397",
+      "identifier": "arXiv 2609.00397"
+    },
+    {
+      "name": "Jesus A. De Loera, Ethan X. Fang, Shengtao Guo, Junwei Lu and Hailun Zheng. On Unavoidable Faces of High-Dimensional Polytopes",
+      "url": "https://arxiv.org/pdf/2609.00397#page=5",
+      "identifier": "arXiv 2609.00397"
+    },
+    {
+      "name": "Jesus A. De Loera, Ethan X. Fang, Shengtao Guo, Junwei Lu and Hailun Zheng. On Unavoidable Faces of High-Dimensional Polytopes",
+      "url": "https://arxiv.org/pdf/2609.00397#page=8",
+      "identifier": "arXiv 2609.00397"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A261 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A261/paper.md"
+    },
+    {
+      "name": "Vadim Volodin. Geometric realization of gamma-vectors of 2-truncated cubes",
+      "url": "https://arxiv.org/abs/1210.0398",
+      "identifier": "arXiv 1210.0398"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A260 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A260/paper.md"
+    }
+  ],
+  "path": "objects/PC-ESP-01-O026/README.md",
+  "subjects": [
+    "Minkowski decompositions and face structure"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ]
+}

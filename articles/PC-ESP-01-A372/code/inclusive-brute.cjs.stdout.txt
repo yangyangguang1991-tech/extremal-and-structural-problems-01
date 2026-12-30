@@ -1,0 +1,1 @@
+{"moduli":74,"sets":2113227,"survive":8,"allCandidates":21}

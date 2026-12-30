@@ -1,0 +1,16 @@
+1 2 strict upper numerator over 1000000 -306852
+1 3 strict upper numerator over 1000000 -452911
+1 4 strict upper numerator over 1000000 -201889
+2 2 strict upper numerator over 1000000 -397310
+2 3 strict upper numerator over 1000000 -800398
+2 4 strict upper numerator over 1000000 -1062659
+2 5 strict upper numerator over 1000000 -1036876
+2 6 strict upper numerator over 1000000 -543338
+3 2 strict upper numerator over 1000000 -435651
+3 3 strict upper numerator over 1000000 -927457
+3 4 strict upper numerator over 1000000 -1339094
+3 5 strict upper numerator over 1000000 -1541173
+3 6 strict upper numerator over 1000000 -1383635
+3 7 strict upper numerator over 1000000 -673346
+dimension 3 beta 9/20 higher ratio 397/400 lower surplus floor per million 148952 antipodal bounds verified
+dimension 4 beta 29/50 higher ratio 78967/80000 lower surplus floor per million 582116 antipodal bounds verified

@@ -1,0 +1,12 @@
+{
+  "program": "193-ratio.cjs",
+  "args": [],
+  "runtime": "v24.12.0",
+  "exit": 0,
+  "script_sha256": "30750a82b7ebb40263e11bfc469287d2bae134fe136ef385ae46085dae15d1d3",
+  "stdout_sha256": "e6e5af2d2525d07bb9229b7011a25cedcc3db4af96bca5e6392d0d64cf01f09c",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "comparison": "pre-existing JSON",
+  "observation": "one run",
+  "seconds": 18.84
+}

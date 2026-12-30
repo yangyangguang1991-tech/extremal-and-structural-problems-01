@@ -1,0 +1,12 @@
+{
+  "program": "180-brute.cjs",
+  "args": [],
+  "runtime": "v24.12.0",
+  "exit": 0,
+  "script_sha256": "4696dbb527fc5b4dbf0ae51a9017b12b2b78cf68339f8b4d77f32f08c742ede2",
+  "stdout_sha256": "f99677446fff963fb5f95c6c21f84adce989a84aae0bbed939be21687338d96f",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "comparison": "pre-existing JSON",
+  "observation": "one run",
+  "seconds": 11.69
+}

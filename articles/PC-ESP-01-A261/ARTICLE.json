@@ -1,0 +1,51 @@
+{
+  "id": "PC-ESP-01-A261",
+  "title": "Cubical faces and minimal empty intersections in flag simple polytopes",
+  "type": "Research note",
+  "summary": "Every flag simple polytope of dimension d has a cubical face of dimension greater than d/6. A local count of higher obstructions extends the bound conditionally.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Jesus A. De Loera, Ethan X. Fang, Shengtao Guo, Junwei Lu and Hailun Zheng. On Unavoidable Faces of High-Dimensional Polytopes",
+      "url": "https://arxiv.org/pdf/2609.00397#page=2",
+      "identifier": "arXiv 2609.00397"
+    },
+    {
+      "name": "Vadim Volodin. Geometric realization of gamma-vectors of 2-truncated cubes",
+      "url": "https://arxiv.org/abs/1210.0398",
+      "identifier": "arXiv 1210.0398"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A260 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A260/paper.md"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A261/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-049",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "Every flag simple polytope of dimension d has a cubical face of dimension greater than d/6. A local count of higher obstructions extends the bound conditionally."
+    }
+  ],
+  "subjects": [
+    "Minkowski decompositions and face structure"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O026"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F026"
+  ],
+  "references_path": "articles/PC-ESP-01-A261/references.bib",
+  "proof": "articles/PC-ESP-01-A261/paper.md",
+  "pdf": "articles/PC-ESP-01-A261/article.pdf",
+  "tex": "articles/PC-ESP-01-A261/article.tex",
+  "code": "articles/PC-ESP-01-A261/code/README.md"
+}

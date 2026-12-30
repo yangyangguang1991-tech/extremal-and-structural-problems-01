@@ -1,0 +1,4 @@
+Unit budget, bits of squared parameter 33935
+General comparison and ten endpoint examples passed.
+Unit budget with refined chain bounds, relative height at most 8617862274321278203592705/9671406556917033397649408
+Exponent for the refined double exponential 164

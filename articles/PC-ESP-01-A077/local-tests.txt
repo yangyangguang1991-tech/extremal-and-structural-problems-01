@@ -1,0 +1,2 @@
+Two identities, point tests including zero factors 612
+Positive consecutive weights, degrees 2 to 400

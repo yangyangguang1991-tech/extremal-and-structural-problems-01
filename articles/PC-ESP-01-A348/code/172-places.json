@@ -1,0 +1,16 @@
+{
+  "moduli": [
+    7,
+    100
+  ],
+  "degrees": [
+    2,
+    3,
+    4
+  ],
+  "all": 3096,
+  "inside": 1086,
+  "outside": 1131,
+  "mixed": 879,
+  "monomialCollisions": 0
+}

@@ -1,0 +1,74 @@
+{
+  "id": "PC-ESP-01-A289",
+  "title": "Integrated upper tails of gamma sums and differences at fixed dimension",
+  "type": "Research note",
+  "summary": "Upper integrated tails of a sum and difference of two centered gamma variables of positive scales cross exactly once, above half volume.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Steven Heilman. Low correlation noise stability of symmetric sets",
+      "url": "https://arxiv.org/pdf/1511.00382#page=7",
+      "identifier": "arXiv 1511.00382"
+    },
+    {
+      "name": "Gábor J. Székely and Nail K. Bakirov. Extremal probabilities for Gaussian quadratic forms, p. 192",
+      "url": "https://link.springer.com/content/pdf/10.1007/s00440-003-0262-6.pdf#page=9",
+      "identifier": "content/pdf/10.1007/s00440-003-0262-6.pdf"
+    },
+    {
+      "name": "Zhekai Pang. A Gamma envelope and sharp moment inequalities for Gaussian quadratic forms",
+      "url": "https://arxiv.org/abs/2609.05914",
+      "identifier": "arXiv 2609.05914"
+    },
+    {
+      "name": "Steven Heilman. Low correlation noise stability of symmetric sets. Journal of Theoretical Probability",
+      "url": "https://doi.org/10.1007/s10959-020-01031-y"
+    },
+    {
+      "name": "Steven Heilman. Low correlation noise stability of symmetric sets",
+      "url": "https://arxiv.org/pdf/1511.00382#page=5"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A290 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A290/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A286 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A286/paper.md"
+    },
+    {
+      "name": "Yaming Yu. On the unique crossing conjecture of Diaconis and Perlman on convolutions of gamma random variables, Lemma 6",
+      "url": "https://arxiv.org/pdf/1607.02689#page=13",
+      "identifier": "arXiv 1607.02689"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A289/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-053",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "Upper integrated tails of a sum and difference of two centered gamma variables of positive scales cross exactly once, above half volume."
+    }
+  ],
+  "subjects": [
+    "Symmetric Gaussian noise stability"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O029"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F029"
+  ],
+  "code": "articles/PC-ESP-01-A289/code/README.md",
+  "references_path": "articles/PC-ESP-01-A289/references.bib",
+  "proof": "articles/PC-ESP-01-A289/paper.md",
+  "pdf": "articles/PC-ESP-01-A289/article.pdf",
+  "tex": "articles/PC-ESP-01-A289/article.tex"
+}

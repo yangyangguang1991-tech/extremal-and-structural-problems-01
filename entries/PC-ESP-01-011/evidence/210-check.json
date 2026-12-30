@@ -1,0 +1,19 @@
+{
+  "labels": [
+    2,
+    4,
+    8,
+    16,
+    32
+  ],
+  "fano": 7,
+  "pairings": 7182,
+  "gradients": 912,
+  "compressions": 3648,
+  "strictClips": 1803,
+  "clippedFullSort": 320,
+  "spectral": 360,
+  "principal": 7920,
+  "window": 7560,
+  "constants": true
+}

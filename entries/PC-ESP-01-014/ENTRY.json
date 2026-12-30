@@ -1,0 +1,37 @@
+{
+  "id": "PC-ESP-01-014",
+  "title": "A fixed-frame relaxation",
+  "type": "Question",
+  "summary": "Can one certify physical optimality by imposing only the selected fixed-frame inequalities on an eight-dimensional matrix?",
+  "origin": "Reformulation",
+  "status": "Proof proposed",
+  "verification": [
+    "Proof Proposed",
+    "Exact Computational Evidence"
+  ],
+  "sources": [
+    {
+      "name": "Open Quantum Problems. E27, computational-basis optimality of nonlocal stabilizer entropy",
+      "url": "https://openquantumproblems.com/p/E27",
+      "identifier": "p/E27"
+    },
+    {
+      "name": "Piotr Sierant. Spectral geometry of nonlocal stabilizer entropy",
+      "url": "https://arxiv.org/abs/2609.13106"
+    }
+  ],
+  "path": "entries/PC-ESP-01-014/README.md",
+  "subjects": [
+    "Optimization of nonlocal stabilizer entropy"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O007"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F007"
+  ]
+}

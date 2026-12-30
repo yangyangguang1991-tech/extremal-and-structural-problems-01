@@ -1,0 +1,1 @@
+{"L":{"dims":[10,15,26],"steps":8,"proofs":3900,"scalarTerms":64257,"siteTerms":73016,"inequalities":2184000,"budgets":31200,"gaps":53},"R":{"dims":[19,13,25],"steps":10,"proofs":6175,"scalarTerms":109216,"siteTerms":148852,"inequalities":4322500,"budgets":61750,"gaps":44}}

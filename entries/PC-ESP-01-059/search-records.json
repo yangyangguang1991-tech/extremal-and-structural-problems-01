@@ -1,0 +1,77 @@
+[
+  {
+    "task": "173-loose",
+    "name": "173-margin.ps1",
+    "command": "& ./173-margin.ps1 -Relax",
+    "inputs": {
+      "173-margin.ps1": "40a82416f25bf04565cd14b042100442977aec505adb66dbf214bb5825132f8e",
+      "173-margin.cs": "1955bc43ae7d93a5bfed5b1bf04c9e5380cbd8670784ae1c65cd14947f62d559"
+    },
+    "file": "173-loose.jsonl",
+    "seconds": 3.44,
+    "count": 1017,
+    "exit": 0,
+    "reference_sha256": "ddc8a921ff3bbad96d5ad72661e4dca024df66a205e4e9c69b040dda0db41bd2",
+    "generated_sha256": "62f366e85a292824c0b1b1b6e5173f1153fad1e4de569ecf3c853ae2261cb9b5",
+    "canonical": "af971e755b78f2609fa4116b08adadd88a49dd4f45d0562b08bfcc10e6f666e0",
+    "equal": true,
+    "runtime": "7.7.0",
+    "previous_sha256": "50206b83b836e556951bd79835665b973c7048a80536f8ac3a4926cce73f3342",
+    "changed_counters": 427,
+    "candidate_lists_matched": 1017
+  },
+  {
+    "task": "173-margin",
+    "name": "173-margin.ps1",
+    "command": "& ./173-margin.ps1",
+    "inputs": {
+      "173-margin.ps1": "40a82416f25bf04565cd14b042100442977aec505adb66dbf214bb5825132f8e",
+      "173-margin.cs": "1955bc43ae7d93a5bfed5b1bf04c9e5380cbd8670784ae1c65cd14947f62d559"
+    },
+    "file": "173-margin.jsonl",
+    "seconds": 197.92,
+    "count": 1017,
+    "exit": 0,
+    "reference_sha256": "714b42a765c67a56e1ac48e0515761bf03a58f0861abff57e62cbf4144f62add",
+    "generated_sha256": "714b42a765c67a56e1ac48e0515761bf03a58f0861abff57e62cbf4144f62add",
+    "canonical": "cd59096065d8fe3700eedc4b4de6eb2aa25d98b0bf34e3275dd83919b32bc832",
+    "equal": true,
+    "runtime": "7.7.0"
+  },
+  {
+    "task": "173-reverse",
+    "name": "173-reverse.ps1",
+    "command": "& ./173-reverse.ps1 -Lo 7 -Hi 1078",
+    "inputs": {
+      "173-reverse.ps1": "bbdf1c71ff1dbb4fccbb0a3ddb3e0be5f79c94d76396aff527ec48dba10cc874",
+      "173-reverse.cs": "eb69494cb2e2d6896160cd5bdfaeaeaf104b61dc9caa194d056abaec1b14d2d3"
+    },
+    "file": "173-reverse.jsonl",
+    "seconds": 23.72,
+    "count": 1072,
+    "exit": 0,
+    "reference_sha256": "32bce2bef7eb39c4d894a086d7d34cb37e137943084574f282423b24ea00f96f",
+    "generated_sha256": "32bce2bef7eb39c4d894a086d7d34cb37e137943084574f282423b24ea00f96f",
+    "canonical": "19e1d439ac25bab97ffa35785d31b4b719f603925f51a6181882db5e3f9caa09",
+    "equal": true,
+    "runtime": "7.7.0"
+  },
+  {
+    "task": "173-sharp",
+    "name": "173-margin.ps1",
+    "command": "& ./173-margin.ps1 -Sharp",
+    "inputs": {
+      "173-margin.ps1": "40a82416f25bf04565cd14b042100442977aec505adb66dbf214bb5825132f8e",
+      "173-margin.cs": "1955bc43ae7d93a5bfed5b1bf04c9e5380cbd8670784ae1c65cd14947f62d559"
+    },
+    "file": "173-sharp.jsonl",
+    "seconds": 15.25,
+    "count": 2041,
+    "exit": 0,
+    "reference_sha256": "03d38ebf4a0688721bb9d4ca31860afa84f9a5ee53afaa1c13ec7aea8ce4ca32",
+    "generated_sha256": "03d38ebf4a0688721bb9d4ca31860afa84f9a5ee53afaa1c13ec7aea8ce4ca32",
+    "canonical": "4ea811c314e37d74c302ef94dcaba4227c57a26d9b8ee30d80bf58eaac17e074",
+    "equal": true,
+    "runtime": "7.7.0"
+  }
+]

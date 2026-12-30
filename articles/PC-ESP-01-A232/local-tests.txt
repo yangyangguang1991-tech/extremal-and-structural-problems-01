@@ -1,0 +1,4 @@
+Nodes, start of series tail, series degree, cutoff: 176 128 20 18
+All 17 Bernstein coefficients below -251/100000.
+Remainder after division below 1/1000000000 in absolute value.
+Certified upper bound -1/400 for the divided residual.

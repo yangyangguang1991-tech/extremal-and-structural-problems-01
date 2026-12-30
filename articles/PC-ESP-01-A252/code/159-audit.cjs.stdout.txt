@@ -1,0 +1,18 @@
+0010201110 {
+  p: 2048,
+  count: 21504,
+  orbits: 768,
+  domains: 344,
+  leaves: 3959218,
+  hits: 261636
+}
+0010211111 {
+  p: 3572,
+  count: 258048,
+  orbits: 9296,
+  domains: 3934,
+  leaves: 108110,
+  hits: 4140
+}
+0011102111 { p: 0, count: 0, orbits: 0, domains: 0, leaves: 0, hits: 0 }
+PASS: separate enumeration and exact derivative lookup.

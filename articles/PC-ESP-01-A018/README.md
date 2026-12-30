@@ -1,0 +1,22 @@
+# A uniform strict bound for small exponents and small scaled heights
+
+[Yang-Guang Yang](https://orcid.org/0000-0001-9236-7544) · [PC-ESP-01-A018](https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A018/README.md) · [Catalog](../../CATALOG.md)
+
+[Text](paper.md) · [PDF](article.pdf) · [TeX](article.tex) · [Body](paper.tex) · [References](references.bib) · [Computations](code/README.md)
+
+A singular first variation and an average over real projections give a uniform strict bound up to exponent 1/8 and scaled height 0.0015.
+
+## Questions
+
+- [PC-ESP-01-007 · The revised Korevaar conjecture](../../entries/PC-ESP-01-007/README.md) · Main text
+
+## Supplementary material
+
+- [local-tests.py](local-tests.py)
+- [local-tests.txt](local-tests.txt)
+
+## Sources
+
+- [Ole Fredrik Brevig, Andres Chirre, Joaquim Ortega-Cerda and Kristian Seip. Point evaluation in Paley-Wiener spaces](https://arxiv.org/pdf/2210.13922#page=57)
+- [Yang-Guang Yang. PC-ESP-01-A019 (companion article)](https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A019/paper.md)
+- [Joaquim Ortega-Cerda, Danylo Radchenko and Kristian Seip. Paley-Wiener extremals via conformal maps](https://arxiv.org/pdf/2612.21879#page=4)

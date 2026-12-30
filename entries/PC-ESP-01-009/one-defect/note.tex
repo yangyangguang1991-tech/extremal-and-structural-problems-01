@@ -1,0 +1,118 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,booktabs,geometry,xcolor,fancyhdr,microtype}
+\geometry{left=24mm,right=24mm,top=26mm,bottom=26mm,headheight=15pt}
+\definecolor{sea}{HTML}{00665C}
+\definecolor{ink}{HTML}{172C40}
+\usepackage[unicode,colorlinks=true,urlcolor=sea,linkcolor=sea]{hyperref}
+\hypersetup{pdfauthor={Yang-Guang Yang},pdftitle={One excess cell in a Steinhaus triangle}}
+\ifdefined\pdfinfoomitdate\pdfinfoomitdate=1\fi
+\ifdefined\pdftrailerid\pdftrailerid{}\fi
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\small\color{sea}PC-ESP-01-009\quad / \quad STEINHAUS TRIANGLES}
+\fancyhead[R]{\sffamily\small\color{ink}Extremal and Structural Problems\quad / \quad I}
+\fancyfoot[L]{\sffamily\small Yang-Guang Yang\quad / \quad CC BY 4.0}
+\fancyfoot[R]{\sffamily\small\thepage}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\newcommand{\head}[1]{\par\medskip{\large\bfseries\color{ink}#1\par}}
+\newcommand{\Z}{\mathbb Z}
+\begin{document}
+{\sffamily\small\bfseries\color{sea}QUESTION 009\quad / \quad FINITE ENUMERATION\par}
+\vspace{5pt}
+{\LARGE\bfseries\color{ink}One excess cell in a Steinhaus triangle\par}
+\vspace{3pt}
+{\large\href{https://orcid.org/0000-0001-9236-7544}{Yang-Guang Yang}\par}
+{\small\href{https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/tree/main/entries/PC-ESP-01-009/one-defect}{Source files and two exact computations}\par}
+\medskip
+For four admissible pairs that fail to admit a balanced triangle, we count the closest possible top rows. We also determine how the counts depend on the difference between the overrepresented and underrepresented residues.
+
+\head{The defect}
+A word $x=(x_0,\ldots,x_{n-1})$ over $\Z/m\Z$ determines a triangle by
+\[
+a_{0,j}=x_j,\qquad a_{i+1,j}=a_{i,j}+a_{i,j+1}\quad (i+j+1<n).
+\]
+Let $C_u$ count cells of value $u$. Assume $t=n(n+1)/(2m)$ is integral. Put
+\[
+D(x)=\sum_{u}\max(C_u-t,0)=\tfrac12\sum_u|C_u-t|.
+\]
+The equality follows from $\sum C_u=mt$. This measures the discrepancy of the cell counts. It is not the number of changes to the top row. At defect one there is exactly one residue $h$ of count $t+1$ and one $\ell$ of count $t-1$. Call $\Delta=h-\ell$ the gap, taken modulo $m$.
+
+\head{Theorem}
+For each pair in the table the minimum of $D$ is one. The final column counts all minimizing words with their original positions and labels, including reversals and unit multiples as separate words whenever they are distinct.
+\begin{center}
+\begin{tabular}{rrrlr}
+\toprule
+$m$ & $n$ & $t$ & One minimizing word & Number of words\\ \midrule
+15&5&1&$(1,2,4,10,13)$&88\\
+21&6&1&$(3,13,9,5,20,7)$&24\\
+14&7&2&$(0,1,4,6,7,11,12)$&1,464\\
+18&8&2&$(0,1,6,4,2,11,3,12)$&1,908\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\head{Attribution}
+The exclusions at defect zero are known. \href{https://arxiv.org/abs/2508.05159}{Chappelon, \emph{Balanced Steinhaus triangles}, Section 1} discusses the first two. \href{https://hexagonmath.org/pdf/2612.01894v1}{Lin, \emph{Molluzzo's Problem for Finite Abelian Groups}, Theorem 8 and the electronic supplement} treats the small cases, including the last two. The prefix argument below extends the test in Lin's Lemma S2 by retaining a unit of excess. We make no claim of priority for the exclusions.
+
+\newpage
+\head{The gap distribution}
+Multiplication of the whole top row by a unit permutes the letters of the triangle and multiplies the gap by that unit. Two residues are related by a unit precisely when their greatest common divisors with $m$ agree. Indeed, after dividing by the common divisor $g$, the required multiplier is fixed and invertible modulo $m/g$. Choose a representative also congruent to one modulo each prime dividing $m$ but not $m/g$. The Chinese remainder theorem gives such a unit.
+
+Let $N_g$ be the number of minimizing words for \emph{one specified gap} with $\gcd(\Delta,m)=g$. The following list is exhaustive for nonzero gaps. Each entry $(g,N_g)$ counts a single gap, not the entire class.
+\begin{center}
+\begin{tabular}{rlr}
+\toprule
+$m$ & $(g,N_g)$ & Unit orbits of words\\ \midrule
+15& $(1,8),\ (3,6),\ (5,0)$ &11\\
+21& $(1,2),\ (3,0),\ (7,0)$ &2\\
+14& $(1,154),\ (2,72),\ (7,108)$ &244\\
+18& $(1,112),\ (2,98),\ (3,102),\ (6,156),\ (9,132)$ &318\\
+\bottomrule
+\end{tabular}
+\end{center}
+There are $\varphi(m/g)$ gaps of a given type. The unit action on these words is free. A stabilizing unit fixes every cell, hence at least $m-1$ residues. Each modulus here has at least two units, so it fixes a unit and equals one. Division of the number of words by $\varphi(m)$ gives the orbit count in the table. For example, modulo 21 all gaps are units and the 24 words form two unit orbits.
+
+\head{An independent formula for the gap}
+The sum of the cells minus the sum in a balanced histogram is the gap. Count the contribution of $x_j$ in the triangle by the two distances $r,s$ from j to the left and right ends of an input block. Its coefficient in that block is $\binom{r+s}{r}$. Summing first over $s=0,\ldots,n-1-j$ and then over $r=0,\ldots,j$ by the hockey-stick identity gives
+\[
+\sum_{r=0}^j\sum_{s=0}^{n-1-j}\binom{r+s}{r}
+ =\sum_{r=0}^j\binom{r+n-j}{r+1}
+ =\binom{n+1}{j+1}-1.
+\]
+Consequently, for every defect-one row,
+\[
+\Delta\equiv\sum_{j=0}^{n-1}\left(\binom{n+1}{j+1}-1\right)x_j
+                 -t\,\frac{m(m-1)}2\pmod m .
+\]
+The subtraction uses the integer triangular number before reducing modulo $m$.
+
+\newpage
+\head{Proof of the finite counts}
+For each prefix let $D_k$ be the sum $\sum_u\max(C_u^{(k)}-t,0)$, where $C^{(k)}$ is its histogram and $t$ is the \emph{final} target. Its cells are a subset of the final triangle. Appending a letter $b$ adds one diagonal. If $v$ is the previous right diagonal in order of increasing depth, the new diagonal is
+\[
+w_0=b,\qquad w_{j+1}=w_j+v_j.
+\]
+The excess increases by one precisely when a cell is inserted into a residue that already has at least $t$ cells. Stop a branch on its second excess. Every continuation has at least this excess, so no word of defect zero or one is rejected. Conversely every word gives a unique path. This proves the recursion implemented in \texttt{diagonal.cjs}. The two rows for each modulus below count retained prefixes at excess zero and one. Dashes indicate lengths beyond the final row.
+\begin{center}\small
+\setlength{\tabcolsep}{4.4pt}
+\begin{tabular}{rrrrrrrrrrr}
+\toprule
+$m$ & $D_k$ & $k=0$ & 1 & 2 & 3 & 4 & 5 & 6 & 7 & 8\\ \midrule
+15&0&1&15&182&1152&552&0&--&--&--\\
+&1&0&0&42&1536&8400&88&--&--&--\\
+21&0&1&21&380&4536&14628&2856&0&--&--\\
+&1&0&0&60&3492&63096&62892&24&--&--\\
+14&0&1&14&195&2556&25050&106326&46692&0&--\\
+&1&0&0&1&144&10020&196512&405150&1464&--\\
+18&0&1&18&323&5590&81016&718548&1917300&316584&0\\
+&1&0&0&1&184&18762&704118&6846144&4443660&1908\\
+\bottomrule
+\end{tabular}
+\end{center}
+At a leaf of excess one, the unique high and low bins give the histogram of differences on the preceding page. The zero entries at excess zero prove the lower bound. The displayed words supply the upper bound.
+
+\head{A second computation by projection}
+Factor $m=ab$ with $(a,b)=(3,5),(3,7),(2,7),(2,9)$, respectively. Reducing modulo $a$ aggregates each group of $b$ bins, so the positive excess above $bt$ cannot exceed the original excess. The same statement holds modulo $b$ with target $at$. Keep all words on each factor with excess at most one. Generate cells by binomial convolution. For every retained pair, count the cells in the product of its two residue sets and recover the gap by Chinese remaindering. Coprimality makes this a bijection on top rows and on cell labels. The test is exact even when the projections are both balanced and the full histogram is not. The file \texttt{projections.py} performs this second computation. The two calculations agree for every individual gap. These counts concern only the four indicated pairs.
+\end{document}

@@ -1,0 +1,64 @@
+{
+  "id": "PC-ESP-01-A277",
+  "title": "Entropy and second moments of stable densities in dimensions three and four",
+  "type": "Research note",
+  "summary": "A centered entropy relaxation attains its maximum. A trace of the stability inequalities excludes a neighborhood of the scalar moment matrix for nonconstant stable densities. A separate antipodal bound gives a quantitative gap for arbitrary odd components when the even part is at most 4.5 in dimension three or 5.5 in dimension four.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Yuxuan Zhou and Wenming Zou. Improved Sobolev and Moser-Trudinger-Onofri inequalities under constraints, sharpness and quantitative remainders",
+      "url": "https://arxiv.org/pdf/2610.26691#page=7",
+      "identifier": "arXiv 2610.26691"
+    },
+    {
+      "name": "Changfeng Gui, Tuoxin Li, Juncheng Wei and Zikai Ye. A positive answer to the generalized Chang-Yang conjecture on the sphere",
+      "url": "https://arxiv.org/pdf/2608.13497#page=15",
+      "identifier": "arXiv 2608.13497"
+    },
+    {
+      "name": "Changfeng Gui, Tuoxin Li, Juncheng Wei and Zikai Ye. A positive answer to the generalized Chang-Yang conjecture on the sphere",
+      "url": "https://arxiv.org/pdf/2608.13497#page=13"
+    },
+    {
+      "name": "Rupert L. Frank and Elliott H. Lieb. A new, rearrangement-free proof of the sharp Hardy-Littlewood-Sobolev inequality",
+      "url": "https://arxiv.org/pdf/1010.5821#page=3"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A278 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A278/paper.md"
+    },
+    {
+      "name": "R. S. Laugesen. Well-posedness of Hersch-Szego's center of mass by hyperbolic energy minimization",
+      "url": "https://arxiv.org/pdf/2006.12531#page=11",
+      "identifier": "arXiv 2006.12531"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A277/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-052",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "A centered entropy relaxation attains its maximum. A trace of the stability inequalities excludes a neighborhood of the scalar moment matrix for nonconstant stable densities. A separate antipodal bound gives a quantitative gap for arbitrary odd components when the even part is at most 4.5 in dimension three or 5.5 in dimension four."
+    }
+  ],
+  "subjects": [
+    "Sharp inequalities on spheres"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O028"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F028"
+  ],
+  "code": "articles/PC-ESP-01-A277/code/README.md",
+  "references_path": "articles/PC-ESP-01-A277/references.bib",
+  "proof": "articles/PC-ESP-01-A277/paper.md",
+  "pdf": "articles/PC-ESP-01-A277/article.pdf",
+  "tex": "articles/PC-ESP-01-A277/article.tex"
+}

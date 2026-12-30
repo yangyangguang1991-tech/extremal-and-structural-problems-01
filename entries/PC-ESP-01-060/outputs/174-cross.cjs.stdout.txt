@@ -1,0 +1,152 @@
+{
+  "bounds": [
+    {
+      "k": 8,
+      "initial": 7,
+      "cap": 7,
+      "bits": null
+    },
+    {
+      "k": 10,
+      "initial": 11,
+      "cap": 11,
+      "bits": null
+    },
+    {
+      "k": 12,
+      "initial": 15,
+      "cap": 9,
+      "bits": 5
+    },
+    {
+      "k": 14,
+      "initial": 17,
+      "cap": 17,
+      "bits": 6
+    },
+    {
+      "k": 16,
+      "initial": 21,
+      "cap": 21,
+      "bits": 7
+    },
+    {
+      "k": 18,
+      "initial": 23,
+      "cap": 23,
+      "bits": 7
+    },
+    {
+      "k": 20,
+      "initial": 25,
+      "cap": 25,
+      "bits": 7
+    },
+    {
+      "k": 22,
+      "initial": 29,
+      "cap": 29,
+      "bits": 7
+    },
+    {
+      "k": 24,
+      "initial": 31,
+      "cap": 31,
+      "bits": 7
+    },
+    {
+      "k": 26,
+      "initial": 35,
+      "cap": 35,
+      "bits": 7
+    },
+    {
+      "k": 28,
+      "initial": 37,
+      "cap": 37,
+      "bits": 7
+    },
+    {
+      "k": 30,
+      "initial": 41,
+      "cap": 41,
+      "bits": 7
+    },
+    {
+      "k": 32,
+      "initial": 43,
+      "cap": 43,
+      "bits": 8
+    },
+    {
+      "k": 34,
+      "initial": 47,
+      "cap": 47,
+      "bits": 8
+    },
+    {
+      "k": 36,
+      "initial": 49,
+      "cap": 49,
+      "bits": 8
+    },
+    {
+      "k": 38,
+      "initial": 53,
+      "cap": 53,
+      "bits": 8
+    }
+  ],
+  "reductions": [
+    {
+      "k": 5,
+      "q": 11,
+      "p": 7000181,
+      "z": 4409858,
+      "first": 484,
+      "second": 484,
+      "matches": 0,
+      "validated": 0
+    },
+    {
+      "k": 6,
+      "q": 21,
+      "p": 7000057,
+      "z": 4068237,
+      "first": 1764,
+      "second": 74088,
+      "matches": 20,
+      "validated": 3
+    },
+    {
+      "k": 7,
+      "q": 43,
+      "p": 7000057,
+      "z": 274442,
+      "first": 636056,
+      "second": 636056,
+      "matches": 58116,
+      "validated": 0
+    },
+    {
+      "k": 8,
+      "q": 85,
+      "p": 7002131,
+      "z": 6370342,
+      "first": 4096,
+      "second": 4096,
+      "matches": 2,
+      "validated": 2
+    },
+    {
+      "k": 10,
+      "q": 341,
+      "p": 7001413,
+      "z": 2250988,
+      "first": 248832,
+      "second": 248832,
+      "matches": 36,
+      "validated": 2
+    }
+  ]
+}

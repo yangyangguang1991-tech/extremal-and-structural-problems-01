@@ -1,0 +1,62 @@
+{
+  "id": "PC-ESP-01-A132",
+  "title": "Lee's constant for two matrices of order four at exponent 3/2",
+  "type": "Research note",
+  "summary": "For order four at exponent 3/2 the global optimum is isolated by monotone signs and exhaustive integer intervals. Two higher precisions give a common 60-place bracket.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Jean-Christophe Bourin and Teng Zhang. Matrix Triangle Inequalities. Past, Present, and Future",
+      "url": "https://arxiv.org/pdf/2610.30538#page=17",
+      "identifier": "arXiv 2610.30538"
+    },
+    {
+      "name": "Hongsen Qiu. Sharp Quasi-Reverse Minkowski Inequality for Schatten Norms",
+      "url": "https://arxiv.org/pdf/2608.17565#page=12"
+    },
+    {
+      "name": "Evidence Press. Sharp constants for sums of matrix moduli when 1 < p < 2",
+      "url": "https://evidencepress.org/releases/schatten-sum-of-moduli-constants/"
+    },
+    {
+      "name": "Evidence Press. Lee's Schatten-norm constant grows strictly with the dimension when 1 < p < 2",
+      "url": "https://evidencepress.org/releases/schatten-strict-dimension-growth/"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A131 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A131/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A124 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A124/paper.md"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A132/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-028",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "For order four at exponent 3/2 the global optimum is isolated by monotone signs and exhaustive integer intervals. Two higher precisions give a common 60-place bracket."
+    }
+  ],
+  "subjects": [
+    "Sharp Schatten norm comparisons"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O016"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F016"
+  ],
+  "references_path": "articles/PC-ESP-01-A132/references.bib",
+  "proof": "articles/PC-ESP-01-A132/paper.md",
+  "pdf": "articles/PC-ESP-01-A132/article.pdf",
+  "tex": "articles/PC-ESP-01-A132/article.tex",
+  "code": "articles/PC-ESP-01-A132/code/README.md"
+}

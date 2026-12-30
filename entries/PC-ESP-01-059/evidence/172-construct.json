@@ -1,0 +1,221 @@
+{
+  "rows": [
+    {
+      "m": 60,
+      "primes": [
+        5,
+        7,
+        11,
+        13,
+        31,
+        61
+      ],
+      "q": "9464455",
+      "dyadicOrder": 60,
+      "subgroup": 3600,
+      "bases": [
+        "1",
+        "17",
+        "19"
+      ],
+      "cosets": 3,
+      "orbits": 180,
+      "extra": 43,
+      "points": 10577,
+      "paths": 223,
+      "longest": 59,
+      "missing": 1383,
+      "minNumerator": 77,
+      "denominator": 72,
+      "sha256": "ab3e6fec330cfcdd468c70d9cd316d9942074a58f1446ce86f9fb6e0c4873b0e"
+    },
+    {
+      "m": 120,
+      "primes": [
+        5,
+        7,
+        11,
+        13,
+        31,
+        41,
+        61
+      ],
+      "q": "388042655",
+      "dyadicOrder": 60,
+      "subgroup": 7200,
+      "bases": [
+        "1",
+        "17"
+      ],
+      "cosets": 2,
+      "orbits": 240,
+      "extra": 57,
+      "points": 14103,
+      "paths": 297,
+      "longest": 59,
+      "missing": 1842,
+      "minNumerator": 77,
+      "denominator": 72,
+      "sha256": "03e83e80bef3601a0c19327fd9027fa688e270b23d7aa3bc968a70d1e3cebb77"
+    },
+    {
+      "m": 180,
+      "primes": [
+        5,
+        7,
+        11,
+        13,
+        19,
+        31,
+        37,
+        61,
+        181
+      ],
+      "q": "1204285647565",
+      "dyadicOrder": 180,
+      "subgroup": 32400,
+      "bases": [
+        "1"
+      ],
+      "cosets": 1,
+      "orbits": 180,
+      "extra": 129,
+      "points": 32091,
+      "paths": 309,
+      "longest": 179,
+      "missing": 1899,
+      "minNumerator": 77,
+      "denominator": 72,
+      "sha256": "5b4e6947430ddbabea82e6a029a9d159edee6e5b998ad60d8564bf74fd1e5679"
+    },
+    {
+      "m": 240,
+      "primes": [
+        5,
+        7,
+        11,
+        13,
+        17,
+        31,
+        41,
+        61,
+        241
+      ],
+      "q": "1589810757535",
+      "dyadicOrder": 120,
+      "subgroup": 28800,
+      "bases": [
+        "1"
+      ],
+      "cosets": 1,
+      "orbits": 240,
+      "extra": 115,
+      "points": 28445,
+      "paths": 355,
+      "longest": 119,
+      "missing": 2190,
+      "minNumerator": 77,
+      "denominator": 72,
+      "sha256": "3e5f8dc250eb692c5f8691be16eb4b2513510fce23ac98a8493b434f2c733c3d"
+    },
+    {
+      "m": 360,
+      "primes": [
+        5,
+        7,
+        11,
+        13,
+        19,
+        31,
+        37,
+        41,
+        61,
+        73,
+        181
+      ],
+      "q": "3604426943162045",
+      "dyadicOrder": 180,
+      "subgroup": 64800,
+      "bases": [
+        "1"
+      ],
+      "cosets": 1,
+      "orbits": 360,
+      "extra": 259,
+      "points": 64181,
+      "paths": 619,
+      "longest": 179,
+      "missing": 3803,
+      "minNumerator": 77,
+      "denominator": 72,
+      "sha256": "e30433a67cab06383d73736b2cdc2c7ad1d86e7db1fdde4070afc7c315d48c43"
+    },
+    {
+      "m": 420,
+      "primes": [
+        5,
+        7,
+        11,
+        13,
+        29,
+        31,
+        43,
+        61,
+        71,
+        211,
+        421
+      ],
+      "q": "74436331955370385",
+      "dyadicOrder": 420,
+      "subgroup": 176400,
+      "bases": [
+        "1"
+      ],
+      "cosets": 1,
+      "orbits": 420,
+      "extra": 705,
+      "points": 175275,
+      "paths": 1125,
+      "longest": 419,
+      "missing": 6854,
+      "minNumerator": 77,
+      "denominator": 72,
+      "sha256": "49040a2e5ef05e6d99cf3c3771d4a24ce890bfe948200279fe3712797bd74b52"
+    },
+    {
+      "m": 840,
+      "primes": [
+        5,
+        7,
+        11,
+        13,
+        29,
+        31,
+        41,
+        43,
+        61,
+        71,
+        211,
+        281,
+        421
+      ],
+      "q": "857580980457822205585",
+      "dyadicOrder": 420,
+      "subgroup": 352800,
+      "bases": [
+        "1"
+      ],
+      "cosets": 1,
+      "orbits": 840,
+      "extra": 1411,
+      "points": 350549,
+      "paths": 2251,
+      "longest": 419,
+      "missing": 13714,
+      "minNumerator": 77,
+      "denominator": 72,
+      "sha256": "d9092641e5c51daab7e039f6a106ec5bd68a568987029c0355336e126b341f18"
+    }
+  ],
+  "pointChecks": 675221
+}

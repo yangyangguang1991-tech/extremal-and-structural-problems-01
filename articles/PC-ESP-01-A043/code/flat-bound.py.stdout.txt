@@ -1,0 +1,1 @@
+{"denominator": 100000000, "depth": 29, "leaves": 39283, "numerator": 172435161, "obstruction_count": 455008928643454880630089019579769, "obstruction_rank": 179844069, "plateau": 39277}

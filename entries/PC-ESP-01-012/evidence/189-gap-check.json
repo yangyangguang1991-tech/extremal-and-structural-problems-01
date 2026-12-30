@@ -1,0 +1,47 @@
+{
+  "totals": {
+    "proofs": 5,
+    "scalarTerms": 244,
+    "siteTerms": 139,
+    "inequalities": 1960,
+    "budgets": 28
+  },
+  "byFamily": {
+    "A0": {
+      "proofs": 1,
+      "scalarTerms": 41,
+      "siteTerms": 40,
+      "inequalities": 490,
+      "budgets": 7
+    },
+    "Am": {
+      "proofs": 1,
+      "scalarTerms": 43,
+      "siteTerms": 45,
+      "inequalities": 490,
+      "budgets": 7
+    },
+    "A1": {
+      "proofs": 1,
+      "scalarTerms": 48,
+      "siteTerms": 44,
+      "inequalities": 490,
+      "budgets": 7
+    },
+    "G": {
+      "proofs": 1,
+      "scalarTerms": 56,
+      "siteTerms": 8,
+      "inequalities": 350,
+      "budgets": 5
+    },
+    "B": {
+      "proofs": 1,
+      "scalarTerms": 56,
+      "siteTerms": 2,
+      "inequalities": 140,
+      "budgets": 2
+    }
+  },
+  "sha256": "047c5c79b4f8670bc7deaef441b9a577d51319d911fec8ed905976d2741da58a"
+}

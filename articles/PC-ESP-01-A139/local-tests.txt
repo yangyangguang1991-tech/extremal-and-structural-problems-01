@@ -1,0 +1,6 @@
+proper coset complement bound 239/120
+quartic residues 2 3 6 8 11 12
+quartic residues 7 12 15
+reduction 7 8
+reduction 11 16
+quadratic example 65 values

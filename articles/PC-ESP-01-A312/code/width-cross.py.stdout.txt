@@ -1,0 +1,3 @@
+region 1 leaves, outside, maximum depth 1 0 0
+region 2 leaves, outside, maximum depth 30 10 10
+region 3 leaves, outside, maximum depth 14 9 7

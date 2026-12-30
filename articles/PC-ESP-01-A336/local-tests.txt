@@ -1,0 +1,21 @@
+Length, admissible words, rotation representatives 3 20 8
+Length, admissible words, rotation representatives 4 56 17
+Length, admissible words, rotation representatives 5 152 32
+Length, admissible words, rotation representatives 6 416 76
+Length, admissible words, rotation representatives 7 1136 164
+Length, admissible words, rotation representatives 8 3104 398
+Length, admissible words, rotation representatives 9 8480 948
+Length, admissible words, rotation representatives 10 23168 2336
+Length, admissible words, rotation representatives 11 63296 5756
+Length, admissible words, rotation representatives 12 172928 14460
+Length, admissible words, rotation representatives 13 472448 36344
+Length, admissible words, rotation representatives 14 1290752 92282
+Length, admissible words, rotation representatives 15 3526400 235120
+Total representatives 387941
+683 11 682
+2047 11 1
+2049 11 2048
+2731 13 2730
+Window 11 471
+Window 12 825
+Window 13 1443

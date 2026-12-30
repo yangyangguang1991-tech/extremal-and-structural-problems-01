@@ -1,0 +1,91 @@
+{
+  "id": "PC-ESP-01-A164",
+  "title": "Threefold sections for equal power sums with two more terms than equations",
+  "type": "Research note",
+  "summary": "For k at least seven and k minus two positive powers, a local cut followed by global surface estimates gives a diagonal asymptotic with saving one twentieth.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Trevor D. Wooley. Paucity problems and some relatives of Vinogradov's mean value theorem",
+      "url": "https://arxiv.org/pdf/2107.12238#page=2",
+      "identifier": "arXiv 2107.12238"
+    },
+    {
+      "name": "Morley Davidson and Trevor D. Wooley. Bombieri-Lang and the main conjecture for systems of diagonal equations",
+      "url": "https://hexagonmath.org/pdf/2612.01303v1#page=2",
+      "identifier": "pdf/2612.01303v1"
+    },
+    {
+      "name": "Per Salberger and Trevor D. Wooley. Rational points on complete intersections of higher degree, and mean values of Weyl sums",
+      "url": "https://www.math.purdue.edu/~twooley/publ/hyperqdb.pdf#page=3",
+      "identifier": "~twooley/publ/hyperqdb.pdf"
+    },
+    {
+      "name": "Trevor D. Wooley. Paucity problems and some relatives of Vinogradov's mean value theorem",
+      "url": "https://arxiv.org/pdf/2107.12238#page=1"
+    },
+    {
+      "name": "Wouter Castryck, Raf Cluckers, Philip Dittmann and Kien Huu Nguyen. The dimension growth conjecture, polynomial in the degree and without logarithmic factors",
+      "url": "https://arxiv.org/pdf/1904.13109#page=17"
+    },
+    {
+      "name": "Gal Binyamini, Raf Cluckers and Fumiharu Kato. Sharp bounds for the number of rational points on algebraic curves and dimension growth, over all global fields",
+      "url": "https://arxiv.org/pdf/2401.03982#page=2"
+    },
+    {
+      "name": "Per Salberger and Trevor D. Wooley. Rational points on complete intersections of higher degree, and mean values of Weyl sums",
+      "url": "https://www.math.purdue.edu/~twooley/publ/hyperqdb.pdf#page=9"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A011 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A011/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A163 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A163/paper.md"
+    },
+    {
+      "name": "Jonathan Pila. Density of integer points on plane algebraic curves",
+      "url": "https://people.maths.ox.ac.uk/pila/alcurves.pdf",
+      "identifier": "pila/alcurves.pdf"
+    },
+    {
+      "name": "Sean Cotner and Bogdan Zavyalov. Lefschetz theorems in flat cohomology and applications",
+      "url": "https://www.cambridge.org/core/journals/compositio-mathematica/article/lefschetz-theorems-in-flat-cohomology-and-applications/8556201EDB51D7F2F76F5950A800CD64",
+      "identifier": "io-mathematica/article/lefschetz-theorems-in-flat-cohomology-and-applications/8556201EDB51D7F2F76F5950A800CD64"
+    },
+    {
+      "name": "Hana Melanova, Bernd Sturmfels and Rosa Winter. Recovery from Power Sums. Proposition 24",
+      "url": "https://arxiv.org/pdf/2106.13981#page=12",
+      "identifier": "arXiv 2106.13981"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A164/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-034",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "For k at least seven and k minus two positive powers, a local cut followed by global surface estimates gives a diagonal asymptotic with saving one twentieth."
+    }
+  ],
+  "subjects": [
+    "Diagonal asymptotics in systems of powers"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O004"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F004"
+  ],
+  "references_path": "articles/PC-ESP-01-A164/references.bib",
+  "proof": "articles/PC-ESP-01-A164/paper.md",
+  "pdf": "articles/PC-ESP-01-A164/article.pdf",
+  "tex": "articles/PC-ESP-01-A164/article.tex",
+  "code": "articles/PC-ESP-01-A164/code/README.md"
+}

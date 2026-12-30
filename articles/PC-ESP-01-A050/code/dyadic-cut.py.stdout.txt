@@ -1,0 +1,5 @@
+{
+  "spectra": 652,
+  "absorption": 49,
+  "empty_cut": 50
+}

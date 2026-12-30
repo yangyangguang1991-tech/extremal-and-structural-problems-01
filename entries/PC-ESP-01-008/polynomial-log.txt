@@ -1,0 +1,7 @@
+Interval induction 46046
+d r excess pivot patterns rank tests 4 4 0 70 1468
+Binary spaces, repeats within pivot classes before auxiliary labels 4 4 200787 0
+d r excess pivot patterns rank tests 4 5 0 126 4996
+Binary spaces, repeats within pivot classes before auxiliary labels 4 5 3309747 0
+d r excess pivot patterns rank tests 5 5 0 252 10754
+d r excess pivot patterns rank tests 4 6 1 210 15664

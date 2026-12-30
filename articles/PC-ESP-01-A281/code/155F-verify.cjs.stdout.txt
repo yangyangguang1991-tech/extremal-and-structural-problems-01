@@ -1,0 +1,3 @@
+real, x = d-3 2362, 12967, 15548, 8066, 2070, 255, 12
+CR, x = d-2 38448, 973656, 1990875, 1750302, 830475, 226584, 35208, 2880, 96
+155F PASS both strict inequalities for the whole dimension ranges.

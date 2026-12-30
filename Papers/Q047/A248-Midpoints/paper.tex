@@ -1,0 +1,195 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,amsmath,amssymb,booktabs,geometry,xcolor,fancyhdr,hyperref}
+\geometry{left=24mm,right=24mm,top=26mm,bottom=24mm,headheight=15pt}
+\definecolor{ink}{HTML}{152F47}
+\definecolor{teal}{HTML}{006A60}
+\hypersetup{pdfauthor={Yang-Guang Yang},pdftitle={A sharp midpoint bound for four-qubit phase paths},colorlinks=true,urlcolor=teal,linkcolor=teal}
+\ifdefined\pdfinfoomitdate\pdfinfoomitdate=1\fi
+\ifdefined\pdftrailerid\pdftrailerid{}\fi
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\small\color{ink}Extremal and Structural Problems}
+\fancyhead[R]{\sffamily\small\color{teal}ESP-01\enspace / \enspace A248}
+\fancyfoot[L]{\sffamily\footnotesize Yang-Guang Yang\quad$\cdot$\quad CC BY 4.0}
+\fancyfoot[R]{\sffamily\small\thepage}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+\setlength{\abovedisplayskip}{7pt}\setlength{\belowdisplayskip}{7pt}
+\newcommand{\heading}[1]{\par\medskip{\sffamily\large\bfseries\color{teal}#1}\par}
+\newcommand{\F}{\mathbb F}
+\newcommand{\ii}{\mathrm i}
+\newcommand{\sgn}{\operatorname{sgn}}
+\begin{document}
+{\sffamily\bfseries\LARGE\color{ink}A sharp midpoint bound for\\[3pt]four-qubit phase paths\par}
+\href{https://orcid.org/0000-0001-9236-7544}{Yang-Guang Yang}
+\hfill{\small\textsf{First edition}}
+
+\heading{1\quad The endpoints and the claim}
+Label words $z\in\F_2^4$ by integers $0,\ldots,15$ with bit weights $8,4,2,1$.
+For a real phase table $h$ in quarter turns, let $D_h|z\rangle=\ii^{h_z}|z\rangle$,
+where $\ii^u=\exp(\ii\pi u/2)$. Use the seed state
+\[
+ |\psi_h\rangle=\mathrm{CNOT}_{2\to1}\mathrm{CNOT}_{3\to2}
+ \mathrm{CNOT}_{4\to3}\,H_4 D_h |+\rangle^{\otimes4}.
+\]
+Here $H_4$ acts on site four and the rightmost factor acts first. Write $M_P(h)$
+for the expectation of a one-site Pauli operator $P$. A table is \emph{regular}
+if all twelve expectations have equal absolute value. We allow zero. The common
+Bloch radius at a regular table is $R(h)=\sqrt3\,|M_P(h)|$.
+
+Identify tables modulo four in each coordinate and fix $h_0=0$. Consider
+\[
+\begin{aligned}
+V&=(0,-1,-1,2,0,-1,1,0,-1,0,0,1,-1,0,2,3),\\
+U&=(0,1,1,2,0,1,1,2,1,2,2,3,1,2,2,3).
+\end{aligned}
+\]
+These are zero-radius endpoints in the coordinates of the four-qubit construction
+of Pauwels and Gisin [1]. A straight segment on the phase torus has a lift
+\[
+ h(t)=V+t(U-V+4k),\qquad k\in\mathbb Z^{16},\quad k_0=0,\quad 0\le t\le1 .
+\]
+The midpoint is $H+2s$ modulo four, where $H=(V+U)/2$ and $s_z=k_z\bmod 2$.
+Every such Boolean table $s$ with $s_0=0$ occurs at a midpoint.
+
+\textbf{Theorem.} Every straight segment between these endpoints has a midpoint
+with a Pauli component of absolute value exactly $1/4$.
+ A midpoint is regular
+exactly when $s$ has Boolean degree at most two. Precisely $2^{10}$ of the $2^{15}$
+midpoints are regular. Each has radius $\sqrt3/4$. For segments regular at every
+point the least possible maximum radius is $\sqrt3/4$. If zero radius is required
+at all points, the least number of straight segments is two.
+
+The midpoint criterion makes no assertion that each regular midpoint lies on
+a segment regular throughout. The axis labels are fixed. We do not quotient by
+local unitary changes of basis.
+
+\heading{2\quad Pulling back the observables}
+Conjugating $P$ by the circuit after $D_h$ gives $\ii^\ell X^m Z^n$ for bit masks
+$m,n$. Use $Y=\ii XZ$. The CNOT chain sends the four input bits to their suffix
+parities. Its inverse takes consecutive differences modulo two, retaining the
+last bit. Conjugation by $H_4$ exchanges $X_4$ and $Z_4$. Thus
+\[
+ 16M_P(h)=\sum_{z=0}^{15}\ii^{\,\ell+2(n\cdot z)+h_z-h_{z\oplus m}},
+\]
+where the dot product is binary. Interchanging $z$ and $z\oplus m$ conjugates
+a term. The next page records the masks and the midpoint supports.
+\newpage
+\heading{3\quad A parity obstruction}
+Here $H=(0,0,0,2,0,0,1,1,0,1,1,2,0,1,2,3)$. In each Pauli row, four
+of the eight unordered pairs contribute real signs at $H$. The other four
+have imaginary terms which cancel within each pair. Adding $2s$ multiplies
+the term for a pair $\{u,v\}$ by $(-1)^{s_u+s_v}$.
+
+Write $S_P$ for the eight indices belonging to the four real pairs and $N_P$
+for the number of negative real pairs at $H$. The table gives $S_P$ by the
+equation $a\cdot z=b$. It follows by selecting even exponents in the sum
+on page 1 and testing for residue two modulo four.
+
+\begin{center}
+\renewcommand{\arraystretch}{1.05}\setlength{\tabcolsep}{12pt}
+\begin{tabular}{lrrrrrr}
+\toprule
+$P$&$m$&$n$&$\ell$&$a$&$b$&$N_P$\\
+\midrule
+$X_1$&8&0&0&3&0&1\\
+$Y_1$&9&14&1&11&0&1\\
+$Z_1$&1&14&0&8&0&1\\
+$X_2$&12&0&0&1&0&1\\
+$Y_2$&13&6&1&9&0&1\\
+$Z_2$&1&6&0&8&0&1\\
+$X_3$&6&0&0&14&1&3\\
+$Y_3$&7&2&1&6&0&1\\
+$Z_3$&1&2&0&8&0&1\\
+$X_4$&2&1&0&12&0&1\\
+$Y_4$&3&1&3&4&1&1\\
+$Z_4$&1&0&0&8&0&1\\
+\bottomrule
+\end{tabular}
+\end{center}
+Since every $N_P$ is odd, the product of the four real signs at $H+2s$ is
+\[
+ -(-1)^{\sum_{z\in S_P}s_z}.
+\]
+Four signs sum to $\pm2$ precisely when their product is negative. Their sum
+is $8M_P$. In particular $|M_P|=1/4$ exactly when $s$ sums to zero on $S_P$
+over $\F_2$.
+
+Consider only three supports,
+\[
+\begin{aligned}
+S_{Z_1}&=\{0,1,2,3,4,5,6,7\},\\
+S_{X_3}&=\{2,3,4,5,8,9,14,15\},\\
+S_{Y_3}&=\{0,1,6,7,8,9,14,15\}.
+\end{aligned}
+\]
+Every index in their union occurs twice. The three parities sum to zero, so
+at least one is zero. Thus at least one component has absolute value $1/4$
+for \emph{every} choice of lift. In particular there is no zero-radius chord.
+
+\heading{4\quad All regular midpoints}
+By the preceding obstruction, regularity is equivalent to all twelve parities
+vanishing. The indicators of the supports are affine functions $1+b+a\cdot z$
+over $\F_2$. They span the five-dimensional space of affine functions.
+Indeed, the indicators from $X_2,Y_2,Z_1$ sum to the constant one. Subtract
+this constant when necessary to obtain the four linear masks $1,3,4,8$
+from $X_2,X_1,Y_4,Z_1$. These masks are independent.
+\newpage
+Each square-free monomial of degree at most three sums to zero modulo two
+over the sixteen words. Thus multiplying a polynomial of degree at most two
+by any affine function gives zero sum. Conversely the eleven square-free
+monomials of degree at most two are independent as functions, by evaluating
+at the empty set, singletons and pairs in turn. They fill the orthogonal
+complement of the affine functions since $16-5=11$. Imposing $s_0=0$ removes
+only the constant term, which leaves $2^{10}=1024$ regular midpoints.
+
+\heading{5\quad Attaining the bound}
+For the displayed lifts put
+\[
+ D=(U-V)/2=(0,1,1,0,0,1,0,1,1,1,1,1,1,1,0,0).
+\]
+Group the sum for $16 M_P(V+2tD)$ by $j=D_z-D_{z\oplus m}$.
+Direct substitution at $V$ gives the following coefficients of
+$\exp(\ii\pi jt)$.
+\begin{center}
+\begin{tabular}{lrrr}
+\toprule
+ & $j=-1$ & $j=0$ & $j=1$\\
+\midrule
+$X_3$ & $-2\ii$ & $0$ & $2\ii$\\
+Every other row & $2\ii$ & $0$ & $-2\ii$\\
+\bottomrule
+\end{tabular}
+\end{center}
+The common absolute value is $\sin(\pi t)/4$ on $[0,1]$. This proves
+regularity and gives a maximum radius of $\sqrt3/4$. The midpoint obstruction
+forces this lower bound on every regular segment between the endpoints.
+
+For a path with zero radius throughout, set
+\[
+\begin{aligned}
+ W_1&=(0,0,0,2,2,0,0,0,2,0,0,0,0,0,0,2),\\
+ W_2&=(0,-2,-2,-2,-2,-2,0,2,0,2,-2,-2,-2,-2,0,-2).
+\end{aligned}
+\]
+Use $V+tW_1$ followed by $V+W_1+tW_2$, each with $0\le t\le1$.
+The final table agrees with $U$ modulo four. For each start $B$ and displacement
+$W$ in these two segments, substitution in the table on page 2 gives
+\[
+ \sum_{z\,:\, W_z-W_{z\oplus m}=j}
+ \ii^{\,\ell+2(n\cdot z)+B_z-B_{z\oplus m}}=0
+ \qquad (j=-4,-2,0,2,4)
+\]
+in every row. Hence every frequency coefficient vanishes and two segments
+suffice. The parity obstruction proves minimality. The accompanying program
+checks the finite sums by exact arithmetic and independently counts the
+regular midpoints from the circuit amplitudes.
+
+\heading{Source and scope}
+[1] J. Pauwels and N. Gisin,
+\href{https://arxiv.org/pdf/2607.16020v2}{\emph{Tunable Families of Multiqubit Elegant Joint Measurements}},
+equations (2)--(3), Theorem 2 and Appendix D.
+The endpoint $U$ comes from the even family. Starting at their table (D2),
+subtracting $(0,1,1,1,0,1,0,0,1,0,0,1,1,1,1,0)$ gives the lift $V$
+used here. The parity argument concerns these two endpoints in fixed axes.
+\end{document}

@@ -1,0 +1,6 @@
+Unique stationary maximum bracket passed.
+2 sites, squared denominator 8 Bloch numerators [(-4, 4, 4), (4, 4, 4)]
+2 sites, squared denominator 4 Bloch numerators [(0, 0, 0), (0, 0, 0)]
+3 sites, squared denominator 16 Bloch numerators [(4, 4, 4), (4, 4, 4), (4, 4, 4)]
+4 sites, squared denominator 32 Bloch numerators [(4, 4, 4), (4, 4, 4), (4, 4, 4), (4, 4, 4)]
+4 sites, squared denominator 32 Bloch numerators [(12, -12, -12), (12, 12, 12), (12, -12, 12), (12, 12, 12)]

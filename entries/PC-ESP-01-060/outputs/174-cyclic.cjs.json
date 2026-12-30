@@ -1,0 +1,12 @@
+{
+  "program": "174-cyclic.cjs",
+  "args": [],
+  "runtime": "v24.12.0",
+  "exit": 0,
+  "script_sha256": "36c0568fe93027109aa17aa3bedb15e7cdc8a478120681c28dbfa8325514450d",
+  "stdout_sha256": "9792966a2da0157297c6595030d81025173c136dee2ba1482d0a4de96409a089",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "comparison": "pre-existing JSON",
+  "observation": "one run",
+  "seconds": 7.14
+}

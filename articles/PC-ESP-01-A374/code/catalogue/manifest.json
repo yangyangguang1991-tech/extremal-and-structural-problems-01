@@ -1,0 +1,86 @@
+[
+  {
+    "name": "labels-7",
+    "labels": 7,
+    "count": 63704,
+    "bytes": 762032,
+    "sha256": "6238b6f3c5fed919a17e366ebf728b229849f59d08a8cdbaa47588eec6c482a5"
+  },
+  {
+    "name": "labels-8-two-to-four",
+    "labels": 8,
+    "count": 41744,
+    "bytes": 797398,
+    "sha256": "4d90e9b43a99276ef77cb3c170c867d352796a14ad0fc5e0c89f6f8e5744ca66"
+  },
+  {
+    "name": "labels-8-five-lower",
+    "labels": 8,
+    "count": 275392,
+    "bytes": 11031122,
+    "sha256": "4d026854ef74d9db83b260ae85f437f8cebd5a6a506fef326f85558e21347e92"
+  },
+  {
+    "name": "labels-8-six-lower",
+    "labels": 8,
+    "count": 980324,
+    "bytes": 47078893,
+    "sha256": "eee2f183d6671696e95139ce9b3e112bf002380d274f1369b45fc667f57c763e"
+  },
+  {
+    "name": "labels-8-seven-binary",
+    "labels": 8,
+    "count": 794112,
+    "bytes": 44481472,
+    "sha256": "003d46ec34c14b996f758f95b4467901b1f5b334e8f0da79ceeb3712bb5f0d2b"
+  },
+  {
+    "name": "labels-8-five-quinary",
+    "labels": 8,
+    "count": 1427,
+    "bytes": 14190,
+    "sha256": "ef850fe69193665067e9c8035d63d663125bea54beff73f61e9fed632cdee1bc"
+  },
+  {
+    "name": "labels-8-six-quaternary",
+    "labels": 8,
+    "count": 325106,
+    "bytes": 2743648,
+    "sha256": "664dac98194e6516c234c80bd36d1b68d5433b7acb50569dcd231e1c8673b95a"
+  },
+  {
+    "name": "labels-8-five-ternary-quaternary",
+    "labels": 8,
+    "count": 184236,
+    "bytes": 1609529,
+    "sha256": "52d475c979754a85fdca30d8f912c25c7c99b0ace3776ddb9330531509f29b95"
+  },
+  {
+    "name": "labels-8-five-three-ternary",
+    "labels": 8,
+    "count": 618428,
+    "bytes": 5234210,
+    "sha256": "8e04b1093aa3be3f590430d27ea94d6bf2ac1d3186b277d1866c726741f4aade"
+  },
+  {
+    "name": "labels-8-six-two-ternary",
+    "labels": 8,
+    "count": 4930017,
+    "bytes": 40614996,
+    "sha256": "29a113d670838e26252ad5fb608e9b5193ea1fd93004c7c9b17e1c1097991f5b"
+  },
+  {
+    "name": "labels-8-seven-ternary",
+    "labels": 8,
+    "count": 9565789,
+    "bytes": 77972435,
+    "sha256": "ba3c5e6794c70a02fcec24f2460d331100696e4d26b2c72e0b824c8a6a260d3b"
+  },
+  {
+    "name": "labels-8-eight-binary",
+    "labels": 8,
+    "count": 4553727,
+    "bytes": 36909614,
+    "sha256": "07ba91317a90275fc5bc3f3776b9c1e292280c915d3ed2f3f42dd098b5c3889a"
+  }
+]

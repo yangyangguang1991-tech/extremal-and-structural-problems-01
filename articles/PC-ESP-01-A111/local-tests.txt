@@ -1,0 +1,6 @@
+1 1 empirical 5 allocations 400
+2 2 empirical 5 allocations 400
+2 4 empirical 5 allocations 400
+4 18 empirical 5 allocations 400
+5 119 empirical 5 allocations 400
+8 54 empirical 5 allocations 400

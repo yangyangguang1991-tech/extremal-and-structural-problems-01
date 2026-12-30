@@ -1,0 +1,290 @@
+{
+  "id": "PC-ESP-01-F028",
+  "title": "Sharp inequalities on spheres",
+  "summary": "This family groups questions concerning critical Sobolev and entropy deficits. Distinguish attainment of a best constant from positivity of a remainder. Normalized and unnormalized sphere measures change the constants. Real and CR spheres need different operators.",
+  "type": "Problem family",
+  "sources": [
+    {
+      "name": "Yuxuan Zhou and Wenming Zou. Sharp Sobolev inequalities on the sphere, optimal powers and remainder estimates",
+      "url": "https://arxiv.org/pdf/2611.41329#page=5",
+      "identifier": "arXiv 2611.41329"
+    },
+    {
+      "name": "Rupert L. Frank, Tianling Jin, Hua-Yang Wang and Jingang Xiong. Sharp Sobolev inequalities under first moment constraints",
+      "url": "https://arxiv.org/pdf/2610.20001#page=2",
+      "identifier": "arXiv 2610.20001"
+    },
+    {
+      "name": "Juncheng Wei, Zetian Yan and Zikai Ye. Sharp Aubin inequalities on the sphere, version 2",
+      "url": "https://arxiv.org/abs/2610.23069v2",
+      "identifier": "arXiv 2610.23069v2"
+    },
+    {
+      "name": "Yuxuan Zhou and Wenming Zou. Improved Sobolev and Moser-Trudinger-Onofri inequalities under constraints, sharpness and quantitative remainders",
+      "url": "https://arxiv.org/pdf/2610.26691#page=6",
+      "identifier": "arXiv 2610.26691"
+    },
+    {
+      "name": "Yimei Li. Sharp Sobolev trace inequalities on the unit ball under moment constraints",
+      "url": "https://arxiv.org/pdf/2612.16167#page=3",
+      "identifier": "arXiv 2612.16167"
+    },
+    {
+      "name": "Yuxuan Zhou and Wenming Zou. Sharp Sobolev inequalities on the sphere, optimal powers and remainder estimates",
+      "url": "https://arxiv.org/pdf/2611.41329#page=9",
+      "identifier": "arXiv 2611.41329"
+    },
+    {
+      "name": "Rupert L. Frank, Tianling Jin, Hua-Yang Wang and Jingang Xiong. Sharp Sobolev inequalities under first moment constraints",
+      "url": "https://arxiv.org/pdf/2610.20001#page=4"
+    },
+    {
+      "name": "Alessio Figalli and Yi Ru-Ya Zhang. Sharp gradient stability for the Sobolev inequality",
+      "url": "https://arxiv.org/pdf/2003.04037#page=3"
+    },
+    {
+      "name": "Rupert L. Frank, Tianling Jin, Hua-Yang Wang and Jingang Xiong. Sharp Sobolev inequalities under first moment constraints",
+      "url": "https://arxiv.org/pdf/2610.20001#page=7"
+    },
+    {
+      "name": "Yuxuan Zhou and Wenming Zou. Sharp Sobolev inequalities on the sphere, optimal powers and remainder estimates",
+      "url": "https://arxiv.org/pdf/2611.41329#page=29"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A271 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A271/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A274 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A274/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A272 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A272/paper.md"
+    },
+    {
+      "name": "Alessio Figalli and Yi Ru-Ya Zhang. Sharp gradient stability for the Sobolev inequality",
+      "url": "https://arxiv.org/pdf/2003.04037#page=2",
+      "identifier": "arXiv 2003.04037"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A270 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A270/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A273 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A273/paper.md"
+    },
+    {
+      "name": "Eli Putterman. Cubature formulas and Sobolev inequalities",
+      "url": "https://arxiv.org/pdf/2012.08109#page=3",
+      "identifier": "arXiv 2012.08109"
+    },
+    {
+      "name": "Rupert L. Frank, Tianling Jin, Hua-Yang Wang and Jingang Xiong. Sharp Sobolev inequalities under first moment constraints",
+      "url": "https://arxiv.org/pdf/2610.20001#page=8",
+      "identifier": "arXiv 2610.20001"
+    },
+    {
+      "name": "Dmitriy Bilyk, Alexey Glazyrin, Ryan Matzke, Josiah Park and Oleksandr Vlasiuk. Optimal measures for p-frame energies on spheres. Revista Matematica Iberoamericana 38, 1129-1160",
+      "url": "https://ems.press/content/serial-article-files/39046#page=12",
+      "identifier": "content/serial-article-files/39046"
+    },
+    {
+      "name": "Eli Putterman. Cubature formulas and Sobolev inequalities",
+      "url": "https://arxiv.org/pdf/2012.08109#page=7",
+      "identifier": "arXiv 2012.08109"
+    },
+    {
+      "name": "Wolfram MathWorld. Leech lattice",
+      "url": "https://mathworld.wolfram.com/LeechLattice.html",
+      "identifier": "LeechLattice.html"
+    },
+    {
+      "name": "Yuxuan Zhou and Wenming Zou. Improved Sobolev and Moser-Trudinger-Onofri inequalities under constraints, sharpness and quantitative remainders",
+      "url": "https://arxiv.org/pdf/2610.26691#page=7",
+      "identifier": "arXiv 2610.26691"
+    },
+    {
+      "name": "Yuxuan Zhou and Wenming Zou. Improved Sobolev and Moser-Trudinger-Onofri inequalities under constraints, sharpness and quantitative remainders",
+      "url": "https://arxiv.org/pdf/2610.26691#page=27",
+      "identifier": "arXiv 2610.26691"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A276 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A276/paper.md"
+    },
+    {
+      "name": "Rupert L. Frank and Elliott H. Lieb. A new, rearrangement-free proof of the sharp Hardy-Littlewood-Sobolev inequality",
+      "url": "https://arxiv.org/pdf/1010.5821#page=3",
+      "identifier": "arXiv 1010.5821"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A275 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A275/paper.md"
+    },
+    {
+      "name": "Changfeng Gui, Tuoxin Li, Juncheng Wei and Zikai Ye. A positive answer to the generalized Chang-Yang conjecture on the sphere",
+      "url": "https://arxiv.org/pdf/2608.13497#page=15",
+      "identifier": "arXiv 2608.13497"
+    },
+    {
+      "name": "Changfeng Gui, Tuoxin Li, Juncheng Wei and Zikai Ye. A positive answer to the generalized Chang-Yang conjecture on the sphere",
+      "url": "https://arxiv.org/pdf/2608.13497#page=13"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A278 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A278/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A277 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A277/paper.md"
+    },
+    {
+      "name": "Eric A. Carlen. Stability for the logarithmic Hardy-Littlewood-Sobolev inequality with application to the Keller-Segel equation",
+      "url": "https://arxiv.org/pdf/2312.00614#page=16",
+      "identifier": "arXiv 2312.00614"
+    },
+    {
+      "name": "Eric A. Carlen. Stability for the logarithmic Hardy-Littlewood-Sobolev inequality with application to the Keller-Segel equation",
+      "url": "https://arxiv.org/pdf/2312.00614#page=14",
+      "identifier": "arXiv 2312.00614"
+    },
+    {
+      "name": "Changfeng Gui, Tuoxin Li, Juncheng Wei and Zikai Ye. A positive answer to the generalized Chang-Yang conjecture on the sphere",
+      "url": "https://arxiv.org/pdf/2608.13497#page=4",
+      "identifier": "arXiv 2608.13497"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A282 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A282/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A279 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A279/paper.md"
+    },
+    {
+      "name": "Lu Chen and Guozhen Lu. Sharp Moser-Onofri inequality on the CR sphere under zero-moment constraints and its application to the stability of the CR Moser-Onofri inequality",
+      "url": "https://arxiv.org/pdf/2610.29877#page=4",
+      "identifier": "arXiv 2610.29877"
+    },
+    {
+      "name": "Lu Chen and Guozhen Lu. Sharp Moser-Onofri inequality on the CR sphere under zero-moment constraints and its application to the stability of the CR Moser-Onofri inequality",
+      "url": "https://arxiv.org/pdf/2610.29877#page=8",
+      "identifier": "arXiv 2610.29877"
+    },
+    {
+      "name": "Lu Chen and Guozhen Lu. Sharp Moser-Onofri inequality on the CR sphere under zero-moment constraints and its application to the stability of the CR Moser-Onofri inequality",
+      "url": "https://arxiv.org/pdf/2610.29877#page=27",
+      "identifier": "arXiv 2610.29877"
+    },
+    {
+      "name": "Lu Chen, Guozhen Lu and Hanli Tang. Sharp stability of log-Sobolev and Moser-Onofri inequalities on the sphere",
+      "url": "https://arxiv.org/pdf/2210.06727#page=9",
+      "identifier": "arXiv 2210.06727"
+    },
+    {
+      "name": "Eric A. Carlen. Stability for the logarithmic Hardy-Littlewood-Sobolev inequality with application to the Keller-Segel equation",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0022123624005068",
+      "identifier": "science/article/abs/pii/S0022123624005068"
+    },
+    {
+      "name": "Thomas P. Branson, Luigi Fontana and Carlo Morpurgo. Moser-Trudinger and Beckner-Onofri inequalities on the CR sphere",
+      "url": "https://arxiv.org/pdf/0712.3905#page=43",
+      "identifier": "arXiv 0712.3905"
+    },
+    {
+      "name": "Lu Chen and Guozhen Lu. Sharp Moser-Onofri inequality on the CR sphere under zero-moment constraints and its application to the stability of the CR Moser-Onofri inequality",
+      "url": "https://arxiv.org/pdf/2610.29877#page=9",
+      "identifier": "arXiv 2610.29877"
+    },
+    {
+      "name": "Lluis Eriksson. Sharp Lp-L2 Khintchine inequalities for degree-2 Gaussian chaos and centered gamma sums across Dyson's three-fold way. AIRR manuscript, version 1",
+      "url": "https://airr.science/papers/ARR-2026-3YM4JP3EP89N6A78/versions/v1/ARR-2026-3YM4JP3EP89N6A78-v1.pdf#page=5"
+    },
+    {
+      "name": "Lluis Eriksson. Sharp Lp-L2 Khintchine inequalities for degree-2 Gaussian chaos and centered gamma sums across Dyson's three-fold way. AIRR manuscript, version 1",
+      "url": "https://airr.science/papers/ARR-2026-3YM4JP3EP89N6A78/versions/v1/"
+    },
+    {
+      "name": "Maciej Bartczak, Piotr Nayar and Szymon Zwara. Sharp variance-entropy comparison for nonnegative Gaussian quadratic forms",
+      "url": "https://arxiv.org/pdf/2005.11705#page=13"
+    },
+    {
+      "name": "Giorgos Chasapis, Salil Singh and Tomasz Tkocz. Entropies of sums of independent gamma random variables",
+      "url": "https://arxiv.org/pdf/2201.08284#page=4"
+    },
+    {
+      "name": "Zhekai Pang. A Gamma envelope and sharp moment inequalities for Gaussian quadratic forms",
+      "url": "https://arxiv.org/abs/2609.05914"
+    },
+    {
+      "name": "Lluis Eriksson. Complete resolution of Bartczak-Nayar-Zwara Question 6. AIRR manuscript, version 1",
+      "url": "https://airr.science/papers/ARR-2026-19R9ENGD2X81HR2E/versions/v1/"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A284 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A284/paper.md"
+    },
+    {
+      "name": "Fengbo Hang and Xiaodong Wang. Improved Sobolev inequality under constraints",
+      "url": "https://arxiv.org/pdf/2010.10654#page=2",
+      "identifier": "arXiv 2010.10654"
+    },
+    {
+      "name": "Yuxuan Zhou and Wenming Zou. Sharp Sobolev inequalities on the sphere, optimal powers and remainder estimates",
+      "url": "https://arxiv.org/pdf/2611.41329#page=6",
+      "identifier": "arXiv 2611.41329"
+    },
+    {
+      "name": "Yuxuan Zhou and Wenming Zou. Improved Sobolev and Moser-Trudinger-Onofri inequalities under constraints, sharpness and quantitative remainders",
+      "url": "https://arxiv.org/pdf/2610.26691#page=8",
+      "identifier": "arXiv 2610.26691"
+    },
+    {
+      "name": "Eli Putterman. Cubature formulas and Sobolev inequalities",
+      "url": "https://arxiv.org/pdf/2012.08109#page=10",
+      "identifier": "arXiv 2012.08109"
+    },
+    {
+      "name": "R. S. Laugesen. Well-posedness of Hersch-Szego's center of mass by hyperbolic energy minimization",
+      "url": "https://arxiv.org/pdf/2006.12531#page=11",
+      "identifier": "arXiv 2006.12531"
+    },
+    {
+      "name": "Changfeng Gui, Tuoxin Li, Juncheng Wei and Zikai Ye. A positive answer to the generalized Chang-Yang conjecture on the sphere",
+      "url": "https://arxiv.org/pdf/2608.13497#page=14",
+      "identifier": "arXiv 2608.13497"
+    },
+    {
+      "name": "Changfeng Gui and Amir Moradifam. The Sphere Covering Inequality and Its Applications",
+      "url": "https://arxiv.org/pdf/1605.06481#page=5",
+      "identifier": "arXiv 1605.06481"
+    },
+    {
+      "name": "Lu Chen and Guozhen Lu. Sharp Moser-Onofri inequality on the CR sphere under zero-moment constraints and its application to the stability of the CR Moser-Onofri inequality",
+      "url": "https://arxiv.org/pdf/2610.29877v1#page=26",
+      "identifier": "arXiv 2610.29877v1"
+    },
+    {
+      "name": "Lu Chen and Guozhen Lu. Sharp Moser-Onofri inequality on the CR sphere under zero-moment constraints and its application to the stability of the CR Moser-Onofri inequality",
+      "url": "https://arxiv.org/pdf/2610.29877v1#page=28",
+      "identifier": "arXiv 2610.29877v1"
+    },
+    {
+      "name": "Tuoxin Li and Jingxuan Sun. Sharp CR Beckner-Onofri inequalities under high-order holomorphic moment constraints",
+      "url": "https://arxiv.org/pdf/2610.31092#page=4",
+      "identifier": "arXiv 2610.31092"
+    }
+  ],
+  "path": "families/PC-ESP-01-F028/README.md",
+  "subjects": [
+    "Sharp inequalities on spheres"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O028"
+  ]
+}

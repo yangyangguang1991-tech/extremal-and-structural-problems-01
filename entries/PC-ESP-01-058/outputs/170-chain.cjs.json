@@ -1,0 +1,12 @@
+{
+  "program": "170-chain.cjs",
+  "args": [],
+  "runtime": "v24.12.0",
+  "exit": 0,
+  "script_sha256": "c30e900fee29f0a97a37ab591e829f205688326e3b22efe4adf656daf2a46689",
+  "stdout_sha256": "bf5596ca483cf182abd1ea7604d451012195a98c0718c376183e954862a3a9d0",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "comparison": "pre-existing JSON",
+  "observation": "one run",
+  "seconds": 7.03
+}

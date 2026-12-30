@@ -1,0 +1,11 @@
+Disjoint length-five pairs: [(15, 14), (23, 7), (27, 19), (29, 25), (30, 28)]
+Power comparisons and unique equality at (4,4) verified.
+24 12 11239412
+25 13 22478835
+26 14 44957682
+27 15 89915377
+28 15 168591345
+29 16 337182704
+30 17 674365423
+31 16 1303773168
+Mixed layouts through dimension 256 verified.

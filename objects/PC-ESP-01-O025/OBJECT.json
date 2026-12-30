@@ -1,0 +1,123 @@
+{
+  "id": "PC-ESP-01-O025",
+  "title": "Local tetrahedra of Bloch vectors",
+  "summary": "An orthonormal measurement basis on a register of qubits determines local Bloch vectors for each outcome. The families studied here constrain the directions to regular tetrahedra and vary the common radius by changing phases.",
+  "type": "Research object",
+  "sources": [
+    {
+      "name": "Jef Pauwels and Nicolas Gisin. Tunable families of multiqubit elegant joint measurements",
+      "url": "https://doi.org/10.1103/z4gv-ppkv",
+      "identifier": "DOI 10.1103/z4gv-ppkv"
+    },
+    {
+      "name": "Jef Pauwels and Nicolas Gisin. Tunable families of multiqubit elegant joint measurements",
+      "url": "https://arxiv.org/pdf/2607.16020v2#page=5",
+      "identifier": "arXiv 2607.16020v2"
+    },
+    {
+      "name": "Jef Pauwels and Nicolas Gisin. Tunable families of multiqubit elegant joint measurements",
+      "url": "https://arxiv.org/pdf/2607.16020v2#page=6",
+      "identifier": "arXiv 2607.16020v2"
+    },
+    {
+      "name": "Jef Pauwels and Nicolas Gisin. Tunable families of multiqubit elegant joint measurements",
+      "url": "https://arxiv.org/pdf/2607.16020v2#page=2",
+      "identifier": "arXiv 2607.16020v2"
+    },
+    {
+      "name": "Jef Pauwels and Nicolas Gisin. The Multiqubit Elegant Joint Measurement",
+      "url": "https://doi.org/10.1103/hm9n-mkb3",
+      "identifier": "DOI 10.1103/hm9n-mkb3"
+    },
+    {
+      "name": "Jef Pauwels, Cyril Branciard, Alejandro Pozas-Kerstjens and Nicolas Gisin. Symmetric Localizable Multipartite Quantum Measurements from Pauli Orbits",
+      "url": "https://doi.org/10.1103/ltz4-vx18",
+      "identifier": "DOI 10.1103/ltz4-vx18"
+    },
+    {
+      "name": "Shawn X. Cui, Daniel Gottesman and Anirudh Krishna. Diagonal gates in the Clifford hierarchy",
+      "url": "https://arxiv.org/abs/1608.06596"
+    },
+    {
+      "name": "Jef Pauwels, Cyril Branciard, Alejandro Pozas-Kerstjens and Nicolas Gisin. Symmetric Localizable Multipartite Quantum Measurements from Pauli Orbits",
+      "url": "https://arxiv.org/pdf/2509.01851v2#page=7",
+      "identifier": "arXiv 2509.01851v2"
+    },
+    {
+      "name": "Jef Pauwels and Nicolas Gisin. The Multiqubit Elegant Joint Measurement",
+      "url": "https://arxiv.org/pdf/2509.01852v2#page=9",
+      "identifier": "arXiv 2509.01852v2"
+    },
+    {
+      "name": "Jef Pauwels, Cyril Branciard, Alejandro Pozas-Kerstjens and Nicolas Gisin. Symmetric Localizable Multipartite Quantum Measurements from Pauli Orbits",
+      "url": "https://arxiv.org/abs/2509.01851v2",
+      "identifier": "arXiv 2509.01851v2"
+    },
+    {
+      "name": "Jef Pauwels and Nicolas Gisin. The Multiqubit Elegant Joint Measurement",
+      "url": "https://arxiv.org/abs/2509.01852v2",
+      "identifier": "arXiv 2509.01852v2"
+    },
+    {
+      "name": "Jef Pauwels and Nicolas Gisin. Tunable families of multiqubit elegant joint measurements",
+      "url": "https://arxiv.org/pdf/2607.16020v2#page=9"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A247 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A247/paper.md"
+    },
+    {
+      "name": "Jef Pauwels and Nicolas Gisin. Tunable families of multiqubit elegant joint measurements",
+      "url": "https://arxiv.org/pdf/2607.16020#page=6",
+      "identifier": "arXiv 2607.16020"
+    },
+    {
+      "name": "Jef Pauwels and Nicolas Gisin. Tunable families of multiqubit elegant joint measurements",
+      "url": "https://arxiv.org/pdf/2607.16020#page=9",
+      "identifier": "arXiv 2607.16020"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A246 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A246/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A252 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A252/paper.md"
+    },
+    {
+      "name": "Jef Pauwels and Nicolas Gisin. Tunable families of multiqubit elegant joint measurements",
+      "url": "https://arxiv.org/pdf/2607.16020v2#page=10",
+      "identifier": "arXiv 2607.16020v2"
+    },
+    {
+      "name": "Maarten Van den Nest, Jeroen Dehaene and Bart De Moor. Graphical description of the action of local Clifford transformations on graph states",
+      "url": "https://arxiv.org/abs/quant-ph/0308151"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A249 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A249/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A253 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A253/paper.md"
+    },
+    {
+      "name": "Brian Conrad. Math 121. Galois group of cyclotomic fields over Q. Stanford University",
+      "url": "https://virtualmath1.stanford.edu/~conrad/121Page/handouts/cyclotomic.pdf#page=1",
+      "identifier": "~conrad/121Page/handouts/cyclotomic.pdf"
+    },
+    {
+      "name": "Zhi-Hao Ma, Zhi-Hua Chen, Jing-Ling Chen, Christoph Spengler, Andreas Gabriel and Marcus Huber. Measure of genuine multipartite entanglement with computable lower bounds",
+      "url": "https://arxiv.org/pdf/1101.2001#page=2",
+      "identifier": "arXiv 1101.2001"
+    }
+  ],
+  "path": "objects/PC-ESP-01-O025/README.md",
+  "subjects": [
+    "Elegant joint measurements"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ]
+}

@@ -1,0 +1,4 @@
+factors 2 periods 2 through 32 sum of ranks 496
+factors 3 periods 2 through 32 sum of ranks 496
+factors 4 periods 2 through 32 sum of ranks 496
+factors 5 periods 2 through 32 sum of ranks 496

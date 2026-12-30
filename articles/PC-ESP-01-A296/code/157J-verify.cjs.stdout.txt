@@ -1,0 +1,10 @@
+OK Poisson mixture conditional exponent
+OK derivative at zero
+OK centered second moment
+OK first quantile expansion
+OK optimal coefficient
+OK zero correlation rank constant
+OK large coefficient count
+OK small coefficient bound
+OK large coefficient bound
+157J PASS 9 identities, 11055 counts

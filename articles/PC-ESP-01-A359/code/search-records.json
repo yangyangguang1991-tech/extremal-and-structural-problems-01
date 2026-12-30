@@ -1,0 +1,20 @@
+[
+  {
+    "task": "175-small",
+    "name": "175-small.ps1",
+    "command": "& ./175-small.ps1",
+    "inputs": {
+      "175-small.ps1": "33cf1e7dd053d9667572c1042f14b7039b7e5d326b0edc00f118b9453c8a28cd",
+      "175-small.cs": "e629f34b26f0ac27f2d90dd9930ddf42f9e16e8cff9c8c3f675fb12083125d08"
+    },
+    "file": "175-small.jsonl",
+    "seconds": 4.8,
+    "count": 2045,
+    "exit": 0,
+    "reference_sha256": "dc11fa75d4c23f1db07cd2855ae225d606e941c5f71de58b88a788f62aa946cb",
+    "generated_sha256": "dc11fa75d4c23f1db07cd2855ae225d606e941c5f71de58b88a788f62aa946cb",
+    "canonical": "7e9b5525c0248a4f78d1135c704876ce3e2065dfb1fbfba5a878d3bf88042819",
+    "equal": true,
+    "runtime": "7.7.0"
+  }
+]

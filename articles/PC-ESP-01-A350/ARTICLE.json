@@ -1,0 +1,53 @@
+{
+  "id": "PC-ESP-01-A350",
+  "title": "Two finite searches for reciprocal sine rows with a numerator budget",
+  "type": "Research note",
+  "summary": "Two complete lists through modulus 2047 agree after interval testing. Both middle-range bounds exclude 997666 pairs.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Ron Graham and Kevin O'Bryant. A discrete Fourier kernel and Fraenkel's tiling conjecture",
+      "url": "https://mathweb.ucsd.edu/~ronspubs/05_02_fraenkel_tiling.pdf#page=20"
+    },
+    {
+      "name": "trureturing. A refutation of the ordinary residue-set interpretation of Graham and O'Bryant's Conjecture 5.2",
+      "url": "https://www.trureturing.org/research/graham-obryant-inverse-sine-conjecture52-refutation/"
+    },
+    {
+      "name": "Hu Tan and Ying Zhang. A proof of Fraenkel's conjecture",
+      "url": "https://arxiv.org/pdf/2609.01570v2#page=10"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A349 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A349/paper.md"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A350/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-059",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "Two complete lists through modulus 2047 agree after interval testing. Both middle-range bounds exclude 997666 pairs."
+    }
+  ],
+  "subjects": [
+    "Vanishing sums at roots of unity"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O032"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F032"
+  ],
+  "code": "articles/PC-ESP-01-A350/code/README.md",
+  "proof": "articles/PC-ESP-01-A350/paper.md",
+  "pdf": "articles/PC-ESP-01-A350/article.pdf",
+  "tex": "articles/PC-ESP-01-A350/article.tex",
+  "references_path": "articles/PC-ESP-01-A350/references.bib"
+}

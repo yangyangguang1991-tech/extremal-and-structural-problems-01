@@ -1,0 +1,12 @@
+{
+  "program": "157R-algebra.cjs",
+  "args": [],
+  "runtime": "v24.12.0",
+  "exit": 0,
+  "script_sha256": "8ccc8fedd52d2df0bd71b7b3e7a1a354a11456c141cbcf0b0d00421295202652",
+  "stdout_sha256": "765f80f89d1c6c580963cfb99c5eb55b678ed87e3c7ac63765c642fd1bb1e615",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "comparison": "saved output",
+  "observation": "one run",
+  "seconds": 7.73
+}

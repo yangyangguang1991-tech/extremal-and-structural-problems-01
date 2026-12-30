@@ -1,0 +1,67 @@
+{
+  "id": "PC-ESP-01-A284",
+  "title": "Sharp first absolute moments of centered gamma sums with and without a linear constraint",
+  "type": "Research note",
+  "summary": "An integration by parts argument classifies all first absolute moment extrema for independent centered gamma variables of arbitrary shapes. A zero weighted sum condition yields a closest-partition formula.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Maciej Bartczak, Piotr Nayar and Szymon Zwara. Sharp variance-entropy comparison for nonnegative Gaussian quadratic forms",
+      "url": "https://arxiv.org/pdf/2005.11705#page=13",
+      "identifier": "arXiv 2005.11705"
+    },
+    {
+      "name": "Giorgos Chasapis, Salil Singh and Tomasz Tkocz. Entropies of sums of independent gamma random variables",
+      "url": "https://arxiv.org/pdf/2201.08284#page=4",
+      "identifier": "arXiv 2201.08284"
+    },
+    {
+      "name": "Zhekai Pang. A Gamma envelope and sharp moment inequalities for Gaussian quadratic forms",
+      "url": "https://arxiv.org/abs/2609.05914",
+      "identifier": "arXiv 2609.05914"
+    },
+    {
+      "name": "Lluis Eriksson. Sharp Lp-L2 Khintchine inequalities for degree-2 Gaussian chaos and centered gamma sums across Dyson's three-fold way. AIRR manuscript, version 1",
+      "url": "https://airr.science/papers/ARR-2026-3YM4JP3EP89N6A78/versions/v1/",
+      "identifier": "papers/ARR-2026-3YM4JP3EP89N6A78/versions/v1"
+    },
+    {
+      "name": "Lluis Eriksson. Complete resolution of Bartczak-Nayar-Zwara Question 6. AIRR manuscript, version 1",
+      "url": "https://airr.science/papers/ARR-2026-19R9ENGD2X81HR2E/versions/v1/",
+      "identifier": "papers/ARR-2026-19R9ENGD2X81HR2E/versions/v1"
+    },
+    {
+      "name": "Lluis Eriksson. Sharp Lp-L2 Khintchine inequalities for degree-2 Gaussian chaos and centered gamma sums across Dyson's three-fold way. AIRR manuscript, version 1",
+      "url": "https://airr.science/papers/ARR-2026-3YM4JP3EP89N6A78/versions/v1/ARR-2026-3YM4JP3EP89N6A78-v1.pdf#page=5"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A284/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-053",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "An integration by parts argument classifies all first absolute moment extrema for independent centered gamma variables of arbitrary shapes. A zero weighted sum condition yields a closest-partition formula."
+    }
+  ],
+  "subjects": [
+    "Symmetric Gaussian noise stability"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O029"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F029"
+  ],
+  "references_path": "articles/PC-ESP-01-A284/references.bib",
+  "proof": "articles/PC-ESP-01-A284/paper.md",
+  "pdf": "articles/PC-ESP-01-A284/article.pdf",
+  "tex": "articles/PC-ESP-01-A284/article.tex",
+  "code": "articles/PC-ESP-01-A284/code/README.md"
+}

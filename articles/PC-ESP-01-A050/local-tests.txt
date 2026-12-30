@@ -1,0 +1,2 @@
+129 absorption factor at unit excess 16544/16641
+512 absorption factor at unit excess 2049/8192

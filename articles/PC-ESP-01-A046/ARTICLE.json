@@ -1,0 +1,52 @@
+{
+  "id": "PC-ESP-01-A046",
+  "title": "Sorting an affine cube sum and comparing its derivatives",
+  "type": "Research note",
+  "summary": "Compression has a four-point equality test. A near-product derivative estimate controls the tail fourth-power sum with coefficient 61/5.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Jaime Nistal. Computational-basis ordering of Schmidt spectra, an exact Renyi-index dichotomy",
+      "url": "https://raw.githubusercontent.com/n1stal/conjecture-lab/7dca1f9cd67dd76c19b86631da162b494a3bd705/research/schmidt-reference-renyi/README.md",
+      "identifier": "n1stal/conjecture-lab/7dca1f9cd67dd76c19b86631da162b494a3bd705/research/schmidt-reference-renyi/README.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A047 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A047/paper.md"
+    },
+    {
+      "name": "ChunJun Cao, Gong Cheng, Alioscia Hamma, Lorenzo Leone, William Munizzi and S. F. E. Oliviero. Gravitational Backreaction Is Magical. Theorem 4 and Appendix D.1",
+      "url": "https://arxiv.org/pdf/2403.07056v4#page=10",
+      "identifier": "arXiv 2403.07056v4"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A046/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-011",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "Compression has a four-point equality test. A near-product derivative estimate controls the tail fourth-power sum with coefficient 61/5."
+    }
+  ],
+  "subjects": [
+    "Optimization of nonlocal stabilizer entropy"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O007"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F007"
+  ],
+  "code": "articles/PC-ESP-01-A046/code/README.md",
+  "references_path": "articles/PC-ESP-01-A046/references.bib",
+  "proof": "articles/PC-ESP-01-A046/paper.md",
+  "pdf": "articles/PC-ESP-01-A046/article.pdf",
+  "tex": "articles/PC-ESP-01-A046/article.tex"
+}

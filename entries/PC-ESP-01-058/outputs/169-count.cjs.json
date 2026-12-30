@@ -1,0 +1,12 @@
+{
+  "program": "169-count.cjs",
+  "args": [],
+  "runtime": "v24.12.0",
+  "exit": 0,
+  "script_sha256": "66676e2909384ee32bfc506155db8769b17db39155927615da23723660e9f62c",
+  "stdout_sha256": "1d2df253b819052976c9cbe83c45d74a008892f657fba38a7cedf5c0c5949165",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "comparison": "pre-existing JSON",
+  "observation": "one run",
+  "seconds": 4.44
+}

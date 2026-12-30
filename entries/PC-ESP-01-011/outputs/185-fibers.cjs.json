@@ -1,0 +1,12 @@
+{
+  "program": "185-fibers.cjs",
+  "args": [],
+  "runtime": "v24.12.0",
+  "exit": 0,
+  "script_sha256": "dd2b0e1ae2907efaf61f30ac19654480a4c7cf9aecfd35b76f977edb9b28c30b",
+  "stdout_sha256": "939b79bad56684c0e93f46a328ffbe350f8fbf6012d0fdfcad71bd881b81342b",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "comparison": "pre-existing JSON",
+  "observation": "one run",
+  "seconds": 0.14
+}

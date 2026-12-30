@@ -1,0 +1,73 @@
+[
+  {
+    "file": "193-L.json",
+    "name": "193-generate.py",
+    "arguments": [
+      "L",
+      "--save"
+    ],
+    "runtime": "3.12.14",
+    "highspy": "1.16.1",
+    "numpy": "2.3.5",
+    "inputs": {
+      "189-generate.py": "496a066ddb16e6e034b42aae5dba3f0fcb2c6a19dae6d2c10eb6132417740aa1",
+      "190-generate.py": "508234248d97ebedbb2972ebdfd1a4c6cbfa90d7d5c28908ba8c07208d54abb6",
+      "193-generate.py": "60851c33608178b5d1b01e69760b60bb2aa0554a20acf812322a744aa6ba2622"
+    },
+    "seconds": 180.39,
+    "equal": true,
+    "reference_sha256": "75965a56b1a4b5562dcd15a9554a1e5831c3142b6a8c9cf7eec35c5f8848f8b6",
+    "generated_sha256": "75965a56b1a4b5562dcd15a9554a1e5831c3142b6a8c9cf7eec35c5f8848f8b6",
+    "generated_canonical": "a96fcc938a79d538c8f2862e6dc0b43ade6947f5719fc6dc334659c911503e89",
+    "reference_canonical": "a96fcc938a79d538c8f2862e6dc0b43ade6947f5719fc6dc334659c911503e89",
+    "exit": 0
+  },
+  {
+    "file": "193-R.json",
+    "name": "193-generate.py",
+    "arguments": [
+      "R",
+      "--save"
+    ],
+    "runtime": "3.12.14",
+    "highspy": "1.16.1",
+    "numpy": "2.3.5",
+    "inputs": {
+      "189-generate.py": "496a066ddb16e6e034b42aae5dba3f0fcb2c6a19dae6d2c10eb6132417740aa1",
+      "190-generate.py": "508234248d97ebedbb2972ebdfd1a4c6cbfa90d7d5c28908ba8c07208d54abb6",
+      "193-generate.py": "60851c33608178b5d1b01e69760b60bb2aa0554a20acf812322a744aa6ba2622"
+    },
+    "seconds": 234.78,
+    "equal": true,
+    "reference_sha256": "96928ecdc480236504bc739a3fba354146c27845793156257b8165781a64e62c",
+    "generated_sha256": "96928ecdc480236504bc739a3fba354146c27845793156257b8165781a64e62c",
+    "generated_canonical": "166c6d4df3fb02555e409c78f51df5c9631917e07d109a4dab72798b5e468307",
+    "reference_canonical": "166c6d4df3fb02555e409c78f51df5c9631917e07d109a4dab72798b5e468307",
+    "exit": 0
+  },
+  {
+    "file": "195-dual.json",
+    "name": "195-generate.py",
+    "arguments": [
+      "--save"
+    ],
+    "runtime": "3.12.14",
+    "highspy": "1.16.1",
+    "numpy": "2.3.5",
+    "inputs": {
+      "189-generate.py": "496a066ddb16e6e034b42aae5dba3f0fcb2c6a19dae6d2c10eb6132417740aa1",
+      "190-generate.py": "508234248d97ebedbb2972ebdfd1a4c6cbfa90d7d5c28908ba8c07208d54abb6",
+      "193-L.json": "75965a56b1a4b5562dcd15a9554a1e5831c3142b6a8c9cf7eec35c5f8848f8b6",
+      "193-R.json": "96928ecdc480236504bc739a3fba354146c27845793156257b8165781a64e62c",
+      "193-generate.py": "60851c33608178b5d1b01e69760b60bb2aa0554a20acf812322a744aa6ba2622",
+      "195-generate.py": "44208bc31b8544994038e8069a03076ee86227d8010ed685996d08c5487a3064"
+    },
+    "seconds": 20.12,
+    "equal": true,
+    "reference_sha256": "8fe0078874d19b9590009ac40c19869777d3081c578c086b166333daf3d18d35",
+    "generated_sha256": "8fe0078874d19b9590009ac40c19869777d3081c578c086b166333daf3d18d35",
+    "generated_canonical": "31c425fa6bc0865954271325d71bf14a9de6b7cb6b0b8a5c511f2e088eb5c4a2",
+    "reference_canonical": "31c425fa6bc0865954271325d71bf14a9de6b7cb6b0b8a5c511f2e088eb5c4a2",
+    "exit": 0
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "program": "94-check-armstrong.js",
+  "args": [],
+  "runtime": "v24.12.0",
+  "exit": 0,
+  "script_sha256": "f691330322f9b989479bf62647a2b1d7e5f114eeb735fd39b17516b21ce95ed8",
+  "stdout_sha256": "c29e20af85b2a55c56087e79eb932070c522d79a6afeb3bc135ecc1e96bd01a2",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "comparison": "saved output",
+  "observation": "one run",
+  "seconds": 202.06
+}

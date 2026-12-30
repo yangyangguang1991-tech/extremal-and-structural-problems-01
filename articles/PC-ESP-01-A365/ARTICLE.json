@@ -1,0 +1,58 @@
+{
+  "id": "PC-ESP-01-A365",
+  "title": "Three odd parts in a normalized vanishing sum at multiples of three",
+  "type": "Research note",
+  "summary": "At odd multiples of three from 4096 onwards, a suitable conjugate under the positive budget has at most three odd parts. Each occurs above one sixth of the modulus.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Ron Graham and Kevin O'Bryant. A discrete Fourier kernel and Fraenkel's tiling conjecture",
+      "url": "https://arxiv.org/pdf/math/0407306#page=22",
+      "identifier": "arXiv math/0407306"
+    },
+    {
+      "name": "Hu Tan and Ying Zhang. A proof of Fraenkel's conjecture",
+      "url": "https://arxiv.org/pdf/2609.01570v2#page=10"
+    },
+    {
+      "name": "Ron Graham and Kevin O'Bryant. A discrete Fourier kernel and Fraenkel's tiling conjecture",
+      "url": "https://arxiv.org/pdf/math/0407306#page=19"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A366 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A366/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A367 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A367/paper.md"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A365/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-060",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "At odd multiples of three from 4096 onwards, a suitable conjugate under the positive budget has at most three odd parts. Each occurs above one sixth of the modulus."
+    }
+  ],
+  "subjects": [
+    "Vanishing sums at roots of unity"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O032"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F032"
+  ],
+  "code": "articles/PC-ESP-01-A365/code/README.md",
+  "references_path": "articles/PC-ESP-01-A365/references.bib",
+  "proof": "articles/PC-ESP-01-A365/paper.md",
+  "pdf": "articles/PC-ESP-01-A365/article.pdf",
+  "tex": "articles/PC-ESP-01-A365/article.tex"
+}

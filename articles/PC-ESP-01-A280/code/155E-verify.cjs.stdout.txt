@@ -1,0 +1,3 @@
+155E n=3 error < 446924e-6 F < -5987e-6
+155E n=4 error < 197441e-6 F < -4448e-6
+155E PASS: both dimensions, with exact upper enclosures.

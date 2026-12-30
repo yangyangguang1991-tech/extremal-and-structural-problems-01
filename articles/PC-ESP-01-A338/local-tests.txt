@@ -1,0 +1,2 @@
+Chain multiplier: 468 square completion shift: 1449/200
+Maximum-chain checks: 9904

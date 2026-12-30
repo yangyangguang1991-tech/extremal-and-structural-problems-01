@@ -1,0 +1,56 @@
+{
+  "id": "PC-ESP-01-022",
+  "title": "Complementary correlations with a classical register",
+  "type": "Question",
+  "summary": "For a qubit and a three-level system, which complementary measurement correlations obey the proposed mutual-information bound when the second register is classical?",
+  "origin": "Reformulation",
+  "status": "Proof proposed",
+  "verification": [
+    "Proof Proposed"
+  ],
+  "sources": [
+    {
+      "name": "James Schneeloch, Curtis J. Broadbent and John C. Howell. Uncertainty Relation for Mutual Information",
+      "url": "https://arxiv.org/abs/1404.6496",
+      "identifier": "arXiv 1404.6496"
+    },
+    {
+      "name": "Jinbo Wang, Qihang Wang and Kun Chen. When Complementary Measurements Count the Same Classical Bit Twice. Counterexamples to CQC, ECQC, and Complementarity-Based Certification",
+      "url": "https://arxiv.org/abs/2608.03828",
+      "identifier": "arXiv 2608.03828"
+    },
+    {
+      "name": "Teng Zhang and Lilong Qian. The complementary quantum correlations conjecture. Counterexamples and sufficient conditions",
+      "url": "https://arxiv.org/pdf/2608.14806",
+      "identifier": "arXiv 2608.14806"
+    },
+    {
+      "name": "Open Quantum Problems. Complementary quantum correlations for qubit-qutrit states",
+      "url": "https://open-quantum-problems.vercel.app/np/PN5",
+      "identifier": "np/PN5"
+    },
+    {
+      "name": "Evidence Press. Sharp qutrit discrimination and unavoidable correlation overcounting for complementary measurements",
+      "url": "https://evidencepress.org/releases/qutrit-complementary-discrimination/",
+      "identifier": "releases/qutrit-complementary-discrimination"
+    },
+    {
+      "name": "Teng Zhang and Lilong Qian. The complementary quantum correlations conjecture. Counterexamples and sufficient conditions",
+      "url": "https://arxiv.org/pdf/2608.14806#page=13"
+    }
+  ],
+  "path": "entries/PC-ESP-01-022/README.md",
+  "subjects": [
+    "Majorization and correlations of quantum states"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O012"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F012"
+  ]
+}

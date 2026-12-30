@@ -1,0 +1,12 @@
+{
+  "program": "166-audit.cjs",
+  "args": [],
+  "runtime": "v24.12.0",
+  "exit": 0,
+  "script_sha256": "a9dae52eff8a98f8c0c172ded76be80b9debf58066a4ea5fe7a447dbb3f6cf66",
+  "stdout_sha256": "6ad6271a078219ac3716ebc38f0f142e95f33af2ed3865c77420fe404f7a27cd",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "comparison": "pre-existing JSON",
+  "observation": "one run",
+  "seconds": 50.84
+}

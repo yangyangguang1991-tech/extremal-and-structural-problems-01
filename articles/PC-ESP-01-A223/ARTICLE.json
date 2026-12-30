@@ -1,0 +1,80 @@
+{
+  "id": "PC-ESP-01-A223",
+  "title": "A Gaussian limit at small exponents and a failure of Taylor sign alternation",
+  "type": "Research note",
+  "summary": "A common variational profile fixes the curvature of a Gaussian derivative limit. For every fixed odd order at least three, three consecutive nonzero Taylor coefficients fail to alternate for sufficiently small positive exponents.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Dmitry Gorbachev. Sharp Bernstein-Nikolskii inequalities for polynomials and entire functions of exponential type",
+      "url": "https://arxiv.org/pdf/2609.32072#page=16",
+      "identifier": "arXiv 2609.32072"
+    },
+    {
+      "name": "Dmitry Gorbachev. Sharp Bernstein-Nikolskii inequalities for polynomials and entire functions of exponential type",
+      "url": "https://arxiv.org/pdf/2609.32072#page=37",
+      "identifier": "arXiv 2609.32072"
+    },
+    {
+      "name": "D. V. Gorbachev and I. A. Martyanov. Letter to the Editor, Chebyshevskii Sbornik 21, 336-338",
+      "url": "https://www.mathnet.ru/eng/cheb946",
+      "identifier": "eng/cheb946"
+    },
+    {
+      "name": "Dmitry Gorbachev. Sharp Bernstein-Nikolskii inequalities for polynomials and entire functions of exponential type",
+      "url": "https://arxiv.org/pdf/2609.32072#page=9",
+      "identifier": "arXiv 2609.32072"
+    },
+    {
+      "name": "Ole Fredrik Brevig, Andres Chirre, Joaquim Ortega-Cerda and Kristian Seip. Point evaluation in Paley-Wiener spaces",
+      "url": "https://arxiv.org/pdf/2210.13922#page=4",
+      "identifier": "arXiv 2210.13922"
+    },
+    {
+      "name": "D. V. Gorbachev and I. A. Martyanov. Nikolskii-Bernstein constants for trigonometric polynomials and entire functions of exponential type, Chebyshevskii Sbornik 20, 143-153",
+      "url": "https://www.mathnet.ru/eng/cheb804"
+    },
+    {
+      "name": "Joaquim Ortega-Cerda, Danylo Radchenko and Kristian Seip. Paley-Wiener extremals via conformal maps",
+      "url": "https://arxiv.org/abs/2612.21879"
+    },
+    {
+      "name": "D. V. Gorbachev and I. A. Martyanov. Interrelation between Nikolskii-Bernstein constants for trigonometric polynomials and entire functions of exponential type",
+      "url": "https://doi.org/10.22405/2226-8383-2019-20-3-143-153",
+      "identifier": "DOI 10.22405/2226-8383-2019-20-3-143-153"
+    },
+    {
+      "name": "D. V. Gorbachev and I. A. Martyanov. Letter to the Editor, Chebyshevskii Sbornik 21, 336-338",
+      "url": "https://www.mathnet.ru/php/getFT.phtml?jrnid=cheb&option_lang=eng&paperid=946&what=fullt#page=3",
+      "identifier": "php/getFT.phtml"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A223/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-043",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "A common variational profile fixes the curvature of a Gaussian derivative limit. For every fixed odd order at least three, three consecutive nonzero Taylor coefficients fail to alternate for sufficiently small positive exponents."
+    }
+  ],
+  "subjects": [
+    "Extremal inequalities for entire functions"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O023"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F023"
+  ],
+  "references_path": "articles/PC-ESP-01-A223/references.bib",
+  "proof": "articles/PC-ESP-01-A223/paper.md",
+  "pdf": "articles/PC-ESP-01-A223/article.pdf",
+  "tex": "articles/PC-ESP-01-A223/article.tex",
+  "code": "articles/PC-ESP-01-A223/code/README.md"
+}

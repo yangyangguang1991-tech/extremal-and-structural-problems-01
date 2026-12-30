@@ -1,0 +1,5 @@
+1.060 1.300 half-line cost 0.95848292 tail allowance 0.00000157 gap 0.00572557
+1.300 1.600 half-line cost 0.97639734 tail allowance 0.00220551 gap 0.00455836
+1.600 1.800 half-line cost 0.98827375 tail allowance 0.00054882 gap 0.00461601
+1.800 1.930 half-line cost 0.99544244 tail allowance 0.00018969 gap 0.00086743
+1.930 1.963 half-line cost 0.99732618 tail allowance 0.00013950 gap 0.00020755

@@ -1,0 +1,85 @@
+{
+  "id": "PC-ESP-01-023",
+  "title": "Decomposition and degree in ordering polytopes",
+  "type": "Question",
+  "summary": "How large can the degree of a necessary move or the height of a Hilbert basis element be in the integer structures arising from linear ordering polytopes?",
+  "origin": "Reformulation",
+  "status": "Partially Resolved",
+  "verification": [
+    "Proof Proposed"
+  ],
+  "sources": [
+    {
+      "name": "Florian Kohl, Yanxi Li, Johannes Rauh and Ruriko Yoshida. Semigroups - A Computational Approach",
+      "url": "https://arxiv.org/pdf/1608.03297#page=9",
+      "identifier": "arXiv 1608.03297"
+    },
+    {
+      "name": "Bernd Sturmfels and Volkmar Welker. Commutative Algebra of Statistical Ranking (pp. 16-17)",
+      "url": "https://arxiv.org/pdf/1101.1597#page=16",
+      "identifier": "arXiv 1101.1597"
+    },
+    {
+      "name": "Aleksandr Maksimenko. Boolean quadric polytopes are faces of linear ordering polytopes",
+      "url": "https://arxiv.org/pdf/1704.06170#page=5",
+      "identifier": "arXiv 1704.06170"
+    },
+    {
+      "name": "Seth Sullivant. Normal binary graph models",
+      "url": "https://arxiv.org/pdf/0906.1784#page=5",
+      "identifier": "arXiv 0906.1784"
+    },
+    {
+      "name": "Florian Kohl. Lattice Polytopes - Applications and Properties. Ehrhart Theory, Graph Colorings, and Level Algebras",
+      "url": "https://refubium.fu-berlin.de/handle/fub188/22445",
+      "identifier": "handle/fub188/22445"
+    },
+    {
+      "name": "Mike Develin and Seth Sullivant. Markov bases of binary graph models",
+      "url": "https://arxiv.org/abs/math/0308280",
+      "identifier": "arXiv math/0308280"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A102 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A102/paper.md"
+    },
+    {
+      "name": "Aleksandr Maksimenko. Boolean quadric polytopes are faces of linear ordering polytopes",
+      "url": "https://arxiv.org/abs/1704.06170",
+      "identifier": "arXiv 1704.06170"
+    },
+    {
+      "name": "Seth Sullivant. Normal binary graph models",
+      "url": "https://arxiv.org/abs/0906.1784",
+      "identifier": "arXiv 0906.1784"
+    },
+    {
+      "name": "Bernd Sturmfels and Volkmar Welker. Commutative Algebra of Statistical Ranking",
+      "url": "https://arxiv.org/abs/1101.1597",
+      "identifier": "arXiv 1101.1597"
+    },
+    {
+      "name": "Jesus De Loera and Shmuel Onn. Markov bases of three-way tables are arbitrarily complicated",
+      "url": "https://www.math.ucdavis.edu/~deloera/RECENT_WORK/markov3wayhard.pdf",
+      "identifier": "~deloera/RECENT_WORK/markov3wayhard.pdf"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A101 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A101/paper.md"
+    }
+  ],
+  "path": "entries/PC-ESP-01-023/README.md",
+  "subjects": [
+    "Integer fibers and polyhedral complexity"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Computer Science"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O013"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F013"
+  ]
+}

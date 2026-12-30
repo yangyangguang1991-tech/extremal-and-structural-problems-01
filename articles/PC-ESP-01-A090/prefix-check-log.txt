@@ -1,0 +1,12 @@
+Threshold 3 3
+Threshold 4 4
+Threshold 5 6
+Threshold 6 7
+Threshold 7 8
+Threshold 8 9
+Threshold 18 19
+Threshold 19 21
+Threshold 50 58
+Threshold 100 118
+{"count":124729,"triple":41541659,"middle":768918,"remaining":54,"subsets":49169}
+[49169,48100,1069]

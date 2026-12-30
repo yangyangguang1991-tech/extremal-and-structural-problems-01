@@ -1,0 +1,57 @@
+{
+  "id": "PC-ESP-01-A102",
+  "title": "Markov degree of cubic three-way tables and a lower bound for ranking models",
+  "type": "Research note",
+  "summary": "Independent grid lengths give a large indispensable move with degree exponential in the product of the side lengths. The balanced case gives the exponential order for cubic tables.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Jesus De Loera and Shmuel Onn. Markov bases of three-way tables are arbitrarily complicated",
+      "url": "https://www.math.ucdavis.edu/~deloera/RECENT_WORK/markov3wayhard.pdf#page=8",
+      "identifier": "~deloera/RECENT_WORK/markov3wayhard.pdf#page=8"
+    },
+    {
+      "name": "Aleksandr Maksimenko. Boolean quadric polytopes are faces of linear ordering polytopes",
+      "url": "https://arxiv.org/pdf/1704.06170#page=5",
+      "identifier": "arXiv 1704.06170"
+    },
+    {
+      "name": "Bernd Sturmfels and Volkmar Welker. Commutative Algebra of Statistical Ranking",
+      "url": "https://arxiv.org/pdf/1101.1597#page=16",
+      "identifier": "arXiv 1101.1597"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A101 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A101/paper.md"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A102/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-023",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "Independent grid lengths give a large indispensable move with degree exponential in the product of the side lengths. The balanced case gives the exponential order for cubic tables."
+    }
+  ],
+  "subjects": [
+    "Integer fibers and polyhedral complexity"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Computer Science"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O013"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F013"
+  ],
+  "references_path": "articles/PC-ESP-01-A102/references.bib",
+  "proof": "articles/PC-ESP-01-A102/paper.md",
+  "pdf": "articles/PC-ESP-01-A102/article.pdf",
+  "tex": "articles/PC-ESP-01-A102/article.tex",
+  "code": "articles/PC-ESP-01-A102/code/README.md"
+}

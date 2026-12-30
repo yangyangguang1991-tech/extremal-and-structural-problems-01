@@ -1,0 +1,94 @@
+{
+  "id": "PC-ESP-01-A112",
+  "title": "Qubit bath tests and the stability of recovering GAP mixture weights",
+  "type": "Research note",
+  "summary": "A direct qubit proof of the spectral-sector classification is followed by a logarithmic inverse estimate for GAP mixtures and a matching qubit obstruction.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Sheldon Goldstein, Joel L. Lebowitz, Roderich Tumulka and Nino Zanghi. On the Distribution of the Wave Function for Systems in Thermal Equilibrium",
+      "url": "https://arxiv.org/pdf/quant-ph/0309021",
+      "identifier": "arXiv quant-ph/0309021"
+    },
+    {
+      "name": "Open Quantum Problems. F20. Uniqueness of the GAP measure as a hereditary covariant family",
+      "url": "https://openquantumproblems.com/p/F20",
+      "identifier": "p/F20"
+    },
+    {
+      "name": "Open Quantum Problems. Withdrawn submission 47, status record only",
+      "url": "https://github.com/jpbruneton/open_quantum_problems/issues/47",
+      "identifier": "jpbruneton/open_quantum_problems/issues/47"
+    },
+    {
+      "name": "Open Quantum Problems. Withdrawn submission 55, status record only",
+      "url": "https://github.com/jpbruneton/open_quantum_problems/issues/55",
+      "identifier": "jpbruneton/open_quantum_problems/issues/55"
+    },
+    {
+      "name": "Sheldon Goldstein, Joel L. Lebowitz, Roderich Tumulka and Nino Zanghi. On the Distribution of the Wave Function for Systems in Thermal Equilibrium",
+      "url": "https://arxiv.org/pdf/quant-ph/0309021#page=25"
+    },
+    {
+      "name": "Chenxu Wang, Jinfu Gu and Xingze Qiu. Universality and Uniqueness of Scrooge Ensembles from Local Measurements",
+      "url": "https://arxiv.org/abs/2612.22372"
+    },
+    {
+      "name": "Jaime Nistal. Which bath measurements determine the Scrooge ensemble? aiXiv preprint",
+      "url": "https://aixiv.online/abs/2612.04111"
+    },
+    {
+      "name": "Roderich Tumulka. Thermal Equilibrium Distribution in Infinite-Dimensional Hilbert Spaces",
+      "url": "https://arxiv.org/abs/2004.14226"
+    },
+    {
+      "name": "Jaime Nistal. Which bath measurements determine the Scrooge ensemble? aiXiv preprint",
+      "url": "https://aixiv.online/pdf/2612.04111#page=7"
+    },
+    {
+      "name": "NIST Digital Library of Mathematical Functions. Gamma function definitions",
+      "url": "https://dlmf.nist.gov/5.2"
+    },
+    {
+      "name": "Jerome Dedecker and Bertrand Michel. Minimax rates of convergence for Wasserstein deconvolution with supersmooth errors in any dimension",
+      "url": "https://arxiv.org/abs/1302.6103"
+    },
+    {
+      "name": "NIST Digital Library of Mathematical Functions. Asymptotic expansions and ratios of Gamma functions",
+      "url": "https://dlmf.nist.gov/5.11"
+    },
+    {
+      "name": "Jaime Nistal. Which bath measurements determine the Scrooge ensemble? Eq. (14)",
+      "url": "https://aixiv.online/pdf/2612.04111#page=8"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A112/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-026",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "A direct qubit proof of the spectral-sector classification is followed by a logarithmic inverse estimate for GAP mixtures and a matching qubit obstruction."
+    }
+  ],
+  "subjects": [
+    "Conditional quantum states"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O014"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F014"
+  ],
+  "references_path": "articles/PC-ESP-01-A112/references.bib",
+  "proof": "articles/PC-ESP-01-A112/paper.md",
+  "pdf": "articles/PC-ESP-01-A112/article.pdf",
+  "tex": "articles/PC-ESP-01-A112/article.tex",
+  "code": "articles/PC-ESP-01-A112/code/README.md"
+}

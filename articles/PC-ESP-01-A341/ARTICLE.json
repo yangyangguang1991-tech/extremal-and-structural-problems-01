@@ -1,0 +1,85 @@
+{
+  "id": "PC-ESP-01-A341",
+  "title": "Vanishing Fourier sums and constant Beatty coverings through twenty terms",
+  "type": "Research note",
+  "summary": "A vanishing denominator sum through twenty terms forces a nonempty zero-sum subset. A maximal reduced period occurring at most twenty times forces the binary covering.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Ron Graham and Kevin O'Bryant. A discrete Fourier kernel and Fraenkel's tiling conjecture",
+      "url": "https://mathweb.ucsd.edu/~ronspubs/05_02_fraenkel_tiling.pdf#page=20",
+      "identifier": "~ronspubs/05_02_fraenkel_tiling.pdf"
+    },
+    {
+      "name": "Ron Graham and Kevin O'Bryant. A discrete Fourier kernel and Fraenkel's tiling conjecture",
+      "url": "https://mathweb.ucsd.edu/~ronspubs/05_02_fraenkel_tiling.pdf#page=21",
+      "identifier": "~ronspubs/05_02_fraenkel_tiling.pdf"
+    },
+    {
+      "name": "Ron Graham and Kevin O'Bryant. A discrete Fourier kernel and Fraenkel's tiling conjecture",
+      "url": "https://arxiv.org/pdf/math/0407306#page=7",
+      "identifier": "arXiv math/0407306"
+    },
+    {
+      "name": "Hu Tan and Ying Zhang. A proof of Fraenkel's conjecture",
+      "identifier": "arXiv 2609.01570",
+      "url": "https://arxiv.org/abs/2609.01570"
+    },
+    {
+      "name": "Ron Graham and Kevin O'Bryant. A discrete Fourier kernel and Fraenkel's tiling conjecture",
+      "url": "https://arxiv.org/pdf/math/0407306#page=19"
+    },
+    {
+      "name": "Ron Graham and Kevin O'Bryant. A discrete Fourier kernel and Fraenkel's tiling conjecture",
+      "url": "https://arxiv.org/pdf/math/0407306#page=21"
+    },
+    {
+      "name": "Ron Graham and Kevin O'Bryant. A discrete Fourier kernel and Fraenkel's tiling conjecture. Acta Arithmetica",
+      "url": "https://www.impan.pl/shop/en/publication/transaction/download/product/83355#page=5"
+    },
+    {
+      "name": "Hu Tan and Ying Zhang. A proof of Fraenkel's conjecture",
+      "url": "https://arxiv.org/pdf/2609.01570v2#page=2"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A337 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A337/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A342 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A342/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A340 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A340/paper.md"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A341/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-058",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "A vanishing denominator sum through twenty terms forces a nonempty zero-sum subset. A maximal reduced period occurring at most twenty times forces the binary covering."
+    }
+  ],
+  "subjects": [
+    "Uniform covers by rational Beatty sequences"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O031"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F031"
+  ],
+  "code": "articles/PC-ESP-01-A341/code/README.md",
+  "references_path": "articles/PC-ESP-01-A341/references.bib",
+  "proof": "articles/PC-ESP-01-A341/paper.md",
+  "pdf": "articles/PC-ESP-01-A341/article.pdf",
+  "tex": "articles/PC-ESP-01-A341/article.tex"
+}

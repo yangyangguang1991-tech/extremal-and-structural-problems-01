@@ -1,0 +1,12 @@
+{
+  "program": "157R-interval.cjs",
+  "args": [],
+  "runtime": "v24.12.0",
+  "exit": 0,
+  "script_sha256": "8bffe23a6ac5ecfbb2b4d1879b5ee2c4b0e86ebd05e461572001475483cba2d7",
+  "stdout_sha256": "08ec6dab6a23c396e24d8eda68c6909e65d0c4e6c7e6105aaad147b3ff6e3759",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "comparison": "saved output",
+  "observation": "one run",
+  "seconds": 6.66
+}

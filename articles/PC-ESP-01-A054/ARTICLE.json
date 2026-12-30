@@ -1,0 +1,96 @@
+{
+  "id": "PC-ESP-01-A054",
+  "title": "Long Schmidt tails and the critical norm exponent four thirds",
+  "type": "Research note",
+  "summary": "A tail condition involving the 4/3 norm ensures global optimality. A uniform small neighborhood at any higher exponent would settle the full conjecture.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Open Quantum Problems. E27, computational-basis optimality of nonlocal stabilizer entropy",
+      "url": "https://openquantumproblems.com/p/E27",
+      "identifier": "p/E27"
+    },
+    {
+      "name": "Piotr Sierant. Spectral geometry of nonlocal stabilizer entropy",
+      "url": "https://arxiv.org/pdf/2609.13106",
+      "identifier": "arXiv 2609.13106"
+    },
+    {
+      "name": "Aryan Singh, project direction. Computational-basis optimality of nonlocal stabilizer entropy for rank-seven spectra and two exceptional amplitudes",
+      "url": "https://research.shunyaekam.com/papers/schmidt-rank-seven/",
+      "identifier": "papers/schmidt-rank-seven"
+    },
+    {
+      "name": "Lei-Yi-Nan Liu and Jian Cui. Nonlocal nonstabilizerness for slightly entangled quantum many-body states",
+      "url": "https://arxiv.org/abs/2607.10714",
+      "identifier": "arXiv 2607.10714"
+    },
+    {
+      "name": "Lei-Yi-Nan Liu and Jian Cui. Entanglement, anti-flatness, and nonlocal nonstabilizerness: a unified perspective from entanglement spectrum",
+      "url": "https://arxiv.org/abs/2609.01993",
+      "identifier": "arXiv 2609.01993"
+    },
+    {
+      "name": "Jaime Nistal. Computational-basis ordering of Schmidt spectra, an exact Renyi-index dichotomy",
+      "url": "https://raw.githubusercontent.com/n1stal/conjecture-lab/7dca1f9cd67dd76c19b86631da162b494a3bd705/research/schmidt-reference-renyi/README.md"
+    },
+    {
+      "name": "Piotr Sierant. Spectral geometry of nonlocal stabilizer entropy",
+      "url": "https://arxiv.org/pdf/2609.13106#page=3"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A052 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A052/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A053 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A053/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A049 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A049/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A070 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A070/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A048 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A048/paper.md"
+    },
+    {
+      "name": "ChunJun Cao, Gong Cheng, Alioscia Hamma, Lorenzo Leone, William Munizzi and S. F. E. Oliviero. Gravitational Backreaction Is Magical. Theorem 4 and Appendix D.1",
+      "url": "https://arxiv.org/pdf/2403.07056v4#page=10",
+      "identifier": "arXiv 2403.07056v4"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A054/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-011",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "A tail condition involving the 4/3 norm ensures global optimality. A uniform small neighborhood at any higher exponent would settle the full conjecture."
+    }
+  ],
+  "subjects": [
+    "Optimization of nonlocal stabilizer entropy"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O007"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F007"
+  ],
+  "code": "articles/PC-ESP-01-A054/code/README.md",
+  "references_path": "articles/PC-ESP-01-A054/references.bib",
+  "proof": "articles/PC-ESP-01-A054/paper.md",
+  "pdf": "articles/PC-ESP-01-A054/article.pdf",
+  "tex": "articles/PC-ESP-01-A054/article.tex"
+}

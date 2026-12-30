@@ -1,0 +1,57 @@
+{
+  "id": "PC-ESP-01-A065",
+  "title": "Occupation in the fourth exterior power and distance to a stabilizer code",
+  "type": "Research note",
+  "summary": "Pauli fourth moments bound a normalized exterior occupation, with an improved odd-rank coefficient. A local estimate for distance to a stabilizer code has a continuous equality family.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Simone Cepollaro, Gianluca Cuffaro, Matthew B. Weiss, Stefano Cusumano, Alioscia Hamma, Seth Lloyd. Stabilizer Entropy of Subspaces (arXiv 2512.23013)",
+      "url": "https://arxiv.org/abs/2512.23013",
+      "identifier": "arXiv 2512.23013"
+    },
+    {
+      "name": "Gianluca Esposito, Michele Viscardi, Alioscia Hamma. Stabilizer entropy is trustworthy for mixed states (arXiv 2606.29443)",
+      "url": "https://arxiv.org/abs/2606.29443",
+      "identifier": "arXiv 2606.29443"
+    },
+    {
+      "name": "Piotr Sierant. Spectral geometry of nonlocal stabilizer entropy",
+      "url": "https://arxiv.org/pdf/2609.13106",
+      "identifier": "arXiv 2609.13106"
+    },
+    {
+      "name": "Piotr Sierant. Spectral geometry of nonlocal stabilizer entropy",
+      "url": "https://arxiv.org/pdf/2609.13106#page=9"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A065/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-012",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "Pauli fourth moments bound a normalized exterior occupation, with an improved odd-rank coefficient. A local estimate for distance to a stabilizer code has a continuous equality family."
+    }
+  ],
+  "subjects": [
+    "Optimization of nonlocal stabilizer entropy"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O007"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F007"
+  ],
+  "code": "articles/PC-ESP-01-A065/code/README.md",
+  "references_path": "articles/PC-ESP-01-A065/references.bib",
+  "proof": "articles/PC-ESP-01-A065/paper.md",
+  "pdf": "articles/PC-ESP-01-A065/article.pdf",
+  "tex": "articles/PC-ESP-01-A065/article.tex"
+}

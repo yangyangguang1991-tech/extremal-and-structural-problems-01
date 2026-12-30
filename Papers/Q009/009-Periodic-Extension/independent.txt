@@ -1,0 +1,8 @@
+Binomial convolution, translated triangles: m=9, P=72
+Binomial convolution, translated triangles: m=15, P=120
+Binomial convolution, translated triangles: m=21, P=168
+Binomial convolution, translated triangles: m=45, P=360
+Binomial convolution, translated triangles: m=63, P=504
+Binomial convolution, translated triangles: m=105, P=840
+Full count: m=17, sides 16 and 288, multiplicities 8 and 2448
+Full count: m=125, sides 124 and 15624, multiplicities 62 and 976500

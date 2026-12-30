@@ -1,0 +1,70 @@
+{
+  "id": "PC-ESP-01-A106",
+  "title": "Cyclic relations and exponential bounds for the Graver complexity of three-row tables",
+  "type": "Research note",
+  "summary": "A cyclic substitution with exact integer certificates gives lower bases 2.634967 for Graver complexity and 1.381205 for Markov complexity.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Yael Berstein and Shmuel Onn. The Graver complexity of integer programming",
+      "url": "https://arxiv.org/pdf/0709.1500#page=3",
+      "identifier": "arXiv 0709.1500"
+    },
+    {
+      "name": "Elisabeth Finhold and Raymond Hemmecke. Lower bounds on the Graver complexity of M-fold matrices",
+      "url": "https://arxiv.org/abs/1311.3853",
+      "identifier": "arXiv 1311.3853"
+    },
+    {
+      "name": "Dimitra Kosta and Apostolos Thoma. Unboundedness of Markov complexity of monomial curves in affine space of dimension at least four",
+      "url": "https://arxiv.org/pdf/1809.09932#page=1",
+      "identifier": "arXiv 1809.09932"
+    },
+    {
+      "name": "Takayuki Koyama, Mitsunori Ogawa and Akimichi Takemura. Markov degree of configurations defined by fibers of a configuration",
+      "url": "https://arxiv.org/pdf/1405.2676#page=25",
+      "identifier": "arXiv 1405.2676"
+    },
+    {
+      "name": "Francisco Santos and Bernd Sturmfels. Higher Lawrence configurations",
+      "url": "https://arxiv.org/abs/math/0209326"
+    },
+    {
+      "name": "Taisei Kudo and Akimichi Takemura. A lower bound for the Graver complexity of the incidence matrix of a complete bipartite graph",
+      "url": "https://arxiv.org/abs/1102.4674"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A105 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A105/paper.md"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A106/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-025",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "A cyclic substitution with exact integer certificates gives lower bases 2.634967 for Graver complexity and 1.381205 for Markov complexity."
+    }
+  ],
+  "subjects": [
+    "Integer fibers and polyhedral complexity"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Computer Science"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O013"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F013"
+  ],
+  "references_path": "articles/PC-ESP-01-A106/references.bib",
+  "proof": "articles/PC-ESP-01-A106/paper.md",
+  "pdf": "articles/PC-ESP-01-A106/article.pdf",
+  "tex": "articles/PC-ESP-01-A106/article.tex",
+  "code": "articles/PC-ESP-01-A106/code/README.md"
+}

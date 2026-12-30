@@ -1,0 +1,2 @@
+Ordered unequal pairs 288 and unpaired sextuples 120
+rank bounds verified at vertices through k=160

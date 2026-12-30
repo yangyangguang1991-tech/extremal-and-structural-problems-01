@@ -1,0 +1,68 @@
+{
+  "id": "PC-ESP-01-A349",
+  "title": "Reciprocal sine inequalities at all moduli with a one-percent margin",
+  "type": "Research note",
+  "summary": "For all moduli with representative sum at most 1.01 times the modulus, a minimum row of 0.967 permits two orbit families and two sets at eleven.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "trureturing. A refutation of the ordinary residue-set interpretation of Graham and O'Bryant's Conjecture 5.2",
+      "url": "https://www.trureturing.org/research/graham-obryant-inverse-sine-conjecture52-refutation/",
+      "identifier": "research/graham-obryant-inverse-sine-conjecture52-refutation"
+    },
+    {
+      "name": "Ron Graham and Kevin O'Bryant. A discrete Fourier kernel and Fraenkel's tiling conjecture",
+      "url": "https://mathweb.ucsd.edu/~ronspubs/05_02_fraenkel_tiling.pdf#page=20"
+    },
+    {
+      "name": "Hu Tan and Ying Zhang. A proof of Fraenkel's conjecture",
+      "url": "https://arxiv.org/pdf/2609.01570v2#page=10"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A350 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A350/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A351 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A351/paper.md"
+    },
+    {
+      "name": "Ron Graham and Kevin O'Bryant. A discrete Fourier kernel and Fraenkel's tiling conjecture",
+      "url": "https://arxiv.org/pdf/math/0407306#page=23",
+      "identifier": "arXiv math/0407306"
+    },
+    {
+      "name": "Hu Tan and Ying Zhang. A proof of Fraenkel's conjecture",
+      "url": "https://arxiv.org/pdf/2609.01570#page=10",
+      "identifier": "arXiv 2609.01570"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A349/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-059",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "For all moduli with representative sum at most 1.01 times the modulus, a minimum row of 0.967 permits two orbit families and two sets at eleven."
+    }
+  ],
+  "subjects": [
+    "Vanishing sums at roots of unity"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O032"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F032"
+  ],
+  "code": "articles/PC-ESP-01-A349/code/README.md",
+  "references_path": "articles/PC-ESP-01-A349/references.bib",
+  "proof": "articles/PC-ESP-01-A349/paper.md",
+  "pdf": "articles/PC-ESP-01-A349/article.pdf",
+  "tex": "articles/PC-ESP-01-A349/article.tex"
+}

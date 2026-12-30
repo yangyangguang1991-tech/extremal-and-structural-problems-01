@@ -1,0 +1,156 @@
+{
+  "id": "PC-ESP-01-F014",
+  "title": "Conditional quantum states",
+  "summary": "This family groups questions concerning the Gaussian adjusted projected measure. Specify the basis of the measurement, the distribution of its outcomes and any barycenter axiom. Distinguish characterization of one state from characterization of an entire family.",
+  "type": "Problem family",
+  "sources": [
+    {
+      "name": "Sheldon Goldstein, Joel L. Lebowitz, Roderich Tumulka and Nino Zanghi. On the Distribution of the Wave Function for Systems in Thermal Equilibrium",
+      "url": "https://arxiv.org/pdf/quant-ph/0309021#page=25",
+      "identifier": "arXiv quant-ph/0309021"
+    },
+    {
+      "name": "Open Quantum Problems. F20. Uniqueness of the GAP measure as a hereditary covariant family",
+      "url": "https://openquantumproblems.com/p/F20",
+      "identifier": "p/F20"
+    },
+    {
+      "name": "Open Quantum Problems. Withdrawn submission 47, status record only",
+      "url": "https://github.com/jpbruneton/open_quantum_problems/issues/47",
+      "identifier": "jpbruneton/open_quantum_problems/issues/47"
+    },
+    {
+      "name": "Roderich Tumulka. Thermal Equilibrium Distribution in Infinite-Dimensional Hilbert Spaces",
+      "url": "https://arxiv.org/abs/2004.14226",
+      "identifier": "arXiv 2004.14226"
+    },
+    {
+      "name": "Chenxu Wang, Jinfu Gu and Xingze Qiu. Universality and Uniqueness of Scrooge Ensembles from Local Measurements",
+      "url": "https://arxiv.org/abs/2612.22372"
+    },
+    {
+      "name": "Jaime Nistal. Which bath measurements determine the Scrooge ensemble? aiXiv preprint",
+      "url": "https://aixiv.online/abs/2612.04111"
+    },
+    {
+      "name": "Open Quantum Problems. Withdrawn submission 55, status record only",
+      "url": "https://github.com/jpbruneton/open_quantum_problems/issues/55"
+    },
+    {
+      "name": "Jaime Nistal. Which bath measurements determine the Scrooge ensemble? aiXiv preprint",
+      "url": "https://aixiv.online/pdf/2612.04111#page=9"
+    },
+    {
+      "name": "Chenxu Wang, Jinfu Gu and Xingze Qiu. Universality and Uniqueness of Scrooge Ensembles from Local Measurements",
+      "url": "https://arxiv.org/pdf/2612.22372#page=7"
+    },
+    {
+      "name": "Sheldon Goldstein, Joel L. Lebowitz, Roderich Tumulka and Nino Zanghi. On the Distribution of the Wave Function for Systems in Thermal Equilibrium",
+      "url": "https://arxiv.org/pdf/quant-ph/0309021",
+      "identifier": "arXiv quant-ph/0309021"
+    },
+    {
+      "name": "Jaime Nistal. Which bath measurements determine the Scrooge ensemble? aiXiv preprint",
+      "url": "https://aixiv.online/pdf/2612.04111#page=7"
+    },
+    {
+      "name": "NIST Digital Library of Mathematical Functions. Gamma function definitions",
+      "url": "https://dlmf.nist.gov/5.2"
+    },
+    {
+      "name": "Jerome Dedecker and Bertrand Michel. Minimax rates of convergence for Wasserstein deconvolution with supersmooth errors in any dimension",
+      "url": "https://arxiv.org/abs/1302.6103"
+    },
+    {
+      "name": "NIST Digital Library of Mathematical Functions. Asymptotic expansions and ratios of Gamma functions",
+      "url": "https://dlmf.nist.gov/5.11"
+    },
+    {
+      "name": "Jaime Nistal. Which bath measurements determine the Scrooge ensemble? aiXiv preprint",
+      "url": "https://aixiv.online/pdf/2612.04111#page=1"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A112 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A112/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A114 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A114/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A115 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A115/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A113 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A113/paper.md"
+    },
+    {
+      "name": "Amir Khamseh and Mohammad Hassan Safareh. A 33-polynomial proof of a three-color Rado number formula",
+      "url": "https://arxiv.org/pdf/2611.01714#page=11",
+      "identifier": "arXiv 2611.01714"
+    },
+    {
+      "name": "Amir Khamseh and Mohammad Hassan Safareh. A 33-polynomial proof of a three-color Rado number formula",
+      "url": "https://arxiv.org/pdf/2611.01714#page=5",
+      "identifier": "arXiv 2611.01714"
+    },
+    {
+      "name": "Amir Khamseh and Mohammad Hassan Safareh. A 33-polynomial proof of a three-color Rado number formula",
+      "url": "https://arxiv.org/pdf/2611.01714#page=7",
+      "identifier": "arXiv 2611.01714"
+    },
+    {
+      "name": "Yuan Chang, Jesus A. De Loera and William J. Wesley. Rado Numbers and SAT Computations",
+      "url": "https://arxiv.org/abs/2210.03262"
+    },
+    {
+      "name": "Amir Khamseh and Mohammad Hassan Safareh. A 33-polynomial proof of a three-color Rado number formula",
+      "url": "https://arxiv.org/abs/2611.01714"
+    },
+    {
+      "name": "Sheldon Goldstein, Joel L. Lebowitz, Roderich Tumulka and Nino Zanghi. On the Distribution of the Wave Function for Systems in Thermal Equilibrium",
+      "url": "https://arxiv.org/pdf/quant-ph/0309021#page=24",
+      "identifier": "arXiv quant-ph/0309021"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A111 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A111/paper.md"
+    },
+    {
+      "name": "Chenxu Wang, Jinfu Gu and Xingze Qiu. Universality and Uniqueness of Scrooge Ensembles from Local Measurements. Supplemental Material, Theorem S1 and Eq. (S64)",
+      "url": "https://arxiv.org/pdf/2612.22372#page=17"
+    },
+    {
+      "name": "Jaime Nistal. Which bath measurements determine the Scrooge ensemble? Lemma 4",
+      "url": "https://aixiv.online/pdf/2612.04111#page=5"
+    },
+    {
+      "name": "Jaime Nistal. Which bath measurements determine the Scrooge ensemble? Proposition 8 and the discussion of individual errors",
+      "url": "https://aixiv.online/pdf/2612.04111#page=10"
+    },
+    {
+      "name": "Jaime Nistal. Which bath measurements determine the Scrooge ensemble? Eq. (14)",
+      "url": "https://aixiv.online/pdf/2612.04111#page=8"
+    },
+    {
+      "name": "Ilya Molchanov, Michael Schmutz and Kaspar Stucki. Invariance properties of random vectors and stochastic processes based on the zonoid concept. Theorem 2 and Definition 10",
+      "url": "https://arxiv.org/pdf/1203.6085#page=4"
+    },
+    {
+      "name": "Chenxu Wang, Jinfu Gu and Xingze Qiu. Universality and Uniqueness of Scrooge Ensembles from Local Measurements. Supplemental Material, Sec. S1.1, Eq. (S14)",
+      "url": "https://arxiv.org/pdf/2612.22372#page=10"
+    }
+  ],
+  "path": "families/PC-ESP-01-F014/README.md",
+  "subjects": [
+    "Conditional quantum states"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O014"
+  ]
+}

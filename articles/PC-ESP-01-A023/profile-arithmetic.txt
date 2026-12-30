@@ -1,0 +1,5 @@
+Profile, entropy, mass, analytic moments and height cutoffs passed.
+First local rectangle passed.
+1/8 1/6 Holder slack in millionths, rounded down 293 final slack against 0.165 in millionths, rounded down 16691
+1/6 1/5 Holder slack in millionths, rounded down 1163 final slack against 0.165 in millionths, rounded down 2933
+1/5 2/9 Holder slack in millionths, rounded down 1727 final slack against 0.165 in millionths, rounded down 808

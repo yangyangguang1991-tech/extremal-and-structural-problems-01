@@ -1,0 +1,12 @@
+{
+  "program": "129A-check-repeated-marks.js",
+  "args": [],
+  "runtime": "v24.12.0",
+  "exit": 0,
+  "script_sha256": "8481815ccd1fe977f9b0cfefe17b17f4f97f7686971bd09d9fcb41a84ab7c43a",
+  "stdout_sha256": "45673b07ceda3d25fa55afd47229d13c0c95b35d821c5c6e71effcc08cf095b0",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "comparison": "saved output",
+  "observation": "one run",
+  "seconds": 14.06
+}

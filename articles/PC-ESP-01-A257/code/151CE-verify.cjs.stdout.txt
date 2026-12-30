@@ -1,0 +1,37 @@
+{
+  d: 7,
+  policyCubes: 2187,
+  policiesByMissingCount: { '0': 110, '1': 18 },
+  tri: 50,
+  fv: [
+    119, 437, 670, 560,
+    280,  84,  14,   1
+  ],
+  maxUnstableFree: [
+    0, 0, 1, 1,
+    2, 3, 4, 7
+  ]
+}
+{
+  d: 11,
+  policyCubes: 177147,
+  policiesByMissingCount: { '0': 1550, '1': 466, '2': 32 },
+  tri: 810,
+  fv: [
+     1791, 10131, 25958,
+    39801, 40568, 28841,
+    14588,  5250,  1318,
+      220,    22,     1
+  ],
+  maxUnstableFree: [
+    0,  0, 1, 1, 2,
+    3,  4, 5, 6, 7,
+    8, 11
+  ]
+}
+{
+  d: 24,
+  words: 16777216,
+  vertices: 11239412,
+  policiesByMissingCount: [ 7077864, 7077912, 2359296, 262144 ]
+}

@@ -1,0 +1,7 @@
+Original 11 9000 187199131914335189/200000000000000000
+Original 10 5000 1436213238113/1953125000000
+Refined 10 3600 strict upper bound in hundred-millionths 95952679
+Refined 11 7700 strict upper bound in hundred-millionths 98944665
+Refined 12 16500 strict upper bound in hundred-millionths 98296279
+Refined 13 34500 strict upper bound in hundred-millionths 99327323
+Refined 14 75000 strict upper bound in hundred-millionths 92328435

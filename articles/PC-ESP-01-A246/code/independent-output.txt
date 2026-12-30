@@ -1,0 +1,21 @@
+Four phases 2
+Four phases 4
+Four phases 5
+Four phases 6
+Four phases 7
+Four phases 8
+Four phases 9
+Four phases 10
+Four phases 11
+Four phases 12
+Four phases 13
+Four phases 14
+Ranks 2 [2, 2]
+Supports 2 1
+Ranks 3 [7, 7]
+Supports 3 0
+Ranks 4 [12, 11]
+Supports 4 3
+Ranks 5 [15, 14]
+Supports 5 54
+Ranks 6 [18, 17]

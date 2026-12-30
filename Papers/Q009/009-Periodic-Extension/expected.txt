@@ -1,0 +1,16 @@
+Strict: all 81 prefixes of length 4 modulo 3, P=24
+Strict: modulus 9, P=72, all three directions and all initial discrepancies
+Strict: modulus 15, P=120, all three directions and all initial discrepancies
+Strict: modulus 21, P=168, all three directions and all initial discrepancies
+Strict: modulus 45, P=360, all three directions and all initial discrepancies
+Strict: modulus 63, P=504, all three directions and all initial discrepancies
+Strict: modulus 105, P=840, all three directions and all initial discrepancies
+Boundary: modulus 3, prefix 0 0, side 5 unbalanced
+Boundary: modulus 17, balanced seed 16, constructed P=272
+Side 288: each residue occurs 2448 times
+Boundary: modulus 125, balanced seed 124, constructed P=15500
+Least period 3 1 6 smaller sizes excluded 1
+Least period 3 7 24 smaller sizes excluded 1
+Least period 9 7 72 smaller sizes excluded 1
+Least period 5 21 120 smaller sizes excluded 3
+Least period 7 43 336 smaller sizes excluded 5

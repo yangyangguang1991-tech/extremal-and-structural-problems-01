@@ -1,0 +1,121 @@
+{
+  "id": "PC-ESP-01-A071",
+  "title": "Rank-eight nonlocal stabilizer entropy with five equal amplitudes",
+  "type": "Research note",
+  "summary": "Five coincident positive Schmidt amplitudes suffice at rank eight in arbitrary qubit registers. All physical optimizers form one local Clifford orbit.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Piotr Sierant. Spectral geometry of nonlocal stabilizer entropy",
+      "url": "https://arxiv.org/pdf/2609.13106",
+      "identifier": "arXiv 2609.13106"
+    },
+    {
+      "name": "Open Quantum Problems. E27, computational-basis optimality of nonlocal stabilizer entropy",
+      "url": "https://openquantumproblems.com/p/E27",
+      "identifier": "p/E27"
+    },
+    {
+      "name": "Daegeon Kang. Computational-basis optimality of nonlocal stabilizer entropy for two three-qubit registers",
+      "url": "https://github.com/d3741141-arch/e27-stabilizer-entropy"
+    },
+    {
+      "name": "Piotr Sierant. Spectral geometry of nonlocal stabilizer entropy",
+      "url": "https://arxiv.org/pdf/2609.13106#page=3"
+    },
+    {
+      "name": "Piotr Sierant. Spectral geometry of nonlocal stabilizer entropy",
+      "url": "https://arxiv.org/pdf/2609.13106#page=9"
+    },
+    {
+      "name": "Piotr Sierant. Spectral geometry of nonlocal stabilizer entropy",
+      "url": "https://arxiv.org/pdf/2609.13106#page=34"
+    },
+    {
+      "name": "Aryan Singh, project direction. Computational-basis optimality of nonlocal stabilizer entropy for rank-seven spectra and two exceptional amplitudes",
+      "url": "https://research.shunyaekam.com/papers/schmidt-rank-seven/"
+    },
+    {
+      "name": "Piotr Sierant. Spectral geometry of nonlocal stabilizer entropy",
+      "url": "https://arxiv.org/pdf/2609.13106#page=29"
+    },
+    {
+      "name": "Piotr Sierant. Spectral geometry of nonlocal stabilizer entropy",
+      "url": "https://arxiv.org/pdf/2609.13106#page=30"
+    },
+    {
+      "name": "Russell Lyons. Determinantal probability measures",
+      "url": "https://arxiv.org/abs/math/0204325"
+    },
+    {
+      "name": "Piotr Sierant. Spectral geometry of nonlocal stabilizer entropy",
+      "url": "https://arxiv.org/pdf/2609.13106#page=23"
+    },
+    {
+      "name": "Piotr Sierant. Spectral geometry of nonlocal stabilizer entropy",
+      "url": "https://arxiv.org/pdf/2609.13106#page=28"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A067 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A067/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A069 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A069/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A070 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A070/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A063 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A063/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A064 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A064/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A066 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A066/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A068 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A068/paper.md"
+    },
+    {
+      "name": "Saturnboots. Computational-basis optimality of nonlocal stabilizer entropy at Schmidt rank at most eight",
+      "url": "https://github.com/Saturnboots/quantum-research-notes/blob/c604ee71155751bda9935ba11f2447eb79ee8b4a/E27-rank-eight/paper.pdf",
+      "identifier": "Saturnboots/quantum-research-notes"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A071/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-012",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "Five coincident positive Schmidt amplitudes suffice at rank eight in arbitrary qubit registers. All physical optimizers form one local Clifford orbit."
+    }
+  ],
+  "subjects": [
+    "Optimization of nonlocal stabilizer entropy"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O007"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F007"
+  ],
+  "code": "articles/PC-ESP-01-A071/code/README.md",
+  "references_path": "articles/PC-ESP-01-A071/references.bib",
+  "proof": "articles/PC-ESP-01-A071/paper.md",
+  "pdf": "articles/PC-ESP-01-A071/article.pdf",
+  "tex": "articles/PC-ESP-01-A071/article.tex"
+}

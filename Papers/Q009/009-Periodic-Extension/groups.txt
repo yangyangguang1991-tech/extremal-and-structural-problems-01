@@ -1,0 +1,8 @@
+Orders (3, 3) P 72 multiplicity per line 8
+Orders (9, 3) P 216 multiplicity per line 8
+Orders (3, 9) P 216 multiplicity per line 8
+Orders (3, 3, 3) P 216 multiplicity per line 8
+Orders (5, 5) P 100 multiplicity per line 4
+Orders (9, 9) P 648 multiplicity per line 8
+Orders (3, 3, 5) P 360 multiplicity per line 8
+Orders (3, 3, 7) P 504 multiplicity per line 8

@@ -1,0 +1,32 @@
+{
+  "id": "PC-ESP-01-008",
+  "title": "Weights separating projective flats",
+  "type": "Question",
+  "summary": "For fixed k at least three and growing field size, how small can the total nonnegative point multiplicity be if it spans the space and separates the sums on distinct flats of a fixed codimension?",
+  "origin": "Reformulation",
+  "status": "Proof proposed",
+  "verification": [
+    "Proof Proposed"
+  ],
+  "sources": [
+    {
+      "name": "Shitao Li, Yang Li, Gaojun Luo. Extremal character spectra of finite projective systems (arXiv 2610.42006)",
+      "url": "https://arxiv.org/pdf/2610.42006#page=24",
+      "identifier": "arXiv 2610.42006"
+    }
+  ],
+  "path": "entries/PC-ESP-01-008/README.md",
+  "subjects": [
+    "Finite projective systems"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Computer Science"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O001"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F001"
+  ]
+}

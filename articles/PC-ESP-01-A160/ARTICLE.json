@@ -1,0 +1,73 @@
+{
+  "id": "PC-ESP-01-A160",
+  "title": "Strong paucity for one omitted power and for the odd powers",
+  "type": "Research note",
+  "summary": "A common integer factor with bounded quotients gives an exponent of order log k plus d for omission of power k minus d. The first k odd powers give a logarithmic exponent for unpaired solutions.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "R. C. Vaughan and T. D. Wooley. A special case of Vinogradov's mean value theorem",
+      "url": "https://www.math.purdue.edu/~twooley/publ/1997%20svmt.pdf",
+      "identifier": "~twooley/publ/1997%20svmt.pdf"
+    },
+    {
+      "name": "Trevor D. Wooley. Paucity problems and some relatives of Vinogradov's mean value theorem",
+      "url": "https://arxiv.org/pdf/2107.12238#page=2",
+      "identifier": "arXiv 2107.12238"
+    },
+    {
+      "name": "Trevor D. Wooley. Strong paucity in the Brudern-Robert Diophantine system",
+      "url": "https://arxiv.org/pdf/2601.05121#page=2",
+      "identifier": "arXiv 2601.05121"
+    },
+    {
+      "name": "R. C. Vaughan and T. D. Wooley. A special case of Vinogradov's mean value theorem",
+      "url": "https://www.math.purdue.edu/~twooley/publ/1997%20svmt.pdf#page=1"
+    },
+    {
+      "name": "Trevor D. Wooley. The main conjecture for a Vinogradov subsystem",
+      "url": "https://arxiv.org/pdf/2610.05515#page=1"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A159 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A159/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A161 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A161/paper.md"
+    },
+    {
+      "name": "Hana Melanova, Bernd Sturmfels and Rosa Winter. Recovery from Power Sums. Proposition 24",
+      "url": "https://arxiv.org/pdf/2106.13981#page=12",
+      "identifier": "arXiv 2106.13981"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A160/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-034",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "A common integer factor with bounded quotients gives an exponent of order log k plus d for omission of power k minus d. The first k odd powers give a logarithmic exponent for unpaired solutions."
+    }
+  ],
+  "subjects": [
+    "Diagonal asymptotics in systems of powers"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O004"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F004"
+  ],
+  "references_path": "articles/PC-ESP-01-A160/references.bib",
+  "proof": "articles/PC-ESP-01-A160/paper.md",
+  "pdf": "articles/PC-ESP-01-A160/article.pdf",
+  "tex": "articles/PC-ESP-01-A160/article.tex",
+  "code": "articles/PC-ESP-01-A160/code/README.md"
+}

@@ -1,0 +1,11 @@
+Coefficient 191/100 roots 20
+P 79685
+branches 50607
+clamped 3028
+depth 28
+direct 31029
+joint 2864
+maxsteps 10
+mixed 19598
+raised 201280
+Every required terminal comparison passed.

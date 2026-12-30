@@ -1,0 +1,1967 @@
+{
+  "N": 16,
+  "min": 7,
+  "max": 205,
+  "total": {
+    "roots": 195,
+    "visits": 34263967,
+    "leaves": 13,
+    "pruned": 22392013,
+    "cyclic": 0,
+    "rawF": 0,
+    "rawB": 0
+  },
+  "hits": [],
+  "rows": [
+    {
+      "q": 7,
+      "roots": 1,
+      "visits": 1,
+      "leaves": 0,
+      "pruned": 0,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 9,
+      "roots": 1,
+      "visits": 1,
+      "leaves": 0,
+      "pruned": 0,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 11,
+      "roots": 1,
+      "visits": 1,
+      "leaves": 0,
+      "pruned": 0,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 13,
+      "roots": 1,
+      "visits": 1,
+      "leaves": 0,
+      "pruned": 0,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 14,
+      "roots": 1,
+      "visits": 1,
+      "leaves": 0,
+      "pruned": 0,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 15,
+      "roots": 1,
+      "visits": 1,
+      "leaves": 0,
+      "pruned": 0,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 16,
+      "roots": 1,
+      "visits": 1,
+      "leaves": 0,
+      "pruned": 0,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 17,
+      "roots": 1,
+      "visits": 6,
+      "leaves": 0,
+      "pruned": 1,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 18,
+      "roots": 1,
+      "visits": 1,
+      "leaves": 0,
+      "pruned": 0,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 19,
+      "roots": 1,
+      "visits": 13,
+      "leaves": 4,
+      "pruned": 4,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 20,
+      "roots": 1,
+      "visits": 1,
+      "leaves": 0,
+      "pruned": 0,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 21,
+      "roots": 1,
+      "visits": 1,
+      "leaves": 0,
+      "pruned": 0,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 22,
+      "roots": 1,
+      "visits": 1,
+      "leaves": 0,
+      "pruned": 0,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 23,
+      "roots": 1,
+      "visits": 43,
+      "leaves": 2,
+      "pruned": 16,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 24,
+      "roots": 1,
+      "visits": 1,
+      "leaves": 0,
+      "pruned": 0,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 25,
+      "roots": 1,
+      "visits": 12,
+      "leaves": 0,
+      "pruned": 3,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 26,
+      "roots": 1,
+      "visits": 1,
+      "leaves": 0,
+      "pruned": 0,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 27,
+      "roots": 1,
+      "visits": 8,
+      "leaves": 0,
+      "pruned": 1,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 28,
+      "roots": 1,
+      "visits": 1,
+      "leaves": 0,
+      "pruned": 0,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 29,
+      "roots": 1,
+      "visits": 207,
+      "leaves": 6,
+      "pruned": 97,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 30,
+      "roots": 1,
+      "visits": 1,
+      "leaves": 0,
+      "pruned": 0,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 31,
+      "roots": 1,
+      "visits": 338,
+      "leaves": 1,
+      "pruned": 168,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 32,
+      "roots": 1,
+      "visits": 1,
+      "leaves": 0,
+      "pruned": 0,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 33,
+      "roots": 1,
+      "visits": 17,
+      "leaves": 0,
+      "pruned": 4,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 34,
+      "roots": 1,
+      "visits": 1,
+      "leaves": 0,
+      "pruned": 0,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 35,
+      "roots": 1,
+      "visits": 20,
+      "leaves": 0,
+      "pruned": 6,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 36,
+      "roots": 1,
+      "visits": 1,
+      "leaves": 0,
+      "pruned": 0,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 37,
+      "roots": 1,
+      "visits": 1239,
+      "leaves": 0,
+      "pruned": 594,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 38,
+      "roots": 1,
+      "visits": 1,
+      "leaves": 0,
+      "pruned": 0,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 39,
+      "roots": 1,
+      "visits": 42,
+      "leaves": 0,
+      "pruned": 13,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 40,
+      "roots": 1,
+      "visits": 1,
+      "leaves": 0,
+      "pruned": 0,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 41,
+      "roots": 1,
+      "visits": 2824,
+      "leaves": 0,
+      "pruned": 1426,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 42,
+      "roots": 1,
+      "visits": 1,
+      "leaves": 0,
+      "pruned": 0,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 43,
+      "roots": 1,
+      "visits": 3964,
+      "leaves": 0,
+      "pruned": 2059,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 44,
+      "roots": 1,
+      "visits": 1,
+      "leaves": 0,
+      "pruned": 0,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 45,
+      "roots": 1,
+      "visits": 17,
+      "leaves": 0,
+      "pruned": 4,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 46,
+      "roots": 1,
+      "visits": 1,
+      "leaves": 0,
+      "pruned": 0,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 47,
+      "roots": 1,
+      "visits": 8395,
+      "leaves": 0,
+      "pruned": 4396,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 48,
+      "roots": 1,
+      "visits": 1,
+      "leaves": 0,
+      "pruned": 0,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 49,
+      "roots": 1,
+      "visits": 3185,
+      "leaves": 0,
+      "pruned": 1481,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 50,
+      "roots": 1,
+      "visits": 1,
+      "leaves": 0,
+      "pruned": 0,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 51,
+      "roots": 1,
+      "visits": 259,
+      "leaves": 0,
+      "pruned": 87,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 52,
+      "roots": 1,
+      "visits": 1,
+      "leaves": 0,
+      "pruned": 0,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 53,
+      "roots": 1,
+      "visits": 24708,
+      "leaves": 0,
+      "pruned": 14241,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 54,
+      "roots": 1,
+      "visits": 1,
+      "leaves": 0,
+      "pruned": 0,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 55,
+      "roots": 1,
+      "visits": 1207,
+      "leaves": 0,
+      "pruned": 505,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 56,
+      "roots": 1,
+      "visits": 1,
+      "leaves": 0,
+      "pruned": 0,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 57,
+      "roots": 1,
+      "visits": 571,
+      "leaves": 0,
+      "pruned": 226,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 58,
+      "roots": 1,
+      "visits": 13,
+      "leaves": 0,
+      "pruned": 3,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 59,
+      "roots": 1,
+      "visits": 70018,
+      "leaves": 0,
+      "pruned": 44547,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 60,
+      "roots": 1,
+      "visits": 1,
+      "leaves": 0,
+      "pruned": 0,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 61,
+      "roots": 1,
+      "visits": 92540,
+      "leaves": 0,
+      "pruned": 60516,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 62,
+      "roots": 1,
+      "visits": 29,
+      "leaves": 0,
+      "pruned": 7,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 63,
+      "roots": 1,
+      "visits": 316,
+      "leaves": 0,
+      "pruned": 101,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 64,
+      "roots": 1,
+      "visits": 43,
+      "leaves": 0,
+      "pruned": 10,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 65,
+      "roots": 1,
+      "visits": 6168,
+      "leaves": 0,
+      "pruned": 3113,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 66,
+      "roots": 1,
+      "visits": 1,
+      "leaves": 0,
+      "pruned": 0,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 67,
+      "roots": 1,
+      "visits": 157325,
+      "leaves": 0,
+      "pruned": 110129,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 68,
+      "roots": 1,
+      "visits": 28,
+      "leaves": 0,
+      "pruned": 6,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 69,
+      "roots": 1,
+      "visits": 2724,
+      "leaves": 0,
+      "pruned": 1339,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 70,
+      "roots": 1,
+      "visits": 1,
+      "leaves": 0,
+      "pruned": 0,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 71,
+      "roots": 1,
+      "visits": 251503,
+      "leaves": 0,
+      "pruned": 183254,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 72,
+      "roots": 1,
+      "visits": 1,
+      "leaves": 0,
+      "pruned": 0,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 73,
+      "roots": 1,
+      "visits": 233336,
+      "leaves": 0,
+      "pruned": 168243,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 74,
+      "roots": 1,
+      "visits": 79,
+      "leaves": 0,
+      "pruned": 24,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 75,
+      "roots": 1,
+      "visits": 277,
+      "leaves": 0,
+      "pruned": 112,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 76,
+      "roots": 1,
+      "visits": 47,
+      "leaves": 0,
+      "pruned": 13,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 77,
+      "roots": 1,
+      "visits": 29983,
+      "leaves": 0,
+      "pruned": 19100,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 78,
+      "roots": 1,
+      "visits": 1,
+      "leaves": 0,
+      "pruned": 0,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 79,
+      "roots": 1,
+      "visits": 290526,
+      "leaves": 0,
+      "pruned": 206926,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 80,
+      "roots": 1,
+      "visits": 1,
+      "leaves": 0,
+      "pruned": 0,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 81,
+      "roots": 1,
+      "visits": 7187,
+      "leaves": 0,
+      "pruned": 4129,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 82,
+      "roots": 1,
+      "visits": 117,
+      "leaves": 0,
+      "pruned": 45,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 83,
+      "roots": 1,
+      "visits": 317157,
+      "leaves": 0,
+      "pruned": 225024,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 84,
+      "roots": 1,
+      "visits": 1,
+      "leaves": 0,
+      "pruned": 0,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 85,
+      "roots": 1,
+      "visits": 31869,
+      "leaves": 0,
+      "pruned": 20101,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 86,
+      "roots": 1,
+      "visits": 131,
+      "leaves": 0,
+      "pruned": 57,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 87,
+      "roots": 1,
+      "visits": 6733,
+      "leaves": 0,
+      "pruned": 3836,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 88,
+      "roots": 1,
+      "visits": 55,
+      "leaves": 0,
+      "pruned": 16,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 89,
+      "roots": 1,
+      "visits": 420622,
+      "leaves": 0,
+      "pruned": 299615,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 90,
+      "roots": 1,
+      "visits": 1,
+      "leaves": 0,
+      "pruned": 0,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 91,
+      "roots": 1,
+      "visits": 64741,
+      "leaves": 0,
+      "pruned": 42655,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 92,
+      "roots": 1,
+      "visits": 128,
+      "leaves": 0,
+      "pruned": 44,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 93,
+      "roots": 1,
+      "visits": 7017,
+      "leaves": 0,
+      "pruned": 4091,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 94,
+      "roots": 1,
+      "visits": 108,
+      "leaves": 0,
+      "pruned": 44,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 95,
+      "roots": 1,
+      "visits": 39426,
+      "leaves": 0,
+      "pruned": 24799,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 96,
+      "roots": 1,
+      "visits": 1,
+      "leaves": 0,
+      "pruned": 0,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 97,
+      "roots": 1,
+      "visits": 541159,
+      "leaves": 0,
+      "pruned": 388118,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 98,
+      "roots": 1,
+      "visits": 1,
+      "leaves": 0,
+      "pruned": 0,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 99,
+      "roots": 1,
+      "visits": 3055,
+      "leaves": 0,
+      "pruned": 1684,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 100,
+      "roots": 1,
+      "visits": 1,
+      "leaves": 0,
+      "pruned": 0,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 101,
+      "roots": 1,
+      "visits": 580077,
+      "leaves": 0,
+      "pruned": 410751,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 102,
+      "roots": 1,
+      "visits": 1,
+      "leaves": 0,
+      "pruned": 0,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 103,
+      "roots": 1,
+      "visits": 579568,
+      "leaves": 0,
+      "pruned": 404945,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 104,
+      "roots": 1,
+      "visits": 75,
+      "leaves": 0,
+      "pruned": 20,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 105,
+      "roots": 1,
+      "visits": 32,
+      "leaves": 0,
+      "pruned": 9,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 106,
+      "roots": 1,
+      "visits": 120,
+      "leaves": 0,
+      "pruned": 42,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 107,
+      "roots": 1,
+      "visits": 571999,
+      "leaves": 0,
+      "pruned": 402803,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 108,
+      "roots": 1,
+      "visits": 1,
+      "leaves": 0,
+      "pruned": 0,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 109,
+      "roots": 1,
+      "visits": 697255,
+      "leaves": 0,
+      "pruned": 489677,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 110,
+      "roots": 1,
+      "visits": 1,
+      "leaves": 0,
+      "pruned": 0,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 111,
+      "roots": 1,
+      "visits": 8601,
+      "leaves": 0,
+      "pruned": 4859,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 112,
+      "roots": 1,
+      "visits": 1,
+      "leaves": 0,
+      "pruned": 0,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 113,
+      "roots": 1,
+      "visits": 830743,
+      "leaves": 0,
+      "pruned": 585111,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 114,
+      "roots": 1,
+      "visits": 1,
+      "leaves": 0,
+      "pruned": 0,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 115,
+      "roots": 1,
+      "visits": 64800,
+      "leaves": 0,
+      "pruned": 40693,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 116,
+      "roots": 1,
+      "visits": 143,
+      "leaves": 0,
+      "pruned": 54,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 117,
+      "roots": 1,
+      "visits": 5866,
+      "leaves": 0,
+      "pruned": 3274,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 118,
+      "roots": 1,
+      "visits": 125,
+      "leaves": 0,
+      "pruned": 40,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 119,
+      "roots": 1,
+      "visits": 167501,
+      "leaves": 0,
+      "pruned": 111902,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 120,
+      "roots": 1,
+      "visits": 1,
+      "leaves": 0,
+      "pruned": 0,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 121,
+      "roots": 1,
+      "visits": 493710,
+      "leaves": 0,
+      "pruned": 337861,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 122,
+      "roots": 1,
+      "visits": 110,
+      "leaves": 0,
+      "pruned": 35,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 123,
+      "roots": 1,
+      "visits": 8961,
+      "leaves": 0,
+      "pruned": 4753,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 124,
+      "roots": 1,
+      "visits": 110,
+      "leaves": 0,
+      "pruned": 37,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 125,
+      "roots": 1,
+      "visits": 92271,
+      "leaves": 0,
+      "pruned": 59542,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 126,
+      "roots": 1,
+      "visits": 1,
+      "leaves": 0,
+      "pruned": 0,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 127,
+      "roots": 1,
+      "visits": 1067174,
+      "leaves": 0,
+      "pruned": 742447,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 128,
+      "roots": 1,
+      "visits": 103,
+      "leaves": 0,
+      "pruned": 35,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 129,
+      "roots": 1,
+      "visits": 10274,
+      "leaves": 0,
+      "pruned": 5494,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 130,
+      "roots": 1,
+      "visits": 1,
+      "leaves": 0,
+      "pruned": 0,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 131,
+      "roots": 1,
+      "visits": 1089664,
+      "leaves": 0,
+      "pruned": 748435,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 132,
+      "roots": 1,
+      "visits": 1,
+      "leaves": 0,
+      "pruned": 0,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 133,
+      "roots": 1,
+      "visits": 202073,
+      "leaves": 0,
+      "pruned": 130060,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 134,
+      "roots": 1,
+      "visits": 139,
+      "leaves": 0,
+      "pruned": 48,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 135,
+      "roots": 1,
+      "visits": 248,
+      "leaves": 0,
+      "pruned": 110,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 136,
+      "roots": 1,
+      "visits": 64,
+      "leaves": 0,
+      "pruned": 12,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 137,
+      "roots": 1,
+      "visits": 1189063,
+      "leaves": 0,
+      "pruned": 804126,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 138,
+      "roots": 1,
+      "visits": 1,
+      "leaves": 0,
+      "pruned": 0,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 139,
+      "roots": 1,
+      "visits": 1229019,
+      "leaves": 0,
+      "pruned": 840797,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 140,
+      "roots": 1,
+      "visits": 1,
+      "leaves": 0,
+      "pruned": 0,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 141,
+      "roots": 1,
+      "visits": 10192,
+      "leaves": 0,
+      "pruned": 5581,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 142,
+      "roots": 1,
+      "visits": 145,
+      "leaves": 0,
+      "pruned": 42,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 143,
+      "roots": 1,
+      "visits": 433420,
+      "leaves": 0,
+      "pruned": 283259,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 144,
+      "roots": 1,
+      "visits": 1,
+      "leaves": 0,
+      "pruned": 0,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 145,
+      "roots": 1,
+      "visits": 89687,
+      "leaves": 0,
+      "pruned": 53225,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 146,
+      "roots": 1,
+      "visits": 123,
+      "leaves": 0,
+      "pruned": 32,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 147,
+      "roots": 1,
+      "visits": 1097,
+      "leaves": 0,
+      "pruned": 437,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 148,
+      "roots": 1,
+      "visits": 122,
+      "leaves": 0,
+      "pruned": 19,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 149,
+      "roots": 1,
+      "visits": 1239654,
+      "leaves": 0,
+      "pruned": 824784,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 150,
+      "roots": 1,
+      "visits": 1,
+      "leaves": 0,
+      "pruned": 0,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 151,
+      "roots": 1,
+      "visits": 1479501,
+      "leaves": 0,
+      "pruned": 976930,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 152,
+      "roots": 1,
+      "visits": 60,
+      "leaves": 0,
+      "pruned": 9,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 153,
+      "roots": 1,
+      "visits": 8895,
+      "leaves": 0,
+      "pruned": 4800,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 154,
+      "roots": 1,
+      "visits": 1,
+      "leaves": 0,
+      "pruned": 0,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 155,
+      "roots": 1,
+      "visits": 131851,
+      "leaves": 0,
+      "pruned": 79158,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 156,
+      "roots": 1,
+      "visits": 1,
+      "leaves": 0,
+      "pruned": 0,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 157,
+      "roots": 1,
+      "visits": 1374351,
+      "leaves": 0,
+      "pruned": 904828,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 158,
+      "roots": 1,
+      "visits": 150,
+      "leaves": 0,
+      "pruned": 35,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 159,
+      "roots": 1,
+      "visits": 8384,
+      "leaves": 0,
+      "pruned": 4368,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 160,
+      "roots": 1,
+      "visits": 1,
+      "leaves": 0,
+      "pruned": 0,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 161,
+      "roots": 1,
+      "visits": 301030,
+      "leaves": 0,
+      "pruned": 186548,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 162,
+      "roots": 1,
+      "visits": 1,
+      "leaves": 0,
+      "pruned": 0,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 163,
+      "roots": 1,
+      "visits": 1332923,
+      "leaves": 0,
+      "pruned": 848290,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 164,
+      "roots": 1,
+      "visits": 77,
+      "leaves": 0,
+      "pruned": 10,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 165,
+      "roots": 1,
+      "visits": 81,
+      "leaves": 0,
+      "pruned": 23,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 166,
+      "roots": 1,
+      "visits": 112,
+      "leaves": 0,
+      "pruned": 11,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 167,
+      "roots": 1,
+      "visits": 1532994,
+      "leaves": 0,
+      "pruned": 1003392,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 168,
+      "roots": 1,
+      "visits": 1,
+      "leaves": 0,
+      "pruned": 0,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 169,
+      "roots": 1,
+      "visits": 1245309,
+      "leaves": 0,
+      "pruned": 817297,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 170,
+      "roots": 1,
+      "visits": 1,
+      "leaves": 0,
+      "pruned": 0,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 171,
+      "roots": 1,
+      "visits": 10516,
+      "leaves": 0,
+      "pruned": 5674,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 172,
+      "roots": 1,
+      "visits": 83,
+      "leaves": 0,
+      "pruned": 13,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 173,
+      "roots": 1,
+      "visits": 1470059,
+      "leaves": 0,
+      "pruned": 932806,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 174,
+      "roots": 1,
+      "visits": 1,
+      "leaves": 0,
+      "pruned": 0,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 175,
+      "roots": 1,
+      "visits": 14464,
+      "leaves": 0,
+      "pruned": 6963,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 176,
+      "roots": 1,
+      "visits": 9,
+      "leaves": 0,
+      "pruned": 0,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 177,
+      "roots": 1,
+      "visits": 10222,
+      "leaves": 0,
+      "pruned": 5504,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 178,
+      "roots": 1,
+      "visits": 79,
+      "leaves": 0,
+      "pruned": 5,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 179,
+      "roots": 1,
+      "visits": 1537981,
+      "leaves": 0,
+      "pruned": 971425,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 180,
+      "roots": 1,
+      "visits": 1,
+      "leaves": 0,
+      "pruned": 0,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 181,
+      "roots": 1,
+      "visits": 1831173,
+      "leaves": 0,
+      "pruned": 1168479,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 182,
+      "roots": 1,
+      "visits": 1,
+      "leaves": 0,
+      "pruned": 0,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 183,
+      "roots": 1,
+      "visits": 9920,
+      "leaves": 0,
+      "pruned": 4827,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 184,
+      "roots": 1,
+      "visits": 74,
+      "leaves": 0,
+      "pruned": 7,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 185,
+      "roots": 1,
+      "visits": 128685,
+      "leaves": 0,
+      "pruned": 67655,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 186,
+      "roots": 1,
+      "visits": 1,
+      "leaves": 0,
+      "pruned": 0,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 187,
+      "roots": 1,
+      "visits": 898060,
+      "leaves": 0,
+      "pruned": 550004,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 188,
+      "roots": 1,
+      "visits": 109,
+      "leaves": 0,
+      "pruned": 15,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 189,
+      "roots": 1,
+      "visits": 923,
+      "leaves": 0,
+      "pruned": 336,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 190,
+      "roots": 1,
+      "visits": 1,
+      "leaves": 0,
+      "pruned": 0,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 191,
+      "roots": 1,
+      "visits": 1885655,
+      "leaves": 0,
+      "pruned": 1197886,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 192,
+      "roots": 1,
+      "visits": 1,
+      "leaves": 0,
+      "pruned": 0,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 193,
+      "roots": 1,
+      "visits": 1713777,
+      "leaves": 0,
+      "pruned": 1051809,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 194,
+      "roots": 1,
+      "visits": 70,
+      "leaves": 0,
+      "pruned": 4,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 195,
+      "roots": 1,
+      "visits": 88,
+      "leaves": 0,
+      "pruned": 21,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 196,
+      "roots": 1,
+      "visits": 1,
+      "leaves": 0,
+      "pruned": 0,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 197,
+      "roots": 1,
+      "visits": 1892044,
+      "leaves": 0,
+      "pruned": 1186986,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 198,
+      "roots": 1,
+      "visits": 1,
+      "leaves": 0,
+      "pruned": 0,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 199,
+      "roots": 1,
+      "visits": 1757845,
+      "leaves": 0,
+      "pruned": 1057314,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 200,
+      "roots": 1,
+      "visits": 1,
+      "leaves": 0,
+      "pruned": 0,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 201,
+      "roots": 1,
+      "visits": 7588,
+      "leaves": 0,
+      "pruned": 3669,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 202,
+      "roots": 1,
+      "visits": 74,
+      "leaves": 0,
+      "pruned": 6,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 203,
+      "roots": 1,
+      "visits": 392820,
+      "leaves": 0,
+      "pruned": 222522,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    },
+    {
+      "q": 204,
+      "roots": 1,
+      "visits": 1,
+      "leaves": 0,
+      "pruned": 0,
+      "cyclic": 0,
+      "rawF": 0,
+      "rawB": 0
+    }
+  ]
+}

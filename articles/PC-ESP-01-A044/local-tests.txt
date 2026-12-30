@@ -1,0 +1,2 @@
+Unordered triples of vertices 19600
+Dyadic normalization checks 1183

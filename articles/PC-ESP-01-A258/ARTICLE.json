@@ -1,0 +1,54 @@
+{
+  "id": "PC-ESP-01-A258",
+  "title": "Variable-length words and the sharp leading constant with at most one missing state",
+  "type": "Research note",
+  "summary": "In the single-omission model the least count divided by 2^d tends to three quarters, with a one-sided error estimate from colexicographic order.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Guillermo Pineda-Villavicencio. Indecomposable polytopes with decomposable faces",
+      "url": "https://arxiv.org/pdf/2612.14887#page=4",
+      "identifier": "arXiv 2612.14887"
+    },
+    {
+      "name": "Guillermo Pineda-Villavicencio. Indecomposable polytopes with decomposable faces",
+      "url": "https://arxiv.org/html/2612.14887v1#S5"
+    },
+    {
+      "name": "Guillermo Pineda-Villavicencio. Indecomposable polytopes with decomposable faces",
+      "url": "https://arxiv.org/pdf/2612.14887#page=6"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A259 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A259/paper.md"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A258/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-048",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "In the single-omission model the least count divided by 2^d tends to three quarters, with a one-sided error estimate from colexicographic order."
+    }
+  ],
+  "subjects": [
+    "Minkowski decompositions and face structure"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O026"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F026"
+  ],
+  "code": "articles/PC-ESP-01-A258/code/README.md",
+  "references_path": "articles/PC-ESP-01-A258/references.bib",
+  "proof": "articles/PC-ESP-01-A258/paper.md",
+  "pdf": "articles/PC-ESP-01-A258/article.pdf",
+  "tex": "articles/PC-ESP-01-A258/article.tex"
+}

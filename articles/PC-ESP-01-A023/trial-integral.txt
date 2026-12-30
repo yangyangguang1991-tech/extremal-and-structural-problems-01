@@ -1,0 +1,6 @@
+Zero and exponent in hundredths 144 94 log upper in millionths 52138
+Zero and exponent in hundredths 144 100 log upper in millionths 54467
+Zero and exponent in hundredths 140 100 log upper in millionths 55409
+Zero and exponent in hundredths 140 104 log upper in millionths 59010
+Zero and exponent in hundredths 140 106 log upper in millionths 61581
+All trial integral bounds passed.

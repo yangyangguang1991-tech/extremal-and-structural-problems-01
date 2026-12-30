@@ -1,0 +1,13 @@
+157A comparisons 2198 positive gap units 1e-36 5841642988026898897034023
+mass rank 320 in 1e-36 473753884330939374583141764290184477, 473753884330939374583141764290212571
+transition 1 strictly between 17498466 17498467 in 1e-8
+transition 2 strictly between 23227445 23227446 in 1e-8
+transition 3 strictly between 26707109 26707110 in 1e-8
+transition 4 strictly between 29113082 29113083 in 1e-8
+transition 5 strictly between 30903445 30903446 in 1e-8
+transition 6 strictly between 32302113 32302114 in 1e-8
+transition 7 strictly between 33433488 33433489 in 1e-8
+transition 8 strictly between 34372942 34372943 in 1e-8
+transition 9 strictly between 35169139 35169140 in 1e-8
+transition 10 strictly between 35855079 35855080 in 1e-8
+157A PASS

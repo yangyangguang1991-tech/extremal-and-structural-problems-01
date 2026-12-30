@@ -1,0 +1,5 @@
+Positive array [(0, 11), (1, 44), (2, 143), (3, 330)] [(1, 77), (2, 33), (3, 33), (4, 22)]
+Edges 64 57 59 53 53 48 47 41 39 35
+Heavy prefixes 103 orbits 14
+Suffixes [24, 30, 36, 48, 88, 92, 175, 179, 243, 255, 255, 261, 267, 279]
+Neither class pattern extends.

@@ -1,0 +1,51 @@
+{
+  "id": "PC-ESP-01-A275",
+  "title": "Simplex and cross-polytope concentration in dimensions seven and eight",
+  "type": "Research note",
+  "summary": "Symmetric concentration proves positive spectral remainders for degree two from dimension seven and degree three from dimension eight, with nineteen strict finite bounds.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Yuxuan Zhou and Wenming Zou. Improved Sobolev and Moser-Trudinger-Onofri inequalities under constraints, sharpness and quantitative remainders",
+      "url": "https://arxiv.org/pdf/2610.26691#page=7",
+      "identifier": "arXiv 2610.26691"
+    },
+    {
+      "name": "Yuxuan Zhou and Wenming Zou. Improved Sobolev and Moser-Trudinger-Onofri inequalities under constraints, sharpness and quantitative remainders",
+      "url": "https://arxiv.org/pdf/2610.26691#page=27",
+      "identifier": "arXiv 2610.26691"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A276 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A276/paper.md"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A275/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-052",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "Symmetric concentration proves positive spectral remainders for degree two from dimension seven and degree three from dimension eight, with nineteen strict finite bounds."
+    }
+  ],
+  "subjects": [
+    "Sharp inequalities on spheres"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O028"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F028"
+  ],
+  "code": "articles/PC-ESP-01-A275/code/README.md",
+  "references_path": "articles/PC-ESP-01-A275/references.bib",
+  "proof": "articles/PC-ESP-01-A275/paper.md",
+  "pdf": "articles/PC-ESP-01-A275/article.pdf",
+  "tex": "articles/PC-ESP-01-A275/article.tex"
+}

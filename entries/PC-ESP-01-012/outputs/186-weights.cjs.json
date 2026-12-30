@@ -1,0 +1,12 @@
+{
+  "program": "186-weights.cjs",
+  "args": [],
+  "runtime": "v24.12.0",
+  "exit": 0,
+  "script_sha256": "8e503c59c9284befc3e0e5854fb29ca252f7c5ecd25b578e67065b35b18c37cc",
+  "stdout_sha256": "761c2a0d4fc7531266a15bacae4bac93022e135266e0d775825538ae7feccba7",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "comparison": "pre-existing JSON",
+  "observation": "one run",
+  "seconds": 6.11
+}

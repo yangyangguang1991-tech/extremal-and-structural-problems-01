@@ -1,0 +1,46 @@
+{
+  "id": "PC-ESP-01-A125",
+  "title": "Branching matrix pairs and a certified lower bound at Schatten exponent 3/2",
+  "type": "Research note",
+  "summary": "Finite branching examples give a certified lower bound of 1.036437168069726168788 for two summands at exponent 3/2. Shorter trees improve the stated examples at orders eight and thirty.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Evidence Press. Sharp constants for sums of matrix moduli when 1 < p < 2",
+      "url": "https://evidencepress.org/releases/schatten-sum-of-moduli-constants/",
+      "identifier": "releases/schatten-sum-of-moduli-constants"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A124 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A124/paper.md"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A125/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-028",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "Finite branching examples give a certified lower bound of 1.036437168069726168788 for two summands at exponent 3/2. Shorter trees improve the stated examples at orders eight and thirty."
+    }
+  ],
+  "subjects": [
+    "Sharp Schatten norm comparisons"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O016"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F016"
+  ],
+  "references_path": "articles/PC-ESP-01-A125/references.bib",
+  "proof": "articles/PC-ESP-01-A125/paper.md",
+  "pdf": "articles/PC-ESP-01-A125/article.pdf",
+  "tex": "articles/PC-ESP-01-A125/article.tex",
+  "code": "articles/PC-ESP-01-A125/code/README.md"
+}

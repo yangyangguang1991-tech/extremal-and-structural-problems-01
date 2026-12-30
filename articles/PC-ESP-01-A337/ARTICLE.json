@@ -1,0 +1,84 @@
+{
+  "id": "PC-ESP-01-A337",
+  "title": "Vanishing Fourier sums and constant Beatty coverings through sixteen terms",
+  "type": "Research note",
+  "summary": "The direct implication and the binary covering classification hold through sixteen terms, with additional cases through eighteen.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Ron Graham and Kevin O'Bryant. A discrete Fourier kernel and Fraenkel's tiling conjecture",
+      "url": "https://mathweb.ucsd.edu/~ronspubs/05_02_fraenkel_tiling.pdf#page=20",
+      "identifier": "~ronspubs/05_02_fraenkel_tiling.pdf"
+    },
+    {
+      "name": "Ron Graham and Kevin O'Bryant. A discrete Fourier kernel and Fraenkel's tiling conjecture",
+      "url": "https://mathweb.ucsd.edu/~ronspubs/05_02_fraenkel_tiling.pdf#page=21",
+      "identifier": "~ronspubs/05_02_fraenkel_tiling.pdf"
+    },
+    {
+      "name": "Ron Graham and Kevin O'Bryant. A discrete Fourier kernel and Fraenkel's tiling conjecture",
+      "url": "https://arxiv.org/pdf/math/0407306#page=7",
+      "identifier": "arXiv math/0407306"
+    },
+    {
+      "name": "Ron Graham and Kevin O'Bryant. A discrete Fourier kernel and Fraenkel's tiling conjecture",
+      "url": "https://arxiv.org/pdf/math/0407306#page=19"
+    },
+    {
+      "name": "Ron Graham and Kevin O'Bryant. A discrete Fourier kernel and Fraenkel's tiling conjecture",
+      "url": "https://arxiv.org/pdf/math/0407306#page=21"
+    },
+    {
+      "name": "Ron Graham and Kevin O'Bryant. A discrete Fourier kernel and Fraenkel's tiling conjecture. Acta Arithmetica",
+      "url": "https://www.impan.pl/shop/en/publication/transaction/download/product/83355#page=5"
+    },
+    {
+      "name": "Hu Tan and Ying Zhang. A proof of Fraenkel's conjecture",
+      "url": "https://arxiv.org/pdf/2609.01570v2#page=2"
+    },
+    {
+      "name": "Hu Tan and Ying Zhang. A proof of Fraenkel's conjecture",
+      "url": "https://arxiv.org/abs/2609.01570"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A335 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A335/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A339 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A339/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A341 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A341/paper.md"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A337/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-058",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "The direct implication and the binary covering classification hold through sixteen terms, with additional cases through eighteen."
+    }
+  ],
+  "subjects": [
+    "Uniform covers by rational Beatty sequences"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O031"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F031"
+  ],
+  "code": "articles/PC-ESP-01-A337/code/README.md",
+  "references_path": "articles/PC-ESP-01-A337/references.bib",
+  "proof": "articles/PC-ESP-01-A337/paper.md",
+  "pdf": "articles/PC-ESP-01-A337/article.pdf",
+  "tex": "articles/PC-ESP-01-A337/article.tex"
+}

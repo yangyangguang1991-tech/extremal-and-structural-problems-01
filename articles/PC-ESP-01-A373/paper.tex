@@ -1,0 +1,840 @@
+{\sffamily\small\bfseries\color{sea}QUESTION 061\quad / \quad QUANTUM NONLOCALITY\par}\vspace{5pt}
+{\raggedright\LARGE\bfseries\color{ink}The exact quantum value of the five-setting Bell grid under deletion constraints\par}
+
+{\large\href{https://orcid.org/0000-0001-9236-7544}{Yang-Guang Yang}\par}{\small\href{https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/tree/main/articles/PC-ESP-01-A373}{Article PC-ESP-01-A373 and supporting data}\par}
+
+\pdfbookmark[1]{Abstract}{abstract}\head{Abstract}
+For the two-by-two Bell grid, require a local model after deletion of any one of Bob's five settings. The model may depend on the deleted setting. We determine the quantum maximum \(\beta=0.16466076499634\ldots\), strictly below the known nonsignalling maximum \(1/6\) under the same constraint. The value is algebraic. A finite mixture of nine strategies attains it, and a sum of Hermitian squares proves the upper bound for commuting operators. To obtain the certificate, we correct a Gram matrix on a common annihilator and use stationarity to recover eighteen dependent equations. The maximizing behavior is unique. With fixed measurements and no external randomness, the least pure-state Schmidt rank is \(24\). The least finite-dimensional mixed-state Schmidt number is \(4\). We also prove sharp stability estimates and describe how the maximizing set changes under perturbations of the objective.
+
+\section{The constrained maximum}
+Alice has two measurements with three outcomes each. Denote the two active effects in each by \(P_1,P_2\) and \(Q_1,Q_2\). Write \(R=P_1+P_2,\ C=Q_1+Q_2\). The remaining effects are \(I-R,I-C\). Bob has binary yes effects \(B_{ij}\) for \(1\le i,j\le2\) and \(D\). Our score is
+\begin{equation}\label{score}
+ J=\ip{(R+C-I)D}-\sum_{i,j}\ip{P_i(I-B_{ij})+Q_j B_{ij}} .
+\end{equation}
+A behavior is a table of conditional probabilities. It is nonsignalling if each party's marginal is independent of the other party's setting. A local table is a convex combination of deterministic assignments of outputs to all settings. Let \(\cD\) be the set of the nonsignalling tables that are local after each single deletion on Bob's side. The five local models may differ. Only the mixture must satisfy these constraints.
+
+Write \(\mathcal Q_{\rm fin}\), \(\mathcal Q_{\rm sp}\) and \(\mathcal Q_{\rm com}\) for the finite-dimensional tensor-product, normal spatial tensor-product and commuting-operator behavior sets, respectively. For a chosen model \(\mathcal Q\), set \(\mathcal D_Q=\cD\cap\mathcal Q\).
+
+\begin{center}
+\begin{tabular}{@{}lcc@{}}
+\toprule
+Model at \(n=2\) & Unrestricted & Local after each deletion\\
+\midrule
+Quantum & \(\sqrt2-1\)~\cite[Thm.~3.1]{yq} & \(\boldsymbol{\beta}\) (Theorem~\ref{main})\\
+Nonsignalling & \(1\) (Section~\ref{four}) & \(1/6\)~\cite[Thm.~3.2]{yq}\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\begin{theorem}\label{main}
+For all three choices of \(\mathcal Q\), the deletion-local quantum maximum is
+\(\max_{z\in\mathcal D_Q}J(z)=\beta=\Phi(t_*)\). Lemma~\ref{algebraic} defines this real algebraic number by an isolated solution. It satisfies
+\begingroup\small\[
+ 0.16466076499634155387586279730499278
+ <\beta<
+ 0.16466076499634155387586279730499279 .
+\]\endgroup
+The gap \(1/6-\beta=0.00200590167032511279\ldots\) is strictly positive. The upper bound requires no symmetry, state or dimension restriction within each model. A single behavior maximizes the score in all three models. It is unique and has a finite-dimensional realization. With fixed measurements and no external randomness the minimum pure-state Schmidt rank is \(24\). The minimum mixed-state Schmidt number in finite dimension is \(4\).
+\end{theorem}
+
+\subsection{Four exact maxima for the same score}\label{four}
+For three outcomes, substituting \(b_*^{\rm old}=I-D\) in the grid inequality of Zambrini Cruzeiro and Gisin~\cite[Eq.~(88)]{zc} gives \(-J\ge0\) on local behaviors. Our \(J\) has the same sign and normalization as in Yang and Qian~\cite[Sec.~3]{yq}. All four maxima in the table use~\eqref{score}.
+
+Yang and Qian~\cite[Theorems 3.1 and 3.2]{yq} obtained both the unrestricted quantum maximum \(\sqrt2-1\) and the deletion-local nonsignalling maximum \(1/6\), with attaining constructions. For the deletion-local quantum problem they proved a strict upper bound below \(4093/24576\)~\cite[Proposition 3.3]{yq}. Theorem~\ref{main} determines this remaining quantum value and proves finite-dimensional attainment, answering the optimization question in~\cite[Sec.~9.4]{yq}.
+
+\paragraph{Unrestricted nonsignalling behaviors.}
+Both \(\langle RD\rangle\) and \(\langle CD\rangle\) are at most \(\langle D\rangle\). Thus the first term in~\eqref{score} is at most \(\langle D\rangle\le1\), and all losses are nonnegative. To attain \(1\), make each Alice measurement uniform on its two active outcomes and set \(D=1\) with certainty. For setting \(B_{ij}\) let the joint table give Bob yes exactly when the first Alice output is \(i\) if she measures \(P\), and exactly when the second output differs from \(j\) if she measures \(Q\). Each grid yes marginal is \(1/2\) for either choice. Alice's marginals are fixed, so this is nonsignalling. Every loss vanishes. This specifies a table for each pair of settings and makes no assumption of a simultaneous assignment to Alice's two measurements.
+
+\paragraph{Unrestricted quantum behaviors.}
+The upper bound is the \(n=2\) case of \(1-n+\sqrt{n(n-1)}\) in~\cite[Theorem 3.1]{yq}. Appendix~\ref{unrestricted} gives a direct proof for this case. For attainment take the maximally entangled pair of qubits, the two real Pauli bases \(Z,X\) on Alice's side, zero default effects and \(D=I\). Let \(B_{ij}\) project onto the positive eigenspace of \(P_i-Q_j\). The two eigenvalues are \(\pm1/\sqrt2\) since \(\tr(P_i Q_j)=1/2\). The identity \(\langle A\otimes B\rangle=\tr(A^\top B)/2\) gives each loss as \((1-1/\sqrt2)/2\), hence the score is \(\sqrt2-1\).
+
+The existence of quantum violations requiring all settings has been studied in mathematical and formal proofs~\cite{mathlab,josebrox,delfinli,lts}. For further constructions see Yang and Qian~\cite[Sec.~2]{yq}. Petkov~\cite[Theorems~13, 14 and~18]{petkov} gives a visibility threshold on a specified mixing segment and a two-qutrit example for five settings. A positive score alone imposes no requirement of optimality. Our rank bounds concern strategies that attain \(\beta\).
+
+Our proof uses the projective moment hierarchy \cite{npa} and the connection between sums of squares and equality relations \cite{bp}. Compare also the game-algebra approach to robustness \cite{zhao}. We need to resolve a face containing several inequivalent irreducible strategies. The correction of a numerical seed is related to rounding and projection in exact semidefinite programming \cite{pp,dlm} and to certification of noncommutative bounds \cite{cqb}. The particular issue here is to retain an exact zero deficit at every reference vector. We impose the common annihilator first, solve the independent coefficient equations on that space and use stationarity to recover the dependent ones.
+
+The four prices below are coefficients of the objective multiplying averages of deletion inequalities on a fixed feasible set. A visibility threshold instead concerns the amount of noise tolerated by a specified behavior.
+
+We first construct a finite mixture and its algebraic supporting prices. Next we certify the supporting inequality on the entire quantum set and identify the equality space by testing closure under each measurement separately. This argument allows nonsymmetric input data. Sections~\ref{stab}--\ref{post} study stability and variations of the objective.
+
+\subsection{Five coordinates and four supporting rows}
+Write \(\bar i=3-i\), and put
+\begin{align*}
+ p&=\ip{R+C}/4,&d&=\ip{D},& x&=\ip{(R+C)D}/4,\\
+ \ell&=\tfrac14\sum_{ij}\ip{P_i(I-B_{ij})+Q_jB_{ij}},&
+ r&=\tfrac18\sum_{ij}\ip{P_{\bar i}B_{ij}+Q_{\bar j}(I-B_{ij})}.
+\end{align*}
+Thus \(J=4x-d-4\ell\). The group \(\cG\) of order eight is generated by the row and column flips, with the corresponding exchanges of the active Alice labels, and the interchange of Alice's settings accompanied by \(B_{ij}\mapsto I-B_{ji}\). It fixes \(D\), the five coordinates and \(\cD\). In a group average each active Alice marginal equals \(p\), the grid marginals equal \(1/2\), and all active Alice events have joint probability \(x\) with \(D\). For \(B_{ij}\), the four joint entries in the order \(P_i,P_{\bar i},Q_j,Q_{\bar j}\) are
+\[
+             p-\ell/2,\quad r,\quad \ell/2,\quad p-r .
+\]
+Indeed the setting interchange takes a matched entry to the complement of its partner. This and the definitions of \(\ell,r\) give the four entries.
+
+The subscripts on the four affine functions below agree with the labels in the code.
+\begin{equation}\label{rows}
+ F=(F_6,F_7,F_{10},F_{24})
+  =(2\ell+d-3x,\ 3\ell+2r+d-4x,\ p+3\ell-r+d-4x,\ 1-4p+4\ell).
+\end{equation}
+
+\begin{lemma}\label{local}
+Every behavior in \(\cD\) has \(F\ge0\) componentwise. Among group-invariant behaviors with \(F=0\) the coordinates are
+\begin{equation}\label{line}
+ z(j)=(3/4-3j,\ 1/2-3j,\ 1/4-j,\ 2-9j,\ 1-5j),\qquad j=J,
+\end{equation}
+in the order \(p,\ell,r,d,x\). Every point on this line with \(1/8\le j\le1/6\) belongs to \(\cD\).
+\end{lemma}
+\begin{proof}
+In homogeneous coordinates we begin with
+\(a=(1,P_1,P_2,Q_1,Q_2)\) followed by the five blocks \(aB_{11},aB_{12},aB_{21},aB_{22},aD\). The entries denote probabilities. Put a hat on a behavior to indicate deletion of one block. The first three rows below apply to the deletion of \(B_{11}\). The last applies to the deletion of \(D\). Each row is a functional \(w\) in the resulting 25 coordinates. Five-tuples refer to consecutive blocks in the retained order.
+\[
+\setlength{\arraycolsep}{2.6pt}
+\begin{array}{c|rrrrr}
+ &a&1&2&3&4\\\hline
+ 6 &(0,-1,-1,0,0)&(0,1,0,0,-1)&(0,0,0,0,0)&(0,0,1,0,-1)&(-1,1,1,0,1)\\
+ 7 &(0,-1,-2,-1,0)&(0,1,0,0,-1)&(0,0,1,-1,0)&(0,-1,1,1,-1)&(-1,1,1,1,1)\\
+ 10&(0,-1,-2,0,0)&(0,1,0,-1,-1)&(0,0,1,-1,0)&(0,0,1,0,-1)&(-1,1,1,1,1)\\
+ 24&(-1,-1,-1,1,1)&(0,1,0,-1,0)&(0,1,0,0,-1)&(0,0,1,-1,0)&(0,0,1,0,-1)
+\end{array}
+\]
+The four rows are checked in \texttt{deletion.py}. For each Alice deterministic pair evaluate the first block and add the positive parts of the other four block evaluations. The resulting maximum over Bob's bits is nonpositive for all nine pairs. Substitution on the group average gives \(w\widehat z=-F_i(z)\), where the argument on the left is averaged before deletion. Thus \(F_i\) is the average of eight nonnegative linear forms on \(\cD\). The script \texttt{lift.py} expands this identity on all 30 coordinates.
+
+For clarity, the known deletion-local nonsignalling bound of~\cite[Theorem 3.2]{yq} follows directly in these coordinates. Substituting~\eqref{rows} gives
+\[
+       \frac16-J=\frac{F_7+2F_{10}+\ell}{3}+\frac{F_{24}}6\ge0 .
+\]
+The inequality uses only \(\cD\) and nonnegativity of the losses. Yang and Qian~\cite[Sec.~3.3]{yq} give both \(z(1/6)\) and its two deletion models below. We scale their tables from total mass \(12\) to \(24\). The couplings at \(1/8\) then give feasibility along the segment by interpolation.
+
+Equation~\eqref{line} follows by elimination. At \(j=1/6,1/8\) the homogeneous coordinates \((1,p,\ell,r,d,x)\) are respectively
+\((12,3,0,1,6,2)/12\) and \((8,3,1,1,7,3)/8\).
+Here are explicit local models for both endpoints. Each nine-digit word lists the entries of a \(3\times3\) matrix in row order. Its row and column labels are \(0,1,2\), with \(0\) the default Alice output. The first matrix \(M\) has mass \(24\) at \(1/6\) and \(16\) at \(1/8\). The four remaining matrices \(N_y\) follow the surviving order in \(B_{11},B_{12},B_{21},B_{22},D\).
+\[
+\setlength{\arraycolsep}{3pt}
+\begin{array}{cc|ccccc}
+j&\text{deleted}&M&N_1&N_2&N_3&N_4\\ \hline
+1/6&B_{11}&426240600&400240200&004200600&220020600&004040400\\
+1/6&D&066600600&004600200&040600200&004200600&040200600\\
+1/8&B_{11}&202042222&100041200&100002212&100020221&002042222\\
+1/8&D&022222222&001212101&010221110&001101212&010110221
+\end{array}
+\]
+Each \(0\le N_y\le M\) entrywise. Dividing the row and column sums by the total mass of \(M\) gives the corresponding Alice marginals for \(M\) and joint probabilities with Bob's yes event for \(N_y\). Sample a pair \((s,t)\) according to \(M\) divided by its mass. On a positive cell, let Bob answer yes with probability \(N_y(s,t)/M(s,t)\). Row and column flips give the remaining deletions. Convex interpolation now proves the assertion. The programs \texttt{couplings.py} and \texttt{independent\_classical.py} check the printed models and independently construct endpoint certificates by integer maximum flow, respectively.
+\end{proof}
+
+\section{The algebraic value and a realizing mixture}\label{rootsec}
+For \(\lambda=(a,b,c,h)\) let \(L_\lambda=J+\lambda\cdot F\). Its coefficients on \((1,p,\ell,r,d,x)\) are
+\begin{align*}
+ (k,p_0,l_0)&=(h,c-4h,-4+2a+3b+3c+4h),\\
+ (r_0,d_0,x_0)&=(2b-c,-1+a+b+c,4-3a-4b-4c).
+\end{align*}
+Define Alice operators
+\begin{align*}
+ T&=kI+p_0(R+C)/4+l_0R/2+r_0 C/4,\\
+ G_{ij}&=l_0(Q_j-P_i)/4+r_0(P_{\bar i}-Q_{\bar j})/8,\qquad
+ G_*=d_0I+x_0(R+C)/4.
+\end{align*}
+With \(B_*=D\), the support operator is \(T+\sum_y G_y B_y\).
+Write a real state as \(\vecs(S)/\norm S_\FF\) using row-major vectorization. A product \(A\otimes B\) sends \(S\) to \(ASB^\top\). For fixed Alice projections and state, maximization over Bob gives
+\begin{equation}\label{fi}
+ f=\frac{\tr(S^\top T S)+\sum_y\tr((S^\top G_y S)_+)}
+          {\tr(S^\top S)} .
+\end{equation}
+The plus sign denotes the positive part of a self-adjoint matrix. Bob uses the positive spectral projections. This follows by diagonalizing each coefficient of Bob's effect.
+
+For a listed vector use the rank-one orthogonal projection onto its span. A zero vector denotes the zero effect. The three branches defining \(f_1,f_2,f_3\) are as follows. Parameters are local to each line.
+\begin{enumerate}
+\item \(P:(0,1,\pm1)\), \(Q:(1,-u,0),(0,0,1)\), with
+\(S=\left(\begin{smallmatrix}1&0&0\\v&w&0\\0&0&z\end{smallmatrix}\right)\).
+\item \(P:(0,1),0\), \(Q:(1,\pm1)\), with \(S=\operatorname{diag}(1,u)\).
+\item \(P:e_3,e_4\), \(Q:(1,0,u,-u),(0,1,-u,-u)\), with
+\(S=\left(\begin{smallmatrix}1&0&0&0\\0&1&0&0\\-v&v&w&0\\v&v&0&w\end{smallmatrix}\right)\).
+\end{enumerate}
+Let \(\theta_3=1-\theta_1-\theta_2\) and
+\(\Phi=\theta_1 f_1+\theta_2 f_2+\theta_3 f_3\).
+The variables in order are the four, one and three shape parameters just listed, then \(\theta_1,\theta_2,a,b,c,h\).
+
+\begin{lemma}\label{algebraic}
+The equation \(\nabla\Phi=0\) has a unique solution \(t_*\) in the closed cube of radius \(10^{-27}\) in the maximum norm centered at the rational vector in Appendix~\ref{arithmetic}. All mixture weights and prices are strictly positive. Define
+\[
+                 \beta=\Phi(t_*),\qquad \lambda_*=(a,b,c,h)(t_*).
+\]
+These are real algebraic and \(\beta\) satisfies the enclosure of Theorem~\ref{main}. The average over \(\cG\) of the three strategies mixed with weights \(\theta_i(t_*)\) is a feasible realization of \(J=\beta\).
+\end{lemma}
+\begin{proof}
+The interval verification of existence, uniqueness and all strict signs is detailed in Appendix~\ref{arithmetic}. Each spectral cut avoids zero. The functions and derivatives are semialgebraic over the rationals on this cube. The unique solution in this rational box is algebraic, for its singleton coordinate projections are semialgebraic over the rationals by the projection theorem for semialgebraic sets \cite{bcr}. The weight equations imply \(f_1=f_2=f_3=\beta\). The price derivatives of \(\Phi\) are precisely \(F\) of the mixture. Indeed the derivative of \(\tr H_+\) is the trace pairing with the positive spectral projection when \(0\notin\operatorname{spec}H\). The group average preserves \(F,J\), so the average has \(F=0\), score \(\beta\), and belongs to \(\cD\) by Lemma~\ref{local}. After equivalent copies are identified, the three orbits contribute four, four and one strategies, respectively, as shown in Lemma~\ref{stationary}.
+\end{proof}
+
+
+\section{Stationary points and the common kernel}
+From now on let \(L=L_{\lambda_*}\). We first derive exact identities needed before any positivity test.
+
+\begin{lemma}\label{stationary}
+At each of the three strategies the derivative of the homogeneous deficit \(\beta\norm S_\FF^2-\norm S_\FF^2 L\) is zero under arbitrary real state variations and independent orthogonal rotations of \(Q\) and of the five Bob measurements. Up to local orthogonal equivalence the three group orbits contain respectively four, four and one representatives. Each local tuple of the nine representatives is irreducible over \(\CC\), and the tuples on either given side are pairwise inequivalent.
+\end{lemma}
+\begin{proof}
+The matrices \(S\) are invertible. After Bob optimization the state enters through \(\rho=SS^\top/\tr(SS^\top)\). This follows by the polar decomposition. The optimum is smooth and the derivative agrees with the derivative obtained by holding the maximizing Bob tuple fixed. Bob rotations separately have zero derivative. Keep the first Alice measurement fixed and vary the second and \(\rho\). For a finite group fixing the base point, a differential invariant under the group has the same value on a tangent vector and its group average.
+
+For the first branch use \(\operatorname{diag}(1,1,-1)\) together with the row flip. The invariant density matrices have block sizes \(2,1\), hence three real parameters at trace one. Of the two lines for \(Q\), only the first can vary, in the first coordinate plane. For the second branch use \(\operatorname{diag}(1,-1)\) together with the column flip. An invariant density is diagonal and the rotation of \(Q\) changes sign. These invariant directions are covered by the parameters of the corresponding branches, using positive Cholesky diagonals for the density.
+
+For the third branch put
+\[
+ O=2^{-1/2}\begin{pmatrix}1&-1\\-1&-1\end{pmatrix},\qquad
+ A_0=(1+2u^2)^{-1/2},\qquad A_1=\sqrt2 u A_0 .
+\]
+The frames of the active lines are \(\binom0I,\binom{A_0 I}{A_1 O}\).
+All two-by-two signed permutation matrices \(K\) act by
+\(\operatorname{diag}(K,OKO^\top)\), with the induced label flips. Both blocks are signed permutations. These transformations fix \(\rho\), as is seen from the lower left block \(-\sqrt2 v O\) of \(S\). Identifying the bottom plane by \(O\) gives two copies of \(K\). A diagonal sign change and a transposition give, after conjugation by \(O\), a signed transposition and a diagonal sign change, respectively. The commutant of the signed permutations is scalar. Thus an invariant symmetric density is a symmetric two-by-two matrix tensored with \(I_2\), with two parameters after normalization. Locally choose unit vectors on both moving lines by positive overlap with their reference vectors. The resulting lift to frames is equivariant with the original column signs. An invariant frame derivative intertwines \(K\) with its two copies. Its two scalar coefficients satisfy one normalization equation. This accounts for the \(u\) direction and the two density parameters. In all three cases the positive mixture weights and the shape derivatives of \(\Phi\) therefore give full real stationarity. Equivalently one may differentiate the optimized score after normalizing the state. The invertible matrices \(S\) parametrize all nearby positive real densities by \(SS^\top/\norm S_\FF^2\). The scale direction follows from \(f_i=\beta\).
+
+Here is the exact orbit count. Denote a relabeling by a bit mask, with bit \(4\) for interchange followed by bits \(2,1\) for row and column flips. Use the lists
+\[
+       (0,1,4,6),\qquad(0,2,4,5),\qquad(0).
+\]
+The first two branch symmetries above identify the pairs differing by the corresponding stabilizer on the right. In the third branch the signed permutations generate both flips. The orthogonal involution
+\[
+       \begin{pmatrix}-A_1 O&A_0 I\\ A_0 I&A_1 O\end{pmatrix}
+\]
+interchanges the two frames. We justify why this also identifies the entire strategy.
+
+For the listed tuples, \texttt{rigidity.py} checks the following small matrices. For either party let \(M_y,N_y\) denote corresponding projections in two tuples, including all outcomes. Form
+\[
+ K_{MN}=\sum_y (M_y\otimes I-I\otimes N_y)^\top
+                        (M_y\otimes I-I\otimes N_y).
+\]
+For distinct representatives \(K_{MN}>10^{-9}I\). For equal representatives the same test passes on the principal submatrix obtained by deleting the first coordinate. Since the identity intertwines a tuple with itself, its commutant is scalar. These tests use real matrices and also determine the complex nullities.
+
+For fixed Alice consider \(H_y=S^\top G_y S\) and \(E_y=\id_{(0,\infty)}(H_y)\). State stationarity gives
+\[
+ S^\top(\beta I-T)S=\sum_y H_y E_y=\sum_y (H_y)_+.
+\]
+For a competing real state \(S Z\) and Bob projections \(E'_y\) the homogeneous deficit is consequently
+\[
+ \sum_y\left(\norm{(H_y)_+^{1/2}Z(I-E'_y)}_\FF^2+
+              \norm{(-H_y)_+^{1/2}ZE'_y}_\FF^2\right).
+\]
+In particular any other real square realization of equal value with that Alice tuple satisfies \(E_y Z=Z E'_y\), since none of the \(H_y\) has a zero eigenvalue. Hence \(ZZ^\top\) commutes with all \(E_y\), and is scalar. With equal normalizations the two states differ by an orthogonal transformation on Bob's side that also identifies the measurements. This applies to the transformed third branch after aligning its Alice tuple. It also applies to the stabilizers in the first two branches. The positive tests on distinct tuples exclude any additional identifications.
+\end{proof}
+
+\subsection{The word coordinates}
+We may use projections for the upper bound. For a POVM with column isometry \(V=(\sqrt{E_j})_j\), the block matrix
+\(\left(\begin{smallmatrix}0&V^*\\V&I-VV^*\end{smallmatrix}\right)\)
+is a self-adjoint unitary. Conjugating the output coordinate projections, with the original summand added to one outcome, dilates the POVM. Use a separate initialized ancilla for each setting. The square roots of the effects commute with the opposite algebra by continuous functional calculus. The dilations of opposite parties therefore commute. Compress first in Alice's ancilla, on which the dilated Bob projection acts trivially. This gives the original Alice effect times the dilated Bob projection. Compression in Bob's ancilla recovers the joint effect. Only the measured probabilities require this identity. Longer words are evaluated after dilation. In the spatial model this procedure preserves the Schmidt rank of a vector.
+
+Use the Alice letters \(R,X=P_1-P_2,C,Y=Q_1-Q_2\) numbered \(0,1,2,3\), and Bob reflections \(b_{ij}=2B_{ij}-I,\ b_*=2D-I\) numbered \(0,\ldots,4\) in row order. In a word put Alice's letters before Bob's. Each run of the first Alice setting reduces to \(R\) or \(X\) according to the parity of the occurrences of \(X\), and similarly for the second. Repeated adjacent equal Bob letters cancel. The adjoint reverses both subwords. These operations hold in every representation considered here.
+
+Write \(m(U,V)\) for the real part of the averaged moment of a pair of subwords. We order the six moments as
+\begin{align}
+ &(m(I,I),m(I,b_*),m(R,I),m(R,b_{11}),m(R,b_*),m(X,b_{11}))\notag\\
+ &\hspace{22mm}=(1,2d-1,2p,2r-\ell,4x-2p,2p-\ell-2r).\label{low}
+\end{align}
+These follow from the joint entries in Section 1. Let \(b\) now denote the coefficient vector of \(\beta-L\), without the earlier use of \(b\) for an individual price. Its coefficients on~\eqref{low} are
+\begin{equation}\label{coeff}
+ \left(\beta-k-\tfrac{d_0}2,-\tfrac{d_0}2,
+ -\tfrac{p_0}2-\tfrac{l_0}2-\tfrac{r_0}4-\tfrac{x_0}4,
+ \tfrac{l_0}2-\tfrac{r_0}4,-\tfrac{x_0}4,\tfrac{l_0}2+\tfrac{r_0}4\right).
+\end{equation}
+
+The data file \texttt{core.json} defines five lists \(V^{(s)}\) of real word polynomials and five symmetric integer matrices \(X_s\). A triple \([v,A,B]\) contributes \(v\) times the pair of subwords \(A,B\). The block sizes are
+\[
+                    79,\quad 77,\quad 75,\quad 75,\quad 152 .
+\]
+Adjoin the setting interchange of the last list for purposes of spanning. The resulting 610 polynomials have mutually orthogonal nonzero coefficient rows on their 610 distinct raw words \(\cW\), including the identity. Their degrees are at most five. Only the original five lists are needed in the averaged squares.
+
+For a block matrix \(G=(G_s)\) let \(\cS(G)\) be the group average of
+\[
+             \sum_s\sum_{i,j}(G_s)_{ij}\,(V^{(s)}_i)^* V^{(s)}_j .
+\]
+For real symmetric blocks we take the Hermitian part of each word. Identify signed images under \(\cG\) and adjoint, discarding sign-reversing stabilizers. For a reduced word \(w\) the coordinate stands for \(\frac1{8}\sum_{g\in\cG}g((w+w^*)/2)\), in the algebra itself. A negative stabilizer makes this zero. Otherwise take the least pair of integer tuples, using lexicographic order, and multiply the entry by the sign of the transformation. Keep precisely the representatives with a nonzero coefficient in at least one ordered polynomial product after collection. This convention folds adjoints only after Hermitian symmetrization. It does not impose any reality assumption on a competing state. The map of coefficients is \(A^\top\vecs G\), where
+\[
+       A\in\mathbb Z^{46524\times5222},\qquad
+       \#\{(i,j):A_{ij}\ne0\}=191868 .
+\]
+Each column of \(A\) reshapes to symmetric blocks. The six coefficients of~\eqref{coeff} are placed in these coordinates with their orbit signs. All other coefficients of \(b\) vanish. Both the triangular and ordered product expansions are checked. No independence of the resulting operators in a particular representation is needed.
+
+\subsection{Annihilation and the missing equations}
+Evaluate a polynomial on the three branch states under all eight relabelings. This is a real linear map into a direct sum of vector spaces. By Lemma~\ref{stationary} its rank is at most \(4\cdot9+4\cdot4+16=68\). The following table describes each list. Signs refer respectively to the row flip, the column flip and the interchange. A dot means that the interchange takes the list to its partner.
+\[
+\begin{array}{c|rrrrrr}
+ s&1&2&3&4&5&\text{partner}\\\hline
+ \text{signs}&(+,+,+)&(+,+,-)&(-,-,+)&(-,-,-)&(+,-,\cdot)&(-,+,\cdot)\\
+ \text{size}&79&77&75&75&152&152\\
+ \text{rank}&9&9&8&8&17&17
+\end{array}
+\]
+The evaluation map is equivariant for the permutation of relabelings, an orthogonal action. The first four images and the last two are pairwise orthogonal whenever a flip or interchange has opposite eigenvalues on them. This separates every pair. For each of the first five lists, form the matrix whose rows are the vector evaluations at the three branches and their setting interchanges, concatenated across the six inputs. Select respectively \(9,9,8,8,17\) columns \(U_s\) with \(U_s^\top U_s>0\). The omitted partner has the same rank as list five. These lower bounds sum to 68, so they are exact even with all relabelings included. Thus
+\[
+           P_s=I-U_s(U_s^\top U_s)^{-1}U_s^\top
+\]
+projects onto the space of coefficients annihilating every reference vector. Write \(\cP\) for the self-adjoint orthogonal projection on block matrices sending \(G_s\) to \(P_sG_sP_s\), also used in vectorized coordinates.
+
+We use zero-based indices. Let \(I_0\) be the complement of the set
+\[
+\begin{split}
+ O_0=\{&0,8,26,38,139,256,257,339,392,432,452,559,757,\\
+       &2534,3791,3886,3974,4987\}.
+\end{split}
+\]
+\begin{lemma}\label{compat}
+If \(\cP G=G\) and \(A^\top\vecs G=b\) on \(I_0\), the equality holds on all 5222 coordinates.
+\end{lemma}
+\begin{proof}
+Take the homogeneous real averaged moments of a branch, using its unnormalized state \(S\) even on the constant coordinate. Differentiate with respect to all real entries of \(S\), to simultaneous rotations of \(Q_1,Q_2\), and to separate rotations of the five Bob projections. Every such moment derivative \(d\) satisfies \(d^\top b=0\) by Lemma~\ref{stationary} and invariance of \(L\). The derivatives use \(b\) fixed, including \(\beta\) and the four prices. In particular the constant moment is \(\norm S_\FF^2\), not a fixed scalar during these variations. It also satisfies \(d^\top A^\top\vecs G=0\). Indeed, in each product of two projected polynomial evaluations both vector factors vanish at the branch, including each relabeling. The product rule gives zero even for indefinite \(G\).
+
+The restrictions of these derivatives to \(O_0\) span \(\RR^{18}\). To verify this, use the elementary skew generators \(e_i e_j^\top-e_j e_i^\top\) and the derivatives of \(\tr S^\top U S V^\top\). The code sums over the eight relabelings without dividing by eight. A selected 18-row minor has absolute determinant greater than \(3.8\cdot10^{18}\) in the reference run. The nonsingularity test is repeated using the product rule at each letter in place of the trace-gradient formula. The residual is supported on \(O_0\) and is orthogonal to the entire restricted space. It must vanish.
+\end{proof}
+
+
+\section{An exact sum of squares}
+Let \(A_I\) be the submatrix of \(A\) with columns in \(I_0\). Put
+\[
+ G_s^0=2^{-60}P_s X_s P_s,\qquad
+ r=b-A^\top\vecs G^0,\qquad H=A_I^\top\cP A_I .
+\]
+The metric on block matrices is the sum of their Frobenius inner products, counting both off-diagonal entries.
+
+\begin{lemma}\label{est}
+The exact algebraic data satisfy
+\begin{align}
+ G_s^0+I-P_s&>5\cdot10^{-12}I\quad(1\le s\le5),\label{marg}\\
+ \norm{r}_2&<4\cdot10^{-15},\qquad H>10^{-6}I_{5204}.\label{normal}
+\end{align}
+\end{lemma}
+\begin{proof}
+For~\eqref{marg}, subtract the stated margin. Use approximate eigenvectors as the columns of a real dyadic square matrix \(V\) and check that the congruence by \(V\) is strictly diagonally dominant with positive diagonal using interval arithmetic. This also proves \(V\) nonsingular. For the residual, use the entire sparse integer matrix and bound the sum of squares of the 5222 entries using intervals. The resulting norm is below \(3.527\cdot10^{-15}\). The large matrix estimate is proved by the integer computation in Appendix~\ref{integer}.
+\end{proof}
+
+\begin{theorem}\label{sos}
+The support inequality \(L\le\beta\) holds in every commuting-operator realization, without any deletion condition. An exact algebraic Gram matrix for its deficit is specified by
+\begin{equation}\label{correct}
+             \vecs G=\vecs G^0+\cP A_I H^{-1}r_{I_0}.
+\end{equation}
+It satisfies \(G_s\succeq10^{-12}P_s\) and \(G_s=P_sG_sP_s\).
+\end{theorem}
+\begin{proof}
+Each block in the correction is symmetric. Its total squared Frobenius norm equals \(r_{I_0}^\top H^{-1}r_{I_0}\), since \(\cP^2=\cP=\cP^\top\). Thus the total norm is strictly less than \(4\cdot10^{-12}\), smaller than the available margin on every range. The correction preserves the complementary kernels. Equation~\eqref{correct} gives the required coefficients on \(I_0\) by multiplication with \(A_I^\top\). Lemma~\ref{compat} supplies the other eighteen coordinates. Hence the Hermitian polynomial identity
+\[
+                        \beta I-\mathcal L=\cS(G)
+\]
+holds after the stated projection and commutation reductions, where \(\mathcal L\) represents \(L\). Of the 5222 orbit coefficients, six are the low coefficients in~\eqref{coeff}. The other 5216 cancel identically. This conclusion uses the exact linear solve and the derivative relations. No residual is discarded. The right-hand side is an average of sums of Hermitian squares, so it is positive on arbitrary Hilbert spaces.
+\end{proof}
+
+For \(z\in\cD\cap\mathcal Q_{\rm com}\), Lemma~\ref{local} and the positive prices give \(J(z)\le L(z)\le\beta\). The averaged operator identity is valid on every input state. The averaging used to exhibit an optimizer imposes no symmetry on a competing behavior. This proves the quantum value assertion of Theorem~\ref{main} together with Lemma~\ref{algebraic}. The word degrees also give finite convergence of the full projective moment relaxation \cite{npa} through degree five on each side of the Gram pairing, with the deletion conditions imposed on the behavior. We make no assertion of minimal degree.
+
+\section{Equality without symmetry assumptions}\label{rigid}
+Let \(n_i\) be the local dimensions of the nine representatives and set
+\[
+  \cE=\bigoplus_{i=1}^9\CC^{n_i}\otimes\CC^{n_i},\qquad
+  \eta=\bigoplus_i\psi_i,
+\]
+where each \(\psi_i\) is its own normalized state, so \(\norm\eta=3\). Let \(\pi\) denote the direct sum of the nine tuples of letters, and let
+\[
+             E:\CC^{\cW}\longrightarrow\cE,\qquad
+             E e_w=\pi(w)\eta.
+\]
+The rank computation gives \(\ran E=\cE\). For each generator \(t\), let \(\cW_t\) consist of those words \(w\in\cW\) for which the reduced product \(tw\) again lies in \(\cW\). A further rank test gives
+\begin{equation}\label{close}
+ \begin{array}{c|rrrrrrrrr}
+ t&R&X&C&Y&b_{11}&b_{12}&b_{21}&b_{22}&b_*\\\hline
+ \#\cW_t&378&346&378&346&210&210&210&210&258\\
+ \operatorname{rank} E|_{\CC^{\cW_t}}&68&68&68&68&68&68&68&68&68
+ \end{array}
+\end{equation}
+For each generator \texttt{rigidity.py} selects 68 word images and verifies the Gram pivots and a nonzero determinant by ball arithmetic. Different generators may use different subsets.
+
+\begin{lemma}\label{eq}
+The face exposed by \(L\) in \(\mathcal Q_{\rm com}\) is the simplex spanned by the nine representative behaviors. In \(\cD\cap\mathcal Q_{\rm com}\), the invariant behavior of Lemma~\ref{algebraic} is the unique maximizer of \(J\).
+\end{lemma}
+\begin{proof}
+First take projections on a Hilbert space with a vector \(\xi\) and representation \(\sigma\). A state on the commuting algebra can also be put in this form by the cyclic representation. Define \(De_w=\sigma(w)\xi\), temporarily using \(D\) for this map. If equality holds, every relabeled projected polynomial in the squares annihilates \(\xi\), by the positive margin of Theorem~\ref{sos}. In the six lists these relations have total dimension
+\[
+         (79-9)+(77-9)+2(75-8)+2(152-17)=542=610-68 .
+\]
+The partner relations come from the interchange, and the coefficient rows are independent across the six lists. They therefore exhaust \(\ker E\). It follows that \(D=T_0 E\) for a linear map \(T_0:\cE\to\cH\).
+
+Define \(M_te_w=e_{\operatorname{red}(tw)}\) on \(\CC^{\cW_t}\) only. On this domain \(EM_t=\pi(t)E\) and \(DM_t=\sigma(t)D\). Thus \(T_0\pi(t)E e_w=\sigma(t)T_0 E e_w\) for \(w\in\cW_t\). Equation~\eqref{close} extends this identity to all of \(\cE\). Consequently \(T_0^*T_0\) commutes with the reference tuple. The two irreducible local tuples generate full matrix algebras on each summand and the summands are inequivalent by Lemma~\ref{stationary}. Thus
+\[
+                  T_0^*T_0=\bigoplus_i r_i I,\qquad r_i\ge0 .
+\]
+To see the block statement directly, an off-diagonal intertwiner would give, by taking matrix elements in the other factors, a nonzero intertwiner of inequivalent local tuples. On a diagonal block, commuting with both local full matrix algebras forces a scalar. The identity word gives \(\xi=T_0\eta\) and \(\sum_i r_i=1\). All its moments are the corresponding mixture. Conversely each representative attains the support and arbitrary convex combinations do too.
+
+Write \(z_i\) for the nine behaviors and \(N\) for the 32 rows obtained by taking all eight labeled copies of each negated row in Lemma~\ref{local}, embedded in the original coordinates. If a support maximizer is in \(\cD\) and has \(J=\beta\), then \(F=0\), hence \(Nz=0\). Form the matrix with columns \((1,Nz_i)^\top\), where we regard \(Nz_i\) as an array of 32 entries. The interval determinant test in \texttt{rigidity.py} gives a nonsingular nine-row minor. Thus the \(z_i\) are affinely independent, and the only admissible weights for \(J=\beta\) are
+\begin{equation}\label{weightseq}
+ r_*=(\theta_1/4,\theta_1/4,\theta_1/4,\theta_1/4,
+       \theta_2/4,\theta_2/4,\theta_2/4,\theta_2/4,\theta_3)
+\end{equation}
+by the known invariant mixture. This proves uniqueness before averaging.
+\end{proof}
+
+\emph{Why the quantum hypothesis matters.}
+Let \(z_0\) be local with Alice always returning the default output, Bob answering yes with probability \(1/2\) on the grid and always no on \(D\). Then \(J(z_0)=0\) and \(F_{24}(z_0)=1\). By Lemma~\ref{local},
+\[
+       \widetilde z=6\beta\, z(1/6)+(1-6\beta) z_0\in\cD .
+\]
+It has \(J(\widetilde z)=\beta\) but \(F_{24}(\widetilde z)=1-6\beta>0\). Thus the same score occurs elsewhere in \(\cD\), whose maximum is \(1/6\). The positive price of \(F_{24}\) excludes \(\widetilde z\) from \(\mathcal Q_{\rm com}\).
+
+\begin{proof}[Proof of the dimension assertions of Theorem~\ref{main}]
+Consider a pure spatial realization after local dilation. On each nonzero summand the map \(T_0/\sqrt{r_i}\) is an isometric intertwiner. In the actual Alice space take the closed span of the ranges of all intertwiners from Alice's \(i\)-th tuple. For two intertwiners \(U,V\), the product \(U^*V\) is scalar on equal types and zero across different types. This follows by taking adjoints for the self-adjoint generators and using Lemma~\ref{stationary}. Consequently these subspaces are orthogonal copies of \(\CC^{n_i}\otimes K_{A,i}\) with the tuple acting on the first factor. The same holds on Bob's side. For clarity, the local intertwiner space carries the inner product defined by \(U^*V=\langle U,V\rangle I\). The map \(v\otimes U\mapsto Uv\) extends isometrically onto the indicated closed span. Taking partial matrix elements on the other side shows that the joint intertwiner has range in the product of the corresponding two subspaces. In those coordinates it intertwines the full matrix algebra of the joint reference block, hence is the identity tensored with a unit vector in the multiplicity spaces. The state therefore has the form
+\[
+             \bigoplus_{i:r_i>0}\sqrt{r_i}\,\psi_i\otimes\xi_i
+\]
+up to local isometries and the order of factors. In particular all weights in~\eqref{weightseq} are positive, and the local supports for distinct \(i\) are mutually orthogonal. Schmidt ranks add across these summands. Each \(\psi_i\) has full local rank, so the least rank is \(4\cdot3+4\cdot2+4=24\). Taking all \(\xi_i\) scalar realizes the bound with block diagonal measurements.
+
+For a mixed realization, the block diagonal mixture has Schmidt number at most four. If a decomposition with all ranks at most three existed, each component of positive weight would maximize \(L\), since \(L\le\beta\) holds without deletion conditions. Its decomposition in the support simplex could have no four-dimensional type by the same rank argument. Affine independence and \(\theta_3>0\) rule this out for their mixture. The argument also gives a least rank cap of four when external classical randomization among pure strategies is free. If one counts the entire fixed local Hilbert spaces for a mixed realization, each has dimension at least 24 by purifying on the opposite side.
+\end{proof}
+
+
+\begin{corollary}\label{binary}
+Consider an arbitrary convex decomposition of the maximizing behavior into commuting behaviors. Count as restricted those components for which at least one Alice measurement is implementable by a local random choice of a binary POVM followed by stochastic classical postprocessing. The largest possible total weight of restricted components is \(\theta_2\), approximately \(0.1299058562\). The other components must carry weight at least \(1-\theta_2\).
+\end{corollary}
+\begin{proof}
+Almost every component maximizes \(L\), since \(\beta-L\) is nonnegative and has integral zero. In a discrete decomposition this holds for every component of positive weight. For a restricted component, first write the simulated POVM as a mixture of at most nine POVMs. Resolve each stochastic map into deterministic maps \(f:\{0,1\}\to\{0,1,2\}\), using the product of the two output distributions. Group by \(f\) and conditionally average the binary yes effect in each group of positive weight. The weak average is an effect in the commutant of Bob's algebra. Its complement supplies the no effect. Applying each fixed map and mixing recovers the original POVM. This reduction precedes passage to a cyclic representation.
+
+Now dilate the two parties on separate ancillas and take the cyclic space of the state. The proof of Lemma~\ref{eq} identifies this space with the direct sum of its active reference blocks. Bob's tuples are irreducible and pairwise inequivalent. Hence on this finite sum Bob generates the direct sum of the algebras \(I\otimes M_{n_i}(\CC)\) by the bicommutant theorem. Each reference vector has full Schmidt rank. Applying Bob's algebra alone to the state therefore spans the cyclic space.
+
+These operations leave Alice's ancilla in its initial state. Thus on each active block the compression of Alice's original POVM, amplified by Bob's ancilla, agrees with the corresponding reference projection-valued measurement. A binary simulation also compresses to that block. Each resulting measurement misses at least one of the three outcomes. But a projection-valued measurement is extreme among POVMs. Indeed, each positive summand of an effect must vanish on the kernel of its average projection, and normalization then forces equality on its range. This argument applies almost surely to integral mixtures in the finite-dimensional block.
+
+All three projections are nonzero at both settings in the three- and four-dimensional types. Hence only the two-dimensional types can occur in a restricted component. Integrating the affine barycentric coordinates of the simplex bounds their total weight by \(\theta_2\) via~\eqref{weightseq}. Conversely each two-dimensional representative has a missing outcome and admits the required simulation. The reference mixture attains the bound.
+\end{proof}
+
+\section{Optimal stability exponents}\label{stab}
+Denote the unique maximizing behavior by \(z_*\), with all 30 homogeneous entries retained. Norms on these coordinates are Euclidean. The constants in this section are independent of the realization.
+
+\begin{theorem}\label{sharp}
+For commuting behaviors \(z\in\cD\) put \(\delta=\beta-J(z)\). Then
+\[
+   0\le F_i(z)\le \delta/\lambda_{*,i},\qquad
+   \norm{z-z_*}\le C\sqrt{\delta}
+\]
+for a finite constant \(C\). Let \(\mathcal T=\{v:v_0=0,\ Nv=0,\ J(v)=0\}\) in homogeneous coordinates, using the linear extension of the score. This space has dimension 11. For every nonzero \(v\in\mathcal T\) there is a real analytic finite-dimensional feasible curve with
+\[
+       z(t)=z_*+tv+O(t^2),\qquad \beta-J(z(t))=\Theta(t^2).
+\]
+In particular the square-root order for the full behavior is sharp. Every linear statistic vanishing on \(\mathcal T\) changes by at most \(O(\delta)\), including the five invariant coordinates.
+\end{theorem}
+\begin{proof}
+Put \(s=\beta-L(z)\). The support inequality gives \(s+\lambda_*\cdot F(z)=\delta\), and all terms on the left are nonnegative. In particular \(Nz=O(\delta)\) by the nonnegative eight-term averages.
+
+Use the evaluation maps of Lemma~\ref{eq}. The same 542 fixed independent relations span \(\ker E\). For each unit basis vector of projected coefficients in any list the norm of the evaluated relation is at most \(\sqrt{8s/10^{-12}}\), by the sum of squares and the margin. Passing to the fixed raw word coordinates therefore gives \(\norm{D|_{\ker E}}=O(\sqrt s)\). Fix a right inverse \(R_E\) of \(E\) and set \(T_0=D R_E\). Then
+\[
+       \norm{D-T_0 E}=O(\sqrt s),\qquad \norm{T_0}=O(1).
+\]
+The latter estimate uses that each raw word acts by a contraction. For each letter let \(R_t\) be a fixed right inverse of
+\(E|_{\CC^{\cW_t}}\), supplied by~\eqref{close}.  Set \(U=D-T_0 E\).
+On its own domain the multiplication identity gives
+\[
+ \sigma(t)T_0-T_0\pi(t)
+   =(U M_t-\sigma(t)U|_{\CC^{\cW_t}})R_t .
+\]
+The factors \(M_t,R_t\) are fixed matrices and
+\(\norm{\sigma(t)}\le1\), giving the required \(O(\sqrt{s})\) bound. Hence the commutators of \(T_0^*T_0\) with these letters are \(O(\sqrt s)\). In the fixed finite matrix space the joint commutator map is bounded below on the orthogonal complement of its kernel. Its kernel is precisely the block scalars. Orthogonal projection onto that kernel replaces each diagonal block by its normalized trace and discards all other blocks. Thus
+\[
+       T_0^*T_0=\bigoplus_i r_i I+O(\sqrt s),\qquad r_i\ge0.
+\]
+All observed probabilities are linear combinations of inner products of the identity and single-letter images. It follows that \(z=\sum_i r_i z_i+O(\sqrt s)\), including normalization. Applying the full-column-rank matrix in Lemma~\ref{eq} gives \(r-r_*=O(\sqrt s+\delta)\). This proves the first estimate by boundedness of the score range.
+
+For the converse we give details of the two finite rank tests. In each deletion, \texttt{faces.py} enumerates all \(3^2 2^4=144\) deterministic columns. At \(z(7/48)\) from~\eqref{line} the rational data in \texttt{active.json} provide successive supporting rows on the remaining columns, and a strictly positive convex combination of all columns finally retained. Hence the point lies in the relative interior of their face. The numbers of retained columns and homogeneous ranks are \(26,20\) for any grid deletion and \(32,24\) for deletion of \(D\). By Lemma~\ref{local} both endpoints of~\eqref{line} are feasible. Every interior point of the segment belongs to the relative interior of the same face for each deletion, by writing each interior point as a nontrivial mixture of the other and an endpoint. This includes \(z_*\).
+
+The pullbacks of the annihilators of these five column spans together have rank 17. Rational elimination checks that their span equals the row space of \(N\). Thus near \(z_*\) the normalized affine space \(Nz=0\) is contained in \(\cD\). Its dimension is 12 and fixing the score leaves 11, since the score varies on~\eqref{line}. The row span description also proves the last assertion of the theorem by linearity, since \(N(z-z_*)=O(\delta)\), and \(J(z-z_*)=-\delta\).
+
+For the second test independently vary the nine real state matrices and rotate the second Alice measurement and each Bob measurement in each block. Sum the homogeneous behavior vectors using the fixed positive weights~\eqref{weightseq}, initially using states of norm one. For state matrices \(S_i\) and initial weights \(r_i^*\), divide the whole sum by \(\sum_i r_i^*\norm{S_i}_{\FF}^2\) to obtain a behavior. Its mixing weights are proportional to \(r_i^*\norm{S_i}_{\FF}^2\), so independent radial variations are permitted before this single normalization. The unnormalized differential is annihilated by the homogeneous support deficit. Its rank is 29. The test in \texttt{sharp.py} certifies a nonzero 29-row and 29-column minor, with the independent positive factors on parameter directions omitted. Normalizing removes exactly the radial direction, obtained by simultaneous state scaling. The differential has rank at most 29 before normalization because every homogeneous strategy satisfies the supporting inequality with the homogeneous constant term and the differential of that deficit vanishes at equality. The derivative thus maps onto the normalized tangent hyperplane \(L(v)=0,\ v_0=0\), of dimension 28.
+
+Let \(u\) be the derivative of the invariant line~\eqref{line} in the full behavior coordinates. Then \(Nu=0,\ L(u)=J(u)=1\). Project along \(u\) onto the tangent hyperplane. The projected parameter map is a submersion, so it has a local real analytic section through the reference point by the inverse function theorem. Applying this section to \(tv\) in centered coordinates yields a physical curve
+\[
+                       z_*+tv+\alpha(t)u,\qquad \alpha(t)=O(t^2).
+\]
+It belongs to \(\cD\) for small \(t\) because \(N\) annihilates all three terms. Its score deficit is \(-\alpha(t)\). The established square-root bound gives \(-\alpha(t)\ge c_v t^2\) for sufficiently small \(t\) and some \(c_v>0\).
+\end{proof}
+
+In particular the nine-component support face is compatible with a unique constrained optimum. Its existence explains why a bound derived from the symmetric coordinates alone need not predict the correct order of the deviations of individual probabilities.
+
+\begin{corollary}
+Every nonconstant affine statistic on the normalized behavior space has sharp worst-case order \(\sqrt{\delta}\) if its linear part is nonzero on \(\mathcal T\), and \(\delta\) otherwise.
+\end{corollary}
+\begin{proof}
+In the first case take a direction where the linear part is nonzero and apply Theorem~\ref{sharp}. In the second case let \(h\) be the statistic. Alice's nine deterministic columns span \(\RR^5\) and Bob's 32 deterministic columns span \(\RR^6\), as seen by changing one output at a time from the default. Their tensor products thus span \(\RR^{30}\). Some deterministic local table \(y\) satisfies \(h(y)\ne h(z_*)\) and hence \(J(y)<\beta\) by uniqueness. The feasible mixture \(z=(1-t)z_*+ty\) gives
+\[
+       |h(z)-h(z_*)|=\frac{|h(y)-h(z_*)|}{\beta-J(y)}\,\delta .
+\]
+This attains the linear order.
+\end{proof}
+
+
+\section{The support cone and the first transitions}\label{prices}
+Let \(Q(\mu)\) denote the supremum of \(J+\mu\cdot F\) on the deletion-constrained quantum set in any of the three models. We compare \(\mu\) and \(\lambda_*\) componentwise, in the order \(6,7,10,24\).
+
+\begin{theorem}\label{price}
+For every real vector \(\mu\),
+\[
+                   Q(\mu)=\beta\quad\Longleftrightarrow\quad\mu\le\lambda_*.
+\]
+Throughout the closed region of equality the unique maximizer is \(z_*\). For each single row \(i\), with the other three coefficients set to zero, the value has a real analytic branch immediately to the right of the threshold. More precisely,
+\begin{equation}\label{transition}
+ Q((\lambda_{*,i}+\tau)e_i)
+       =\beta+\frac{\tau^2}{2K_{ii}}+O(\tau^3),\qquad \tau\downarrow0,
+\end{equation}
+where \(K\) is the bottom right \(4\times4\) submatrix of \(\Phi''(t_*)^{-1}\). The right-hand branch is attained in finite dimension, and the upper bound holds for commuting operators.
+\end{theorem}
+
+\subsection{Transversality and the full normal cone}
+Let \(v,w\) be the four-vectors of \(F\) for branches one and two. The third lies in their span since the positive mixture has \(F=0\). The price derivatives of the individual branch scores give these vectors. The sign tests in \texttt{prices.py} give
+\[
+\begin{gathered}
+ v_6,v_7,v_{10}<0<v_{24},\quad w_6,w_7,w_{10}>0>w_{24},\\
+ \rho_{10}<1<11<\rho_{24}<12<\rho_7,\quad \rho_i=-w_i/v_i .
+\end{gathered}
+\]
+If \(a v+b w\ge0\), then \(a\le b\rho_i\) for \(i=6,7,10\) and \(a\ge b\rho_{24}\). The inequalities for \(i=10,7\) exclude \(b>0,b<0\), respectively, so \(a=b=0\). Consequently the entire support simplex of Lemma~\ref{eq} meets \(\cD\) only at \(z_*\). In particular any \(\mu\le\lambda_*\) gives \(Q(\mu)=\beta\) and equality requires \(z=z_*\).
+
+For completeness there is also a criterion for affine objectives with no symmetry assumption. On a direction we evaluate only the linear part of each affine functional, equivalently setting the first homogeneous coordinate to zero. For the invariant line direction \(u\) of Theorem~\ref{sharp}, an affine objective \(g\) is maximized at \(z_*\) over the constrained quantum set if and only if
+\begin{equation}\label{normalcone}
+         g(u)\ge0,\qquad
+         (g-g(u)L)(y-z_*)\le0\quad\text{for every }y\in\cD .
+\end{equation}
+Sufficiency follows by adding \(g(u)L\) back. Necessity of \(g(u)\ge0\) follows by averaging any nonconstant curve of Theorem~\ref{sharp}. Its average lies strictly below \(z_*\) on the invariant line. For the remaining condition take \(d=y-z_*\) and \(v'=d-L(d)u\). The submersion argument in that theorem gives a physical curve \(z_*+tv'+O(t^2)u\) with the remainder entirely along \(u\). Every active inequality of the polytope \(\cD\) is constant along \(u\), since \(z_*\) is interior to the line segment of Lemma~\ref{local}. For small positive \(t\), feasibility follows from the segment toward \(y\) for the active inequalities and continuity for the others. Differentiating proves~\eqref{normalcone}.
+
+For invariant objectives write \(g=\alpha J+\mu\cdot F+\mathrm{const}\), which is possible by~\eqref{rows} and~\eqref{line}. The exact criterion becomes
+\[
+                   \alpha\ge0,\qquad\mu\le \alpha\lambda_* .
+\]
+Indeed \(g(u)=\alpha\), and the four invariant behaviors below are in \(\cD\), as verified by the same integral couplings as in Lemma~\ref{local}. They test the four coordinates of \(\mu-\alpha\lambda_*\) separately.
+\[
+\begin{array}{c|c}
+ (1,p,\ell,r,d,x)&F\\\hline
+ (12,3,0,1,10,3)/12&e_6/12\\
+ (4,1,0,1,0,0)/4&e_7/2\\
+ (4,1,0,0,0,0)/4&e_{10}/4\\
+ (4,0,0,0,0,0)/4&e_{24}
+\end{array}
+\]
+Here \(e_i\) is the unit vector with row label \(i\). The behaviors in this table need not be quantum. This proves both directions of the constant-value assertion.
+
+\subsection{Analytic continuation of the certificate}
+For \(s\in\RR^4\) close to zero solve
+\[
+       \nabla\Phi(t(s))=(0^{10},s),\qquad t(0)=t_*.
+\]
+The certified inverse Hessian gives an analytic solution. Write \(\lambda(s)\) for its last four coordinates, and set
+\[
+        b(s)=\Phi(t(s)),\qquad j(s)=b(s)-\lambda(s)\cdot s.
+\]
+The three shapes remain stationary, with equal supported scores and positive weights. The mixture realizes \(F=s\) and \(J=j(s)\). There is a neighborhood of zero in which the unrestricted support bound
+\begin{equation}\label{moving}
+               J+\lambda(s)\cdot F\le b(s)
+\end{equation}
+holds for all commuting behaviors. We give details because a certificate at \(s=0\) alone would not imply this statement.
+
+The eight shape derivatives and the two weight derivatives of \(\Phi\) remain zero along this solution. Only the four price derivatives change, to \(s\). The symmetry argument of Lemma~\ref{stationary} needs only shape stationarity and equality of supported values. The spectral gaps, weights, commutant tests and independent evaluation minors remain strict. Thus the same nine types suffice and the evaluation rank is still 68. Keep the selected columns in the kernel construction fixed and vary their evaluations. The projections \(P_s\) of Section 3 (there indexed by block) then move analytically. The 18 derivative relations remain valid for the new support, with the same nonvanishing minor. Keep the integer seed blocks, the coefficient matrix and the retained indices fixed. The normal matrix remains invertible by continuity. Apply~\eqref{correct} with the new projections and right-hand side. The resulting Gram matrix is continuous and supported on the moving ranges. For each block \(j\), continuity in finite dimensions gives \(G_j(s)+I-P_j(s)\succeq\tfrac12\,10^{-12}I\) near zero. Compressing to \(P_j(s)\) gives the same lower bound on its range. A common neighborhood works for all five blocks and is independent of the competing representation. This proves~\eqref{moving} with exact coefficient cancellation. Only existence of a neighborhood is asserted.
+
+For small \(s\ge0\) the group-averaged physical mixture belongs to \(\cD\). In fact write \(F(y_i)=a_i e_i\) for the four tabulated behaviors, with \(a_i>0\). Assign them weights \(s_i/a_i\) and assign the remaining weight to the invariant line with score
+\[
+       \frac{j(s)-\sum_i(s_i/a_i)J(y_i)}{1-\sum_i s_i/a_i}.
+\]
+This stays in the open interval \((1/8,1/6)\). The coordinates \(J,F\) determine the invariant behavior, so this gives the required local models for its deletions. Combining with~\eqref{moving}, the exact frontier at fixed \(F=s\ge0\) is \(j(s)\). The chain rule yields
+\[
+                 \nabla j(s)=-\lambda(s),\qquad -j''(0)=K .
+\]
+
+\subsection{Curvature and the right-hand branch}
+The matrix \(K\) is positive semidefinite of rank two, with kernel \(\operatorname{span}(v,w)\). With blocks for the eight shapes, the two weights and the four prices, write \(\Phi''(t_*)\) as
+\[
+      \begin{pmatrix} A&0&B\\0&0&M^\top\\B^\top&M&C\end{pmatrix}.
+\]
+Here \(A<0\) by the branch Hessian tests in \texttt{root.py} and positivity of the weights. The mixed shape-weight block vanishes by stationarity. The price block \(C\) is positive semidefinite because \eqref{fi} is a supremum of affine functions of the prices. The columns of \(M\) are the differences of the first two branch row vectors from the third. They span the stated plane, since the three weights are positive and the mixture is zero. Put \(Z=C-B^\top A^{-1}B\succeq0\). Its restriction to \(\ker M^\top\) is positive definite by invertibility of the full Hessian. If \(U\) is an orthonormal basis matrix for this kernel, block elimination gives
+\[
+                   K=U(U^\top Z U)^{-1}U^\top .
+\]
+In particular \(s^\top K s>0\) for every nonzero \(s\ge0\) by transversality.
+
+For \(s=q e_i\), the price \(\lambda_i(qe_i)\) has derivative \(K_{ii}>0\) at zero. For small \(\tau>0\) solve
+\(\lambda_i(qe_i)=\lambda_{*,i}+\tau\). Then \(q=\tau/K_{ii}+O(\tau^2)>0\). All other prices remain positive. Deleting their nonnegative terms from~\eqref{moving} preserves the upper bound on \(\cD\cap\mathcal Q_{\rm com}\), with equality for this mixture. This gives the exact right-hand branch \(b(qe_i)\). Taylor expansion of \(j(qe_i)+(\lambda_{*,i}+\tau)q\) proves~\eqref{transition}. In the table, the price and curvature coefficient are rounded down with errors less than \(10^{-20}\) and \(10^{-10}\), respectively.
+\[
+\begin{array}{c|cc}
+ i&\lambda_{*,i}&1/(2K_{ii})\\\hline
+ 6&0.02263020458517181082&1.1160316868\\
+ 7&0.31030133761413472224&1.9252711737\\
+ 10&0.63381605456303360910&0.9147728376\\
+ 24&0.14773449447246363168&2.7574239232
+\end{array}
+\]
+
+The same argument gives a joint transition law. Let \(d\in\RR^4\) be fixed. As \(\tau\downarrow0\),
+\[
+ Q(\lambda_*+\tau d)=\beta+\tau^2
+      \max_{v'\ge0}\left(d\cdot v'-\tfrac12{v'}^\top K v'\right)+O(\tau^3).
+\]
+Indeed \(j(s)+\lambda_*\cdot s\le\beta-c\norm s^2\) for small \(s\ge0\), by strict positivity on the nonnegative unit sphere. Maximize \(j(s)+\mu\cdot s\) in a sufficiently small closed nonnegative ball. For \(\mu=\lambda_*+\tau d\), any maximizer has norm \(O(\tau)\), so the spherical constraint is inactive. First-order conditions give \(\lambda_i(s)\ge\mu_i\), with equality when \(s_i>0\). Thus~\eqref{moving} proves global optimality of this finite-dimensional mixture. Taylor expansion on the bounded rescaled set \(s=\tau v'\) gives the formula, since the limiting quadratic optimization also has bounded maximizers.
+
+\section{Optimizers beyond a threshold}\label{post}
+Write \(N_{-i}\) for \(N\) with the eight copies of row \(i\) removed. Let \(Z(s)\) have as columns the nine normalized behaviors at \(t(s)\).
+\begin{theorem}\label{segments}
+For sufficiently small \(\tau>0\), the set of maximizers of
+\(J+(\lambda_{*,i}+\tau)F_i\) over \(\cD\cap\mathcal Q_{\rm com}\) is given by
+\[
+\begin{array}{c|cc}
+i & 6,10 & 7,24\\\hline
+\text{maximizing set} & \text{a nontrivial line segment} & \text{one point}
+\end{array}
+\]
+The segments have Euclidean diameter \(\Theta(\tau)\). In all four cases each maximizing behavior has least pure Schmidt rank \(24\) and least finite-dimensional mixed Schmidt number \(4\) under the conventions of Theorem~\ref{main}.
+\end{theorem}
+\begin{proof}
+Take \(s=q e_i\) as in Section~\ref{prices}. The nine domain ranks, the full affine minor in Lemma~\ref{eq} and the strict local irreducibility tests persist. Hence the unrestricted maximizing behaviors for the moving support still form the simplex with columns \(Z(s)\). Subtracting the priced objective from the support gives a positive combination of the three remaining slacks. Thus the constrained maximizers are precisely the behaviors \(Z(s)r\in\cD\) with \(r\ge0\) solving
+\[
+ W_i(s)r=\binom{1}{0},\qquad
+ W_i(s)=\begin{pmatrix}\boldsymbol 1^\top\\N_{-i}Z(s)\end{pmatrix},
+\]
+where \(\boldsymbol 1\) is the all-ones vector. A solution is the invariant mixture \(r^0(s)\) given by the moving weights in~\eqref{weightseq}. Interval minors in \texttt{tangents.py} certify rank lower bounds \(8,9,8,9\), respectively, at zero and hence nearby. This proves uniqueness for rows 7 and 24.
+
+For the other two rows, let \(\chi\) be the character positive on the four flips (including the identity) and negative on their compositions with interchange. The matrix
+\(C_\chi=\sum_{g\in\cG}\chi(g)g\) acts on homogeneous behavior coordinates. The two independent weight vectors with entries \((1,1,-1,-1)\) on the first or second orbit and zero elsewhere transform by \(\chi\). This follows from the masks and their flip stabilizers. Their images under \(Z(s)\) are multiplied by eight by \(C_\chi\). Rational elimination gives
+\[
+ \operatorname{rank}(N_{-i}C_\chi)=1,\qquad i=6,10 .
+\]
+Thus the kernel of \(W_i(s)\) contains a nonzero vector in this two-dimensional space. The rank lower bound makes this the entire kernel up to scale. A kernel unit vector \(h\) changes neither \(F\) nor \(J\), by invariance. The admissible weights form a closed interval in \(r^0(s)+\RR h\).
+
+We verify that the full deletion constraints permit a two-sided interval of length at least \(c q\), for some \(c>0\). Write \(z_-,z_+\) for the line endpoints of Lemma~\ref{local} in full coordinates, \(y_i\) for the axis witness of Section~\ref{prices} and \(m_i=(z_-+z_++y_i)/3\).
+Near \(m_i\) every normalized point annihilated by \(N_{-i}\) lies in \(\cD\). To prove this, for each deletion \texttt{geometry.py} obtains rational positive decompositions of the deleted \(m_i\) into deterministic columns. Averaging the decompositions makes every column in the union of their supports strictly positive in the decomposition. The pullbacks of the annihilators of these spans together generate precisely the row space of \(N_{-i}\). The dimensions and rank are given below.
+\[
+ \begin{array}{c|ccc}
+ i &\text{each grid deletion}&\text{deletion of }D&\operatorname{rank}N_{-i}\\\hline
+ 6&22&24&13\\
+ 10&22&24&9
+ \end{array}
+\]
+A linear right inverse on each span gives the claimed neighborhood by strict positivity. No assumption about omitted columns is needed.
+
+The invariant mixture at \(q e_i\) can be written as \(3q\,m_i/a_i\) plus weight \(1-3q/a_i\) on a point of the invariant line. Indeed these weights give the required \(F\), and the line score determined by matching \(J\) tends to \(\beta\), strictly between the endpoints. Thus a ball of radius proportional to \(q\) in the normalized subspace \(N_{-i}z=0\) is feasible around this mixture. Since the weights are strictly positive and \(Z(s)\) has uniformly bounded norm and left inverse, a segment of diameter at least \(c q\) follows. Conversely the eight dropped slacks are nonnegative with sum \(8q\) throughout the interval. The full weight minor in Lemma~\ref{eq} stays bounded away from zero, so the diameter in weights and behaviors is \(O(q)\). Finally \(q=\Theta(\tau)\).
+
+All admissible weights converge to the positive vector~\eqref{weightseq}. The full-rank and local inequivalence arguments of Theorem~\ref{main} apply to the moving simplex, proving the rank statements.
+\end{proof}
+
+\subsection{A finite rule for joint price changes}
+\begin{corollary}\label{joint}
+Near \(\lambda_*\), the value \(Q(\mu)\) is selected from eleven real analytic candidate formulas. There is a maximizing invariant behavior with at most two strictly positive entries of \(F\). Along any fixed ray out of \(\lambda_*\), one formula gives the value throughout a sufficiently small right-hand interval.
+\end{corollary}
+\begin{proof}
+For the empty set accept \(s=0\) exactly when \(\mu\le\lambda_*\). For each singleton or pair \(I\) of row labels set \(s_{I^c}=0\) and solve
+\(\lambda_I(s)=\mu_I\) near zero. All six order-two principal minors of \(K\) exceed \(0.00011\) by \texttt{isolate.py}, and all diagonal entries are positive. The implicit function theorem gives these ten analytic candidates. Retain any candidate with \(s\ge0\) and \(\lambda_{I^c}(s)\ge\mu_{I^c}\). Its value is \(b(s)\) by~\eqref{moving} and attainment at that \(s\). Indeed the deficit is the sum of \(b(s)-J-\lambda(s)\cdot F\) and \((\lambda(s)-\mu)\cdot F\), both nonnegative and both zero at the candidate mixture. This also covers equality in the tests. All qualifying candidates give the same value, without any implication of uniqueness.
+
+To see that one candidate always qualifies, maximize locally in the small closed nonnegative ball used at the end of Section~\ref{prices}. This gives \(s=O(\norm{\mu-\lambda_*})\), with \(\lambda(s)\ge\mu\) and equality on \(\operatorname{supp}s\). At fixed prices and fixed branch shapes, varying the first two weights by \(w\in\RR^2\) changes \(s\) by \(M(s)w\), using the two branch differences from the Hessian calculation at the moving parameters. Shape stationarity and equality of the three values are unchanged. The columns remain independent, and their plane meets the nonnegative orthant only at zero, by compactness and transversality. If more than two entries of \(s\) are positive, choose a nonzero vector of this plane vanishing on the at most one zero coordinate. It has both signs. Move to the first boundary of the positive coordinates, without changing any zero coordinate. This move is \(O(\norm s)\) because on unit vectors in the moving planes the largest negative magnitude is bounded away from zero. A uniformly bounded left inverse of \(M(s)\) lifts it to a small change of the weights. They remain positive. The new parameters solve the implicit equations for the new \(s\), hence belong to the prescribed local analytic family. Prices and supported value have not changed. Only positive coordinates can disappear, so complementarity is preserved. Taking at most two such steps proves the assertion. On a fixed ray the finitely many analytic feasibility tests have constant signs or vanish identically on a sufficiently small one-sided interval.
+\end{proof}
+
+\section{Conclusions}
+The number \(\Phi(t_*)\) is both the score of a finite-dimensional strategy and an upper bound for every deletion-local commuting behavior. The support identity exposes a simplex before the deletion conditions are imposed. Those conditions select one point of the simplex. Orthogonality across its nine types accounts for the pure-state rank \(24\), while a mixed preparation needs Schmidt number only \(4\).
+
+The common annihilator and the eighteen derivative equations let us correct the certificate without losing equality on any type. Its strict margin also permits local continuation when the objective varies. The resulting thresholds describe a neighborhood of the supporting prices. A global classification of prices and the least dimension sufficient for any positive score are separate questions.
+
+\appendix
+\section{Root isolation and finite rank checks}\label{arithmetic}
+To obtain the center for Lemma~\ref{algebraic}, read down the first column and then down the second.
+\[
+\begin{array}{cc}
+0.3601196388063386522989976069&0.9314431847326401174494057438\\
+0.1658347225917432998132726349&0.7646279171527316382076453125\\
+0.9219251502127528260427434182&0.1299058561729745820334808788\\
+0.3880495199683085106577839920&0.0226302045851718108258642273\\
+0.4100576231791551646422572763&0.3103013376141347222469585219\\
+0.2738213701150914546000179701&0.6338160545630336091009353002\\
+0.1019244742255536856471715115&0.1477344944724636316854613947\\
+\end{array}
+\]
+All printed entries in this array are exact rationals. The radius \(10^{-27}\) is used for identification. A finer enclosure is used for evaluation.
+
+The module \texttt{jets.py} propagates value, gradient and Hessian with 512-bit Arb enclosures \cite{arb}. Symmetric elimination verifies the positive inertia counts of the five matrices in~\eqref{fi} as
+\((1,2,1,2,2),(1,1,1,1,2),(2,2,2,2,2)\), respectively, with all pivots separated from zero. In dimension two use the trace or the quadratic formula. In dimension three take the largest root of the characteristic polynomial for one positive eigenvalue, and the trace plus the largest eigenvalue of the negative matrix for two.
+
+For dimension four write \(H_0=H-\tr(H)I/4\), \(r_2=\tr H_0^2,\ s_3=\tr H_0^3/3\). For the four eigenvalues of \(H_0\), complementary pairs have opposite sums. Expanding the product over the three partitions into pairs gives the cubic for the squares of the pair sums,
+\[
+ w^3-r_2w^2+(r_2^2/4-4\det H_0)w-s_3^2=0.
+\]
+The sum of the two largest eigenvalues of \(H\) is \(\tr(H)/2+\sqrt{w_{\max}}\). For every cubic used, a bracket with opposite signs and strictly positive first and second derivatives isolates its largest root. The second derivative increases to the right. To differentiate the root, start with its enclosing interval and zero derivative data. The Newton map has zero derivative in its scalar argument at the root. Thus one formal step gives the true first derivatives at that root, and a second step gives the second derivatives. Replacing the value component by the original enclosure at each step is valid since the exact root is fixed.
+
+At the displayed center \(c\), put \(Y=\Phi''(c)^{-1}\). The tests in \texttt{identities.py} prove
+\[
+ \norm{Y\nabla\Phi(c)}_\infty<\tfrac12\,10^{-27},\qquad
+ \sup_{t\text{ in cube}}\norm{I-Y\Phi''(t)}_\infty<1/100.
+\]
+The norms are the vector maximum norm and its induced matrix norm. Hence \(t\mapsto t-Y\nabla\Phi(t)\) is a contraction into the cube. The module \texttt{root.py} repeats this argument with radius \(10^{-44}\) at a dyadic point obtained by four refinements. The finer box is checked to lie inside the original cube. The positive projections are obtained by differentiating the trace of the positive part with respect to the independent symmetric entries, dividing off-diagonal derivatives by two. This also supplies intervals for the word evaluations. The direct score computations are consistency checks. Equality of the supported scores and exact vanishing of \(F\) follow from stationarity.
+
+For the small rank tests the code may propose columns by pivoted floating-point QR. It then proves invertibility of the corresponding Gram matrices by interval elimination with positive pivots. Tests of nonzero determinants require the computed interval to exclude zero. No numerical rank threshold enters the proof.
+
+\section{A fixed-point certificate for the right inverse}\label{integer}
+Here \(n=5204\). Write \(a_j=\norm{(A_I)_{\cdot j}}_1\). The integer expansion gives
+\[
+  \max_j a_j\le5392,\qquad S_2=\sum_j a_j^2=837125028.
+\]
+We detail the error bounds in \texttt{positive.py} so the verification can be implemented with other arithmetic libraries. Use a fixed-point grid of step \(2^{-38}\) for the large matrix.
+
+\paragraph{Projection products.}
+Round each \(P_s\) symmetrically to entries \(f/2^{52}\). The inequalities \(|f|\le 2^{52}\) and \(|2^{52}(P_s)_{ij}-f|<1\) are checked with balls. Split each rounded matrix into \(\sum_{k=1}^4 2^{-13k} Z_k\) using signed base-\(2^{13}\) digits of magnitude at most \(8192\). For each pair \(k+l\le5\), compute the corresponding term of \(A_I^\top\cP A_I\) using block maps \(M\mapsto Z_k M Z_l\). On symmetric input and test blocks the two orders of \(k,l\) give identical pairings. Each unscaled term is an integer. Its absolute summands, including intermediate dot products, have total bounded per entry by \((5392\cdot8192)^2<2^{53}\). Round each scaled term to the fixed grid.
+
+For the coefficient of a single product of two projector entries, rounding the inputs costs at most \(2\cdot2^{-52}\), and each of the six omitted digit pairs costs at most \(2^{-52}\). Thus before grid rounding the error in entry \(i,j\) is bounded by \(10 a_i a_j 2^{-52}\). Its matrix norm is at most \(10 S_2 2^{-52}\) by the Frobenius bound. There are ten ordered retained terms.
+
+\paragraph{A witness for positivity.}
+Subtract \(2^{-14}I\) from the resulting grid matrix. A numerical Cholesky factor is used only to propose a dyadic matrix \(W=\sum_{k=1}^3 2^{8-20k} W_k\) with integer digits of absolute value less than \(2^{20}\). For \(WW^\top\) keep the six ordered pairs \(k+l\le4\). Round their scaled products to the same grid. All unscaled dot products are bounded in absolute sum by \(n\,2^{40}<2^{53}\). The pairs \((2,3),(3,2),(3,3)\) cost at most \(3n^2 2^{-44}\) in Frobenius norm. Integer shifts and additions are checked for range. With \(m\) the largest absolute integer entry left on the grid after subtracting these products, we have
+\[
+ \norm{H-2^{-14}I-WW^\top}_2
+ \le 10 S_2 2^{-52}+(16+m)n\,2^{-38}+3n^2 2^{-44}.
+\]
+The reference run gives \(m=43\). The right-hand side is then \(4275051149/562949953421312\). Subtracting it from \(2^{-14}\) gives a lower bound greater than \(5.34\cdot10^{-5}\). The checker requires only \(10^{-6}\), allowing different proposals. The certificate proves a bound on the exact \(H\) without trusting any floating-point Cholesky pivot.
+
+\section{Independent reconstruction and error analysis}\label{reconstruction}
+The second implementation in \texttt{anc/independent} uses the word and seed data and the eighteen indices, but imports no calculation module from the first implementation. It also constructs the deletion certificates without the face data file.
+
+\paragraph{Spectral projectors and derivatives.} For background on the matrix sign see \cite{highamsign}.
+The new calculation constructs \(T,G_y\) by evaluating the score first on the all-zero deterministic responses of Bob and then on each of the five singleton responses, taking differences. Absorb the normalization of the state into each compressed matrix. For each symmetric matrix \(A\) so obtained, take a symmetric midpoint \(C\). Iterate \(V\mapsto (V+V^{-1})/2\) from \(C\) in real balls. All inversions must succeed. An exact scalar iterate keeps the original sign and its distance to that sign is at most the absolute defect of its square from one. By the spectral theorem, widening each entry by the upper bound on \(\norm{V^2-I}_\infty\) encloses \(\operatorname{sign}(C)\). The code verifies \(C\operatorname{sign}(C)>10^{-7}I\) and \(\norm{A-C}_\FF<10^{-8}\). In left and right eigenbases of \(A,C\), each entry of \(\operatorname{sign}(A)-\operatorname{sign}(C)\) is bounded in absolute value by \(2\cdot10^7\) times the corresponding absolute entry of \(A-C\). Indeed the multiplier for unequal eigenvalues is a divided difference of the sign function, and equal signs give zero. This bounds the Frobenius norm and each entry. The resulting enclosure of \(E=(I+\operatorname{sign}(A))/2\) gives the inertia by its integer trace.
+
+A first variation \(E'\) satisfies
+\[
+ |A|E'+E'|A|=EA'(I-E)+(I-E)A'E .
+\]
+In an eigenbasis of \(A\), this follows by differentiating \(E^2=E\) and \(AE=EA\). The equation is uniquely solvable, including for repeated eigenvalues of the same sign. Use
+\(\partial_i\partial_j\tr A_+=\tr(E\partial_i\partial_j A+(\partial_i E)\partial_j A)\).
+The independent contraction tests use 640-bit precision, the printed box and a nested box of radius \(10^{-88}\). The state equations are never replaced by tests for approximate equality.
+
+\paragraph{Geometry and multiplication.}
+The script \texttt{geometry.py} uses linear programming only to propose supports. Each submatrix \(D_0\) is checked by solving for the rational coefficients on it, verifying positivity and every coordinate. At the midpoint of the original line these spans reproduce the 17 conditions. At the two new test points they give the spans in Theorem~\ref{segments}. The script \texttt{words.py} uses closure under the three involutions and adjoint to form the signed orbits and builds the target directly from all thirty probabilities. It constructs the evaluation projections from the nine representatives. A proposed inverse Cholesky factor \(B\) is tested against \(T=G_s^0+I-P_s-5\cdot10^{-12}I\) by
+\(\norm{BTB^\top-I}_\infty<0.01\), which suffices by symmetry. The script \texttt{tangents.py} checks the commutants, the weight minors, and the full differential. It propagates a state and its first variation together through each letter to check the omitted coordinates.
+
+\paragraph{A separate normal-matrix test.}
+We use the usual inner-product rounding estimates \cite{higham}. The following verification is independent of the split-digit contraction of Appendix~\ref{integer}. It assumes ordinary binary64 arithmetic with rounding to nearest and classical dot products, allowing fused multiply-add. Put \(u=2^{-53}\), and let \(P'\) be the block projections rounded entrywise to multiples of \(2^{-52}\), of magnitude at most one, with errors less than \(2^{-52}\). Input rounding costs at most \(4uS_2\) in Frobenius norm. For the remaining error form the entrywise absolute majorant
+\[
+ U=|A_I|^\top\operatorname{diag}_s
+       (|P'_s|\otimes |P'_s|)|A_I|.
+\]
+Here the absolute values denote entrywise magnitudes. Compute the normal product and its majorant by two dense products of width at most 152, a sparse contraction of width at most 804, and addition across five blocks. Every summand passes through at most \(d=2(304+804)+12\) roundings. The relative perturbation on a path is bounded by \(\rho=2du\), since \((1+u)^d-1<2du\). The absolute arithmetic error per entry is bounded by \(\rho U_{ij}\), including for the majorant itself. Hence for the computed matrices
+\[
+ \norm{\widehat H-H}_\FF\le4uS_2+
+ \rho\norm{\widehat U}_\FF/(1-\rho).
+\]
+A proposed Cholesky factor \(W\) for \(\widehat H-2^{-14}I\) is rounded to multiples of \(2^{-42}\) with magnitudes below \(256\). Its Gram product has error at most \(2(2n+1)u\norm W_\FF^2\), by the same reasoning and the Frobenius bound on \(|W||W|^\top\). The two subtractions cost at most \(8u(\norm{\widehat H}_\FF+2\norm W_\FF^2+1)\). The test adds these three error bounds to the norm of the computed residual. Each computed sum of squares has at most \(5204^2\) entries. Multiplying its square root by \(1.00001\) covers rounding by the same path estimate. The dyadic grids and size bounds keep products, nonzero sums and squared residuals in the normal exponent range. For instance entries in the normal contraction are multiples of \(2^{-104}\) even after rounding. The reference run gives a lower bound above \(4.46\cdot10^{-5}\), independently sufficient for~\eqref{normal}. Neither test needs a floating-point eigenvalue as a lower bound.
+
+\section{Reproducibility and scope}
+The article directory includes the word polynomials, integer seeds, omitted indices and local-face data. With Python 3.12 in a fresh environment, start in that directory and run
+\begin{verbatim}
+cd code
+python -m pip install -r requirements.txt
+python -B check.py --integrity
+python -B check.py
+\end{verbatim}
+The requirements file pins the numerical libraries. After installation the verifier runs offline and requires no commercial solver or external data. It assumes ordinary classical floating-point matrix products with the explicit error bounds proved above. The command
+\begin{verbatim}
+python -B check.py --int64
+\end{verbatim}
+uses signed 64-bit integer dot products in the reference large normal-matrix calculation. It does not remove the stated classical floating-point assumption from the second implementation. Assertions must remain enabled. The separate standard-library verifier of the deletion couplings uses only exact rational and integer arithmetic.
+
+The two principal inputs for the support calculation are \texttt{core.json} and \texttt{omit.json}. The local face calculation also uses the rational file \texttt{active.json}. The coefficient map, evaluation projectors, right-inverse estimate and exact correction are specified by these data and the formulas above. The corrected algebraic matrix need not be serialized because the exact identity follows by the linear correction and the derivative argument. Numerical proposals for factors or rank minors are accepted only after the specified rational or interval tests. The independent reconstruction does not import calculation modules from the reference implementation. The proof is computer-assisted and relies on the stated arithmetic assumptions. The electronic verification materials form part of the proof.
+
+The conclusions on the value, attainment, uniqueness and Schmidt ranks are independent of the local perturbation analysis. The latter gives no effective common radius or minimal moment-relaxation order.
+
+\section{The unrestricted commuting bound}\label{unrestricted}
+Here is a short specialization of the square completion in
+\cite[Sec.~3.1]{yq} to two active outputs. In their construction
+we can take the auxiliary function \(f(t)=t\).
+Use projections by the local dilation described in the main text.
+Set \(T=R+C-I\), \(H=I-T^2=(R-C)^2\), \(s=1/\sqrt{2}\),
+\(Y_{ij}=2B_{ij}-I\), and \(V_{ij}=P_iQ_j\).
+Then \(H\) commutes with \(R,C\), and \(-I\le T\le I\).
+Write \(\mathcal J\) for the score operator.
+For each cell form
+\[
+ e_{ij}=sY_{ij}P_i-P_i+V_{ij},\qquad
+ g_{ij}=sY_{ij}Q_j+Q_j-V_{ij}^*.
+\]
+Let \(\Sigma\) be the sum of their Hermitian squares, and put
+\[
+ Z=\sum_i(P_i-R/2)H(P_i-R/2)
+   +\sum_j(Q_j-C/2)H(Q_j-C/2).
+\]
+Both operators are positive. In the squares the cross terms containing
+\(Y_{ij}V_{ij}\) cancel. Also
+\(\sum_{ij}(V_{ij}+V_{ij}^*)=(I+T)T\) and
+\[
+ \sum_{ij}(V_{ij}V_{ij}^*+V_{ij}^*V_{ij})
+ =(I+T)(I-H/2)-Z
+\]
+by \(RCR=R(I-H)\) and \(CRC=C(I-H)\). Thus
+\[
+ 4s\mathcal J+\Sigma+Z
+ =4sTD+(I+T)\big[(4-2\sqrt2)I-2T-H/2\big].
+\]
+Because \(D\) commutes with \(T\) and \(0\le D\le I\),
+we have \(TD\le T_+\). Subtract the resulting scalar upper bound
+from \(4s(\sqrt2-1)\) at \(t\in[-1,1]\). Twice this difference equals
+\[
+ \begin{cases}
+  (1-t)^3,&t\ge0,\\
+  1-(4\sqrt2-3)u+3u^2+u^3,\quad u=-t,&t\le0 .
+ \end{cases}
+\]
+The quadratic part on the second line is positive since
+\((4\sqrt2-3)^2<12\). This proves the upper bound for commuting operators.
+
+\begin{thebibliography}{99}
+\small
+\setlength{\itemsep}{2pt}
+\raggedright
+\bibitem{zc} E. Zambrini Cruzeiro and N. Gisin,
+\emph{How many settings can a tight Bell inequality require?}
+\arx{2611.37893v1} (2026).
+
+\bibitem{yq} Y.-G. Yang and C. Qian,
+\emph{Schmidt rank and the attainment of maximal Bell violations},
+\arx{2612.25533v1} (2026).
+
+\bibitem{mathlab} MathLab (Govindest),
+\emph{Quantum behaviors requiring the full number of Bob settings}, v0.1.0,
+\href{https://github.com/Govindest/quantum-bob-setting-saturation/releases/tag/v0.1.0}{public release}.
+
+\bibitem{josebrox} JoseBrox,
+\href{https://github.com/JoseBrox/open-math-agents_fork/commit/7919b0e51e76bac5ad61c73ec4138ff92c7fd3f8}{Independent mathematical proof and supporting Lean lemmas}, comment on pull request 218028,
+\href{https://github.com/lefttosolve2/open-math-agents/pull/218028\#issuecomment-7472168659}{public contribution}.
+
+\bibitem{delfinli} March Delfin and Jaiden Li,
+\emph{Quantum sharpness of the Bell locality setting bound},
+\href{https://github.com/marchonmarchon/quantum-bell-sharpness}{public proof and verification materials},
+\href{https://github.com/lefttosolve2/open-math-agents/pull/218028\#issuecomment-7472854621}{public announcement}.
+
+\bibitem{lts} \texttt{chelindos-eng},
+\emph{Is the Bell locality setting bound sharp for quantum correlations?}
+Public formal-proof contribution,
+\href{https://lefttosolve.com/p/sharp-quantum-bell-setting-bound}{Left to Solve},
+\href{https://github.com/lefttosolve2/open-math-agents/pull/371160}{pull request 371160}.
+
+\bibitem{petkov} S. Petkov,
+\emph{How Many Measurement Settings Can Quantum Nonlocality Require?}
+\href{https://hexagonmath.org/pdf/2612.03323v1}{Hexagon 2612.03323v1} (2026).
+
+\bibitem{npa} M. Navascu\'es, S. Pironio and A. Ac\'in,
+\emph{A convergent hierarchy of semidefinite programs characterizing the set of quantum correlations},
+\arx{0803.4290} (2008).
+
+\bibitem{bp} C. Bamps and S. Pironio,
+\emph{Sum-of-squares decompositions for a family of CHSH-like inequalities and their application to self-testing},
+\arx{1504.06960} (2015).
+
+\bibitem{zhao} Y. Zhao,
+\emph{Robust self-testing for nonlocal games with robust game algebras},
+\arx{2411.03259} (2024).
+
+\bibitem{pp} H. Peyrl and P.~A. Parrilo,
+\emph{Computing sum of squares decompositions with rational coefficients},
+Theoretical Computer Science \textbf{409}, 269--281 (2008).
+\href{https://doi.org/10.1016/j.tcs.2008.09.025}{doi:10.1016/j.tcs.2008.09.025}.
+
+\bibitem{dlm} M. Dostert, D. de Laat and P. Moustrou,
+\emph{Exact semidefinite programming bounds for packing problems},
+SIAM J. Optim. \textbf{31}, 1433--1458 (2021), \arx{2001.00256}.
+
+\bibitem{cqb} Y. Naceur, J. Wang, V. Magron and A. Ac\'in,
+\emph{Certified bounds on optimization problems in quantum theory},
+Quantum \textbf{10}, 2254 (2026), \arx{2512.17713}.
+
+\bibitem{bcr} J. Bochnak, M. Coste and M.-F. Roy,
+\emph{Real Algebraic Geometry}, Springer (1998).
+
+\bibitem{arb} F. Johansson, \emph{Arb: Efficient arbitrary-precision midpoint-radius interval arithmetic},
+IEEE Trans. Comput. \textbf{66}, 1281--1292 (2017), \arx{1611.02831}.
+
+\bibitem{highamsign} N.~J. Higham, \emph{Functions of Matrices: Theory and Computation}, SIAM (2008), Chap.~5.
+
+\bibitem{higham} N.~J. Higham, \emph{Accuracy and Stability of Numerical Algorithms}, 2nd ed., SIAM (2002), Chap.~3.
+
+\end{thebibliography}

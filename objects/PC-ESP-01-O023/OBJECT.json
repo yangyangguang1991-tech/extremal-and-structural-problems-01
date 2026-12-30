@@ -1,0 +1,123 @@
+{
+  "id": "PC-ESP-01-O023",
+  "title": "A bandlimited extremizer",
+  "summary": "A bandlimited function has Fourier transform supported in a prescribed compact frequency set. Point and derivative problems fix a functional and minimize an integral or norm. State the transform convention and bandwidth before comparing constants.",
+  "type": "Research object",
+  "sources": [
+    {
+      "name": "Dmitry Gorbachev. Sharp Bernstein-Nikolskii inequalities for polynomials and entire functions of exponential type",
+      "url": "https://arxiv.org/pdf/2609.32072#page=37",
+      "identifier": "arXiv 2609.32072"
+    },
+    {
+      "name": "Dmitry Gorbachev. The Nikolskii Constant in Arbitrary Dimension",
+      "url": "https://arxiv.org/pdf/2608.22578#page=1",
+      "identifier": "arXiv 2608.22578"
+    },
+    {
+      "name": "Feng Dai, Dmitry Gorbachev and Sergey Tikhonov. Estimates of the asymptotic Nikolskii constants for spherical polynomials",
+      "url": "https://arxiv.org/pdf/1907.03832#page=11",
+      "identifier": "arXiv 1907.03832"
+    },
+    {
+      "name": "Dmitry Gorbachev. Sharp Bernstein-Nikolskii inequalities for polynomials and entire functions of exponential type",
+      "url": "https://arxiv.org/pdf/2609.32072#page=16",
+      "identifier": "arXiv 2609.32072"
+    },
+    {
+      "name": "D. V. Gorbachev and I. A. Martyanov. Letter to the Editor, Chebyshevskii Sbornik 21, 336-338",
+      "url": "https://www.mathnet.ru/eng/cheb946",
+      "identifier": "eng/cheb946"
+    },
+    {
+      "name": "D. V. Gorbachev and I. A. Martyanov. Nikolskii-Bernstein constants for trigonometric polynomials and entire functions of exponential type, Chebyshevskii Sbornik 20, 143-153",
+      "url": "https://www.mathnet.ru/eng/cheb804"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A222 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A222/paper.md"
+    },
+    {
+      "name": "D. V. Gorbachev and I. A. Martyanov. Nikolskii-Bernstein constants for trigonometric polynomials and entire functions of exponential type, Chebyshevskii Sbornik 20, 143-153",
+      "url": "https://www.mathnet.ru/links/883e14cef6235df8589608441a54242b/cheb804.pdf",
+      "identifier": "links/883e14cef6235df8589608441a54242b/cheb804.pdf"
+    },
+    {
+      "name": "D. V. Gorbachev and I. A. Martyanov. Letter to the Editor, Chebyshevskii Sbornik 21, 336-338",
+      "url": "https://www.mathnet.ru/php/getFT.phtml?jrnid=cheb&option_lang=eng&paperid=946&what=fullt#page=3",
+      "identifier": "php/getFT.phtml"
+    },
+    {
+      "name": "Dmitry Gorbachev. Sharp Bernstein-Nikolskii inequalities for polynomials and entire functions of exponential type",
+      "url": "https://arxiv.org/pdf/2609.32072#page=15",
+      "identifier": "arXiv 2609.32072"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A221 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A221/paper.md"
+    },
+    {
+      "name": "D. V. Gorbachev and I. A. Martyanov. Nikolskii-Bernstein constants for trigonometric polynomials and entire functions of exponential type, Chebyshevskii Sbornik 20, 143-153",
+      "url": "https://www.mathnet.ru/links/883e14cef6235df8589608441a54242b/cheb804.pdf#page=6",
+      "identifier": "links/883e14cef6235df8589608441a54242b/cheb804.pdf"
+    },
+    {
+      "name": "Dmitry Gorbachev. Sharp Bernstein-Nikolskii inequalities for polynomials and entire functions of exponential type",
+      "url": "https://arxiv.org/pdf/2609.32072#page=9",
+      "identifier": "arXiv 2609.32072"
+    },
+    {
+      "name": "Ole Fredrik Brevig, Andres Chirre, Joaquim Ortega-Cerda and Kristian Seip. Point evaluation in Paley-Wiener spaces",
+      "url": "https://arxiv.org/pdf/2210.13922#page=4",
+      "identifier": "arXiv 2210.13922"
+    },
+    {
+      "name": "Joaquim Ortega-Cerda, Danylo Radchenko and Kristian Seip. Paley-Wiener extremals via conformal maps",
+      "url": "https://arxiv.org/abs/2612.21879"
+    },
+    {
+      "name": "D. V. Gorbachev and I. A. Martyanov. Interrelation between Nikolskii-Bernstein constants for trigonometric polynomials and entire functions of exponential type",
+      "url": "https://doi.org/10.22405/2226-8383-2019-20-3-143-153",
+      "identifier": "DOI 10.22405/2226-8383-2019-20-3-143-153"
+    },
+    {
+      "name": "Dmitry Gorbachev. Sharp Bernstein-Nikolskii inequalities for polynomials and entire functions of exponential type",
+      "url": "https://arxiv.org/pdf/2609.32072",
+      "identifier": "arXiv 2609.32072"
+    },
+    {
+      "name": "Andras Kroo and Edward B. Saff. On polynomials of minimal Lq-deviation, 0 < q < 1",
+      "url": "https://www.math.vanderbilt.edu/saffeb/texts/88.pdf",
+      "identifier": "saffeb/texts/88.pdf"
+    },
+    {
+      "name": "William C. Waterhouse. The absolute-value estimate for symmetric multilinear forms",
+      "url": "https://www.sciencedirect.com/science/article/pii/002437959090284J",
+      "identifier": "science/article/pii/002437959090284J"
+    },
+    {
+      "name": "Andras Kroo and Edward B. Saff. On polynomials of minimal Lq-deviation, 0 < q < 1",
+      "url": "https://www.math.vanderbilt.edu/saffeb/texts/88.pdf#page=2"
+    },
+    {
+      "name": "Dmitry Gorbachev. Sharp Bernstein-Nikolskii inequalities for polynomials and entire functions of exponential type",
+      "url": "https://arxiv.org/pdf/2609.32072#page=6"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A223 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A223/paper.md"
+    },
+    {
+      "name": "D. V. Gorbachev and I. A. Martyanov. Interrelation between Nikolskii-Bernstein constants for trigonometric polynomials and entire functions of exponential type",
+      "url": "https://www.mathnet.ru/php/archive.phtml?jrnid=cheb&option_lang=eng&paperid=804&wshow=paper",
+      "identifier": "php/archive.phtml"
+    }
+  ],
+  "path": "objects/PC-ESP-01-O023/README.md",
+  "subjects": [
+    "Extremal inequalities for entire functions"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "PC-ESP-01-A257",
+  "title": "Binary words in a construction of indecomposable polytopes and an exact packing number",
+  "type": "Research note",
+  "summary": "Ordinary words subject to the deletion and pairwise distance tests have exact maxima 2, 10 and 2^(r-1)-r(r-2)+1 for ring lengths five, six and at least seven respectively.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Guillermo Pineda-Villavicencio. Indecomposable polytopes with decomposable faces",
+      "url": "https://arxiv.org/pdf/2612.14887#page=4",
+      "identifier": "arXiv 2612.14887"
+    },
+    {
+      "name": "Guillermo Pineda-Villavicencio. Indecomposable polytopes with decomposable faces",
+      "url": "https://arxiv.org/html/2612.14887v1#S5",
+      "identifier": "2612.14887"
+    },
+    {
+      "name": "Guillermo Pineda-Villavicencio. Indecomposable polytopes with decomposable faces",
+      "url": "https://arxiv.org/pdf/2612.14887#page=6",
+      "identifier": "arXiv 2612.14887"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A259 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A259/paper.md"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A257/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-048",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "Ordinary words subject to the deletion and pairwise distance tests have exact maxima 2, 10 and 2^(r-1)-r(r-2)+1 for ring lengths five, six and at least seven respectively."
+    }
+  ],
+  "subjects": [
+    "Minkowski decompositions and face structure"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O026"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F026"
+  ],
+  "code": "articles/PC-ESP-01-A257/code/README.md",
+  "references_path": "articles/PC-ESP-01-A257/references.bib",
+  "proof": "articles/PC-ESP-01-A257/paper.md",
+  "pdf": "articles/PC-ESP-01-A257/article.pdf",
+  "tex": "articles/PC-ESP-01-A257/article.tex"
+}

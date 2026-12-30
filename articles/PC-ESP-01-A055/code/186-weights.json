@@ -1,0 +1,10 @@
+{
+  "planes": 14,
+  "frames2": 112,
+  "frames3": 112,
+  "cases2": 6090,
+  "cases3": 27727,
+  "boundary": 490,
+  "thresholds": 83181,
+  "patterns": 665448
+}

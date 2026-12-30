@@ -1,0 +1,61 @@
+{
+  "id": "PC-ESP-01-A260",
+  "title": "A quadratic dimension bound for the cube or simplex alternative in simple polytopes",
+  "type": "Research note",
+  "summary": "A weighted incidence estimate gives a ceiling of 11 times (ell minus one) times k squared divided by 6 for the simple cube or simplex threshold.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Jesus A. De Loera, Ethan X. Fang, Shengtao Guo, Junwei Lu and Hailun Zheng. On Unavoidable Faces of High-Dimensional Polytopes",
+      "url": "https://arxiv.org/pdf/2609.00397#page=2",
+      "identifier": "arXiv 2609.00397"
+    },
+    {
+      "name": "Jesus A. De Loera, Ethan X. Fang, Shengtao Guo, Junwei Lu and Hailun Zheng. On Unavoidable Faces of High-Dimensional Polytopes",
+      "url": "https://arxiv.org/abs/2609.00397",
+      "identifier": "arXiv 2609.00397"
+    },
+    {
+      "name": "Jesus A. De Loera, Ethan X. Fang, Shengtao Guo, Junwei Lu and Hailun Zheng. On Unavoidable Faces of High-Dimensional Polytopes",
+      "url": "https://arxiv.org/pdf/2609.00397#page=5",
+      "identifier": "arXiv 2609.00397"
+    },
+    {
+      "name": "Jesus A. De Loera, Ethan X. Fang, Shengtao Guo, Junwei Lu and Hailun Zheng. On Unavoidable Faces of High-Dimensional Polytopes",
+      "url": "https://arxiv.org/pdf/2609.00397#page=8",
+      "identifier": "arXiv 2609.00397"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A261 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A261/paper.md"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A260/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-049",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "A weighted incidence estimate gives a ceiling of 11 times (ell minus one) times k squared divided by 6 for the simple cube or simplex threshold."
+    }
+  ],
+  "subjects": [
+    "Minkowski decompositions and face structure"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O026"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F026"
+  ],
+  "code": "articles/PC-ESP-01-A260/code/README.md",
+  "references_path": "articles/PC-ESP-01-A260/references.bib",
+  "proof": "articles/PC-ESP-01-A260/paper.md",
+  "pdf": "articles/PC-ESP-01-A260/article.pdf",
+  "tex": "articles/PC-ESP-01-A260/article.tex"
+}

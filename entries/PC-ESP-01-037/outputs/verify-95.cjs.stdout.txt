@@ -1,0 +1,9 @@
+{ n: 10, hist: { '1': 45 }, baseIntersections: [ 1, 1, 1, 1, 1 ] }
+{
+  n: 17,
+  hist: { '1': 119, '2': 17 },
+  baseIntersections: [
+    2, 1, 1, 1,
+    1, 1, 1, 1
+  ]
+}

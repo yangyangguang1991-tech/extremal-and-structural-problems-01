@@ -1,0 +1,87 @@
+{
+  "id": "PC-ESP-01-A185",
+  "title": "Four types of nine-qutrit graph states and strong resistance among stabilizer states",
+  "type": "Research note",
+  "summary": "For positive loss counts, strongly resistant qutrit stabilizer states occur at the three parameters (4,1), (5,1) and (7,2).",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Wanchen Zhang, Zicheng Han, Fei Shi, Xiande Zhang. New constructions of multipartite entanglement resistant to particle loss (arXiv 2505.06567)",
+      "url": "https://arxiv.org/pdf/2505.06567#page=3",
+      "identifier": "arXiv 2505.06567"
+    },
+    {
+      "name": "Owidiusz Makuta, Błażej Kuzaka, Remigiusz Augusiak. Fully non-positive-partial-transpose genuinely entangled subspaces (arXiv 2203.16902)",
+      "url": "https://arxiv.org/pdf/2203.16902#page=4",
+      "identifier": "arXiv 2203.16902"
+    },
+    {
+      "name": "Lars Eirik Danielsen. Graph-Based Classification of Self-Dual Additive Codes over Finite Fields (arXiv 0801.3773)",
+      "url": "https://arxiv.org/pdf/0801.3773#page=14",
+      "identifier": "arXiv 0801.3773"
+    },
+    {
+      "name": "Lars Eirik Danielsen. On the classification of Hermitian self-dual additive codes over GF(9) (arXiv 1106.2428)",
+      "url": "https://arxiv.org/pdf/1106.2428#page=6",
+      "identifier": "arXiv 1106.2428"
+    },
+    {
+      "name": "Lars Eirik Danielsen. On the classification of Hermitian self-dual additive codes over GF(9) (arXiv 1106.2428)",
+      "url": "https://arxiv.org/pdf/1106.2428#page=1",
+      "identifier": "arXiv 1106.2428"
+    },
+    {
+      "name": "Lars Eirik Danielsen. Graph-Based Classification of Self-Dual Additive Codes over Finite Fields (arXiv 0801.3773)",
+      "url": "https://arxiv.org/pdf/0801.3773#page=12",
+      "identifier": "arXiv 0801.3773"
+    },
+    {
+      "name": "Lars Eirik Danielsen. Graph-Based Classification of Self-Dual Additive Codes over Finite Fields (arXiv 0801.3773)",
+      "url": "https://arxiv.org/pdf/0801.3773#page=16",
+      "identifier": "arXiv 0801.3773"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A184 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A184/paper.md"
+    },
+    {
+      "name": "Lars Eirik Danielsen. On the classification of Hermitian self-dual additive codes over GF(9) (arXiv 1106.2428)",
+      "url": "https://arxiv.org/abs/1106.2428",
+      "identifier": "arXiv 1106.2428"
+    },
+    {
+      "name": "Formal Conjectures. Open Quantum Problem 35, formal definitions and results",
+      "url": "https://google-deepmind.github.io/formal-conjectures/src/FormalConjectures/OpenQuantumProblems/%C2%AB35%C2%BB/",
+      "identifier": "formal-conjectures/src/FormalConjectures/OpenQuantumProblems/%C2%AB35%C2%BB"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A185/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-036",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "For positive loss counts, strongly resistant qutrit stabilizer states occur at the three parameters (4,1), (5,1) and (7,2)."
+    }
+  ],
+  "subjects": [
+    "Robustness of multipartite entanglement"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O019"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F019"
+  ],
+  "references_path": "articles/PC-ESP-01-A185/references.bib",
+  "proof": "articles/PC-ESP-01-A185/paper.md",
+  "pdf": "articles/PC-ESP-01-A185/article.pdf",
+  "tex": "articles/PC-ESP-01-A185/article.tex",
+  "code": "articles/PC-ESP-01-A185/code/README.md"
+}

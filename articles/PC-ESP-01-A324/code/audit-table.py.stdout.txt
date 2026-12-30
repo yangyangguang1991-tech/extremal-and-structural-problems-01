@@ -1,0 +1,1 @@
+{"blocks": 642754, "columns": 2288780, "largest_block": 729, "largest_prime": 35313601, "modular": 2198, "moduli": 8190, "odd": 10200804, "single": 5992}

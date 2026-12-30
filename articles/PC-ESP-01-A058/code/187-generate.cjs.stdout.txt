@@ -1,0 +1,1 @@
+{"quartic":330,"cubic":84,"maxPivots":65,"bytes":22815}

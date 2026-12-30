@@ -1,0 +1,12 @@
+{
+  "program": "173-fraction.cjs",
+  "args": [],
+  "runtime": "v24.12.0",
+  "exit": 0,
+  "script_sha256": "3d491a431729aad5b188f7a136d2eb76b00a5ea2c755456a1143489467281747",
+  "stdout_sha256": "bdb46382e0c301f9b334a98a002f8921df31a57f6dadbe1d56bc511a44405c30",
+  "stderr_sha256": "0796992b53e9d2546ea579a522e0c3499d09377458b138f1b2de79a79907eef4",
+  "comparison": "pre-existing JSON",
+  "observation": "one run",
+  "seconds": 1.92
+}

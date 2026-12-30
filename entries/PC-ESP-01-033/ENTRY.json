@@ -1,0 +1,86 @@
+{
+  "id": "PC-ESP-01-033",
+  "title": "Diameter of integer solutions",
+  "type": "Question",
+  "summary": "How does the minimum possible diameter of an integral ideal pair grow with the constant difference and with its degree?",
+  "origin": "Reformulation",
+  "status": "Partially Resolved",
+  "verification": [
+    "Proof Proposed"
+  ],
+  "sources": [
+    {
+      "name": "David Niedbala Giraudin. A Chebyshev bound for the constant in the Prouhet-Tarry-Escott problem",
+      "url": "https://hexagonmath.org/pdf/2611.00618v1",
+      "identifier": "pdf/2611.00618v1"
+    },
+    {
+      "name": "Peter Borwein. Computational Excursions in Analysis and Number Theory. Chapter on the Prouhet-Tarry-Escott problem",
+      "url": "https://www.math.ucla.edu/~pak/hidden/Courses/Borwein-TEP.pdf#page=4",
+      "identifier": "~pak/hidden/Courses/Borwein-TEP.pdf"
+    },
+    {
+      "name": "Hideki Matsumura and Masanori Sawa. Ellipsoidal designs and the Prouhet-Tarry-Escott problem",
+      "url": "https://link.springer.com/article/10.1007/s11139-025-01247-8",
+      "identifier": "article/10.1007/s11139-025-01247-8"
+    },
+    {
+      "name": "Don Coppersmith, Michael J. Mossinghoff, Danny Scheinerman and Jeffrey M. VanderKam. Ideal solutions in the Prouhet-Tarry-Escott problem",
+      "url": "https://arxiv.org/abs/2304.11254",
+      "identifier": "arXiv 2304.11254"
+    },
+    {
+      "name": "Chen Shuwen. A survey of The Prouhet-Tarry-Escott Problem and its Generalizations",
+      "url": "https://arxiv.org/abs/2506.11429",
+      "identifier": "arXiv 2506.11429"
+    },
+    {
+      "name": "Timothy Werby. A sharp bound for the top gap of ideal Prouhet-Tarry-Escott solutions over the nonnegative reals",
+      "url": "https://hexagonmath.org/pdf/2612.02971v1"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A157 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A157/paper.md"
+    },
+    {
+      "name": "David Niedbala Giraudin. A Chebyshev bound for the constant in the Prouhet-Tarry-Escott problem",
+      "url": "https://hexagonmath.org/2611.00618v1",
+      "identifier": "2611.00618v1"
+    },
+    {
+      "name": "Andras Kroo and Franz Peherstorfer. Asymptotic representation of weighted L-infinity and L1-minimal polynomials",
+      "url": "https://www.cambridge.org/core/journals/mathematical-proceedings-of-the-cambridge-philosophical-society/article/abs/asymptotic-representation-of-weighted-l-and-l1minimal-polynomials/91DD7566E4BAEC49814EC5E8F627FAEC",
+      "identifier": "article/abs/asymptotic-representation-of-weighted-l-and-l1minimal-polynomials/91DD7566E4BAEC49814EC5E8F627FAEC"
+    },
+    {
+      "name": "Alden Mathieu. A theorem of Polya on polynomials",
+      "url": "https://irma.math.unistra.fr/~dotsenko/teaching/files/MA341C-1819/341CR6-1.pdf#page=3"
+    },
+    {
+      "name": "Math 6000. Consequences of quantifier elimination. University of Colorado Boulder, slides 8-9",
+      "url": "https://math.colorado.edu/~mayr/teaching/math6000spring26/mt27.pdf#page=8"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A156 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A156/paper.md"
+    },
+    {
+      "name": "Martin Aigner and Gunter M. Ziegler. A theorem of Polya on polynomials. Proofs from THE BOOK",
+      "url": "https://math.univ-cotedazur.fr/~pauly/Polya.pdf",
+      "identifier": "~pauly/Polya.pdf"
+    }
+  ],
+  "path": "entries/PC-ESP-01-033/README.md",
+  "subjects": [
+    "Ideal solutions of equal power sums"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O002"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F002"
+  ]
+}

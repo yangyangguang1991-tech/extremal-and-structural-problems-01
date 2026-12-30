@@ -1,0 +1,12 @@
+{
+  "program": "129C-all-rooted-covers.js",
+  "args": [],
+  "runtime": "v24.12.0",
+  "exit": 0,
+  "script_sha256": "d8748e2f560db211d6e5219f4d62e9963c57b06fb3166eba4fc53abcddac51e8",
+  "stdout_sha256": "f99cb3f684455e848c0c0336dc755fd00b652e045de3803b3afbf5c63f20feca",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "comparison": "saved output",
+  "observation": "one run",
+  "seconds": 2014.67
+}

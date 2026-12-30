@@ -1,0 +1,14 @@
+{
+  "checks": 22,
+  "boundCoefficient": 300000,
+  "uniformUpperCoefficient": 296080,
+  "b1": {
+    "mBits": 148031,
+    "mSquaredBits": 296061,
+    "DExponent": 16896
+  },
+  "intervals": 11931,
+  "maxTop": "94919603516304759",
+  "scale": "100000000000000000",
+  "evenModuli": 2045
+}

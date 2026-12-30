@@ -1,0 +1,10 @@
+{ n: 12, m: 3, k: 5, residueClassesChecked: 3 }
+{ n: 30, m: 3, k: 15, residueClassesChecked: 3 }
+{ n: 60, m: 3, k: 30, residueClassesChecked: 3 }
+{ n: 90, m: 3, k: 44, residueClassesChecked: 3 }
+{ n: 120, m: 3, k: 59, residueClassesChecked: 3 }
+{ n: 60, m: 5, k: 40, residueClassesChecked: 5 }
+{ n: 90, m: 5, k: 61, residueClassesChecked: 5 }
+{ n: 120, m: 5, k: 81, residueClassesChecked: 5 }
+{ n: 100, m: 7, k: 75, residueClassesChecked: 7 }
+{ n: 120, m: 11, k: 98, residueClassesChecked: 11 }

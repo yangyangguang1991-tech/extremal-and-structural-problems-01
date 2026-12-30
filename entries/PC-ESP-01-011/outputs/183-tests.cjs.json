@@ -1,0 +1,12 @@
+{
+  "program": "183-tests.cjs",
+  "args": [],
+  "runtime": "v24.12.0",
+  "exit": 0,
+  "script_sha256": "dbcd9864227736d3696a17a517c66b0266eabb77f3536620c922297df69942de",
+  "stdout_sha256": "2b209dbcd82894c36e4363ea5597a83806217377fc6819f6170b25be83c9d846",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "comparison": "pre-existing JSON",
+  "observation": "one run",
+  "seconds": 0.61
+}

@@ -1,0 +1,7 @@
+{
+  tests: 462,
+  fv: [ 29, 82, 90, 46, 11, 1 ],
+  triangles: 24,
+  threeFaceHistogram: [ 12, 0, 30, 4 ],
+  supportRank: 5
+}

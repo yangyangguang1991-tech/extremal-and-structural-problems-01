@@ -1,0 +1,82 @@
+{
+  "id": "PC-ESP-01-A150",
+  "title": "Prescribing the difference in the ideal Prouhet-Tarry-Escott problem",
+  "type": "Research note",
+  "summary": "The all-prime set is periodic and has positive density. Integer realizations obey a divisor bound. In size three the first locally admissible differences missing over the integers are 48 with multiplicities and four with simple roots. The least simple integral value is twelve.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "David Niedbala Giraudin. A Chebyshev bound for the constant in the Prouhet-Tarry-Escott problem",
+      "url": "https://hexagonmath.org/pdf/2611.00618v1",
+      "identifier": "pdf/2611.00618v1"
+    },
+    {
+      "name": "Michael Filaseta and Maria Markovich. Newton polygons and the Prouhet-Tarry-Escott problem",
+      "url": "https://people.math.sc.edu/filaseta/papers/PTEProblemPaper2016Submitted.pdf#page=4",
+      "identifier": "filaseta/papers/PTEProblemPaper2016Submitted.pdf"
+    },
+    {
+      "name": "Timothy Caley. The Prouhet-Tarry-Escott problem. University of Waterloo doctoral thesis",
+      "url": "https://dspacemainprd01.lib.uwaterloo.ca/server/api/core/bitstreams/15979d95-3eb1-42e3-8101-ef89e4e9bbbe/content#page=59",
+      "identifier": "server/api/core/bitstreams/15979d95-3eb1-42e3-8101-ef89e4e9bbbe/content"
+    },
+    {
+      "name": "Michael Filaseta and Maria Markovich. Newton polygons and the Prouhet-Tarry-Escott problem",
+      "url": "https://people.math.sc.edu/filaseta/papers/PTEProblemPaper2016Submitted.pdf",
+      "identifier": "filaseta/papers/PTEProblemPaper2016Submitted.pdf"
+    },
+    {
+      "name": "Don Coppersmith, Michael J. Mossinghoff, Danny Scheinerman and Jeffrey M. VanderKam. Ideal solutions in the Prouhet-Tarry-Escott problem",
+      "url": "https://arxiv.org/abs/2304.11254",
+      "identifier": "arXiv 2304.11254"
+    },
+    {
+      "name": "Timothy Caley. The Prouhet-Tarry-Escott problem. University of Waterloo doctoral thesis",
+      "url": "https://dspacemainprd01.lib.uwaterloo.ca/server/api/core/bitstreams/15979d95-3eb1-42e3-8101-ef89e4e9bbbe/content#page=57"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A156 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A156/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A143 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A143/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A146 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A146/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A148 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A148/paper.md"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A150/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-032",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "The all-prime set is periodic and has positive density. Integer realizations obey a divisor bound. In size three the first locally admissible differences missing over the integers are 48 with multiplicities and four with simple roots. The least simple integral value is twelve."
+    }
+  ],
+  "subjects": [
+    "Ideal solutions of equal power sums"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O002"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F002"
+  ],
+  "references_path": "articles/PC-ESP-01-A150/references.bib",
+  "proof": "articles/PC-ESP-01-A150/paper.md",
+  "pdf": "articles/PC-ESP-01-A150/article.pdf",
+  "tex": "articles/PC-ESP-01-A150/article.tex",
+  "code": "articles/PC-ESP-01-A150/code/README.md"
+}

@@ -1,0 +1,12 @@
+{
+  "program": "174-phase.cjs",
+  "args": [],
+  "runtime": "v24.12.0",
+  "exit": 0,
+  "script_sha256": "0734990ea86a6440529203042b9f1f7eeae1b2e5af8791075bcd7da9cf5b697d",
+  "stdout_sha256": "30862a6815157f33d19c914d32b169b2fcf558d743c99a9d0e0600d88319c220",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "comparison": "pre-existing JSON",
+  "observation": "one run",
+  "seconds": 18.88
+}

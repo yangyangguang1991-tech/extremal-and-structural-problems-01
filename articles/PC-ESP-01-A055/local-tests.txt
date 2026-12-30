@@ -1,0 +1,2 @@
+Matched purity 233217289153/395451064801
+Thresholds with all eight mark patterns 1833

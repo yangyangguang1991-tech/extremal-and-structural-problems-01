@@ -1,0 +1,7 @@
+Angular 7/10 19/25 log upper in millionths 44278
+Angular 19/25 4/5 log upper in millionths 47695
+Angular 4/5 81/100 log upper in millionths 47904
+Angular 81/100 41/50 log upper in millionths 48908
+Green 97 least margin in billionths 4345 at 131/200 41/50
+Projection 503 least margin in billionths 346275 at 123/200 41/50
+Moving projection comparisons passed.

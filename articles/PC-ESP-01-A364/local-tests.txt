@@ -1,0 +1,9 @@
+Original 4096 ceilings in millionths [984143, 947415, 993847]
+Extended 4096 ceilings in millionths [969056, 930162, 981852]
+Original 8192 ceilings in millionths [979939, 946797, 991307]
+Extended 8192 ceilings in millionths [967724, 931978, 981755]
+Original 1048576 ceilings in millionths [954792, 936468, 979053]
+Extended 1048576 ceilings in millionths [945430, 924082, 971943]
+Original 16777216 ceilings in millionths [998333, 963032, 997186]
+Extended 16777216 ceilings in millionths [999074, 959162, 998624]
+All checks passed

@@ -1,0 +1,64 @@
+{
+  "id": "PC-ESP-01-A293",
+  "title": "Uniqueness of the high-dimensional ball at half measure and the stability exponent",
+  "type": "Research note",
+  "summary": "In large dimension the stability deficit from the half-volume ball is comparable to the squared correlation times two coefficient losses and a truncated set discrepancy.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Steven Heilman. Research statement, Conjecture 4",
+      "url": "https://stevenheilman.org/~heilman/recentv13.pdf#page=12",
+      "identifier": "~heilman/recentv13.pdf"
+    },
+    {
+      "name": "Steven Heilman. Low correlation noise stability of symmetric sets",
+      "url": "https://arxiv.org/pdf/1511.00382#page=5"
+    },
+    {
+      "name": "Lluis Eriksson. Sharp Lp-L2 Khintchine inequalities for degree-2 Gaussian chaos and centered gamma sums across Dyson's three-fold way. AIRR manuscript, version 1",
+      "url": "https://airr.science/papers/ARR-2026-3YM4JP3EP89N6A78/versions/v1/ARR-2026-3YM4JP3EP89N6A78-v1.pdf#page=5"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A292 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A292/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A284 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A284/paper.md"
+    },
+    {
+      "name": "Steven Heilman. Low correlation noise stability of symmetric sets",
+      "url": "https://arxiv.org/abs/1511.00382",
+      "identifier": "arXiv 1511.00382"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A293/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-054",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "In large dimension the stability deficit from the half-volume ball is comparable to the squared correlation times two coefficient losses and a truncated set discrepancy."
+    }
+  ],
+  "subjects": [
+    "Symmetric Gaussian noise stability"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O029"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F029"
+  ],
+  "code": "articles/PC-ESP-01-A293/code/README.md",
+  "references_path": "articles/PC-ESP-01-A293/references.bib",
+  "proof": "articles/PC-ESP-01-A293/paper.md",
+  "pdf": "articles/PC-ESP-01-A293/article.pdf",
+  "tex": "articles/PC-ESP-01-A293/article.tex"
+}

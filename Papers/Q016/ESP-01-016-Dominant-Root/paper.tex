@@ -1,0 +1,553 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,amsmath,amssymb,booktabs,geometry,xcolor,fancyhdr,hyperref}
+\geometry{left=24mm,right=24mm,top=26mm,bottom=24mm,headheight=15pt}
+\definecolor{ink}{HTML}{152F47}
+\definecolor{teal}{HTML}{006A60}
+\hypersetup{pdfauthor={Yang-Guang Yang},pdftitle={A first-deviation bound with an explicit gap for polynomials with a dominant root},colorlinks=true,urlcolor=teal,linkcolor=teal}
+\ifdefined\pdfinfoomitdate\pdfinfoomitdate=1\fi
+\ifdefined\pdftrailerid\pdftrailerid{}\fi
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\small\color{ink}Extremal and Structural Problems}
+\fancyhead[R]{\sffamily\small\color{teal}ESP-01\enspace / \enspace 016}
+\fancyfoot[L]{\sffamily\footnotesize Yang-Guang Yang\quad$\cdot$\quad CC BY 4.0}
+\fancyfoot[R]{\sffamily\small\thepage}
+\linespread{1.09}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+\setlength{\abovedisplayskip}{7pt}\setlength{\belowdisplayskip}{7pt}
+\newcommand{\heading}[1]{\par\medskip{\sffamily\large\bfseries\color{teal}#1}\par}
+\newcommand{\Si}{\operatorname{Si}}
+\newcommand{\Res}{\operatorname{Res}}
+\newcommand{\diag}{\operatorname{diag}}
+\newcommand{\tagline}[1]{\par{\sffamily\bfseries\color{ink}#1}\par}
+\begin{document}
+{\sffamily\bfseries\LARGE\color{ink}A first-deviation bound with an explicit gap\\[3pt]for polynomials with a dominant root\par}
+\href{https://orcid.org/0000-0001-9236-7544}{Yang-Guang Yang}
+\hfill{\small\textsf{First edition}}
+
+\heading{1\quad The bound}
+Let $P$ be a complex polynomial of degree $n\ge4$. List its roots $z_i$ and its
+critical points $w_j$ with multiplicity. For a center $c\in\mathbb C$ define
+\[
+ T=\sum_{i=1}^n |z_i-c|,\qquad
+ d(z)=\min_{1\le j<n}|z-w_j|,\qquad h=\max_{1\le i\le n} d(z_i).
+\]
+If $T=0$ then $h=0$. Otherwise choose a farthest root $\alpha$ from $c$ and set
+\[
+ L=|\alpha-c|/T,\qquad E=1-L.
+\]
+The question is how the concentration of the distances at $\alpha$ affects
+the first-deviation bound $nh\le T$. The center need not minimize $T$.
+
+\tagline{Theorem}
+Suppose $n\ge8$, put $u=\sqrt{n-4}$ and assume
+\[
+                       L\ \ge\ \frac12+\frac1{2u}.
+\]
+If $E>0$, then
+\[
+ \frac{n\,d(\alpha)}T<1-\frac E2,\qquad
+ \frac{n\,d(z_i)}T<1-\frac1{16u}\quad(z_i\ne\alpha).
+ \tag{1}
+\]
+In particular
+\[
+ \frac{nh}T<1-\min\left\{\frac{E}{2},\frac1{16u}\right\}.
+\]
+For $4\le n\le7$ the condition $L\ge3/4$ implies $nh\le T$.
+For every $n\ge4$ the case $E=0$ gives $nh=T$.
+
+\tagline{Consequence at a minimizing center}
+A minimizer exists by continuity and growth at infinity. If the hypothesis holds
+there, the theorem bounds $h$ by the first deviation $\sigma_1=\min_c T/n$.
+For $n\ge8$ and $0<\varepsilon<1/(16u)$, a value $h\ge(1-\varepsilon)\sigma_1$
+in this class forces $E<2\varepsilon$. The conclusion about $E$ is conditional
+on the dominant-root hypothesis.
+
+\tagline{A second concentration range}
+For $n\ge8$, $E>0$ and $L\ge1/2+3/(2n)$, Sections 7 and 8 give a
+second set of strict margins. Sections 9--12 reach $L\ge1/2$ for $n\ge64$ and give a fixed
+margin of $1/10$ for every root of normalized modulus at most $11/20$.
+
+\heading{2\quad Method and scope}
+We locate one critical point near the farthest root. In the normalized integral
+of the derivative at another root we keep the corresponding factor separate.
+Dividing by its contribution to the constant term permits a geometric-series
+estimate for the remaining factors. This proves (1) without using an
+all-degree first-deviation theorem. Related results and the scope of the
+comparison are given in Section 6.
+
+\newpage
+\heading{3\quad A distinguished critical point}
+Translate by $-c$, scale by $1/T$ and make the polynomial monic. Thus the sum
+of the root moduli is one and $|\alpha|=L$. If $E=0$, the polynomial is
+$z^{n-1}(z-\alpha)$ and its critical points are zero and $(n-1)\alpha/n$,
+with the indicated nonzero point simple. This proves the equality claim.
+In the following $E>0$. Write $m=n-1$, $k=n-2$ and $\Delta=L-E$.
+
+The critical moduli satisfy
+\[
+                      \sum_{j=1}^m |w_j|\le m/n.                 \tag{2}
+\]
+For completeness, compress $\operatorname{diag}(z_i)$ to the orthogonal
+complement of the normalized constant vector. The characteristic polynomial
+of this compression is the principal cofactor corresponding to the constant
+vector in an adapted unitary basis. At a point $\lambda$ off the roots it is
+$P(\lambda)\sum_i(\lambda-z_i)^{-1}/n=P'(\lambda)/n$, hence this holds
+identically. In a Schur basis $V$ for the compression, the diagonal entries
+are $w_j=\sum_i |V_{ij}|^2 z_i$. Each row of the $n$-by-$m$ isometry has
+squared norm $1-1/n$ by the formula for the orthogonal projection.
+Summing triangle inequalities proves (2).
+
+\tagline{The disk about the farthest root}
+For $n\ge8$ take $\rho=(1-E/2)/n$. Then $n\Delta\ge n/u=u+4/u\ge4$,
+so $\Delta>3\rho$. For $4\le n\le7$ use $\rho=1/n$ and assume
+$\Delta>2/n$. Only $n=4$, $L=3/4$ will require a limit. The closed disk
+$|z-\alpha|\le\rho$ misses zero and the other roots, whose moduli are at
+most $E$. On it we have the analytic identity, with a removable singularity,
+\[
+ z(z-\alpha)\frac{P'(z)}{P(z)}
+ =nz-m\alpha+(z-\alpha)\sum_{z_i\ne\alpha}\frac{z_i}{z-z_i}.
+\]
+The error on the circle is at most $\rho E/(\Delta-\rho)$. For $n\ge8$
+this is less than $E/2=n\rho-L$. In the lower degrees it is less than
+$E=n\rho-L$. The linear term has modulus at least $n\rho-L$ there
+and has one zero strictly inside. By Rouch\'e's theorem the left side has
+one zero inside, a critical point $w_*$ since the value at $\alpha$ is
+$\alpha\ne0$. Thus
+\[
+ |w_*|>L-\rho\ge L-1/n,\qquad
+ \sum_{w_j\ \mathrm{remaining}}|w_j|<E,                         \tag{3}
+\]
+where exactly one occurrence of $w_*$ has been removed. The last inequality
+uses (2). In particular $|w_*|>E$.
+
+\tagline{Degree four}
+If $t$ is another root and $d(t)>1/4$, then $|P'(t)|>4(1/4)^3=1/16$.
+Yet $|t-\alpha|\le1$ and both other distances to roots are at most $E\le1/4$.
+Their product gives a contradiction. At $L=3/4$ move the farthest root
+radially outward and normalize again. Let the displacement tend to zero.
+The roots of the derivative converge as a multiset by continuity of
+polynomial roots, so the non-strict assertion follows also at this endpoint.
+
+\newpage
+\heading{4\quad The remaining roots}
+Assume $n\ge5$. Set $\delta=1/(16u)$ for $n\ge8$ and $\delta=0$ otherwise.
+Suppose a root $t\ne\alpha$ satisfies $d(t)\ge(1-\delta)/n$. It is simple.
+Write
+\[
+ r=\frac{nE}{k(1-\delta)},\qquad
+ \gamma=\frac{E}{n\Delta-1+E}.
+\]
+We will deduce the impossible inequality
+\[
+ 1-\sum_{j=1}^{k}(1+j\gamma)r^j
+               \ \le\ \frac{n L r^k}{n\Delta-1}.                 \tag{4}
+\]
+Here $r<1/2$. For $5\le n\le7$, $r\le n/(4k)\le5/12$.
+For $n\ge8$ write $p=1-2nE/k$. The hypothesis gives
+\[
+ p\ge\frac{u^2-2u+4}{u(u^2+2)}>\frac{5}{8u},
+ \qquad 1-2r=\frac{p-\delta}{1-\delta}>\frac9{16u},              \tag{5}
+\]
+since $3u^2-16u+22$ has negative discriminant and positive leading coefficient.
+
+Set $x_j=-w_j/(t-w_j)$ and denote the distinguished value by $x_*$.
+The remaining $k$ entries have mean absolute value less than $r$ by (3).
+Therefore $t\ne0$, since otherwise all entries would be one.
+Let $C_j$ be the elementary symmetric polynomial of degree $j$ in the
+remaining entries divided by $\binom{k}{j}$, with $C_0=1$.
+The triangle inequality and Maclaurin's inequalities give $|C_j|\le r^j$.
+
+\tagline{Keeping the distinguished factor}
+The integral
+\[
+ J=n\int_0^1\frac{P'(t(1-v))}{P'(t)}\,dv
+   =n\int_0^1\prod_{j=1}^m(1-v+vx_j)\,dv
+   =-\frac{nP(0)}{tP'(t)}
+\]
+is the sum of the normalized elementary symmetric polynomials of all $m$
+entries, since $n\int_0^1v^j(1-v)^{m-j}\,dv=1/\binom mj$.
+Separating terms containing $x_*$ and reindexing gives
+\[
+ J=\frac{m+x_*}{m}\sum_{j=0}^{k}
+       \left(1+j\frac{x_*-1}{m+x_*}\right)C_j.
+\]
+We have $\Re x_*>0$ since $x_*=1/(1-t/w_*)$ and $|t|\le E<|w_*|$.
+The ratio in the sum satisfies
+\[
+ \left|\frac{x_*-1}{m+x_*}\right|
+ =\frac{|t|}{|n w_*-m t|}
+ \le\frac{E}{n(L-1/n)-mE}=\gamma .
+\]
+This gives the left side of (4) as a lower bound for $|J|$.
+On the other hand $|P(0)/t|\le L(E/k)^k$ by the arithmetic-geometric mean
+inequality. Also $|P'(t)|\ge n(\Delta-1/n)((1-\delta)/n)^k$ by (3).
+Substitution gives the upper bound in (4).
+
+\newpage
+\heading{5\quad The scalar comparison}
+For $n\ge8$ put $a=1-2r$. The bound $E\le(u-1)/(2u)$ and
+$n\Delta-1\ge u-1$ give $\gamma\le1/(2u+1)<1/(2u)$.
+Extending the sum in (4) to infinity bounds its left side below by
+\[
+ 1-\frac{r}{1-r}-\frac{\gamma r}{(1-r)^2}
+ =\frac{2a}{1+a}-\frac{2\gamma(1-a)}{(1+a)^2}
+ \ge\frac{2(a-\gamma)}{1+a}>\frac{4}{41u}.
+\]
+Indeed, the penultimate expression with numerator $2(a-\gamma)$ increases
+with $a$. Substitute $9/(16u)$ from (5) and $1/(2u)$ for the upper estimate
+on $\gamma$, using $u\ge2$. The right side of (4) is at most
+\[
+ \frac{n\,2^{-k}}{n/u-1}\le\frac{4u}{3}2^{-(n-2)}
+ \le\frac1{12u}<\frac4{41u}.
+\]
+The middle bound follows from $16(n-4)\le2^{n-2}$, an equality at eight
+preserved as an inequality when $n$ increases by one. This contradicts (4).
+
+For $5\le n\le7$ use $r\le r_0=n/(4k)$ and $\gamma\le1/(2n-3)$.
+In the right side of (4), $(1-E)E^k$ increases for $0\le E\le1/4$
+and the positive denominator decreases. Thus the right side is at most
+$U=3nr_0^k/(4(n/2-1))$. Let $D=1-\sum_{j=1}^k(1+j/(2n-3))r_0^j$.
+The following exact differences contradict (4) in each case.
+\[
+\begin{array}{c|ccc}
+ n&5&6&7\\ \hline
+ D-U&397/24192&13177/49152&133657463/352000000
+\end{array}
+\]
+This proves the theorem. The accompanying program verifies the finite
+fractions and the polynomial identities with exact arithmetic.
+
+\heading{6\quad Relation to earlier work}
+The first-deviation problem is discussed by
+\href{https://arxiv.org/abs/1010.5167}{Khavinson, Pereira, Putinar, Saff and Shimorin}.
+Inequality (2) is a special case of the convex comparison in
+\href{https://arxiv.org/pdf/math/0304158\#page=19}{Malamud, Theorem 4.6}.
+\href{https://airr.science/papers/ARR-2026-6G4VMGFC1Z9SVA3M/versions/v1/ARR-2026-6G4VMGFC1Z9SVA3M-v1.pdf\#page=13}{Eriksson (Theorem 6.1(i))} bounds the critical distance at an outlier in terms of its distance from a repeated root. Our concentration hypothesis allows all roots to be distinct.
+\href{https://hexagonmath.org/pdf/2612.04066v1\#page=2}{Teng Zhang, Theorem 1.4}
+states the first-deviation inequality for all degrees without a concentration
+condition. We make no priority claim for that inequality. Here the additional
+estimates concern the separate distances in (1) within a restricted class.
+
+For the normalized segment identity see \href{https://hexagonmath.org/pdf/2612.04066v1\#page=3}{Zhang, equations (1.2) and (1.6)}.
+The disk and integral arguments are related to Sections 3 and 4 of
+\href{https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/entries/PC-ESP-01-016/fifths/fifths.md}{the companion article on exponents through four fifths}.
+The present comparison uses the first absolute moment and retains one
+factor explicitly. Every argument needed for the bound above is included here.
+\newpage
+\heading{7\quad A concentration threshold of order $1/n$ above one half}
+
+The following two bounds use a second disk for roots away from the center.
+They retain the estimate for $\alpha$ in (1) under a weaker concentration
+hypothesis. The estimate for the other roots depends on the concentration.
+As before, $T>0$, $E>0$ and $n\ge8$.
+
+\tagline{Theorem}
+If $\Delta=2L-1\ge3/n$, then for each root $t\ne\alpha$ we have
+\[
+ \frac{n\,d(\alpha)}T<1-\frac E2,\qquad
+ \frac{n\,d(t)}T<1-\delta,
+ \qquad
+ \delta=\begin{cases}
+ 2/n^2,&3/n\le\Delta<4/n,\\
+ 1/n,&\Delta\ge4/n.
+ \end{cases}
+ \tag{6}
+\]
+At a minimizing center, if $h\ge(1-\varepsilon)\sigma_1$ and
+$0<\varepsilon<\delta$, then $E<2\varepsilon$. Where both (1) and (6)
+apply one may take the larger of the two margins for the other roots.
+
+\tagline{Two disks}
+Normalize $T=1$ and $c=0$. In Section 3 we needed only
+$\Delta>3\rho$ for $\rho=(1-E/2)/n$. This holds even at $\Delta=3/n$
+since $E>0$. It proves the first assertion and (3).
+
+For another root $t$ put $s=|t|\le E$ and $R=(1-\delta)/n$. First
+suppose $s>E/2+1/n$. All roots except $t,\alpha$ have total modulus $E-s$,
+so $t$ is simple and the closed disk of radius $R$ about $t$ contains
+neither zero nor any other root. On its boundary write
+\[
+ z(z-t)\frac{P'(z)}{P(z)}
+ =nz-mt+(z-t)\left(\frac{\alpha}{z-\alpha}
+        +\sum_{z_i\ne t,\alpha}\frac{z_i}{z-z_i}\right).
+\]
+The last term, including $z-t$, has modulus at most
+\[
+ \frac{RL}{L-s-R}+\frac{R(E-s)}{2s-E-R}
+ < \frac L2+E-s < 1-\delta-s .
+\]
+Indeed $L-s\ge3/n$, $2s-E>2/n$ and $\delta\le1/8<L/2$.
+The linear part has boundary modulus at least $nR-s=1-\delta-s$
+and has its unique zero strictly inside. The expression on the left extends
+to the value $t\ne0$ at $t$. Rouch\'e's theorem now yields $d(t)<R$.
+
+\tagline{The smaller roots}
+Let $s\le E/2+1/n$ and suppose $d(t)\ge R$. In the notation of
+Section 4 the same product estimate applies with
+\[
+ r=\frac{nE}{(n-2)(1-\delta)},\qquad
+ g=\frac{s}{nL-1-(n-1)s}.
+\]
+The denominator is positive since $s\le E$ and $n\Delta\ge3$.
+The quantity $g$ bounds $|(x_*-1)/(m+x_*)|$ directly, before replacing
+$s$ by $E$. We will verify $r<1/2$ below. This also excludes $t=0$
+because then the remaining entries would all equal one.
+
+\newpage
+\heading{8\quad The two scalar comparisons}
+
+With $k=n-2$ and $a=1-2r$, separating the distinguished factor as in
+Section 4 and extending the resulting geometric sums gives
+\[
+ \frac{2a}{1+a}-\frac{2g(1-a)}{(1+a)^2}
+ \ \le\ |J|\ \le\ \frac{n L r^k}{n\Delta-1}.
+ \tag{7}
+\]
+The left side is at least $2(a-g)/(1+a)\ge a-g$ whenever
+$0\le g\le a\le1$. We show that $a-g$ exceeds the right side.
+
+\tagline{When $3/n\le\Delta<4/n$}
+Here $L\ge(n+3)/(2n)$ and $s\le(n+1)/(4n)$. Substitution into $g$
+gives $g\le1/(n+1)$. The bound on $E$ yields
+\[
+ r\le r_0=\frac{n^2(n-3)}{2(n-2)(n^2-2)},\qquad
+ a\ge\frac{1/(n-2)-2/n^2}{1-2/n^2}>0 .
+\]
+Consequently
+\[
+ a-g>\frac{3}{(n-2)(n+1)}-\frac{2}{n^2}>\frac{1}{n^2}.
+\]
+For $n\ge12$ the right side of (7) is at most $n/2^{n-1}<1/n^2$.
+Indeed $12^3<2^{11}$ and $((n+1)/n)^3<2$ for $n\ge12$.
+For $8\le n\le11$ substitute $r_0$ itself. The differences
+\[
+ 1-2r_0-\frac1{n+1}-\frac n2 r_0^{n-2}
+ \quad\text{exceed the bounds below.}\]
+\[
+ \begin{array}{c|cccc}
+ n&8&9&10&11\\ \hline
+ \text{lower bound}&3/1000&6/1000&8/1000&8/1000
+ \end{array}
+\]
+These strict bounds follow by clearing positive denominators. This contradicts (7).
+
+\tagline{When $\Delta\ge4/n$}
+Now $s\le1/4$, $nL\ge n/2+2$ and $g\le1/(n+5)$. Also
+\[
+ r\le\frac{n(n-4)}{2(n-2)(n-1)},\qquad
+ a\ge\frac{n+2}{(n-2)(n-1)}>\frac1n.
+\]
+Thus $a-g>5/(n(n+5))>3/n^2$ for $n\ge8$. The opposite side of
+(7) is at most $n/(3\cdot 2^{n-2})<3/n^2$ because $8^3<9\cdot2^6$
+and the ratio of successive cubes is less than two. This is the final
+contradiction. Taking the maximum over the roots in (6) proves the
+stated consequence at a minimizing center.
+
+These estimates give quantitative bounds in the stated classes. They
+use no conclusion about arbitrary configurations of roots.
+
+\newpage
+\heading{9\quad At least half the total distance}
+
+We now remove the extra term above one half for $n\ge64$. The argument
+also yields a fixed margin for the roots other than the farthest one.
+We use the notation of Section~1.
+
+\tagline{Theorem}
+Suppose $T>0$, $n\ge64$ and $1/2\le L<1$. For every root $t$,
+\[
+ \frac{n\,d(t)}T<
+ \begin{cases}
+  9/10,& |t-c|/T\le 11/20,\\[2pt]
+  (1+L)/2,& |t-c|/T>11/20 .
+ \end{cases}                                                     \tag{8}
+\]
+In particular $nh/T<\max\{9/10,1-E/2\}$, and the first line applies to
+every root other than $\alpha$. It applies to both farthest roots in a tie.
+At a minimizing center with $1/2\le L<1$, if $0<\varepsilon\le1/10$
+and $h\ge(1-\varepsilon)\sigma_1$, then $E<2\varepsilon$.
+
+\tagline{Proof and two product bounds}
+Translate and scale again so that $c=0$, $T=1$ and $P$ is monic.
+Put $m=n-1$, $a=9/10$ and $s=|t|$. If $s>11/20$, then $t=\alpha$
+and $\Delta>1/10>3/n$. The circle of Section 7 gives the second line of
+(8). Assume henceforth $s\le11/20$ and $d(t)\ge a/n$. The root is simple.
+
+For $x_j=-w_j/(t-w_j)$ we have $|x_j|\le n|w_j|/a$. When $t\ne0$,
+the identity in Section 4 gives
+\[
+ J=\sum_{j=0}^m c_j(x)=-\frac{nP(0)}{tP'(t)},\qquad
+ c_j(x)=\frac{e_j(x)}{\binom mj},\qquad
+ |J|\le (n/a)^m\prod_{z_i\ne t}|z_i|.
+\]
+Here $e_j$ denotes the elementary symmetric polynomial, with $e_0=1$.
+The last inequality uses $|P'(t)|=n\prod|t-w_j|$.
+We claim $|J|<1/100$. If $s>3/8$, the arithmetic-geometric mean gives
+\[
+ |J|\le\left(\frac{5n}{8am}\right)^m <(71/100)^m<1/100.
+\]
+If $s\le3/8$, separate a root of modulus $L\ge1/2$ and use the sum
+of the remaining $n-2$ moduli, at most $1/2$. We obtain
+\[
+ |J|\le\frac n a\left(\frac{n}{2a(n-2)}\right)^{n-2}
+       <\frac n a(3/5)^{n-2}<1/100 .
+\]
+Both bases decrease with $n$, and the last bound decreases since
+$3(n+1)/(5n)<1$.
+
+\newpage
+\heading{10\quad Small targets}
+
+\tagline{Counting large critical points}
+If $R>0$ has distance greater than $1/n$ from every root modulus,
+then the number of critical points outside $|z|=R$ equals the number
+of roots outside. Indeed, on the circle
+\[
+ \left|zP'(z)/P(z)-n\right|
+   \le\sum_i\frac{|z_i|}{|z-z_i|}<n .
+\]
+Apply Rouch\'e to $zP'$ and $nP$ and count multiplicities. The
+extra zero of $zP'$ is inside.
+
+Suppose $s\le3/8$. We can choose such an $R$ in
+$(7/16,1/2-1/n)$. The interval has length greater than $2/n$.
+Only one root other than a chosen farthest root can have a modulus
+within $1/n$ of this interval, since each such modulus exceeds $1/3$.
+The chosen farthest root has radial distance greater than $1/n$ from every such circle. Thus one critical point $w_*$ has
+modulus greater than $7/16$, and $|x_*|\le7$ by the reverse triangle
+inequality. Using (2) on the rest gives
+\[
+ b=\frac1m\sum_j |x_j|
+ \le\frac{7+(m-7n/16)/a}{m}<3/4 .
+\]
+In particular $t\ne0$, since otherwise all $x_j$ would be one.
+The upper bound on $b$ decreases from its value at $n=64$.
+
+\tagline{A telescoping estimate}
+We give the needed estimate from the
+\href{https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/entries/PC-ESP-01-016/fifths/fifths.md}{symmetric-mean argument}.
+Write $u=c_1(x)$, $y_i=|x_i|$, $b_j=c_j(y)$. For $2\le j\le m$,
+\[
+ mj\binom mj(uc_{j-1}(x)-c_j(x))
+   =\sum_{i<l}(x_i-x_l)^2 e_{j-2}(x_{\widehat i,\widehat l}),
+\]
+where the two marked entries are omitted. Each side has coefficient
+$-j(j-1)$ on squarefree terms and $m-j+1$ on terms with one repeated
+index. Write $x_i=y_i\eta_i$ with $|\eta_i|=1$. In the absolute bound,
+$(y_i-y_l)^2$ contributes $b b_{j-1}-b_j$ by the same identity.
+The remaining term in $|x_i-x_l|^2$ is $y_i y_l|\eta_i-\eta_l|^2$.
+On each $j$-set the pair sum of squared phase differences is
+$j^2-|\sum\eta_i|^2\le j^2$. Thus the remaining contribution is at most
+$j b_j/m$. Summing, including the last term $uc_m(x)$, gives
+\[
+ |1-(1-u)J|\le b^2+\sum_{j=2}^m(b-1+j/m)b_j
+       \le b^2+\frac{b}{m(1-b)^2}<0.76
+\]
+by $b_j\le b^j$. This contradicts $|J|<1/100$ and $|1-u|\le1+b$.
+
+\newpage
+\heading{11\quad A pair of nearby roots}
+
+Take $3/8<s\le11/20$. If every other root has distance at least $3/n$
+from $t$, use the circle $|z-t|=a/n$ in the logarithmic derivative
+identity of Section 3, with $t$ in place of $\alpha$. The disk avoids zero
+and all the other roots. The error has modulus at most
+\[
+ \frac{a(1-s)}{3-a}\le\frac{a(5/8)}{3-a}<a-11/20\le a-s .
+\]
+The linear part has modulus at least $a-s$ and its zero is strictly inside.
+The value of the continued expression at $t$ is $t\ne0$, so Rouch\'e gives
+a critical point inside, a contradiction.
+
+There is therefore a root $v$ with $|v-t|<3/n$, at a different index.
+These two indices include a farthest root, since otherwise the sum of
+three moduli would exceed $1/2+2(3/8)-3/n>1$. Their moduli differ by
+less than $3/n$ and their sum is at most one. Both are in
+\[
+ \left[1/2-3/n,\,1/2+3/(2n)\right],
+\]
+and the other moduli sum to at most $3/n$. Apply the counting argument
+of Section 10 at $R=1/4$ and $R=3/8$. At both radii exactly two roots are
+outside, with all radial distances to the circle greater than $1/n$.
+Consequently two critical points, say $w_1,w_2$, have modulus greater
+than $3/8$, and all others have modulus below $1/4$.
+
+Put $p=x_1/m$, $q=x_2/m$, $C=2m/(m-1)$, $r=61/100$, $B=21/1000$.
+Since $x_i=1-t/(t-w_i)$ and $\sum_{i>2}|w_i|<1/4$ by (2),
+\[
+ \max(|p|,|q|)\le\frac{1+n(1/2+3/(2n))/a}{m}<r,\qquad
+ \frac{\sum_{i>2}|x_i|}{m-2}
+  <\frac{1/4}{(1/4-3/n)(m-2)}<B .
+\]
+Both upper bounds decrease for $n\ge64$.
+
+\tagline{The terms supported on the two indices}
+Their contribution to $J$ is $J_0=1+p+q+Cpq$. For $X=|1+p|$,
+$Y=|1+2p|$, we have $2X^2-Y^2=1-2|p|^2\ge1-2r^2>0$. Thus
+$X-rY>0$. The identity
+\[
+ (X-rY)^2-(1-2r^2)(X^2-Y^2/2)=(2rX-Y)^2/2
+\]
+and the triangle inequality yield
+\[
+ |J_0|\ge X-rY-(C-2)r^2
+       \ge (1-2r^2)/\sqrt2-2r^2/62>4/25.
+\]
+
+\newpage
+\heading{12\quad The contribution of the remaining factors}
+
+The estimates for the two distinguished entries and the other entries
+apply at the same root $t$. We bound the sum over all index sets meeting
+the remaining $m-2$ entries. No truncation of that sum in degree is needed.
+
+Write $X_0=(x_1,x_2)$ and $X_1=(x_3,\ldots,x_m)$. For $0\le j\le2$ set
+\[
+ A_j=\frac{|e_j(X_0)|}{\binom mj},\qquad
+ A_0=1,\quad A_1\le2r,\quad A_2\le Cr^2 .
+\]
+For $1\le l\le m-2$ the triangle inequality followed by Maclaurin's
+inequalities on the moduli gives
+\[
+ |e_l(X_1)|\le\binom{m-2}{l}B^l .
+\]
+The product $e_j(X_0)e_l(X_1)$ occurs with denominator $\binom m{j+l}$
+in the expansion of $J$. Its absolute contribution is at most
+\[
+ A_j B^l\,\frac{\binom mj\binom{m-2}l}{\binom m{j+l}}
+ \le A_j B^l\binom{j+l}j .
+\]
+Indeed $m-2\le m-j$, and choosing $j$ indices and then $l$ more from
+the complement is equivalent to choosing the union and marking $j$
+of its elements.
+
+Sum in $l$ using the power series of $(1-B)^{-j-1}$. This gives
+\[
+ \begin{aligned}
+ |J-J_0|&\le\sum_{j=0}^2 A_j\big((1-B)^{-j-1}-1\big)\\
+ &\le\frac{B}{1-B}
+    +2r\big((1-B)^{-2}-1\big)
+    +\frac{126}{62}r^2\big((1-B)^{-3}-1\big)\\
+ &<13/100 .
+ \end{aligned}
+\]
+Consequently $|J|>4/25-13/100=3/100$. This contradicts the upper
+bound in Section 9 and proves (8). The proof covers ties and repeated
+roots, since any target with positive critical distance is simple.
+
+\tagline{Concentration}
+If $c$ is a minimizing center, $T=n\sigma_1$. For
+$0<\varepsilon\le1/10$, the inequality $nh/T\ge1-\varepsilon$
+rules out the first case of (8) at a maximizing root. The second gives
+$1-\varepsilon<1-E/2$, as claimed. The case $L=1$ was computed in
+Section 3. The small-target estimate uses the hypothesis $L\ge1/2$.
+
+The accompanying exact calculation checks the scalar bounds at $n=64$.
+The reductions to this degree follow from the decreasing bounds above.
+The proof of (8) is independent of the unrestricted theorem cited in
+Section 6.
+
+\end{document}

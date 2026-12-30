@@ -1,0 +1,15 @@
+m=1 n=2 strict upper (1e-6) -306851
+m=1 n=3 strict upper (1e-6) -452910
+m=1 n=4 strict upper (1e-6) -201888
+m=2 n=2 strict upper (1e-6) -397309
+m=2 n=3 strict upper (1e-6) -800397
+m=2 n=4 strict upper (1e-6) -1062658
+m=2 n=5 strict upper (1e-6) -1036875
+m=2 n=6 strict upper (1e-6) -543337
+m=3 n=2 strict upper (1e-6) -435650
+m=3 n=3 strict upper (1e-6) -927456
+m=3 n=4 strict upper (1e-6) -1339093
+m=3 n=5 strict upper (1e-6) -1541172
+m=3 n=6 strict upper (1e-6) -1383634
+m=3 n=7 strict upper (1e-6) -673345
+155A PASS 14 spectral upper bounds with infinite tails

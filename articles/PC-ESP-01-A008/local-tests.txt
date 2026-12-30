@@ -1,0 +1,5 @@
+Dimension 1 prime 7 root 2 weights 1 length 1
+Dimension 2 prime 37 root 10 weights 5 length 453
+Dimension 3 prime 199 root 92 weights 21 length 14401
+Dimension 4 prime 907 root 384 weights 85 length 196497
+Dimension 5 prime 3847 root 1892 weights 341 length 1847394

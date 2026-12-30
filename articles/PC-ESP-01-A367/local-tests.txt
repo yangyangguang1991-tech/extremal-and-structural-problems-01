@@ -1,0 +1,11 @@
+Even 2045 nodes 3940 depth 2 orbits 0
+Orbit 15 4
+Orbit 33 5
+Orbit 63 6
+Orbit 129 7
+Orbit 255 8
+Orbit 513 9
+Orbit 1023 10
+Orbit 2049 11
+Orbit 4095 12
+Odd 682 nodes 185022 depth 12 orbits 9

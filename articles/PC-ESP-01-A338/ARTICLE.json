@@ -1,0 +1,45 @@
+{
+  "id": "PC-ESP-01-A338",
+  "title": "A bound for the modulus from a longest doubling path",
+  "type": "Research note",
+  "summary": "A longest doubling path gives a bound with factor 497 and a discount for separated failures of divisibility.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Ron Graham and Kevin O'Bryant. A discrete Fourier kernel and Fraenkel's tiling conjecture",
+      "url": "https://arxiv.org/pdf/math/0407306#page=19"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A340 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A340/paper.md"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A338/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-058",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "A longest doubling path gives a bound with factor 497 and a discount for separated failures of divisibility."
+    }
+  ],
+  "subjects": [
+    "Uniform covers by rational Beatty sequences"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O031"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F031"
+  ],
+  "code": "articles/PC-ESP-01-A338/code/README.md",
+  "proof": "articles/PC-ESP-01-A338/paper.md",
+  "pdf": "articles/PC-ESP-01-A338/article.pdf",
+  "tex": "articles/PC-ESP-01-A338/article.tex",
+  "references_path": "articles/PC-ESP-01-A338/references.bib"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "PC-ESP-01-A198",
+  "title": "A cyclic double covering by triples on 42 points and an Armstrong code over 14 symbols",
+  "type": "Research note",
+  "summary": "A cyclic starter on 42 points supplies an order-three code on fourteen symbols with 41 columns. The pure-state dimension is fourteen at lengths 39 through 41.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Y. M. Chee, H. Zhang and X. Zhang. Complexity of Dependences in Bounded Domains, Armstrong Codes, and Generalizations, Theorem 3 and Proposition 6",
+      "url": "https://ymchee66.github.io/home/PDF/armstrongjournal.pdf#page=4",
+      "identifier": "home/PDF/armstrongjournal.pdf"
+    },
+    {
+      "name": "Wanchen Zhang, Zicheng Han, Fei Shi, Xiande Zhang. New constructions of multipartite entanglement resistant to particle loss (arXiv 2505.06567)",
+      "url": "https://arxiv.org/pdf/2505.06567#page=3"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A196 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A196/paper.md"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A198/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-038",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "A cyclic starter on 42 points supplies an order-three code on fourteen symbols with 41 columns. The pure-state dimension is fourteen at lengths 39 through 41."
+    }
+  ],
+  "subjects": [
+    "Combinatorial designs and attribute dependence"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Computer Science"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O020"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F020"
+  ],
+  "references_path": "articles/PC-ESP-01-A198/references.bib",
+  "proof": "articles/PC-ESP-01-A198/paper.md",
+  "pdf": "articles/PC-ESP-01-A198/article.pdf",
+  "tex": "articles/PC-ESP-01-A198/article.tex",
+  "code": "articles/PC-ESP-01-A198/code/README.md"
+}

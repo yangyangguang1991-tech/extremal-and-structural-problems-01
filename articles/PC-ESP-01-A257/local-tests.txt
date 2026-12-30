@@ -1,0 +1,14 @@
+5 maximum 2
+6 maximum 10
+7 28 maximum 30
+8 79 maximum 81
+9 192 maximum 194
+10 431 maximum 433
+11 924 maximum 926
+12 1927 maximum 1929
+13 3952 maximum 3954
+14 8023 maximum 8025
+15 16188 maximum 16190
+16 32543 maximum 32545
+17 65280 maximum 65282
+18 130783 maximum 130785

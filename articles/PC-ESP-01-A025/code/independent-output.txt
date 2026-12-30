@@ -1,0 +1,11 @@
+2 5 3 155 exhaustive
+3 5 3 1210 exhaustive
+2 6 3 1395 exhaustive
+3 6 3 33880 exhaustive
+2 7 3 11811 exhaustive
+2 7 4 11811 exhaustive
+11 5 3 1078 sampled
+17 6 3 822 sampled
+17 7 3 799 sampled
+GF(16) 4369 points, 70161 distinct subspace sums, 272 auxiliary residues.
+Pivot class sizes [65536, 4096, 256, 256, 16, 1]

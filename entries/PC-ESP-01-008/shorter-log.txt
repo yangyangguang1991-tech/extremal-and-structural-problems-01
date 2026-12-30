@@ -1,0 +1,6 @@
+Degree envelopes 15580
+Square minors with a common coefficient choice 156
+Binary prefixes filling all slots at every step 2 24 266 256 0
+Last column, q, seed, columns, distinct raw totals 2 1202 64 64
+Last column, q, seed, columns, distinct raw totals 3 1203 729 729
+Last column, q, seed, columns, distinct raw totals 4 1204 4096 4096

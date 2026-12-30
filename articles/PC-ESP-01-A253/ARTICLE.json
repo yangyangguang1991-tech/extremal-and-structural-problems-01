@@ -1,0 +1,56 @@
+{
+  "id": "PC-ESP-01-A253",
+  "title": "Finite-order phases and transitive symmetry at maximal radius on seven qubits",
+  "type": "Research note",
+  "summary": "A cyclotomic average classifies exceptional edges in each direction. Transitivity then rules out all finite-order phase ratios for a maximizing affine start on seven sites.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Jef Pauwels and Nicolas Gisin. Tunable families of multiqubit elegant joint measurements",
+      "url": "https://arxiv.org/pdf/2607.16020v2#page=5",
+      "identifier": "arXiv 2607.16020v2"
+    },
+    {
+      "name": "Brian Conrad. Math 121. Galois group of cyclotomic fields over Q. Stanford University",
+      "url": "https://virtualmath1.stanford.edu/~conrad/121Page/handouts/cyclotomic.pdf#page=1",
+      "identifier": "~conrad/121Page/handouts/cyclotomic.pdf"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A252 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A252/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A249 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A249/paper.md"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A253/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-047",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "A cyclotomic average classifies exceptional edges in each direction. Transitivity then rules out all finite-order phase ratios for a maximizing affine start on seven sites."
+    }
+  ],
+  "subjects": [
+    "Elegant joint measurements"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O025"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F025"
+  ],
+  "code": "articles/PC-ESP-01-A253/code/README.md",
+  "references_path": "articles/PC-ESP-01-A253/references.bib",
+  "proof": "articles/PC-ESP-01-A253/paper.md",
+  "pdf": "articles/PC-ESP-01-A253/article.pdf",
+  "tex": "articles/PC-ESP-01-A253/article.tex"
+}

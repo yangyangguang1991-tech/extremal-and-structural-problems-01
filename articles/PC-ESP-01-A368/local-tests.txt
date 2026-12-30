@@ -1,0 +1,7 @@
+Table 1 cells 1265 upper bound in billionths 984978793
+Table 2 cells 1327 upper bound in billionths 984926168
+Table 3 cells 1322 upper bound in billionths 984876156
+Table 4 cells 698 upper bound in billionths 984964831
+Table 5 cells 816 upper bound in billionths 984324932
+Table 6 cells 5448 upper bound in billionths 984997663
+Total 10876

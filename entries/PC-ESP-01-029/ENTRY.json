@@ -1,0 +1,70 @@
+{
+  "id": "PC-ESP-01-029",
+  "title": "Loss under centroid alignment",
+  "type": "Question",
+  "summary": "For m bodies in dimension n, what infimum of the centroid-to-optimal intersection ratio is possible, and which hypotheses on the alignment rule preserve a dimension-dependent lower bound?",
+  "origin": "Reformulation",
+  "status": "Partially Resolved",
+  "verification": [
+    "Proof Proposed"
+  ],
+  "sources": [
+    {
+      "name": "David Victor Feldman. Arranging convex bodies for maximum intersection volume. The sharp efficiency of centroid alignment",
+      "url": "https://arxiv.org/pdf/2608.04516#page=10",
+      "identifier": "arXiv 2608.04516"
+    },
+    {
+      "name": "David Victor Feldman. Arranging convex bodies for maximum intersection volume. The sharp efficiency of centroid alignment",
+      "url": "https://arxiv.org/pdf/2608.04516#page=2"
+    },
+    {
+      "name": "Matthieu Fradelizi. Sections of convex bodies through their centroid. Archiv der Mathematik 69, 515-522. DOI 10.1007/s000130050154",
+      "url": "https://perso.math.u-pem.fr/fradelizi.matthieu/pdf/sectionarxiv.pdf#page=2"
+    },
+    {
+      "name": "Adrien Saumard and Jon A. Wellner. Log-concavity and strong log-concavity. A review",
+      "url": "https://arxiv.org/pdf/1404.5886#page=13"
+    },
+    {
+      "name": "Matthieu Fradelizi, Mokshay Madiman and Liyao Wang. Optimal Concentration of Information Content For Log-Concave Densities",
+      "url": "https://arxiv.org/pdf/1508.04093#page=12"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A135 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A135/paper.md"
+    },
+    {
+      "name": "Adrien Saumard and Jon A. Wellner. Log-concavity and strong log-concavity, a review",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4847755/",
+      "identifier": "articles/PMC4847755"
+    },
+    {
+      "name": "Thomas Rothvoss. Asymptotic Convex Geometry. Lecture notes",
+      "url": "https://sites.math.washington.edu/~rothvoss/lecturenotes/AsymptoticConvexGeometry.pdf#page=192",
+      "identifier": "~rothvoss/lecturenotes/AsymptoticConvexGeometry.pdf"
+    },
+    {
+      "name": "Matthieu Fradelizi. Sections of convex bodies through their centroid. Archiv der Mathematik 69, 515-522. DOI 10.1007/s000130050154",
+      "url": "https://perso.math.u-pem.fr/fradelizi.matthieu/pdf/sectionarxiv.pdf#page=1",
+      "identifier": "fradelizi.matthieu/pdf/sectionarxiv.pdf"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A134 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A134/paper.md"
+    }
+  ],
+  "path": "entries/PC-ESP-01-029/README.md",
+  "subjects": [
+    "Translation of convex bodies"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O017"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F017"
+  ]
+}

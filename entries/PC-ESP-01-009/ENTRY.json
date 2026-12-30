@@ -1,0 +1,95 @@
+{
+  "id": "PC-ESP-01-009",
+  "title": "Which side lengths admit balanced triangles?",
+  "type": "Question",
+  "summary": "Which admissible side lengths support a balanced Steinhaus triangle over a given cyclic group? Divisibility alone fails at modulus 15 and side length 5.",
+  "origin": "Reformulation",
+  "status": "Partially Resolved",
+  "verification": [
+    "Proof Proposed",
+    "Exact Computational Evidence"
+  ],
+  "sources": [
+    {
+      "name": "Jonathan Chappelon and Shalom Eliahou. On the problem of Molluzzo for the modulus 4",
+      "url": "https://arxiv.org/pdf/1102.2065#page=13",
+      "identifier": "arXiv 1102.2065"
+    },
+    {
+      "name": "Jonathan Chappelon. Balanced Steinhaus triangles",
+      "url": "https://arxiv.org/html/2508.05159v1#S1",
+      "identifier": "2508.05159"
+    },
+    {
+      "name": "Hanfeng Lin. Molluzzo's Problem for Finite Abelian Groups, Hexagon preprint and electronic supplement",
+      "url": "https://hexagonmath.org/pdf/2612.01894v1"
+    },
+    {
+      "name": "Jonathan Chappelon. Balanced Steinhaus triangles",
+      "url": "https://arxiv.org/html/2508.05159v1#S3.Thm4",
+      "identifier": "2508.05159"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A029 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A029/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A028 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A028/paper.md"
+    },
+    {
+      "name": "Jonathan Chappelon. Balanced Steinhaus triangles",
+      "url": "https://arxiv.org/html/2508.05159v1#S5",
+      "identifier": "2508.05159"
+    },
+    {
+      "name": "Jonathan Chappelon. Balanced Steinhaus triangles",
+      "url": "https://arxiv.org/html/2508.05159v1#S11",
+      "identifier": "2508.05159"
+    },
+    {
+      "name": "Jonathan Chappelon. Balanced Steinhaus triangles",
+      "url": "https://arxiv.org/html/2508.05159v1#S13"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A027 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A027/paper.md"
+    },
+    {
+      "name": "Keith Conrad. Gauss and Jacobi sums on finite fields and Z/mZ",
+      "url": "https://kconrad.math.uconn.edu/blurbs/gradnumthy/Gauss-Jacobi-sums.pdf#page=4",
+      "identifier": "blurbs/gradnumthy/Gauss-Jacobi-sums.pdf"
+    },
+    {
+      "name": "Jonathan Chappelon. A universal sequence of integers generating balanced Steinhaus figures modulo an odd number (arXiv 0908.2516)",
+      "url": "https://arxiv.org/pdf/0908.2516#page=25",
+      "identifier": "arXiv 0908.2516"
+    },
+    {
+      "name": "Jonathan Chappelon. Balanced simplices, Section 1.1 and reference 8",
+      "url": "https://arxiv.org/pdf/1402.4912#page=2"
+    },
+    {
+      "name": "Hanfeng Lin. Molluzzo's Problem for Finite Abelian Groups, electronic supplement, Lemma S1 and Theorem S4",
+      "url": "https://hexagonmath.org/pdf/2612.01894v1#page=71"
+    }
+  ],
+  "path": "entries/PC-ESP-01-009/README.md",
+  "subjects": [
+    "Balanced triangles over residue rings"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O006"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F006"
+  ],
+  "extension": {
+    "defect_paper": "entries/PC-ESP-01-009/one-defect/note.pdf",
+    "defect_source": "entries/PC-ESP-01-009/one-defect/note.tex",
+    "defect_reproduction": "entries/PC-ESP-01-009/one-defect/README.md"
+  }
+}

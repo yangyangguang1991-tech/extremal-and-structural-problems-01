@@ -1,0 +1,276 @@
+\renewcommand{\articleid}{PC-ESP-01-A005}
+\setcounter{page}{1}
+{\sffamily\bfseries\small\color{accent}RESEARCH NOTE\quad / \quad PC-ESP-01-005\par}
+\vspace{8pt}
+{\LARGE\bfseries\color{deep}Simplicial realization of all Ehrhart coefficient periods\par}
+\vspace{8pt}
+{\large Yang-Guang Yang\par}
+{\small\href{https://orcid.org/0000-0001-9236-7544}{ORCID 0000-0001-9236-7544}\quad / \quad Research manuscript\par}
+
+\section*{\color{deep}Abstract}
+
+We give a simplicial version of the coefficient-period construction. The main local polytope is the convex hull of two simplices at different heights. Its highest nonconstant periodic coefficient is determined by a projection of the lower simplex. Varying this projection and the height yields enough functions to correct each lower coefficient. After assembling the local pieces, equivariant stellar subdivisions finish the simplicial realization.
+
+\section*{\color{deep}1. Statement and scope}
+
+Write $L_P(k)=\#(kP\cap\mathbb Z^n)$, $p_i(P)$ for the least positive period of the coefficient of $k^i$, and $m_i(P)$ for the least positive dilation at which the affine spans of all $i$-faces meet the lattice. A polytope is simplicial if all its proper faces are simplices.
+
+\textbf{Theorem.} Let $G\le\mathrm{GL}_n(\mathbb Z)$ be finite. Given positive integers $p_i,m_i$ with
+
+\equbox{p_n=m_n=1,\qquad m_{i+1}\mid m_i,\quad p_i\mid m_i\ (0\le i<n),\qquad p_{n-1}=m_{n-1}, \qquad (1)}
+
+there exists a full-dimensional simplicial $G$-invariant convex rational polytope with these coefficient periods and face indices.
+
+The \emph{base paper (PC-ESP-01-A003, included below)} provides necessity, the case $n=1$, the prior-work comparison, and the convex assembly lemma used below. Assume $n\ge2$. This assertion does not require simultaneous simplicity.
+
+\href{https://arxiv.org/pdf/2002.03257}{McAllister's Theorem 1.2} allows polytopal balls, whereas the present question imposes convexity and simpliciality. Simplices in \href{https://arxiv.org/pdf/math/0702242}{Beck, Sam and Woods, Theorem 2} realize a class of maximal-period examples. For the convex period and index theorem, including central symmetry, see \href{https://hexagonmath.org/2612.03939v1}{Luca Blanchi, Theorem 1 and Proposition 5}. Here we also require simpliciality and a prescribed finite group action.
+
+\section*{\color{deep}2. A cap whose sides are simplices}
+
+Fix $0\le i<n$ and put $r=n-1-i$. In the horizontal space $\mathbb R^i\times\mathbb R^r$, let $U$ be the standard unit simplex in $\mathbb R^i\times\{0\}$, with $U=\{0\}$ when $i=0$. Let $\pi$ project onto $\mathbb R^r$. Fix an $r$-dimensional rational simplex $S$ there, with a point when $r=0$.
+
+Choose $p\ge2$ and an integer $D>0$ coprime to $p$ with $DS$ integral. We will use $D$ arbitrarily large in specified residue classes, subject to these conditions. We claim that for all sufficiently large such $D$ there is a full-dimensional horizontal simplex $R$ with
+
+\equbox{\pi R=S,\qquad DR\text{ integral},}
+
+such that
+
+\equbox{C=\operatorname{conv}\big((DR)\times\{0\},\ U\times\{D/p\}\big) \qquad (2)}
+
+has every set of at most $n+1$ vertices affinely independent. Moreover a translate of $U$ lies strictly inside $DR$.
+
+\textbf{Proof.} Use the $r+1$ vertices of $S$ as projections of base vertices and choose $i$ additional projected points in the relative interior so that every at most $r+1$ of the projected points are affinely independent. When $r=0$, every projection is the same point and this condition concerns singletons only. Choose the first $i$ coordinates of all $n$ base points generically.
+
+Here is the rank check for these choices. For $a\ge1$ top vertices and $b\ge1$ base vertices with $a+b\le n+1$, the top differences span a space of dimension $a-1$ in the active coordinates. The $b-1$ base differences have projected rank $\min(b-1,r)$. Their projected kernel has dimension $\max(0,b-1-r)$, which is at most $i-(a-1)$ by $a+b\le n+1$. Generic active coordinates therefore make that kernel injective modulo the top difference space. Indeed, with one base point fixed, all other active differences in this subset are free variables. Adding the height direction between the two groups proves affine independence. With only base points we obtain independence by the same rank computation with the top difference space zero. The top points alone are independent. These finitely many nonvanishing minor conditions can be satisfied simultaneously. Scaling all base points by $D$ preserves the difference-space conditions.
+
+Start with fixed real choices satisfying the strict conditions and approximate the free coordinates on the grid $D^{-1}\mathbb Z$. The specified projected vertices are already on that grid. For sufficiently large $D$ all independence conditions persist and the additional projected points remain in the relative interior. The resulting $R$ contains a ball of radius bounded away from zero. Thus $DR$ contains a translate of $U$ in its interior. $\square$
+
+Every facet of $C$ is a simplex by the independence condition. Translate the entire cap horizontally by the negative of a lattice vertex of its base when applying the assembly lemma. The counts below use the original coordinates, since every integral dilate of the translation is integral. To verify the strict direction condition of the assembly lemma, let $U+w\subset\operatorname{int}(DR)$. Every facet except the base has a top vertex. The direction $(w,-D/p)$ sends that vertex into the relative interior of the base, strictly decreasing the facet's supporting functional. A top inequality, when present, has the same property. These are simultaneous strict inequalities. The top is an $i$-simplex with all nonempty faces of index $p$.
+
+\section*{\color{deep}3. The leading periodic contribution of the cap}
+
+In an integer layer of $kC$ put $q=Dk-pz$ where $z\ge0$ is integral and $0\le q\le Dk$. The horizontal section is
+
+\equbox{(k-q/D)U+q R. \qquad (3)}
+
+Consider
+
+\equbox{H(a,b)=\#\big(((a/D)U+bR)\cap\mathbb Z^{n-1}\big),\qquad a,b\in\mathbb Z_{\ge0}.}
+
+This is polynomial in $(a,b)$ on each residue class modulo $D$ in each variable, including the boundary cases. This follows from the multivariate Ehrhart theorem, for example \href{https://arxiv.org/pdf/1204.6142\#page=4}{Theorem 1.5 in \emph{Lattice points in vector-dilated polytopes}}. We give a direct verification.
+
+Take the cone in $\mathbb R^{n-1}\times\mathbb R^2$ with rays generated by $(u,D,0)$ for vertices $u$ of $U$ and $(Dv,0,D)$ for vertices $v$ of $R$. Its integral fibers over $(a,b)$ count $H(a,b)$. Triangulate this pointed full-dimensional cone using its rays, for instance by pulling a triangulation of its section at last-coordinate sum $D$. Choose a generic interior vector $w$ off every facet hyperplane of the triangulation. Assign each point to the maximal cone containing the point plus $\epsilon w$ for all sufficiently small $\epsilon>0$. This gives disjoint half-open simplicial cones. In the ray basis of each maximal cone, negative coordinates of $w$ correspond to open bounds and positive ones to closed bounds.
+
+Suppose a maximal cone uses $u_1$ rays of the first kind and $u_2$ of the second. Both are positive. Since both final coordinates of $w$ are positive, at least one ray of each kind has a closed bound. Use $[0,1)$ on closed rays and $(0,1]$ on open rays for the fundamental parallelepiped. Each lattice representative has last coordinates $a_0<D u_1$, $b_0<D u_2$. Its count at matching residues is
+
+\equbox{\binom{(a-a_0)/D+u_1-1}{u_1-1} \binom{(b-b_0)/D+u_2-1}{u_2-1}.}
+
+If a parameter lies below its representative, the corresponding upper entry is still nonnegative and the polynomial binomial coefficient vanishes. Thus the formula holds down to zero. Summing proves the stated polynomiality.
+
+Substitute $a=Dk-q$, $b=q$. There exist quasi-polynomials $h_j(q)$ of period dividing $D$ such that throughout the range in (3) the count equals
+
+\equbox{H(Dk-q,q)=\sum_{j=0}^i k^j h_j(q),\qquad h_i(q)=\frac1{i!}\#(qS\cap\mathbb Z^r). \qquad (4)}
+
+Indeed, fix any integer $q\ge0$ and count the fibers over $y\in qS\cap\mathbb Z^r$. Each fiber in the first $i$ coordinates is $(k-q/D)U$ plus a fixed nonempty bounded convex set. It contains a translate of that simplex and is contained in its thickening by a fixed ball. The lattice count is $k^i/i!+O_q(k^{i-1})$ for $i>0$ by comparison with unit cubes. For $i=0$ each fiber is a point in the zero-dimensional active space. Polynomiality in $k$ on this fixed $q$ now proves (4), including the vanishing of all higher powers. It holds for every $q$ because one can take arbitrarily large $k$ for each $q$.
+
+Write $H_j(t)=\sum_{q\ge0}h_j(q)t^q$. These are proper rational functions whose poles lie at $D$-th roots of unity, by summing polynomials on residue classes. Summing (4) over heights gives
+
+\equbox{L_C(k)=[t^{Dk}]\frac{\sum_{j=0}^i k^j H_j(t)}{1-t^p}.}
+
+As in \emph{the base paper (PC-ESP-01-A003, included below)}, every $D$-th root contributes an ordinary polynomial. Thus modulo ordinary polynomials there are only terms through degree $i$, all with period dividing $p$. The coefficient in degree $i$ is, modulo a constant,
+
+\equbox{\frac1{p\,i!}\sum_{\substack{\zeta^p=1\\\zeta\ne1}} \zeta^{-Dk}\,E_S(\zeta), \qquad E_S(t)=\sum_{q\ge0}\#(qS\cap\mathbb Z^r)t^q . \qquad (5)}
+
+In (5) the rational function $E_S$ is evaluated by continuation. No nontrivial $p$-th root is a pole.
+
+\subsection*{\color{accent}A three-dimensional check}
+
+Take $p=3$, $D=2$, $i=2$, and top $U=\operatorname{conv}(0,e_1,e_2)$ at height $2/3$. Use the base $DR=\operatorname{conv}((0,0),(3,1),(1,4))$. The edge directions of these two triangles are pairwise nonparallel across the two groups. Direct horizontal lattice counts for $k=1,\ldots,12$ give
+\begin{verbatim}
+8 34 92 184 338 558 831 1218 1705 2255 2980 3839
+\end{verbatim}
+For reproduction, in layer $z$ take the convex hull of all sums $3z u+(2k-3z)v$ over top and base vertices in horizontal coordinates. Count points with both coordinates even, then sum over $0\le z\le\lfloor2k/3\rfloor$. The three residue polynomials have common cubic coefficient $17/9$ and quadratic coefficient $23/6-\tfrac12\{2k/3\}$, as predicted by (5) up to the constant. Here $\{x\}=x-\lfloor x\rfloor$.
+
+\section*{\color{deep}4. Correcting lower periodic functions}
+
+We will use the following consequence of (5). For $0\le i\le n-2$ and a given $m\ge1$, any rational-valued periodic function of period dividing $m$ is obtainable modulo a constant as the degree-$i$ contribution of a finite positive rational combination of caps. Each cap has top dimension $i$ and index dividing $m$, and changes higher coefficients only by constants.
+
+\textbf{Proof.} There is nothing to construct if $m=1$. Fix $p\mid m$, $p>1$, and use $r=n-1-i\ge1$. For the simplex $S$ choose
+
+\equbox{y_j\ge0,\qquad \sum_{j=1}^r d_j y_j\le1}
+
+with each $d_j$ a positive integer coprime to $p$. Then
+
+\equbox{E_S(t)=A_1(t)\prod_{j=1}^r A_{d_j}(t),\qquad A_d(t)=\frac1{1-t^d}.}
+
+A single axis can be changed from cost $d_j y_j$ to $y_j/3$ on the positive axis, or to $(p-1)|y_j|$ on the whole axis. In the latter case the new simplex has the positive intercepts on the other axes and the two signed intercepts on this axis. The modified factors are respectively $B=3A_1-2$ and $J=2A_{p-1}-1$. These counts follow by rounding a third up when all remaining costs are integral, or by counting the two signs at each positive multiple of $p-1$.
+
+For each nontrivial $p$-th root $\zeta$ and $d'\equiv-d\bmod p$ we have
+
+\equbox{A_d+A_{d'}=1,\qquad 2B+3J=-1,\qquad -A_d=A_{d'}+2B+3J. \qquad (6)}
+
+The arguments on the right and left here are all $\zeta$. Hence the negative of (5) can be realized in degree $i$ by positive copies. The heights can be kept in the same residue class modulo $p$ by taking $D$ in that class sufficiently large and divisible by every $d_j,d',p-1$ needed. The Chinese remainder theorem applies because these divisors are each coprime to $p$. Only the degree-$i$ coefficient is being prescribed at this stage.
+
+Let $\xi=\exp(2\pi\mathrm i/p)$. Given any units $a_0,\ldots,a_r$ modulo $p$, choose $d_j\equiv a_j a_0^{-1}\pmod p$ and $D\equiv-a_0^{-1}\pmod p$. Formula (5) has Fourier coefficient at frequency $\xi^k$ equal to
+
+\equbox{\frac1{p\,i!}\prod_{j=0}^r\frac{1}{1-\xi^{a_j}}. \qquad (7)}
+
+The factors in (7) independently range over the units. Products of any fixed length at least two span $\mathbb Q(\xi)$ over $\mathbb Q$. To see this, the case $p=2$ is immediate. For $p>2$ write $V_a=1/(1-\xi^a)$. Then $V_a+V_{-a}=1$ and $W_a=V_a-V_{-a}=\mathrm i\cot(\pi a/p)$. Choosing the units modulo sign, the $\varphi(p)/2$ resulting $W_a$ are independent over $\mathbb Q$ by Okada's theorem, as quoted in \href{https://arxiv.org/pdf/2212.00366\#page=6}{Gun, Kandhil and Philippon, Theorem 19}, at $k=1$. Multiplication by any fixed nonzero $W_b$ interchanges the two eigenspaces of complex conjugation bijectively. Hence the $W_a$ span the negative eigenspace and the $W_aW_b$ span the positive one. Factors $1=V_a+V_{-a}$ pad all products to the chosen length.
+
+For a rational-valued sequence of period dividing $m$, the Fourier coefficient at frequency $\xi^k$ belongs to $\mathbb Q(\xi)$, and those at other primitive frequencies of order $p$ are its Galois conjugates. The same holds in (5). In descending order of divisors $p>1$ of $m$, match the coefficient at one primitive frequency using (7) and rational linear combinations. This matches all primitive frequencies of that order. Only lower orders dividing $p$ may also be affected. After the last step, the discrepancy is constant. Use (6) to replace every negative rational weight in degree $i$ by positive ones. This proves the consequence. $\square$
+
+\section*{\color{deep}5. The prescribed data before subdivision}
+
+Keep a list with positive rational weights, and interpret periodic coefficients modulo constants. If $p_{n-1}>1$, start with a cap with $i=n-1$, $p=p_{n-1}$ and $D\equiv-1\bmod p$. Here $S$ is zero-dimensional, so $E_S=A_1$ and every primitive frequency in (5) is nonzero. This realizes the prescribed least period in degree $n-1$.
+
+Proceed in descending order $i=n-2,\ldots,0$. If $m_i>1$, first add one cap with top dimension $i$ and index $m_i$, choosing all $d_j=1$. The current degree-$i$ coefficient has period dividing $m_i$ by (1) and (5). Choose as target $\mathbf1_{p_i\mid k}$ modulo constants, with the constant target when $p_i=1$. Section 4 realizes the difference in this degree by additional positive rational weights without affecting any higher degree modulo constants. The process retains the initial cap providing the required index $m_i$.
+
+Clear all rational denominators at once. Multiplying a nonconstant periodic function by a positive integer preserves its least period. Use the assembly lemma of \emph{the base paper (PC-ESP-01-A003, included below)} with $G$. The same argument as in Section 5 of \emph{the base paper (PC-ESP-01-A003, included below)} shows that each $m_h(P)$ is the least common multiple of the top indices over tops of dimension at least $h$, giving exactly $m_h$. For an empty list use an invariant full-dimensional lattice polytope.
+
+Every facet containing a nonintegral vertex is a simplex. In fact, in cap coordinates that vertex has positive height. Its incident facets agree locally with cap facets by the assembly lemma. The supporting plane of such a facet strictly misses every other cap and all vertices of the central reference polytope except possibly the vertex assigned to this cap, which lies in its base. Thus the entire facet is just the corresponding cap facet. In particular every nonsimplicial proper face has only integral vertices, as does every facet containing such a face.
+
+\section*{\color{deep}6. Equivariant stellar subdivision at integral faces}
+
+We include the details because the positions of the new vertices matter for the periodic coefficients. Suppose that $P$ currently has the property that every facet incident with a nonintegral vertex is a simplex. Mark a nonsimplicial proper face $F$. A new point beyond exactly the facets containing $F$ and strictly beneath all the other facets effects a stellar subdivision at $F$. Indeed each old facet visible from the point disappears from the boundary, and the new boundary facets are pyramids from the point over the ridges separating visible from invisible facets. This follows by intersecting with a two-dimensional transverse section at each ridge, or by taking the normal cone of the ridge. All visible facets have only integral vertices.
+
+Here is a simultaneous construction for a $G$-stable collection of such faces, no two lying in a common proper face. Choose $x_F$ as the average of the vertices of $F$, and $o$ as the average of the vertices of $P$. Then $x_F\in\operatorname{relint} F$ and $o\in\operatorname{int} P$. Put
+
+\equbox{y_F=x_F+\epsilon(x_F-o).}
+
+For sufficiently small $\epsilon>0$ the points have the required strict supports and are equivariant. The operations at this level do not interfere. For each horizon ridge of the operation at $F$, the plane through that ridge and $y_F$ tends as $\epsilon\downarrow0$ to the plane of its visible facet. Indeed $x_F$ is in that facet and lies off the ridge's affine span, since the other facet at the ridge does not contain $F$. Every $x_{F'}$ for another face at this level is strictly beneath the visible facet. Therefore every $y_{F'}$ is strictly beneath the new facet plane for sufficiently small $\epsilon$. Finiteness permits one choice for all the points. Inserting the points in any order now has the same effect. In particular the successive added regions meet the previous hull along exactly the intended visible facets.
+
+All these conditions persist under sufficiently small perturbations. Dilate $P$ by a large integer $L\equiv1\bmod m_0$. For one $F$ per orbit, approximate $Ly_F$ by a lattice point in the fixed subspace of the stabilizer of $F$. Such approximations have bounded error, since the fixed subspace of finitely many integral matrices is rational and its integral points form a full lattice there. Propagate equivariantly to the orbit. On rescaling by $1/L$, the errors tend to zero. Thus the prescribed strict incidences hold with integral new vertices.
+
+For one insertion, the enlarged hull is the union of the old polytope and pyramids over its visible facets. The bases, the pyramids, and all nonempty intersections used by inclusion-exclusion are lattice polytopes. For example the intersection of several pyramids is their common apex together with the cone segments from it to the common base face, if such a face exists. The reason is that a ray from the apex meets the visible boundary first at a unique point. Intersection with the old polytope restricts these pyramids to their bases. Consequently each insertion changes the count by an ordinary polynomial. Also all new facets are integral. The old facets containing any nonintegral vertex are unchanged. Every old face of index greater than one lies in one of those unchanged facets, and any new face lies in an integral facet with all its subfaces integral. Thus all face indices are preserved. The dilation preceding each level preserves every index $d$ because $d\mid m_0$ and $\gcd(d,L)=1$. On the count it sends $c_i(k)$ to $L^i c_i(Lk)=L^i c_i(k)$, preserving every coefficient period.
+
+For the order of operations, mark the nonsimplicial proper faces of the original polytope and process those faces in descending order of dimension. Lower-dimensional original faces persist until processed, since subdividing a face leaves its boundary intact. To verify simultaneous placement at each level, keep the following description of current proper faces. Each is an iterated pyramid over an unprocessed original face, possibly empty, with apices belonging to a strictly increasing chain of processed original faces containing that base. The empty chain is allowed. This holds initially. A remaining original face lying in such a pyramid lies in its base, since the pyramid's only vertices outside its base are the new apices and the base is a face of the pyramid.
+
+At the next dimension, any current proper face containing a marked original face $F$ must have residual base exactly $F$. A simplex base cannot contain a nonsimplicial face, and a larger nonsimplicial original base would already have been processed. Two different marked faces at this level therefore cannot lie in a common proper face. Stellar subdivision replaces the part based on $F$ by pyramids with the new apex over its boundary, retaining the older chain of apices. Equivalently, in each affected facet the ridges missing $F$ replace the base by one of its facets, whereas a ridge obtained by omitting a previous apex still contains $F$. This proves the stated description inductively. The collection at each level is $G$-stable.
+
+At the end the residual bases are simplices or empty, so all proper faces are simplices. All steps preserve (1) and the individual prescribed values. This proves the theorem. $\square$
+
+\textbf{Dependence on auxiliary results.} The ingredient beyond the \emph{base paper (PC-ESP-01-A003, included below)} used to span arbitrary lower-degree functions is Okada's cotangent independence theorem. The proof above supplies the bivariate lattice-count argument separately. The construction is an existence argument and gives no small bound on the number of required caps.\clearpage\section*{Supporting paper \quad PC-ESP-01-A003}
+\textbf{Prescribing all coefficient periods of a convex rational polytope}
+
+\section*{\color{deep}Abstract}
+
+Let $p_0,\ldots,p_{n-1}$ be arbitrary positive integers. We construct a full-dimensional convex rational polytope in $\mathbb R^n$ whose Ehrhart coefficient of degree $i$ has least positive period $p_i$ for every $i<n$. We can prescribe the face indices at the same time, subject exactly to their divisibility relations, McMullen's coefficient bounds, and the equality for the second leading coefficient due to Beck, Sam and Woods. We can also impose invariance under any given finite subgroup of $\mathrm{GL}_n(\mathbb Z)$. The construction uses a finite difference of local counting functions. Three actual polytopes realize each required negative summand modulo an ordinary polynomial. A unimodular placement argument then assembles all summands into one convex body.
+
+\section*{\color{deep}1. Question, comparisons and statement}
+
+For a full-dimensional convex rational polytope $P\subseteq\mathbb R^n$, write
+
+\equbox{L_P(k)=\#(kP\cap\mathbb Z^n)=\sum_{i=0}^n c_i(k)k^i,\qquad k=1,2,\ldots.}
+
+By Ehrhart's theorem, the $c_i$ are rational-valued periodic functions. Their uniqueness follows by comparing polynomials on each common residue class. Write $p_i(P)$ for the least positive period of $c_i$, taking $1$ for a constant.
+
+McAllister and Rochais ask in Section 1 of \href{https://arxiv.org/pdf/2601.22992}{\emph{Periods of Ehrhart coefficients of rational polytopes}} what period sequences can occur. Their paper \href{https://doi.org/10.37236/6059}{appeared in 2018}. We address the following precise convex version.
+
+\begin{quote}For fixed $n\ge 1$, which tuples $(p_0,\ldots,p_n)$ occur for a full-dimensional convex rational polytope in $\mathbb R^n$?\end{quote}
+
+Here are distinctions relevant to that question.
+
+\par\textbf{\href{https://arxiv.org/pdf/math/0310255}{McAllister and Woods, Theorem 2.2}}\quad Prescribes the overall minimum period and denominator in dimension at least two. The overall period is the least common multiple of the coefficient periods. Their Example 3.3 already disproves monotonicity of coefficient periods.
+\par\textbf{\href{https://arxiv.org/pdf/math/0702242}{Beck, Sam and Woods, Theorems 1--3}}\quad Gives the index bounds, constructions with maximal coefficient periods, and the equality for the second leading coefficient.
+\par\textbf{\href{https://arxiv.org/pdf/2601.22992}{McAllister and Rochais, Theorems 1.3--1.4}}\quad Gives convex examples with sequence $(1,p,1,\ldots,1)$ and additional examples allowing nonconvexity.
+\par\textbf{\href{https://arxiv.org/pdf/2002.03257}{McAllister, Theorems 1.1--1.2}}\quad Gives convex examples with sequence $(p_0,p_1,1,\ldots,1)$ in all dimensions $n\ge2$ and arbitrary sequences for rational polytopal balls allowing nonconvexity. This already covers the entire convex question in dimension two.
+
+Related work concerns \href{https://arxiv.org/abs/2611.15122}{alternating inequalities}, \href{https://arxiv.org/abs/2612.08810}{algorithms for the overall period} and \href{https://arxiv.org/abs/2610.17988}{equivariant series for involutions}. \href{https://hexagonmath.org/2612.03939v1}{Luca Blanchi, Theorem 1 and Proposition 5} gives the convex period and index classification, including central symmetry. Here the prescribed finite group acts on the entire polytope.
+
+For a nonempty face $F$ let $d(F)$ be the least positive integer $a$ with
+$\operatorname{aff}(aF)\cap\mathbb Z^n\ne\varnothing$. Define
+
+\equbox{m_i(P)=\operatorname{lcm}_{\dim F=i} d(F).}
+
+\textbf{Theorem.} Given $n\ge1$ and a finite subgroup $G\le\mathrm{GL}_n(\mathbb Z)$, the possible pairs of sequences $(p_i(P))_{i=0}^n$ and $(m_i(P))_{i=0}^n$ for full-dimensional $G$-invariant convex rational polytopes are exactly the positive integer sequences satisfying
+
+\equbox{p_n=m_n=1,\qquad m_{i+1}\mid m_i,\quad p_i\mid m_i\quad(0\le i<n),\qquad p_{n-1}=m_{n-1}. \qquad (1)}
+
+In particular, given arbitrary $p_0,\ldots,p_{n-1}$, set $p_n=1$ and $m_i=\operatorname{lcm}(p_i,\ldots,p_n)$. This yields the requested periods, with the smallest possible denominator $m_0$. Taking the full group of signed coordinate permutations gives an origin-symmetric example invariant under all permutations of coordinates.
+
+\textbf{Necessity.} For $\operatorname{aff}(F)=x+V$, the integers $a$ for which $ax+V$ meets the lattice form a nonzero subgroup of $\mathbb Z$. Thus $d(F)$ divides every positive such $a$. Face inclusion gives $m_{i+1}\mid m_i$. Full dimension gives $m_n=p_n=1$. The remaining assertions are McMullen's divisibility theorem and the equality of Beck, Sam and Woods, stated as Theorems 1 and 3 in the paper linked above.
+
+For $n=1$ the interval $[-1/p_0,1/p_0]$ works. Henceforth $n\ge2$. We write $f\equiv g$ if $f-g$ is an ordinary polynomial on the positive integers.
+
+\section*{\color{deep}2. Convex assembly}
+
+A cap $C$ will mean a full-dimensional convex rational polytope with coordinates $(x,z)\in\mathbb R^{n-1}\times\mathbb R$, described by $z\ge0$ and finitely many other inequalities $a\cdot(x,z)\le b$. We require that
+
+1. its base $B=C\cap\{z=0\}$ is an $(n-1)$-dimensional lattice polytope containing the origin,
+2. the open cone of vectors $v$ satisfying $v_z<0$ and $a\cdot v<0$ for every other inequality is nonempty.
+
+\textbf{Lemma 1.} For any finite list of caps $C_s$, one can place $|G|$ copies of each by integer translations and unimodular linear maps so that the copies are disjoint and their union with a full-dimensional lattice polytope $K$ is a $G$-invariant convex polytope $P$. Each copy meets $K$ in precisely its base. In particular
+
+\equbox{L_P\equiv |G|\sum_s L_{C_s}. \qquad (2)}
+
+\textbf{Proof.} Every nonempty open cone defined by strict homogeneous linear inequalities contains a basis of $\mathbb Z^n$. Choose a primitive integer vector inside, extend it to a lattice basis, and add large positive integer multiples of the first vector to the others.
+
+We first choose a full-dimensional $G$-invariant lattice polytope $S$ with at least one free vertex orbit for each cap. Average a Euclidean inner product over $G$, then choose sufficiently many points on its unit sphere in distinct free orbits, including $n+1$ affinely independent points. This is possible since the fixed subspace of every nonidentity element is proper and the sphere has positive dimension. Every selected point and its images are strictly exposed among the finite set by strict convexity. Perturb the representatives to rational points, propagating each perturbation by the group action. Strict exposure, affine independence of the chosen $n+1$ points, and freeness persist for sufficiently small perturbations. Clear denominators and take the convex hull.
+
+Assign each cap to a different orbit representative $v_s$. For this vertex the integral covectors strictly positive on every $w-v_s$, $w$ another vertex of $S$, can be chosen as a lattice basis by the open-cone observation in the dual space. In its dual vector basis $b_1,\ldots,b_n$, all these differences have strictly positive coordinates. Let $U_s$ take a lattice basis in the open cone of $C_s$ to $b_1,\ldots,b_n$. Then $U_s^{-1}(w-v_s)$ satisfies every strict direction inequality for the cap. Use the placements
+
+\equbox{T_{s,g}(y)=M g v_s+g U_s y,\qquad g\in G,}
+
+where $M$ is a sufficiently large positive integer. Freeness ensures that distinct placements use distinct vertices. At any one placement, each other cap vertex in local coordinates has the form
+$M U_s^{-1}(w-v_s)+O(1)$ after applying $g^{-1}$, for some other vertex $w$. Hence all other caps lie strictly in $z<0$ and strictly satisfy all the other local inequalities. The same holds for the other vertices of $MS$. One $M$ suffices because only finitely many strict inequalities and vertices occur. The vertex at this placement belongs to the base.
+
+Take the convex hull $P$ of $MS$ and all placed caps. In the coordinates of each placement, the inequalities other than $z\ge0$ hold on all of $P$. Consequently
+
+\equbox{P\cap\{z\ge0\}=C,\qquad P\cap\{z=0\}=B \qquad (3)}
+
+in those coordinates. The caps are disjoint. Let $K$ be the intersection of $P$ with the half-spaces $z\le0$ from all placements. It contains $MS$. A vertex of $K$ off every cutting plane is a vertex of $P$ and comes from $MS$. A vertex on a cutting plane is a vertex of the corresponding lattice base by (3), since all other cutting planes strictly miss that base. Thus $K$ is a lattice polytope. Inclusion-exclusion for positive dilations subtracts just the base counts. Those and $L_K$ are ordinary polynomials, proving (2). $\square$
+
+\section*{\color{deep}3. Caps that realize both signs}
+
+Fix $p\ge2$, set $D=p-1$, and choose $u_j\in\{0,1\}$ for $1\le j<n$. Put $y_+=\max(y,0)$ and define
+
+\equbox{C(u)=\{x_j\ge0,\ z\ge0,\quad pz+\sum_{j=1}^{n-1}(x_j-u_j)_+\le D\}.}
+
+If $u_j=0$ we may modify this one axis in either of two ways.
+
+\par\textbullet\quad In $C^{(3)}$ replace its cost $x_j$ by $x_j/3$.
+\par\textbullet\quad In $C^{(\pm)}$ remove the condition $x_j\ge0$ and replace its cost by $D|x_j|$.
+
+All costs are maxima of finitely many affine functions. Taking the horizontal direction components equal to one and the last component sufficiently negative meets the strict direction requirements of Lemma 1.
+
+Put $U=\prod_j[0,u_j]$. Each of the three polytopes is the convex hull of
+
+\equbox{(U+D R)\times\{0\} \quad\text{and}\quad U\times\{D/p\}. \qquad (4)}
+
+Here $R$ is the convex hull of zero and the ordinary axis endpoints $e_j$, replacing the modified endpoint by $3e_j$ or the pair $\pm e_j/D$. Indeed the horizontal section at height $z$ is $U+(D-pz)R$, by separating the part inside the box from each coordinate's excess. The base is integral. The top is a box of dimension $\sum_j u_j$ in a plane of reduced height denominator $p$, and dilation by $p$ makes its vertices integral. Thus each nonempty face of the top has index exactly $p$.
+
+For an integer height $z$ of $kC$, the available cost is $Dk-pz$. Let $A(t)=(1-t)^{-1}$. The ordinary coordinate has $u_j k+1$ zero-cost choices and one choice for each positive integer cost. In the first modification all other costs are integral, so we can round $x_j/3$ up, giving three choices per positive integer cost. The second modification gives two choices at each positive multiple of $D$. The respective cost series are
+
+\equbox{F_j(t;k)=u_jk+A(t),\qquad B(t)=1+\frac{3t}{1-t},\qquad H_D(t)=\frac{1+t^D}{1-t^D}.}
+
+Summing unused cost and height gives the exact formula
+
+\equbox{L_C(k)=[t^{Dk}]\frac{A(t)\prod_j F_j(t;k)}{1-t^p}. \qquad (5)}
+
+Treat $k$ temporarily as a parameter. The rational function is proper. Poles at $D$-th roots of unity contribute an ordinary polynomial in $k$ upon taking the coefficient of $t^{Dk}$, since the exponential factor is one. The other poles are the simple poles at nontrivial $p$-th roots $\zeta$. Partial fractions give
+
+\equbox{L_C(k)\equiv \frac1p\sum_{\zeta^p=1,\ \zeta\ne1} \zeta^k A(\zeta)\prod_j F_j(\zeta;k). \qquad (6)}
+
+We used $\zeta^{-Dk}=\zeta^k$. At every such root, writing $A=A(\zeta)$, we have $B=3A-2$ and $H_D=1-2A$. Thus
+
+\equbox{L_{C^{(3)}}+2L_{C^{(\pm)}}\equiv -L_{C(u)} \qquad (7)}
+
+whenever a zero-width coordinate is available. This identity also holds for $p=2$.
+
+\section*{\color{deep}4. Isolating one coefficient}
+
+Fix $0\le i<n$ and $p\ge2$. Use the signed sum over $S\subseteq\{1,\ldots,i\}$ of the caps with $u=\mathbf1_S$, with signs $(-1)^{i-|S|}$. Each negative summand has a zero-width coordinate, so replace it by the three positive copies in (7). The finite difference in (6) replaces each of the first $i$ factors by $(k+A)-A=k$. The remaining factors are $A$. The actual list of caps therefore contributes, modulo a polynomial,
+
+\equbox{k^i\,g_{n-i,p}(k),\qquad g_{\ell,p}(k)=\frac1p\sum_{\zeta^p=1,\ \zeta\ne1} \frac{\zeta^k}{(1-\zeta)^\ell}. \qquad (8)}
+
+Every primitive $p$-th root has nonzero coefficient. Translating the argument by any period must fix each Fourier term by uniqueness of the finite Fourier expansion. Therefore the least period is $p$. The case $i=0$ needs just one ordinary cap. For $i=n-1$ the fully active term has positive sign, so it needs no replacement.
+
+Apply this construction separately to each $p_i>1$ with $i<n$. Equation (2) multiplies all contributions by the same positive integer. The terms in (8) occur at distinct powers of $k$, hence none can cancel another coefficient's frequency. This proves the assertion about arbitrary period vectors.
+
+\section*{\color{deep}5. Keeping track of every face index}
+
+For each $0\le j\le n-2$ with $m_j>1$, add an ordinary cap with $p=m_j$ and $j$ active axes, together with its three counterparts from (7). This group contributes an ordinary polynomial. Its top faces have dimension $j$ and index $m_j$. If $m_{n-1}>1$, the construction for $p_{n-1}=m_{n-1}$ already includes a top of dimension $n-1$ with that index. Perform the assembly once with the enlarged list. With an empty list one can simply use $S$.
+
+Each top is exposed in the entire convex hull by its local height. A face meeting $K$ meets it in a nonempty face of a lattice polytope, so it contains a lattice point. A face disjoint from $K$ belongs to just one cap by connectedness. It is a face of that cap, disjoint from the base, so (4) puts it entirely in the top. Consequently $m_h(P)$ equals the least common multiple of the top indices for tops of dimension at least $h$, with empty least common multiple one. Every cap for the term of degree $i$ has top dimension at most $i$ and index $p_i\mid m_i$. Together with the extra groups, condition (1) implies the required equality at every $h$. This proves the theorem. $\square$
+
+\textbf{Scope.} The construction controls the least periods and the indices. It leaves freedom in the ordinary polynomial part of $L_P$.

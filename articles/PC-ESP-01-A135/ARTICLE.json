@@ -1,0 +1,59 @@
+{
+  "id": "PC-ESP-01-A135",
+  "title": "Parallel sections of product bodies and the minimum efficiency of centroid alignment",
+  "type": "Research note",
+  "summary": "Products have a uniform gap in the centroid-section theorem. For equal factor dimensions arbitrary planes give an exact compact reformulation of the alignment infimum. Split planes give an upper bound.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "David Victor Feldman. Arranging convex bodies for maximum intersection volume. The sharp efficiency of centroid alignment",
+      "url": "https://arxiv.org/pdf/2608.04516#page=10",
+      "identifier": "arXiv 2608.04516"
+    },
+    {
+      "name": "Matthieu Fradelizi. Sections of convex bodies through their centroid. Archiv der Mathematik 69, 515-522. DOI 10.1007/s000130050154",
+      "url": "https://perso.math.u-pem.fr/fradelizi.matthieu/pdf/sectionarxiv.pdf#page=1",
+      "identifier": "fradelizi.matthieu/pdf/sectionarxiv.pdf"
+    },
+    {
+      "name": "David Victor Feldman. Arranging convex bodies for maximum intersection volume. The sharp efficiency of centroid alignment",
+      "url": "https://arxiv.org/pdf/2608.04516#page=2"
+    },
+    {
+      "name": "Matthieu Fradelizi. Sections of convex bodies through their centroid. Archiv der Mathematik 69, 515-522. DOI 10.1007/s000130050154",
+      "url": "https://perso.math.u-pem.fr/fradelizi.matthieu/pdf/sectionarxiv.pdf#page=2"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A134 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A134/paper.md"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A135/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-029",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "Products have a uniform gap in the centroid-section theorem. For equal factor dimensions arbitrary planes give an exact compact reformulation of the alignment infimum. Split planes give an upper bound."
+    }
+  ],
+  "subjects": [
+    "Translation of convex bodies"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O017"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F017"
+  ],
+  "references_path": "articles/PC-ESP-01-A135/references.bib",
+  "proof": "articles/PC-ESP-01-A135/paper.md",
+  "pdf": "articles/PC-ESP-01-A135/article.pdf",
+  "tex": "articles/PC-ESP-01-A135/article.tex",
+  "code": "articles/PC-ESP-01-A135/code/README.md"
+}

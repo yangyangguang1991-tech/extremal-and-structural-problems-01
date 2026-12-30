@@ -1,0 +1,9 @@
+icosahedron N 12 order 5
+E8 N 240 order 7 pairs 28680 inner products times 8 [ -8, -4, 0, 4, 8 ]
+section56 N 56 order 5 pairs 1540 inner products times 24 [ -24, -8, 8, 24 ]
+section27 N 27 order 4 pairs 351 inner products times 192 [ -96, 48, 192 ]
+Leech N 196560 order 11, even partitions 19 odd support cases 3
+section4600 N 4600 order 7 pairs 10577700 inner products times 96 [ -96, -32, 0, 32, 96 ]
+section552 N 552 order 5 pairs 152076 inner products times 80 [ -80, -16, 16, 80 ]
+section275 N 275 order 4 pairs 37675 inner products times 1920 [ -480, 320, 1920 ]
+154D PASS 8 designs, 8 kernels

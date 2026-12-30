@@ -1,0 +1,11 @@
+path and pair bounds verified
+1 upper bound in millionths 11143394
+2 upper bound in millionths 11440162
+3 upper bound in millionths 11726501
+4 upper bound in millionths 12003481
+5 upper bound in millionths 12272009
+6 upper bound in millionths 12532863
+7 upper bound in millionths 12786715
+8 upper bound in millionths 13034151
+9 upper bound in millionths 13275684
+density bounds verified

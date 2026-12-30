@@ -1,0 +1,4 @@
+Two-coefficient product and derivative diagnostics passed.
+Finite lattice sign and phase prefix diagnostics passed.
+Refined height diagnostics passed on 1200 rectangles.
+Alternative increment quadrature and variance diagnostics passed.

@@ -1,0 +1,20 @@
+m=1 n=5 certified floor of 1e6 times lower bound 725871
+m=1 n=6 certified floor of 1e6 times lower bound 2785826
+m=1 n=7 certified floor of 1e6 times lower bound 6686978
+m=1 n=8 certified floor of 1e6 times lower bound 13648608
+m=2 n=7 certified floor of 1e6 times lower bound 442422
+m=2 n=8 certified floor of 1e6 times lower bound 2491331
+m=2 n=9 certified floor of 1e6 times lower bound 5974527
+m=2 n=10 certified floor of 1e6 times lower bound 11618219
+m=2 n=11 certified floor of 1e6 times lower bound 20574671
+m=3 n=8 certified floor of 1e6 times lower bound 141342
+m=3 n=9 certified floor of 1e6 times lower bound 2240261
+m=3 n=10 certified floor of 1e6 times lower bound 5679686
+m=3 n=11 certified floor of 1e6 times lower bound 11065947
+m=3 n=12 certified floor of 1e6 times lower bound 19320540
+m=3 n=13 certified floor of 1e6 times lower bound 31870044
+m=3 n=14 certified floor of 1e6 times lower bound 50961266
+m=3 n=15 certified floor of 1e6 times lower bound 80191445
+m=3 n=16 certified floor of 1e6 times lower bound 125412199
+m=3 n=17 certified floor of 1e6 times lower bound 196290762
+155 PASS 19 spectral bounds, 3 large dimension tests

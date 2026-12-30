@@ -1,0 +1,12 @@
+{
+  "program": "183-scope.cjs",
+  "args": [],
+  "runtime": "v24.12.0",
+  "exit": 0,
+  "script_sha256": "8623ad7e2dda864427e95a22b29c7b65710047f1da46c2b319b241a7398f031f",
+  "stdout_sha256": "86c2a05ff383c2d6fe8010e3e20aa09b09c78d605b9031d137db1ba01e11d978",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "comparison": "pre-existing JSON",
+  "observation": "one run",
+  "seconds": 0.27
+}

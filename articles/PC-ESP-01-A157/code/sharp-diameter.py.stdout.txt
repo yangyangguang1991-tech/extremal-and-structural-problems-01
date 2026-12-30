@@ -1,0 +1,5 @@
+Pell pairs 60
+cubic and quartic pairs 394
+m 8 conjugate quotient 7/4
+m 10 conjugate quotient 131/20
+m 12 conjugate quotient 25/12

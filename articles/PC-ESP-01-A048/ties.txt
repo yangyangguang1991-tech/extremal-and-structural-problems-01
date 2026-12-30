@@ -1,0 +1,4 @@
+Interior tie patterns: 32768
+Displacements reaching only 1: 32704
+Displacements reaching 1, 2 and 3: 64
+Different quotient sets tested: 1792

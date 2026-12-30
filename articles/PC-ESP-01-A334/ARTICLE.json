@@ -1,0 +1,46 @@
+{
+  "id": "PC-ESP-01-A334",
+  "title": "Coverings with a maximal period of multiplicity at most ten",
+  "type": "Research note",
+  "summary": "A maximal period with at most ten occurrences suffices for the binary conclusion, subject to the finite enumerations.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Ron Graham and Kevin O'Bryant. A discrete Fourier kernel and Fraenkel's tiling conjecture",
+      "url": "https://arxiv.org/pdf/math/0407306#page=7",
+      "identifier": "arXiv math/0407306"
+    },
+    {
+      "name": "Hu Tan and Ying Zhang. A proof of Fraenkel's conjecture",
+      "url": "https://arxiv.org/abs/2609.01570"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A334/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-058",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "A maximal period with at most ten occurrences suffices for the binary conclusion, subject to the finite enumerations."
+    }
+  ],
+  "subjects": [
+    "Uniform covers by rational Beatty sequences"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O031"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F031"
+  ],
+  "code": "articles/PC-ESP-01-A334/code/README.md",
+  "references_path": "articles/PC-ESP-01-A334/references.bib",
+  "proof": "articles/PC-ESP-01-A334/paper.md",
+  "pdf": "articles/PC-ESP-01-A334/article.pdf",
+  "tex": "articles/PC-ESP-01-A334/article.tex"
+}

@@ -1,0 +1,17 @@
+OK P2
+OK P3 over tau
+OK z^2
+OK h*z
+OK E(P4-2 P2)
+OK E(A^2/2)
+OK h^2
+OK integrated z^2
+OK integrated h*z
+OK integrated h^2
+OK stationarity
+OK continuous optimizer
+OK profile at optimum
+OK deficit multiplied by pi
+OK rank coefficient multiplied by pi
+OK speed times sqrt(pi*k)
+157K PASS 16 identities

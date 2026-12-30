@@ -1,0 +1,87 @@
+{
+  "id": "PC-ESP-01-A139",
+  "title": "The largest index divisibility coefficient for real roots in order four",
+  "type": "Research note",
+  "summary": "The sharp fourth-order coefficient for all-real roots is 61/30. Equality permits one irreducible quadratic. Both a split example and a quadratic example attain the bound.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Thomas R. Hagedorn. Zeros of a real linear recurrence of degree n at least four. Publisher abstract",
+      "url": "https://mathreports.ca/article/zeros-of-a-real-linear-recurrence-of-degree-ngeq-4/",
+      "identifier": "article/zeros-of-a-real-linear-recurrence-of-degree-ngeq-4"
+    },
+    {
+      "name": "Monalisa Mohapatra, Pritam Kumar Bhoi and Gopal Krishna Panda. Solving Skolem problem for negative indexed k-generalized Pell numbers",
+      "url": "https://arxiv.org/pdf/2509.04503#page=2",
+      "identifier": "arXiv 2509.04503"
+    },
+    {
+      "name": "Juan Jose Alba Gonzalez, Florian Luca, Carl Pomerance and Igor E. Shparlinski. On numbers n dividing the nth term of a linear recurrence. DOI 10.1017/S0013091510001355",
+      "url": "https://math.dartmouth.edu/~carlp/nthterm.pdf",
+      "identifier": "~carlp/nthterm.pdf"
+    },
+    {
+      "name": "Tom Fisher. Elliptic curves. Notes by Leonard Tomczak. Sections 10 and 16.1",
+      "url": "https://math.berkeley.edu/~ltomczak/notes/Lent2023/EC_Notes.pdf#page=49",
+      "identifier": "~ltomczak/notes/Lent2023/EC_Notes.pdf"
+    },
+    {
+      "name": "Tom Fisher. Elliptic curves. Notes by Leonard Tomczak. Sections 10 and 16.1",
+      "url": "https://math.berkeley.edu/~ltomczak/notes/Lent2023/EC_Notes.pdf#page=30",
+      "identifier": "~ltomczak/notes/Lent2023/EC_Notes.pdf"
+    },
+    {
+      "name": "Juan Jose Alba Gonzalez, Florian Luca, Carl Pomerance and Igor E. Shparlinski. On numbers n dividing the nth term of a linear recurrence. DOI 10.1017/S0013091510001355",
+      "url": "https://math.dartmouth.edu/~carlp/nthterm.pdf#page=5"
+    },
+    {
+      "name": "Jan-Hendrik Evertse, Hans Peter Schlickewei and Wolfgang M. Schmidt. Linear equations in variables which lie in a multiplicative group",
+      "url": "https://arxiv.org/pdf/math/0409604#page=6"
+    },
+    {
+      "name": "Jesse Thorner and Asif Zaman. A unified and improved Chebotarev density theorem",
+      "url": "https://arxiv.org/pdf/1803.02823#page=1"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A136 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A136/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A138 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A138/paper.md"
+    },
+    {
+      "name": "Reza Rajaei. Phase Retrieval from Power-Generated Samples: Characterizations and Sharp Bounds for Real Spectra. Theorem 10",
+      "url": "https://arxiv.org/pdf/2612.23443#page=10",
+      "identifier": "arXiv 2612.23443"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A139/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-031",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "The sharp fourth-order coefficient for all-real roots is 61/30. Equality permits one irreducible quadratic. Both a split example and a quadratic example attain the bound."
+    }
+  ],
+  "subjects": [
+    "Divisibility and zeros in linear recurrences"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O018"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F018"
+  ],
+  "references_path": "articles/PC-ESP-01-A139/references.bib",
+  "proof": "articles/PC-ESP-01-A139/paper.md",
+  "pdf": "articles/PC-ESP-01-A139/article.pdf",
+  "tex": "articles/PC-ESP-01-A139/article.tex",
+  "code": "articles/PC-ESP-01-A139/code/README.md"
+}

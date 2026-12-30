@@ -1,0 +1,85 @@
+{
+  "id": "PC-ESP-01-A256",
+  "title": "Prescribing the dimension of the deformation cone of a cubical polytope",
+  "type": "Research note",
+  "summary": "Every positive dimension of the deformation cone modulo translations occurs on rational cubical polytopes in dimensions at least four. One or two direct lifts reduce the construction sizes for two intermediate cone dimensions.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Guillermo Pineda-Villavicencio. Indecomposable polytopes with decomposable faces",
+      "url": "https://arxiv.org/pdf/2612.14887#page=6",
+      "identifier": "arXiv 2612.14887"
+    },
+    {
+      "name": "Guillermo Pineda-Villavicencio. Indecomposable polytopes with decomposable faces",
+      "url": "https://arxiv.org/pdf/2612.14887#page=2",
+      "identifier": "arXiv 2612.14887"
+    },
+    {
+      "name": "C. Folkerts. A counterexample to Smilansky's conjecture. Theorem 1 and formalization",
+      "url": "https://github.com/caiusdfolkerts/research/blob/450e974/cubical_indecomposability/paper.pdf",
+      "identifier": "caiusdfolkerts/research/blob/450e974/cubical_indecomposability/paper.pdf"
+    },
+    {
+      "name": "Alexander Schwartz and Gunter M. Ziegler. Construction techniques for cubical complexes, odd cubical 4-polytopes, and prescribed dual manifolds",
+      "url": "https://arxiv.org/pdf/math/0310269#page=10",
+      "identifier": "arXiv math/0310269"
+    },
+    {
+      "name": "Juliana Curtis, Grace O'Brien, Arnau Padrol and Germain Poullot. Deformation cones of 2-cubical combinatorial zonotopes",
+      "url": "https://arxiv.org/pdf/2610.13441#page=2",
+      "identifier": "arXiv 2610.13441"
+    },
+    {
+      "name": "C. Folkerts. A counterexample to Smilansky's conjecture. Theorem 1 and formalization",
+      "url": "https://raw.githubusercontent.com/caiusdfolkerts/research/main/cubical_indecomposability/README.md",
+      "identifier": "caiusdfolkerts/research/main/cubical_indecomposability/README.md"
+    },
+    {
+      "name": "Guillermo Pineda-Villavicencio. Indecomposable polytopes with decomposable faces",
+      "url": "https://arxiv.org/pdf/2612.14887#page=7"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A255 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A255/paper.md"
+    },
+    {
+      "name": "C. Folkerts. A counterexample to Smilansky's conjecture. Theorem 1 and formalization",
+      "url": "https://raw.githubusercontent.com/caiusdfolkerts/research/main/cubical_indecomposability/source/cubical_indecomposability.lean",
+      "identifier": "caiusdfolkerts/research/main/cubical_indecomposability/source/cubical_indecomposability.lean"
+    },
+    {
+      "name": "C. Folkerts. A counterexample to Smilansky's conjecture. Theorem 1 and formalization",
+      "url": "https://raw.githubusercontent.com/caiusdfolkerts/research/main/cubical_indecomposability/source/verification/complete.lean",
+      "identifier": "caiusdfolkerts/research/main/cubical_indecomposability/source/verification/complete.lean"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A256/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-048",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "Every positive dimension of the deformation cone modulo translations occurs on rational cubical polytopes in dimensions at least four. One or two direct lifts reduce the construction sizes for two intermediate cone dimensions."
+    }
+  ],
+  "subjects": [
+    "Minkowski decompositions and face structure"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O026"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F026"
+  ],
+  "references_path": "articles/PC-ESP-01-A256/references.bib",
+  "proof": "articles/PC-ESP-01-A256/paper.md",
+  "pdf": "articles/PC-ESP-01-A256/article.pdf",
+  "tex": "articles/PC-ESP-01-A256/article.tex",
+  "code": "articles/PC-ESP-01-A256/code/README.md"
+}

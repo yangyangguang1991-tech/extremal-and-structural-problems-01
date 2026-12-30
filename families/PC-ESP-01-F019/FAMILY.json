@@ -1,0 +1,350 @@
+{
+  "id": "PC-ESP-01-F019",
+  "title": "Robustness of multipartite entanglement",
+  "summary": "This family groups questions concerning a pure state resistant to particle loss. Test every allowed subset. A negative partial transpose witnesses a bipartite obstruction but does not by itself exclude mixtures across different bipartitions.",
+  "type": "Problem family",
+  "sources": [
+    {
+      "name": "Wanchen Zhang, Zicheng Han, Fei Shi, Xiande Zhang. New constructions of multipartite entanglement resistant to particle loss (arXiv 2505.06567)",
+      "url": "https://arxiv.org/pdf/2505.06567#page=3",
+      "identifier": "arXiv 2505.06567"
+    },
+    {
+      "name": "Wanchen Zhang, Zicheng Han, Fei Shi, Xiande Zhang. New constructions of multipartite entanglement resistant to particle loss (arXiv 2505.06567)",
+      "url": "https://arxiv.org/pdf/2505.06567#page=5",
+      "identifier": "arXiv 2505.06567"
+    },
+    {
+      "name": "Wanchen Zhang, Zicheng Han, Fei Shi, Xiande Zhang. New constructions of multipartite entanglement resistant to particle loss (arXiv 2505.06567)",
+      "url": "https://arxiv.org/pdf/2505.06567#page=7",
+      "identifier": "arXiv 2505.06567"
+    },
+    {
+      "name": "Wanchen Zhang, Zicheng Han, Fei Shi, Xiande Zhang. New constructions of multipartite entanglement resistant to particle loss (arXiv 2505.06567)",
+      "url": "https://arxiv.org/pdf/2505.06567#page=8"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A187 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A187/paper.md"
+    },
+    {
+      "name": "Wanchen Zhang, Zicheng Han, Fei Shi, Xiande Zhang. New constructions of multipartite entanglement resistant to particle loss (arXiv 2505.06567)",
+      "url": "https://arxiv.org/html/2505.06567v1",
+      "identifier": "2505.06567"
+    },
+    {
+      "name": "Zicheng Han, Wanchen Zhang, Xiande Zhang. A five-qubit 1-resistant graph state and stabilizer marginal certificates (arXiv 2606.08561)",
+      "url": "https://arxiv.org/abs/2606.08561",
+      "identifier": "arXiv 2606.08561"
+    },
+    {
+      "name": "Gonçalo M. Quinta, Rui André. Genuinely multipartite entangled qudits: one rule to link them all (arXiv 2610.33160)",
+      "url": "https://arxiv.org/pdf/2610.33160#page=6",
+      "identifier": "arXiv 2610.33160"
+    },
+    {
+      "name": "Gonçalo M. Quinta, Rui André. Genuinely multipartite entangled qudits: one rule to link them all (arXiv 2610.33160)",
+      "url": "https://arxiv.org/pdf/2610.33160#page=7",
+      "identifier": "arXiv 2610.33160"
+    },
+    {
+      "name": "Herve Queffelec and Rachid Zarouf. On Bernstein's inequality for polynomials",
+      "url": "https://arxiv.org/abs/1903.10801"
+    },
+    {
+      "name": "Nengkun Yu. Separability of a mixture of Dicke states",
+      "url": "https://doi.org/10.1103/PhysRevA.94.060101"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A178 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A178/paper.md"
+    },
+    {
+      "name": "Gonçalo M. Quinta, Rui André, Adam Burchardt, Karol Życzkowski. Cut-resistant links and multipartite entanglement resistant to particle loss (arXiv 1908.10390)",
+      "url": "https://arxiv.org/abs/1908.10390",
+      "identifier": "arXiv 1908.10390"
+    },
+    {
+      "name": "Zicheng Han, Wanchen Zhang, Xiande Zhang. A five-qubit 1-resistant graph state and stabilizer marginal certificates (arXiv 2606.08561)",
+      "url": "https://arxiv.org/pdf/2606.08561#page=1",
+      "identifier": "arXiv 2606.08561"
+    },
+    {
+      "name": "Zicheng Han, Wanchen Zhang, Xiande Zhang. A five-qubit 1-resistant graph state and stabilizer marginal certificates (arXiv 2606.08561)",
+      "url": "https://arxiv.org/pdf/2606.08561#page=7",
+      "identifier": "arXiv 2606.08561"
+    },
+    {
+      "name": "Flavio Baccari, Remigiusz Augusiak, Ivan Šupić, Antonio Acín. Device-Independent Certification of Genuinely Entangled Subspaces (arXiv 2003.02285)",
+      "url": "https://arxiv.org/pdf/2003.02285#page=6"
+    },
+    {
+      "name": "Zicheng Han, Wanchen Zhang, Xiande Zhang. A five-qubit 1-resistant graph state and stabilizer marginal certificates (arXiv 2606.08561)",
+      "url": "https://arxiv.org/pdf/2606.08561#page=6",
+      "identifier": "arXiv 2606.08561"
+    },
+    {
+      "name": "Wanchen Zhang, Zicheng Han, Fei Shi, Xiande Zhang. New constructions of multipartite entanglement resistant to particle loss (arXiv 2505.06567)",
+      "url": "https://arxiv.org/pdf/2505.06567v1#page=6",
+      "identifier": "arXiv 2505.06567v1"
+    },
+    {
+      "name": "Eric M. Rains. Quantum codes of minimum distance two (arXiv quant-ph/9704043)",
+      "url": "https://arxiv.org/pdf/quant-ph/9704043#page=8",
+      "identifier": "arXiv quant-ph/9704043"
+    },
+    {
+      "name": "Ian Tan. Classification of five-qubit absolutely maximally entangled states (arXiv 2507.02185)",
+      "url": "https://arxiv.org/pdf/2507.02185#page=6",
+      "identifier": "arXiv 2507.02185"
+    },
+    {
+      "name": "trureturing. The five-cycle graph state is strongly 1-resistant",
+      "url": "https://www.trureturing.org/research/han-zhang-zhang-2026-cycle-five-strong-one-resistance/",
+      "identifier": "research/han-zhang-zhang-2026-cycle-five-strong-one-resistance"
+    },
+    {
+      "name": "trureturing. The six-cycle graph state is not strongly 2-resistant",
+      "url": "https://www.trureturing.org/research/han-zhang-zhang-2026-cycle-six-strong-two-resistance-refutation/",
+      "identifier": "research/han-zhang-zhang-2026-cycle-six-strong-two-resistance-refutation"
+    },
+    {
+      "name": "Antoine Neven, John Martin, Thierry Bastin. Entanglement robustness against particle loss in multiqubit systems (arXiv 1809.00622)",
+      "url": "https://arxiv.org/abs/1809.00622",
+      "identifier": "arXiv 1809.00622"
+    },
+    {
+      "name": "B. Kraus, J. I. Cirac, S. Karnas and M. Lewenstein. Separability in 2xN composite quantum systems",
+      "url": "https://arxiv.org/abs/quant-ph/9912010"
+    },
+    {
+      "name": "R. Augusiak, J. Tura, J. Samsonowicz, M. Lewenstein. Entangled symmetric states of N qubits with all positive partial transpositions (arXiv 1206.3088)",
+      "url": "https://arxiv.org/abs/1206.3088"
+    },
+    {
+      "name": "Zicheng Han, Wanchen Zhang, Xiande Zhang. A five-qubit 1-resistant graph state and stabilizer marginal certificates (arXiv 2606.08561)",
+      "url": "https://arxiv.org/pdf/2606.08561#page=8",
+      "identifier": "arXiv 2606.08561"
+    },
+    {
+      "name": "Y. M. Chee, H. Zhang and X. Zhang. Complexity of Dependences in Bounded Domains, Armstrong Codes, and Generalizations, Theorem 3 and Proposition 6",
+      "url": "https://ymchee66.github.io/home/PDF/armstrongjournal.pdf#page=4"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A182 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A182/paper.md"
+    },
+    {
+      "name": "Abel and coauthors. Group divisible designs with block size 4 and group sizes 2 and 5, Lemma 3.3",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/jcd.21830"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A174 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A174/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A196 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A196/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A179 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A179/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A176 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A176/paper.md"
+    },
+    {
+      "name": "Owidiusz Makuta, Błażej Kuzaka, Remigiusz Augusiak. Fully non-positive-partial-transpose genuinely entangled subspaces (arXiv 2203.16902)",
+      "url": "https://arxiv.org/pdf/2203.16902#page=4"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A184 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A184/paper.md"
+    },
+    {
+      "name": "Wanchen Zhang, Zicheng Han, Fei Shi, Xiande Zhang. New constructions of multipartite entanglement resistant to particle loss (arXiv 2505.06567)",
+      "url": "https://arxiv.org/html/2505.06567v1#S4",
+      "identifier": "2505.06567"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A183 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A183/paper.md"
+    },
+    {
+      "name": "Felix Huber, Christopher Eltschka, Jens Siewert, Otfried Gühne. Bounds on absolutely maximally entangled states from shadow inequalities, and the quantum MacWilliams identity (arXiv 1708.06298)",
+      "url": "https://arxiv.org/pdf/1708.06298#page=1",
+      "identifier": "arXiv 1708.06298"
+    },
+    {
+      "name": "Felix Huber, Otfried Gühne, Jens Siewert. Absolutely maximally entangled states of seven qubits do not exist (arXiv 1608.06228)",
+      "url": "https://arxiv.org/abs/1608.06228",
+      "identifier": "arXiv 1608.06228"
+    },
+    {
+      "name": "Yvkai Zhao, Lin Chen. Multiqubit orthogonal product bases (arXiv 2608.18421)",
+      "url": "https://arxiv.org/abs/2608.18421",
+      "identifier": "arXiv 2608.18421"
+    },
+    {
+      "name": "Formal Conjectures. Open Quantum Problem 35, construction credited to Moritz Firsching and Goran Zuzic",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/OpenQuantumProblems/35.lean",
+      "identifier": "google-deepmind/formal-conjectures/blob/main/FormalConjectures/OpenQuantumProblems/35.lean"
+    },
+    {
+      "name": "Lars Eirik Danielsen. On the classification of Hermitian self-dual additive codes over GF(9) (arXiv 1106.2428)",
+      "url": "https://arxiv.org/pdf/1106.2428#page=6",
+      "identifier": "arXiv 1106.2428"
+    },
+    {
+      "name": "Wolfram Helwig. Absolutely Maximally Entangled Qudit Graph States (arXiv 1306.2879)",
+      "url": "https://arxiv.org/abs/1306.2879",
+      "identifier": "arXiv 1306.2879"
+    },
+    {
+      "name": "Formal Conjectures. Open Quantum Problem 35, construction credited to Moritz Firsching and Goran Zuzic",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/OpenQuantumProblems/35.lean#L784-L797"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A185 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A185/paper.md"
+    },
+    {
+      "name": "Lars Eirik Danielsen. Graph-Based Classification of Self-Dual Additive Codes over Finite Fields (arXiv 0801.3773)",
+      "url": "https://arxiv.org/pdf/0801.3773#page=14",
+      "identifier": "arXiv 0801.3773"
+    },
+    {
+      "name": "Owidiusz Makuta, Błażej Kuzaka, Remigiusz Augusiak. Fully non-positive-partial-transpose genuinely entangled subspaces (arXiv 2203.16902)",
+      "url": "https://arxiv.org/abs/2203.16902",
+      "identifier": "arXiv 2203.16902"
+    },
+    {
+      "name": "Lars Eirik Danielsen. On the classification of Hermitian self-dual additive codes over GF(9) (arXiv 1106.2428)",
+      "url": "https://arxiv.org/pdf/1106.2428#page=1",
+      "identifier": "arXiv 1106.2428"
+    },
+    {
+      "name": "Lars Eirik Danielsen. Graph-Based Classification of Self-Dual Additive Codes over Finite Fields (arXiv 0801.3773)",
+      "url": "https://arxiv.org/pdf/0801.3773#page=12",
+      "identifier": "arXiv 0801.3773"
+    },
+    {
+      "name": "Lars Eirik Danielsen. Graph-Based Classification of Self-Dual Additive Codes over Finite Fields (arXiv 0801.3773)",
+      "url": "https://arxiv.org/pdf/0801.3773#page=16",
+      "identifier": "arXiv 0801.3773"
+    },
+    {
+      "name": "Lars Eirik Danielsen. On the classification of Hermitian self-dual additive codes over GF(9) (arXiv 1106.2428)",
+      "url": "https://arxiv.org/abs/1106.2428",
+      "identifier": "arXiv 1106.2428"
+    },
+    {
+      "name": "Formal Conjectures. Open Quantum Problem 35, formal definitions and results",
+      "url": "https://google-deepmind.github.io/formal-conjectures/src/FormalConjectures/OpenQuantumProblems/%C2%AB35%C2%BB/",
+      "identifier": "formal-conjectures/src/FormalConjectures/OpenQuantumProblems/%C2%AB35%C2%BB"
+    },
+    {
+      "name": "Galina T. Bogdanova and Stoian N. Kapralov. Bounds for codes over small alphabets, Theorem 4.3",
+      "url": "https://www.math.bas.bg/smb/2000_PK/tom_2000/pdf/149-154.pdf#page=5",
+      "identifier": "smb/2000_PK/tom_2000/pdf/149-154.pdf"
+    },
+    {
+      "name": "Y. M. Chee, H. Zhang and X. Zhang. Complexity of Dependences in Bounded Domains, Armstrong Codes, and Generalizations, Theorem 3 and Proposition 6",
+      "url": "https://ymchee66.github.io/home/PDF/armstrongjournal.pdf"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A205 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A205/paper.md"
+    },
+    {
+      "name": "Wanchen Zhang, Zicheng Han, Fei Shi, Xiande Zhang. New constructions of multipartite entanglement resistant to particle loss (arXiv 2505.06567)",
+      "url": "https://arxiv.org/abs/2505.06567",
+      "identifier": "arXiv 2505.06567"
+    },
+    {
+      "name": "Wanchen Zhang, Zicheng Han, Fei Shi and Xiande Zhang. Constructions of multipartite entanglement resistant to particle loss. Physical Review A",
+      "url": "https://doi.org/10.1103/g4bk-gfhs",
+      "identifier": "DOI 10.1103/g4bk-gfhs"
+    },
+    {
+      "name": "O. Giraud, D. Braun, D. Baguette, T. Bastin, J. Martin. Tensor Representation of Spin States (arXiv 1409.1106)",
+      "url": "https://arxiv.org/abs/1409.1106",
+      "identifier": "arXiv 1409.1106"
+    },
+    {
+      "name": "John Martin. Library of spin anticoherent states",
+      "url": "https://www.oq.ulg.ac.be/libspinACstates.html",
+      "identifier": "libspinACstates.html"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A199 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A199/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A192 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A192/paper.md"
+    },
+    {
+      "name": "Wanchen Zhang, Zicheng Han, Fei Shi, Xiande Zhang. New constructions of multipartite entanglement resistant to particle loss (arXiv 2505.06567)",
+      "url": "https://arxiv.org/html/2505.06567v1#S3",
+      "identifier": "2505.06567"
+    },
+    {
+      "name": "E. B. Saff. Logarithmic Potential Theory with Applications to Approximation Theory",
+      "url": "https://arxiv.org/abs/1010.3760"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A173 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A173/paper.md"
+    },
+    {
+      "name": "Edward B. Saff. Logarithmic potential theory with applications to approximation theory",
+      "url": "https://www.math.vanderbilt.edu/saffeb/texts/230.pdf",
+      "identifier": "saffeb/texts/230.pdf"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A198 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A198/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A197 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A197/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A195 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A195/paper.md"
+    },
+    {
+      "name": "Zicheng Han, Wanchen Zhang, Xiande Zhang. A five-qubit 1-resistant graph state and stabilizer marginal certificates (arXiv 2606.08561)",
+      "url": "https://arxiv.org/pdf/2606.08561#page=5",
+      "identifier": "arXiv 2606.08561"
+    },
+    {
+      "name": "Gonçalo M. Quinta, Rui André, Adam Burchardt, Karol Życzkowski. Cut-resistant links and multipartite entanglement resistant to particle loss (arXiv 1908.10390)",
+      "url": "https://arxiv.org/pdf/1908.10390#page=8",
+      "identifier": "arXiv 1908.10390"
+    },
+    {
+      "name": "Y. M. Chee, H. Zhang and X. Zhang. Complexity of Dependences in Bounded Domains, Armstrong Codes, and Generalizations, Propositions 2 and 5",
+      "url": "https://ymchee66.github.io/home/PDF/armstrongjournal.pdf#page=3",
+      "identifier": "home/PDF/armstrongjournal.pdf"
+    },
+    {
+      "name": "Abel and coauthors. Group divisible designs with block size 4 and group sizes 2 and 5, Lemma 3.3",
+      "url": "https://arxiv.org/pdf/2109.11221#page=4",
+      "identifier": "arXiv 2109.11221"
+    }
+  ],
+  "path": "families/PC-ESP-01-F019/README.md",
+  "subjects": [
+    "Robustness of multipartite entanglement"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O019"
+  ]
+}

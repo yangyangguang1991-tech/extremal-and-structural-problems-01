@@ -1,0 +1,66 @@
+{
+  "id": "PC-ESP-01-A008",
+  "title": "Two bounds for the length exponent of maximum weight spectrum codes",
+  "type": "Research note",
+  "summary": "Two constructions give exponent one at fixed field size. The polynomial upper bound here is weaker than the constant-factor order estimate in the companion paper.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Open Maths. Cyclotomic fields. Number fields course",
+      "url": "https://openmaths.org/courses/NT-ANT/cyclotomic-fields.html",
+      "identifier": "courses/NT-ANT/cyclotomic-fields.html"
+    },
+    {
+      "name": "Kiran S. Kedlaya. Primes in arithmetic progressions. Notes on analytic number theory, Chapter 5",
+      "url": "https://kskedlaya.org/ant/chapter-5.html",
+      "identifier": "ant/chapter-5.html"
+    },
+    {
+      "name": "Gerard D Cohen, Ludo Tolhuizen. Maximum weight spectrum codes with reduced length (arXiv 1806.05427)",
+      "url": "https://arxiv.org/abs/1806.05427"
+    },
+    {
+      "name": "Shitao Li, Yang Li, Gaojun Luo. Extremal character spectra of finite projective systems (arXiv 2610.42006)",
+      "url": "https://arxiv.org/abs/2610.42006"
+    },
+    {
+      "name": "Gerard D Cohen, Ludo Tolhuizen. Maximum weight spectrum codes with reduced length (arXiv 1806.05427)",
+      "url": "https://arxiv.org/pdf/1806.05427#page=5",
+      "identifier": "arXiv 1806.05427"
+    },
+    {
+      "name": "Shitao Li, Yang Li, Gaojun Luo. Extremal character spectra of finite projective systems (arXiv 2610.42006)",
+      "url": "https://arxiv.org/pdf/2610.42006#page=23",
+      "identifier": "arXiv 2610.42006"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A008/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-001",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "Two constructions give exponent one at fixed field size. The polynomial upper bound here is weaker than the constant-factor order estimate in the companion paper."
+    }
+  ],
+  "subjects": [
+    "Finite projective systems"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Computer Science"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O001"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F001"
+  ],
+  "code": "articles/PC-ESP-01-A008/code/README.md",
+  "references_path": "articles/PC-ESP-01-A008/references.bib",
+  "proof": "articles/PC-ESP-01-A008/paper.md",
+  "pdf": "articles/PC-ESP-01-A008/article.pdf",
+  "tex": "articles/PC-ESP-01-A008/article.tex"
+}

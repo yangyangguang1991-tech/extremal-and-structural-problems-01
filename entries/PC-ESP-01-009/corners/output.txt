@@ -1,0 +1,12 @@
+Order 5 side 9 solutions []
+Order 5 side 24 solutions []
+Order 7 side 6 solutions [(1, 3, 1, 'all'), (1, 6, 1, 'all')]
+Order 7 side 27 solutions [(1, 6, 1, 'all')]
+Order 13 side 12 solutions []
+Order 13 side 51 solutions []
+Order 49 side 48 solutions []
+Order 49 side 195 solutions []
+Parity class 0 first elimination -2304*(936*a**4 + 14400*a**3 + 816*a**2 - 114096*a + 10391)
+Integer gcd 17875090820706419349869706471948199529992869604825459700269056
+Parity class 3 first elimination 384*(432*b**6 - 432*b**5 - 9612*b**4 + 288*b**3 - 84*b**2 - 36*b + 1)
+Integer gcd 90672390014042230173473535538832041790061363527183978744596351238012928

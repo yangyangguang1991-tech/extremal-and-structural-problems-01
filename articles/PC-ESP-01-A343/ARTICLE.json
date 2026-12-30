@@ -1,0 +1,76 @@
+{
+  "id": "PC-ESP-01-A343",
+  "title": "A Fibonacci bound and the two numerator sets in the reciprocal sine problem",
+  "type": "Research note",
+  "summary": "Under the original large-modulus and sum assumptions only the usual binary set and the known signed counterexample occur. Without the sum condition a missing double imposes two modulus bounds.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Ron Graham and Kevin O'Bryant. A discrete Fourier kernel and Fraenkel's tiling conjecture",
+      "url": "https://arxiv.org/pdf/math/0407306#page=23",
+      "identifier": "arXiv math/0407306"
+    },
+    {
+      "name": "trureturing. A refutation of the ordinary residue-set interpretation of Graham and O'Bryant's Conjecture 5.2",
+      "url": "https://www.trureturing.org/research/graham-obryant-inverse-sine-conjecture52-refutation/",
+      "identifier": "research/graham-obryant-inverse-sine-conjecture52-refutation"
+    },
+    {
+      "name": "Ron Graham and Kevin O'Bryant. A discrete Fourier kernel and Fraenkel's tiling conjecture",
+      "url": "https://arxiv.org/pdf/math/0407306#page=7",
+      "identifier": "arXiv math/0407306"
+    },
+    {
+      "name": "Ron Graham and Kevin O'Bryant. A discrete Fourier kernel and Fraenkel's tiling conjecture",
+      "url": "https://mathweb.ucsd.edu/~ronspubs/05_02_fraenkel_tiling.pdf#page=20"
+    },
+    {
+      "name": "Ron Graham and Kevin O'Bryant. A discrete Fourier kernel and Fraenkel's tiling conjecture",
+      "url": "https://arxiv.org/pdf/math/0407306#page=19"
+    },
+    {
+      "name": "Hu Tan and Ying Zhang. A proof of Fraenkel's conjecture",
+      "url": "https://arxiv.org/abs/2609.01570"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A349 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A349/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A344 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A344/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A333 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A333/paper.md"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A343/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-059",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "Under the original large-modulus and sum assumptions only the usual binary set and the known signed counterexample occur. Without the sum condition a missing double imposes two modulus bounds."
+    }
+  ],
+  "subjects": [
+    "Uniform covers by rational Beatty sequences"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O031"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F031"
+  ],
+  "code": "articles/PC-ESP-01-A343/code/README.md",
+  "references_path": "articles/PC-ESP-01-A343/references.bib",
+  "proof": "articles/PC-ESP-01-A343/paper.md",
+  "pdf": "articles/PC-ESP-01-A343/article.pdf",
+  "tex": "articles/PC-ESP-01-A343/article.tex"
+}

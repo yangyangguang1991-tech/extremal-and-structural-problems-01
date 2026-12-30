@@ -1,0 +1,12 @@
+{
+  "program": "168-prefix.cjs",
+  "args": [],
+  "runtime": "v24.12.0",
+  "exit": 0,
+  "script_sha256": "4dbe07f18e8f266fe71965b0df9199fd285e469fddb578f5c296a978b26cfdd8",
+  "stdout_sha256": "4ebfd395f2045457ea705c1a33ab48426a79a5e8fba0ce15c5ecc33e22846047",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "comparison": "pre-existing JSON",
+  "observation": "one run",
+  "seconds": 9.41
+}

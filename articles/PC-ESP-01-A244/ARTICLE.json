@@ -1,0 +1,80 @@
+{
+  "id": "PC-ESP-01-A244",
+  "title": "Motion of individual positive zeros with the exponent",
+  "type": "Research note",
+  "summary": "Two harmonic comparisons on the periodic and actual domains give strict decrease of each positive zero in the exponent for every fixed power weight above the integrability threshold.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Ole Fredrik Brevig, Andres Chirre, Joaquim Ortega-Cerda and Kristian Seip. Point evaluation in Paley-Wiener spaces",
+      "url": "https://arxiv.org/pdf/2210.13922#page=58",
+      "identifier": "arXiv 2210.13922"
+    },
+    {
+      "name": "Andriy Bondarenko, Joaquim Ortega-Cerda and Kristian Seip. The zeros of point evaluation extremals in Paley-Wiener spaces",
+      "url": "https://arxiv.org/abs/2610.19132",
+      "identifier": "arXiv 2610.19132"
+    },
+    {
+      "name": "Joaquim Ortega-Cerda, Danylo Radchenko and Kristian Seip. Paley-Wiener extremals via conformal maps",
+      "url": "https://arxiv.org/pdf/2612.21879#page=3"
+    },
+    {
+      "name": "Joaquim Ortega-Cerda, Danylo Radchenko and Kristian Seip. Paley-Wiener extremals via conformal maps",
+      "url": "https://arxiv.org/pdf/2612.21879#page=15"
+    },
+    {
+      "name": "Ole Fredrik Brevig, Andres Chirre, Joaquim Ortega-Cerda and Kristian Seip. Point evaluation in Paley-Wiener spaces",
+      "url": "https://arxiv.org/pdf/2210.13922#page=4"
+    },
+    {
+      "name": "Joaquim Ortega-Cerda, Danylo Radchenko and Kristian Seip. Paley-Wiener extremals via conformal maps",
+      "url": "https://arxiv.org/pdf/2612.21879#page=2"
+    },
+    {
+      "name": "Ole Fredrik Brevig, Andres Chirre, Joaquim Ortega-Cerda and Kristian Seip. Point evaluation in Paley-Wiener spaces",
+      "url": "https://arxiv.org/pdf/2210.13922#page=1"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A245 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A245/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A233 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A233/paper.md"
+    },
+    {
+      "name": "Joaquim Ortega-Cerda. Some Fourier Extremal Problems, ICM lecture",
+      "url": "https://epubs.siam.org/doi/full/10.1137/25M1804261",
+      "identifier": "doi/full/10.1137/25M1804261"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A244/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-046",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "Two harmonic comparisons on the periodic and actual domains give strict decrease of each positive zero in the exponent for every fixed power weight above the integrability threshold."
+    }
+  ],
+  "subjects": [
+    "Real point evaluation in Paley-Wiener spaces"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O024"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F024"
+  ],
+  "references_path": "articles/PC-ESP-01-A244/references.bib",
+  "proof": "articles/PC-ESP-01-A244/paper.md",
+  "pdf": "articles/PC-ESP-01-A244/article.pdf",
+  "tex": "articles/PC-ESP-01-A244/article.tex",
+  "code": "articles/PC-ESP-01-A244/code/README.md"
+}

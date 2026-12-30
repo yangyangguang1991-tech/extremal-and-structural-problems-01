@@ -1,0 +1,52 @@
+{
+  "id": "PC-ESP-01-F001",
+  "title": "Finite projective systems",
+  "summary": "This family groups questions concerning the weight set of a linear code. Distinguish the fixed-field limit from the fixed-dimension limit and identify the codimension of the flats being separated.",
+  "type": "Problem family",
+  "sources": [
+    {
+      "name": "Gerard D Cohen, Ludo Tolhuizen. Maximum weight spectrum codes with reduced length (arXiv 1806.05427)",
+      "url": "https://arxiv.org/pdf/1806.05427#page=5",
+      "identifier": "arXiv 1806.05427"
+    },
+    {
+      "name": "Shitao Li, Yang Li, Gaojun Luo. Extremal character spectra of finite projective systems (arXiv 2610.42006)",
+      "url": "https://arxiv.org/pdf/2610.42006#page=24",
+      "identifier": "arXiv 2610.42006"
+    },
+    {
+      "name": "Open Maths. Cyclotomic fields. Number fields course",
+      "url": "https://openmaths.org/courses/NT-ANT/cyclotomic-fields.html",
+      "identifier": "courses/NT-ANT/cyclotomic-fields.html"
+    },
+    {
+      "name": "Kiran S. Kedlaya. Primes in arithmetic progressions. Notes on analytic number theory, Chapter 5",
+      "url": "https://kskedlaya.org/ant/chapter-5.html",
+      "identifier": "ant/chapter-5.html"
+    },
+    {
+      "name": "Gerard D Cohen, Ludo Tolhuizen. Maximum weight spectrum codes with reduced length (arXiv 1806.05427)",
+      "url": "https://arxiv.org/abs/1806.05427"
+    },
+    {
+      "name": "Shitao Li, Yang Li, Gaojun Luo. Extremal character spectra of finite projective systems (arXiv 2610.42006)",
+      "url": "https://arxiv.org/abs/2610.42006"
+    },
+    {
+      "name": "Shitao Li, Yang Li, Gaojun Luo. Extremal character spectra of finite projective systems (arXiv 2610.42006)",
+      "url": "https://arxiv.org/pdf/2610.42006#page=23",
+      "identifier": "arXiv 2610.42006"
+    }
+  ],
+  "path": "families/PC-ESP-01-F001/README.md",
+  "subjects": [
+    "Finite projective systems"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Computer Science"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O001"
+  ]
+}

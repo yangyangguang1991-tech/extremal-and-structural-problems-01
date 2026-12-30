@@ -1,0 +1,85 @@
+{
+  "id": "PC-ESP-01-A219",
+  "title": "A positive cube-root correction for biased binomial moments and a binary central band",
+  "type": "Research note",
+  "summary": "The cube-root correction at large bias is positive with normalized lower constant one half. At small bias the optimal endpoint differs from the rounded Jacobi bound by at most one.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Alexander Borichev, Karine Fouchet and Rachid Zarouf. On the Fourier coefficients of powers of a Blaschke factor and strongly annular functions",
+      "url": "https://arxiv.org/abs/2107.00405",
+      "identifier": "arXiv 2107.00405"
+    },
+    {
+      "name": "NIST Digital Library of Mathematical Functions. Section 9.9. Zeros of the Airy functions",
+      "url": "https://dlmf.nist.gov/9.9",
+      "identifier": "9.9"
+    },
+    {
+      "name": "NIST Digital Library of Mathematical Functions. Section 9.7. Asymptotic expansions of Airy functions",
+      "url": "https://dlmf.nist.gov/9.7",
+      "identifier": "9.7"
+    },
+    {
+      "name": "Louay Bazzi. On the tightness of Tietavainen's bound for distributions with limited independence",
+      "url": "https://arxiv.org/pdf/1707.00552#page=19",
+      "identifier": "arXiv 1707.00552"
+    },
+    {
+      "name": "Daniel Berend, Philip A. Ernst, Aryeh Kontorovich and Rishi Kumar. Exact expressions for the maximal probability that all k-wise independent bits are 1",
+      "url": "https://doi.org/10.1007/s10959-026-01487-4",
+      "identifier": "DOI 10.1007/s10959-026-01487-4"
+    },
+    {
+      "name": "Ron Peled, Ariel Yadin and Amir Yehudayoff. The maximal probability that k-wise independent bits are all 1",
+      "url": "https://arxiv.org/abs/0801.0059",
+      "identifier": "arXiv 0801.0059"
+    },
+    {
+      "name": "Peter Boyvalenkov, Ferruh Ozbudak and Maya Stoyanova. New bounds on the covering radius of orthogonal arrays of even strength",
+      "url": "https://arxiv.org/pdf/2605.03589"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A218 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A218/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A215 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A215/paper.md"
+    },
+    {
+      "name": "Peter Boyvalenkov, Ferruh Ozbudak and Maya Stoyanova. New bounds on the covering radius of orthogonal arrays of even strength",
+      "url": "https://arxiv.org/abs/2605.03589",
+      "identifier": "arXiv 2605.03589"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A219/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-041",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "The cube-root correction at large bias is positive with normalized lower constant one half. At small bias the optimal endpoint differs from the rounded Jacobi bound by at most one."
+    }
+  ],
+  "subjects": [
+    "Moment problems for limited independence"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Computer Science"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O022"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F022"
+  ],
+  "references_path": "articles/PC-ESP-01-A219/references.bib",
+  "proof": "articles/PC-ESP-01-A219/paper.md",
+  "pdf": "articles/PC-ESP-01-A219/article.pdf",
+  "tex": "articles/PC-ESP-01-A219/article.tex",
+  "code": "articles/PC-ESP-01-A219/code/README.md"
+}

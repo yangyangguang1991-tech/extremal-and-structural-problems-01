@@ -1,0 +1,101 @@
+{
+  "id": "PC-ESP-01-A224",
+  "title": "Parity, signs and endpoint stability for Bernstein-Nikolskii extremizers",
+  "type": "Research note",
+  "summary": "For the restricted parity tests the endpoint neighborhood can be uniform over degrees at fixed order, or over orders at fixed degree. Several small-exponent regimes follow by different limiting arguments.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Dmitry Gorbachev. Sharp Bernstein-Nikolskii inequalities for polynomials and entire functions of exponential type",
+      "url": "https://arxiv.org/pdf/2609.32072",
+      "identifier": "arXiv 2609.32072"
+    },
+    {
+      "name": "Andras Kroo and Edward B. Saff. On polynomials of minimal Lq-deviation, 0 < q < 1",
+      "url": "https://www.math.vanderbilt.edu/saffeb/texts/88.pdf",
+      "identifier": "saffeb/texts/88.pdf"
+    },
+    {
+      "name": "William C. Waterhouse. The absolute-value estimate for symmetric multilinear forms",
+      "url": "https://www.sciencedirect.com/science/article/pii/002437959090284J",
+      "identifier": "science/article/pii/002437959090284J"
+    },
+    {
+      "name": "Dmitry Gorbachev. Sharp Bernstein-Nikolskii inequalities for polynomials and entire functions of exponential type",
+      "url": "https://arxiv.org/pdf/2609.32072#page=37"
+    },
+    {
+      "name": "Dmitry Gorbachev. Sharp Bernstein-Nikolskii inequalities for polynomials and entire functions of exponential type",
+      "url": "https://arxiv.org/pdf/2609.32072#page=16"
+    },
+    {
+      "name": "D. V. Gorbachev and I. A. Martyanov. Nikolskii-Bernstein constants for trigonometric polynomials and entire functions of exponential type, Chebyshevskii Sbornik 20, 143-153",
+      "url": "https://www.mathnet.ru/eng/cheb804"
+    },
+    {
+      "name": "D. V. Gorbachev and I. A. Martyanov. Letter to the Editor, Chebyshevskii Sbornik 21, 336-338",
+      "url": "https://www.mathnet.ru/eng/cheb946"
+    },
+    {
+      "name": "Andras Kroo and Edward B. Saff. On polynomials of minimal Lq-deviation, 0 < q < 1",
+      "url": "https://www.math.vanderbilt.edu/saffeb/texts/88.pdf#page=2"
+    },
+    {
+      "name": "Dmitry Gorbachev. Sharp Bernstein-Nikolskii inequalities for polynomials and entire functions of exponential type",
+      "url": "https://arxiv.org/pdf/2609.32072#page=6"
+    },
+    {
+      "name": "Dmitry Gorbachev. Sharp Bernstein-Nikolskii inequalities for polynomials and entire functions of exponential type",
+      "url": "https://arxiv.org/pdf/2609.32072#page=9"
+    },
+    {
+      "name": "Dmitry Gorbachev. Sharp Bernstein-Nikolskii inequalities for polynomials and entire functions of exponential type",
+      "url": "https://arxiv.org/pdf/2609.32072#page=15"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A222 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A222/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A221 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A221/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A223 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A223/paper.md"
+    },
+    {
+      "name": "D. V. Gorbachev and I. A. Martyanov. Interrelation between Nikolskii-Bernstein constants for trigonometric polynomials and entire functions of exponential type",
+      "url": "https://www.mathnet.ru/php/archive.phtml?jrnid=cheb&option_lang=eng&paperid=804&wshow=paper",
+      "identifier": "php/archive.phtml"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A224/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-043",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "For the restricted parity tests the endpoint neighborhood can be uniform over degrees at fixed order, or over orders at fixed degree. Several small-exponent regimes follow by different limiting arguments."
+    }
+  ],
+  "subjects": [
+    "Extremal inequalities for entire functions"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O023"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F023"
+  ],
+  "references_path": "articles/PC-ESP-01-A224/references.bib",
+  "proof": "articles/PC-ESP-01-A224/paper.md",
+  "pdf": "articles/PC-ESP-01-A224/article.pdf",
+  "tex": "articles/PC-ESP-01-A224/article.tex",
+  "code": "articles/PC-ESP-01-A224/code/README.md"
+}

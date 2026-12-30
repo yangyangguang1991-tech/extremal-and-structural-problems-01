@@ -1,0 +1,87 @@
+{
+  "id": "PC-ESP-01-A227",
+  "title": "The quadratic correction to the small-exponent point-evaluation constant",
+  "type": "Research note",
+  "summary": "The quadratic correction to the scaled minimum is pi squared times the exterior mass divided by 24. The coefficient starts with 0.593480613786250911.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Ole Fredrik Brevig, Andres Chirre, Joaquim Ortega-Cerda and Kristian Seip. Point evaluation in Paley-Wiener spaces",
+      "url": "https://arxiv.org/pdf/2210.13922#page=4",
+      "identifier": "arXiv 2210.13922"
+    },
+    {
+      "name": "Joaquim Ortega-Cerda. Some Fourier Extremal Problems, ICM lecture",
+      "url": "https://epubs.siam.org/doi/full/10.1137/25M1804261",
+      "identifier": "doi/full/10.1137/25M1804261"
+    },
+    {
+      "name": "Joaquim Ortega-Cerda, Danylo Radchenko and Kristian Seip. Paley-Wiener extremals via conformal maps",
+      "url": "https://arxiv.org/abs/2612.21879"
+    },
+    {
+      "name": "Joaquim Ortega-Cerda, Danylo Radchenko and Kristian Seip. Paley-Wiener extremals via conformal maps",
+      "url": "https://arxiv.org/pdf/2612.21879#page=4"
+    },
+    {
+      "name": "NIST Digital Library of Mathematical Functions. Spheroidal differential equation, Section 30.2",
+      "url": "https://dlmf.nist.gov/30.2#i"
+    },
+    {
+      "name": "NIST Digital Library of Mathematical Functions. Spheroidal eigenvalues, Section 30.3",
+      "url": "https://dlmf.nist.gov/30.3#i"
+    },
+    {
+      "name": "NIST Digital Library of Mathematical Functions. Spheroidal functions of the first kind, Section 30.4",
+      "url": "https://dlmf.nist.gov/30.4#ii"
+    },
+    {
+      "name": "Abderrazek Karoui and Ahmed Souabni. Weighted finite Fourier transform operator, uniform approximations of the eigenfunctions, eigenvalues decay and behaviour",
+      "url": "https://arxiv.org/abs/1512.02614"
+    },
+    {
+      "name": "EMS Press. Caratheodory sets and conformal maps, Chapter 2",
+      "url": "https://content.ems.press/assets/public/full-texts/books/291/chapters/online-pdf/978-3-98547-572-8-chapter-5792.pdf"
+    },
+    {
+      "name": "Alexandre Eremenko and Peter Yuditskii. Uniform approximation of sgn(x) by polynomials and entire functions",
+      "url": "https://arxiv.org/pdf/math/0604324#page=3"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A228 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A228/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A225 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A225/paper.md"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A227/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-044",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "The quadratic correction to the scaled minimum is pi squared times the exterior mass divided by 24. The coefficient starts with 0.593480613786250911."
+    }
+  ],
+  "subjects": [
+    "Real point evaluation in Paley-Wiener spaces"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O024"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F024"
+  ],
+  "references_path": "articles/PC-ESP-01-A227/references.bib",
+  "proof": "articles/PC-ESP-01-A227/paper.md",
+  "pdf": "articles/PC-ESP-01-A227/article.pdf",
+  "tex": "articles/PC-ESP-01-A227/article.tex",
+  "code": "articles/PC-ESP-01-A227/code/README.md"
+}

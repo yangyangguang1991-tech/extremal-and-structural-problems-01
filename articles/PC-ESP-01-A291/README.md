@@ -1,0 +1,34 @@
+# Optimal cylinders at low correlation away from half measure
+
+[Yang-Guang Yang](https://orcid.org/0000-0001-9236-7544) · [PC-ESP-01-A291](https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A291/README.md) · [Catalog](../../CATALOG.md)
+
+[Text](paper.md) · [PDF](article.pdf) · [TeX](article.tex) · [Body](paper.tex) · [References](references.bib) · [Computations](code/README.md)
+
+At each fixed volume below half, small nonzero correlations select the smaller rank at a quadratic tie and admit a squared-distance estimate across dimensions.
+
+## Questions
+
+- [PC-ESP-01-054 · Stability of balls and cylinders](../../entries/PC-ESP-01-054/README.md) · Main text
+
+[W295 · Low-correlation cylinders, rank transitions and the half-volume limit](../../studies/W295/README.md)
+
+## Supplementary material
+
+- [independent-089-291.cjs](independent-089-291.cjs)
+- [independent-089-291.txt](independent-089-291.txt)
+- [local-tests.py](local-tests.py)
+- [local-tests.txt](local-tests.txt)
+
+## Sources
+
+- [Steven Heilman. Low correlation noise stability of symmetric sets](https://arxiv.org/pdf/1511.00382) · [p. 4](https://arxiv.org/pdf/1511.00382#page=4) · [p. 5](https://arxiv.org/pdf/1511.00382#page=5) · [p. 7](https://arxiv.org/pdf/1511.00382#page=7)
+- [Alessandra Lunardi, Giorgio Metafune and Diego Pallara. The Ornstein-Uhlenbeck semigroup in finite dimension, Theorem 5.1](https://pmc.ncbi.nlm.nih.gov/articles/PMC7658741/)
+- [Steven Heilman. Research statement, Conjecture 4](https://stevenheilman.org/~heilman/recentv13.pdf#page=12)
+- [Yang-Guang Yang. PC-ESP-01-A290 (companion article)](https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A290/paper.md)
+- [Yang-Guang Yang. PC-ESP-01-A287 (companion article)](https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A287/paper.md)
+- [Yang-Guang Yang. PC-ESP-01-A286 (companion article)](https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A286/paper.md)
+- [Gábor J. Székely and Nail K. Bakirov. Extremal probabilities for Gaussian quadratic forms, p. 192](https://link.springer.com/content/pdf/10.1007/s00440-003-0262-6.pdf#page=9)
+- [Yaming Yu. On the unique crossing conjecture of Diaconis and Perlman on convolutions of gamma random variables, Lemma 6](https://arxiv.org/pdf/1607.02689#page=13)
+- [Vladimir I. Bogachev, Egor D. Kosov, Ivan Nourdin and Guillaume Poly. Two properties of vectors of quadratic forms in Gaussian random variables, Theorem 1.2 and the scalar history](https://arxiv.org/pdf/1305.5990#page=2)
+- [Ivan Nourdin and Guillaume Poly. Convergence in law in the second Wiener/Wigner chaos, Theorem 3.1](https://arxiv.org/pdf/1205.2684#page=5)
+- [Ivan Nourdin and Guillaume Poly. Erratum to Convergence in law in the second Wiener/Wigner chaos](https://doi.org/10.1214/ECP.v17-2383)

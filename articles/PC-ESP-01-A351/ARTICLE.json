@@ -1,0 +1,64 @@
+{
+  "id": "PC-ESP-01-A351",
+  "title": "Scaling by units in cancellation identities and constant coverings",
+  "type": "Research note",
+  "summary": "A scaled inverse sum bound determines the phases in the cancellation equation and the shifts of a constant cover.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Ron Graham and Kevin O'Bryant. A discrete Fourier kernel and Fraenkel's tiling conjecture",
+      "url": "https://mathweb.ucsd.edu/~ronspubs/05_02_fraenkel_tiling.pdf#page=20",
+      "identifier": "~ronspubs/05_02_fraenkel_tiling.pdf"
+    },
+    {
+      "name": "Ron Graham and Kevin O'Bryant. A discrete Fourier kernel and Fraenkel's tiling conjecture",
+      "url": "https://mathweb.ucsd.edu/~ronspubs/05_02_fraenkel_tiling.pdf#page=21",
+      "identifier": "~ronspubs/05_02_fraenkel_tiling.pdf"
+    },
+    {
+      "name": "Ron Graham and Kevin O'Bryant. A discrete Fourier kernel and Fraenkel's tiling conjecture",
+      "url": "https://arxiv.org/pdf/math/0407306#page=7",
+      "identifier": "arXiv math/0407306"
+    },
+    {
+      "name": "trureturing. A refutation of the ordinary residue-set interpretation of Graham and O'Bryant's Conjecture 5.2",
+      "url": "https://www.trureturing.org/research/graham-obryant-inverse-sine-conjecture52-refutation/"
+    },
+    {
+      "name": "Hu Tan and Ying Zhang. A proof of Fraenkel's conjecture",
+      "url": "https://arxiv.org/pdf/2609.01570v2#page=10"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A349 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A349/paper.md"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A351/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-059",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "A scaled inverse sum bound determines the phases in the cancellation equation and the shifts of a constant cover."
+    }
+  ],
+  "subjects": [
+    "Vanishing sums at roots of unity"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O032"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F032"
+  ],
+  "references_path": "articles/PC-ESP-01-A351/references.bib",
+  "proof": "articles/PC-ESP-01-A351/paper.md",
+  "pdf": "articles/PC-ESP-01-A351/article.pdf",
+  "tex": "articles/PC-ESP-01-A351/article.tex",
+  "code": "articles/PC-ESP-01-A351/code/README.md"
+}

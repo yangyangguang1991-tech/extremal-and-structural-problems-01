@@ -1,0 +1,55 @@
+{
+  "id": "PC-ESP-01-A186",
+  "title": "Minimum local dimensions for three losses among ten and eleven parties",
+  "type": "Research note",
+  "summary": "A dense orthogonality graph in complex dimension three can be colored, reducing a quantum obstruction at ten and eleven sites to a classical distance bound.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Galina T. Bogdanova and Stoian N. Kapralov. Bounds for codes over small alphabets, Theorem 4.3",
+      "url": "https://www.math.bas.bg/smb/2000_PK/tom_2000/pdf/149-154.pdf#page=5",
+      "identifier": "smb/2000_PK/tom_2000/pdf/149-154.pdf"
+    },
+    {
+      "name": "Wanchen Zhang, Zicheng Han, Fei Shi, Xiande Zhang. New constructions of multipartite entanglement resistant to particle loss (arXiv 2505.06567)",
+      "url": "https://arxiv.org/pdf/2505.06567#page=3"
+    },
+    {
+      "name": "Y. M. Chee, H. Zhang and X. Zhang. Complexity of Dependences in Bounded Domains, Armstrong Codes, and Generalizations, Theorem 3 and Proposition 6",
+      "url": "https://ymchee66.github.io/home/PDF/armstrongjournal.pdf"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A205 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A205/paper.md"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A186/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-036",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "A dense orthogonality graph in complex dimension three can be colored, reducing a quantum obstruction at ten and eleven sites to a classical distance bound."
+    }
+  ],
+  "subjects": [
+    "Robustness of multipartite entanglement"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O019"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F019"
+  ],
+  "code": "articles/PC-ESP-01-A186/code/README.md",
+  "references_path": "articles/PC-ESP-01-A186/references.bib",
+  "proof": "articles/PC-ESP-01-A186/paper.md",
+  "pdf": "articles/PC-ESP-01-A186/article.pdf",
+  "tex": "articles/PC-ESP-01-A186/article.tex"
+}

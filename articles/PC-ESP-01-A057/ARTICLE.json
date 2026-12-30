@@ -1,0 +1,55 @@
+{
+  "id": "PC-ESP-01-A057",
+  "title": "Integer dual certificates for quartic and cubic occupation inequalities",
+  "type": "Research note",
+  "summary": "A quartic occupation inequality holds through product ratio 89. There is a separate cubic estimate.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Daegeon Kang. Computational-basis optimality of nonlocal stabilizer entropy for two three-qubit registers",
+      "url": "https://github.com/d3741141-arch/e27-stabilizer-entropy",
+      "identifier": "d3741141-arch/e27-stabilizer-entropy"
+    },
+    {
+      "name": "Piotr Sierant. Spectral geometry of nonlocal stabilizer entropy",
+      "url": "https://arxiv.org/pdf/2609.13106#page=34"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A055 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A055/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A056 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A056/paper.md"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A057/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-012",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "A quartic occupation inequality holds through product ratio 89. There is a separate cubic estimate."
+    }
+  ],
+  "subjects": [
+    "Optimization of nonlocal stabilizer entropy"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O007"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F007"
+  ],
+  "code": "articles/PC-ESP-01-A057/code/README.md",
+  "references_path": "articles/PC-ESP-01-A057/references.bib",
+  "proof": "articles/PC-ESP-01-A057/paper.md",
+  "pdf": "articles/PC-ESP-01-A057/article.pdf",
+  "tex": "articles/PC-ESP-01-A057/article.tex"
+}

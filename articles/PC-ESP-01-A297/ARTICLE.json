@@ -1,0 +1,46 @@
+{
+  "id": "PC-ESP-01-A297",
+  "title": "A check of the leading term using negative binomial and Poisson mixtures",
+  "type": "Research note",
+  "summary": "Thirty direct enclosures of the half-volume score have positive deficits. At rank 8192 the five normalized ratios lie strictly between one and 1.00012.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Aziz LMoudden and Eric Marchand. Bayesian estimation and prediction for certain type of mixtures, Example 1.1",
+      "url": "https://www.usherbrooke.ca/mathematiques/fileadmin/sites/mathematiques/documents/Recherche/Publications/Rapports_de_recherche/rr171.pdf#page=2"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A296 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A296/paper.md"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A297/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-054",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "Thirty direct enclosures of the half-volume score have positive deficits. At rank 8192 the five normalized ratios lie strictly between one and 1.00012."
+    }
+  ],
+  "subjects": [
+    "Symmetric Gaussian noise stability"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O029"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F029"
+  ],
+  "code": "articles/PC-ESP-01-A297/code/README.md",
+  "proof": "articles/PC-ESP-01-A297/paper.md",
+  "pdf": "articles/PC-ESP-01-A297/article.pdf",
+  "tex": "articles/PC-ESP-01-A297/article.tex",
+  "references_path": "articles/PC-ESP-01-A297/references.bib"
+}

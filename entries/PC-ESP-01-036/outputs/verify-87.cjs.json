@@ -1,0 +1,12 @@
+{
+  "program": "verify-87.cjs",
+  "args": [],
+  "runtime": "v24.12.0",
+  "exit": 0,
+  "script_sha256": "8a1c76f8841c400d1632ee4cd6bf13e0c4d32ba3077820b9e6fc1f84861b6317",
+  "stdout_sha256": "879ce7f42213f0f0bab2e36757149572cef63335ff6fdcc2a2ae7381d5e52bb9",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "comparison": "saved output",
+  "observation": "one run",
+  "seconds": 1.89
+}

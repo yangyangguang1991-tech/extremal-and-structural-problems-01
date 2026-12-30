@@ -1,0 +1,59 @@
+{
+  "id": "PC-ESP-01-A122",
+  "title": "Rooted Ising cumulants through cycle rank three for covers of at most three sheets",
+  "type": "Research note",
+  "summary": "Two independent polynomial calculations on cubic cores give all even orders for cycle rank at most three and root components of at most three sheets.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Yusuke Watanabe. A Covering Conjecture for the First Lee-Yang Zero of the Ferromagnetic Ising Model",
+      "url": "https://arxiv.org/pdf/2612.02542",
+      "identifier": "arXiv 2612.02542"
+    },
+    {
+      "name": "Yusuke Watanabe. A Covering Conjecture for the First Lee-Yang Zero of the Ferromagnetic Ising Model",
+      "url": "https://arxiv.org/pdf/2612.02542#page=131"
+    },
+    {
+      "name": "Federico Camia, Jianping Jiang and Charles M. Newman. Monotonicity of Ursell functions in the Ising model",
+      "url": "https://arxiv.org/pdf/2207.12247"
+    },
+    {
+      "name": "Federico Camia, Jianping Jiang and Charles M. Newman. Erratum to Monotonicity of Ursell functions in the Ising model",
+      "url": "https://arxiv.org/pdf/2611.09151"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A120 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A120/paper.md"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A122/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-027",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "Two independent polynomial calculations on cubic cores give all even orders for cycle rank at most three and root components of at most three sheets."
+    }
+  ],
+  "subjects": [
+    "Ferromagnetic graph covers"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O015"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F015"
+  ],
+  "code": "articles/PC-ESP-01-A122/code/README.md",
+  "references_path": "articles/PC-ESP-01-A122/references.bib",
+  "proof": "articles/PC-ESP-01-A122/paper.md",
+  "pdf": "articles/PC-ESP-01-A122/article.pdf",
+  "tex": "articles/PC-ESP-01-A122/article.tex"
+}

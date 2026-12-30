@@ -1,0 +1,2 @@
+Six open brackets and Poisson coefficients verified.
+Integer recurrence instances 15400

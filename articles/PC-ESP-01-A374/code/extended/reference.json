@@ -1,0 +1,87 @@
+{
+  "binary.keys": {
+    "bytes": 2118652,
+    "records": 15925,
+    "sha256": "ac209694aace9ba6f8ac3f6c6a1c79167198e9c8bf51fd7c6fcce6bd08d75165"
+  },
+  "eight-basis.keys": {
+    "bytes": 78287188,
+    "records": 4553727,
+    "sha256": "70e7261c69989ee6d4a86b756a15b622bf361926c3d663417d9a601ed183c385"
+  },
+  "eight-planes.txt": {
+    "bytes": 611651,
+    "records": 21809,
+    "sha256": "b6b488c20fca587facb5041079b8acaacfc354255fb429b050afed5f3a1ffef1"
+  },
+  "extend-five.keys": {
+    "bytes": 30502486,
+    "records": 275392,
+    "sha256": "bca60a06ba2b4c3ccfbdd48db9e73b82766a1f5cfd10f8af91584e4ad95f6b1b"
+  },
+  "extend-seven.keys": {
+    "bytes": 116782285,
+    "records": 794112,
+    "sha256": "792e68f69809e3eb7ae1b57aa8cd1cb95028a62c1695419451276a8c7f6b6f33"
+  },
+  "extend-six.keys": {
+    "bytes": 126375305,
+    "records": 980324,
+    "sha256": "47f8063baf364bf626a215d76b28f8fc90b161f05a48f37f991ce23b8a097c8a"
+  },
+  "five-four.keys": {
+    "bytes": 42611317,
+    "records": 325106,
+    "sha256": "42b6984cb6b7560523242fdcf9fc377d76ce617dafabd9f44037dd251c56b1d1"
+  },
+  "four-five.keys": {
+    "bytes": 161257,
+    "records": 1427,
+    "sha256": "f31bff4eed8d34afa4865a782945805585a294cfc11be00462e62550577e32b9"
+  },
+  "low-retained-v8.txt": {
+    "bytes": 3917398,
+    "records": 41744,
+    "sha256": "c90843e10bfe6c4ab6bfe215cd4919b264df02ea4e06b79c84dddda71bef505a"
+  },
+  "lower.retained.keys": {
+    "bytes": 899103,
+    "records": 8599,
+    "sha256": "5cfdea519beaf4e281cf7812aa7533ff8c940b0462636fb66454679cb453f817"
+  },
+  "mixed.keys": {
+    "bytes": 4377395,
+    "records": 39180,
+    "sha256": "f99cf06ffc1d600c55acdf6e5f5d344e89e5f87608ca27aa40e728baa50f3015"
+  },
+  "seven-planes.txt": {
+    "bytes": 4069,
+    "records": 153,
+    "sha256": "b4292719de5c77a994e3a080cc7ae075bc88c38a715b69a8df1c7b7c247eb203"
+  },
+  "six-binary.bin": {
+    "bytes": 77903581,
+    "records": 9565789,
+    "sha256": "22ed018add362a6077e8d47d0bcfd3b7004d8e24c10c464bd866a01143cf3328"
+  },
+  "six.weights": {
+    "bytes": 170898,
+    "records": 11219,
+    "sha256": "b2f4a721169c5127920d7d8f323a60ad110df3f24231afc8e26935fcf5eb930c"
+  },
+  "ternary-four.keys": {
+    "bytes": 20821188,
+    "records": 184236,
+    "sha256": "d8973700469e6aab52ab2f1d930a792821b5113e3f82e19a46f75741997b530d"
+  },
+  "three-ternary.bin": {
+    "bytes": 34631968,
+    "records": 618428,
+    "sha256": "bd48e9ea58b515c26d1b84db92a72f7cb66304b7452cf7bee6e9c2abf50178c7"
+  },
+  "two-ternary.bin": {
+    "bytes": 29580102,
+    "records": 4930017,
+    "sha256": "bad7c531fc18b92da40c5cf250a96cdc362007b32b5497faf6cd559f5c3935a2"
+  }
+}

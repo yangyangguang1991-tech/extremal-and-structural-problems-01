@@ -1,0 +1,57 @@
+{
+  "id": "PC-ESP-01-A038",
+  "title": "A general error estimate from mixed Pauli moments",
+  "type": "Research note",
+  "summary": "A mixed Pauli moment bound and a count of binary affine maps give the universal purity ratio 11/5.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Open Quantum Problems. E27, computational-basis optimality of nonlocal stabilizer entropy",
+      "url": "https://openquantumproblems.com/p/E27",
+      "identifier": "p/E27"
+    },
+    {
+      "name": "Piotr Sierant. Spectral geometry of nonlocal stabilizer entropy",
+      "url": "https://arxiv.org/pdf/2609.13106#page=20",
+      "identifier": "arXiv 2609.13106"
+    },
+    {
+      "name": "Donahue, Nonlocal magic spectral frontier",
+      "url": "https://github.com/0thernes/nonlocal-magic-spectral-frontier",
+      "identifier": "0thernes/nonlocal-magic-spectral-frontier"
+    },
+    {
+      "name": "Zirun Nie. Schmidt ordering is within one bit of optimal for nonlocal stabilizer entropy",
+      "url": "https://github.com/GhoulRabbit/schmidt-ordering-one-bit/blob/284f78d364387c9c07a0856637855abe99e6cb96/paper.pdf"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A038/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-011",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "A mixed Pauli moment bound and a count of binary affine maps give the universal purity ratio 11/5."
+    }
+  ],
+  "subjects": [
+    "Optimization of nonlocal stabilizer entropy"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O007"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F007"
+  ],
+  "code": "articles/PC-ESP-01-A038/code/README.md",
+  "references_path": "articles/PC-ESP-01-A038/references.bib",
+  "proof": "articles/PC-ESP-01-A038/paper.md",
+  "pdf": "articles/PC-ESP-01-A038/article.pdf",
+  "tex": "articles/PC-ESP-01-A038/article.tex"
+}

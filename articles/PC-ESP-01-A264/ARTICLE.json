@@ -1,0 +1,85 @@
+{
+  "id": "PC-ESP-01-A264",
+  "title": "A boundary pole flux identity for Wang's problem in dimension four",
+  "type": "Research note",
+  "summary": "In ambient dimension four an averaged boundary pole identity gives a sharp area and volume estimate with a weighted scalar curvature deficit for conformal balls.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Xiaodong Wang. On compact Riemannian manifolds with convex boundary and Ricci curvature bounded from below",
+      "url": "https://arxiv.org/pdf/1908.03069#page=5",
+      "identifier": "arXiv 1908.03069"
+    },
+    {
+      "name": "Shiguang Ma and Jie Qing. On n-superharmonic functions and some geometric applications",
+      "url": "https://arxiv.org/abs/1810.10561",
+      "identifier": "arXiv 1810.10561"
+    },
+    {
+      "name": "Giorgio Talenti. Best constant in Sobolev inequality",
+      "url": "https://math.jhu.edu/~js/Math646/talenti.sobolev.pdf#page=1",
+      "identifier": "~js/Math646/talenti.sobolev.pdf"
+    },
+    {
+      "name": "Xiaodong Wang. On compact Riemannian manifolds with convex boundary and Ricci curvature bounded from below",
+      "url": "https://arxiv.org/pdf/1908.03069#page=11",
+      "identifier": "arXiv 1908.03069"
+    },
+    {
+      "name": "Zetian Yan and Xingyu Zhu. Nonnegative Ricci curvature and uniformly convex boundary forces compactness",
+      "url": "https://arxiv.org/pdf/2605.31477#page=2",
+      "identifier": "arXiv 2605.31477"
+    },
+    {
+      "name": "Tadashi Nagano. On conformal transformations of Riemannian spaces. Journal of the Mathematical Society of Japan 10",
+      "url": "https://www.jstage.jst.go.jp/article/jmath1948/10/1/10_1_79/_pdf#page=7",
+      "identifier": "article/jmath1948/10/1/10_1_79/_pdf"
+    },
+    {
+      "name": "Chao Xia and Jincong Zheng. Isoperimetric comparison for 3-manifolds with nonnegative Ricci curvature and uniformly convex boundary",
+      "url": "https://arxiv.org/abs/2612.15076",
+      "identifier": "arXiv 2612.15076"
+    },
+    {
+      "name": "Fagui Li and Yuhang Zhao. Conformal boundary deformations under Ricci lower bounds, version 1 with area obstructions",
+      "url": "https://arxiv.org/pdf/2608.25391v1#page=11",
+      "identifier": "arXiv 2608.25391v1"
+    },
+    {
+      "name": "Fagui Li and Yuhang Zhao. Conformal boundary deformations under Ricci lower bounds, version 2 on eigenvalue counterexamples",
+      "url": "https://arxiv.org/abs/2608.25391v2"
+    },
+    {
+      "name": "Juncheng Wei, Zetian Yan and Zikai Ye. Sharp Aubin inequalities on the sphere, version 2",
+      "url": "https://arxiv.org/pdf/2610.23069v2#page=2"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A264/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-050",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "In ambient dimension four an averaged boundary pole identity gives a sharp area and volume estimate with a weighted scalar curvature deficit for conformal balls."
+    }
+  ],
+  "subjects": [
+    "Boundary comparison and geometric rigidity"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O027"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F027"
+  ],
+  "references_path": "articles/PC-ESP-01-A264/references.bib",
+  "proof": "articles/PC-ESP-01-A264/paper.md",
+  "pdf": "articles/PC-ESP-01-A264/article.pdf",
+  "tex": "articles/PC-ESP-01-A264/article.tex",
+  "code": "articles/PC-ESP-01-A264/code/README.md"
+}

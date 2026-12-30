@@ -1,0 +1,17 @@
+OK Bessel first derivative
+OK Bessel potential
+OK difference of drift
+OK difference of potential
+OK derivative of comparison
+OK endpoint derivative polynomial
+positive positive minimum
+positive median p=1/2
+positive endpoint p=1/2 to 1
+positive ln2 lower
+positive ln2 upper
+positive small slope
+positive slope times p
+positive drift sign
+positive constant
+positive endpoint of drift
+157M PASS 16

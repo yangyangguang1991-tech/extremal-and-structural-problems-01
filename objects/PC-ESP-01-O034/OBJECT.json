@@ -1,0 +1,101 @@
+{
+  "id": "PC-ESP-01-O034",
+  "title": "A local polytope with two fixed measurements",
+  "type": "Research object",
+  "summary": "The local Bell polytope is the convex hull of deterministic response tables. A facet is taken relative to its affine hull. Distinct outputs on Bob’s side have distinct scores, and an active measurement has at least two such scores.",
+  "path": "objects/PC-ESP-01-O034/README.md",
+  "subjects": [
+    "Facets of local Bell polytopes"
+  ],
+  "disciplines": [
+    "Physics",
+    "Mathematics"
+  ],
+  "sources": [
+    {
+      "name": "John F. Clauser, Michael A. Horne, Abner Shimony, Richard A. Holt. Proposed experiment to test local hidden-variable theories",
+      "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.23.880",
+      "identifier": "doi:10.1103/PhysRevLett.23.880"
+    },
+    {
+      "name": "Stefano Pironio. Lifting Bell inequalities",
+      "url": "https://arxiv.org/abs/quant-ph/0503179v3",
+      "identifier": "doi:10.1063/1.1928727"
+    },
+    {
+      "name": "Emmanuel Zambrini Cruzeiro, Nicolas Gisin. How many settings can a tight Bell inequality require?",
+      "url": "https://arxiv.org/abs/2611.37893v1",
+      "identifier": "arXiv:2611.37893v1"
+    },
+    {
+      "name": "José Jesus, Emmanuel Zambrini Cruzeiro. Tight Bell inequalities from polytope slices",
+      "url": "https://arxiv.org/abs/2212.03212v3",
+      "identifier": "doi:10.1103/PhysRevA.108.052220"
+    },
+    {
+      "name": "Yang-Guang Yang, Chen Qian. Generation of Bell facets and exact quantum bounds",
+      "url": "https://arxiv.org/abs/2612.25647v1",
+      "identifier": "arXiv:2612.25647v1"
+    },
+    {
+      "name": "Yu-Xuan Zhang. Algebraic formulas and a finite list for tight Bell inequalities",
+      "url": "https://doi.org/10.5281/zenodo.25191164",
+      "identifier": "doi:10.5281/zenodo.25191164"
+    },
+    {
+      "name": "Denis Titov. All bipartite local facets opposite two ternary measurements",
+      "url": "https://github.com/DTitovAI/physics-commons-research/blob/bda27109042b4fd50c9e2fd9e7630362b4898d39/pc-863-two-ternary-facets/proof.md",
+      "identifier": "Physics Commons, issue 7936"
+    },
+    {
+      "name": "Christian Staufenbiel. Bell inequalities from polyhedral sampling",
+      "url": "https://arxiv.org/abs/2604.22859v1",
+      "identifier": "arXiv:2604.22859v1"
+    },
+    {
+      "name": "Daniel Collins, Nicolas Gisin, Noah Linden, Serge Massar, Sandu Popescu. Bell inequalities for arbitrarily high-dimensional systems",
+      "url": "https://arxiv.org/abs/quant-ph/0106024v2",
+      "identifier": "doi:10.1103/PhysRevLett.88.040404"
+    },
+    {
+      "name": "Stefano Pironio. All CHSH polytopes",
+      "url": "https://arxiv.org/abs/1402.6914v2",
+      "identifier": "doi:10.1088/1751-8113/47/42/424020"
+    },
+    {
+      "name": "Lluis Masanes. Tight Bell inequality for d-outcome measurements correlations",
+      "url": "https://arxiv.org/abs/quant-ph/0210073",
+      "identifier": "doi:10.26421/QIC3.4-4"
+    },
+    {
+      "name": "Junnichi Suko. Coarse-grained CHSH inequalities decide locality in two-setting Bell scenarios with a dichotomic measurement: a Lean 4 proof",
+      "url": "https://doi.org/10.5281/zenodo.24582426",
+      "identifier": "doi:10.5281/zenodo.24582426"
+    },
+    {
+      "name": "Lluis Eriksson. A Four-Stage Max-Flow Min-Cut and Polymatroid-Intersection Resolution of Pironio's Conjecture on All CHSH Polytopes",
+      "url": "https://airr.science/papers/ARR-2026-1X82H8DY11914SK5/versions/v1/",
+      "identifier": "https://airr.science/papers/ARR-2026-1X82H8DY11914SK5/versions/v1/"
+    },
+    {
+      "name": "Daniel Collins, Nicolas Gisin. A relevant two qubit Bell inequality inequivalent to the CHSH inequality",
+      "url": "https://doi.org/10.1088/0305-4470/37/5/021",
+      "identifier": "doi:10.1088/0305-4470/37/5/021"
+    },
+    {
+      "name": "Thomas Cope, Roger Colbeck. Bell inequalities from no-signaling distributions",
+      "url": "https://doi.org/10.1103/PhysRevA.100.022114",
+      "identifier": "doi:10.1103/PhysRevA.100.022114"
+    },
+    {
+      "name": "omar7550. Exact Complete Facet Classifications of the (2,2,4,4), (2,3,4,2), (2,4,4,2), and (3,3,4,2) Local Bell Polytopes",
+      "url": "https://github.com/omar7550/bell-polytope-complete-facets",
+      "identifier": "https://github.com/omar7550/bell-polytope-complete-facets"
+    },
+    {
+      "name": "Anna Steffinlongo, Martin J. Renner. An alternative approach to nonlocality: The one-sided Bell polytope",
+      "url": "https://arxiv.org/abs/2612.17107v1",
+      "identifier": "https://arxiv.org/abs/2612.17107v1"
+    }
+  ]
+}

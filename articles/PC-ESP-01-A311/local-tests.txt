@@ -1,0 +1,3 @@
+Pairs of exact moments and spectral entries checked 2835
+Degrees 0 through 8
+The endpoint tests are identities for the limiting moments.

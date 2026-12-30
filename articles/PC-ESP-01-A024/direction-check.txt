@@ -1,0 +1,5 @@
+Trial direction, lower millionths 444977
+Moderate margin, billionths 186923 at cell 400
+Far margin, billionths 1718014
+Averaged loss upper in millionths 2085812 local margin, billionths 9104624
+Averaged loss upper in millionths 1697492 local margin, billionths 564549

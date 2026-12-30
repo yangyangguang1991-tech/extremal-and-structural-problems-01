@@ -1,0 +1,87 @@
+{
+  "id": "PC-ESP-01-A101",
+  "title": "Integer decomposition and quadratic Hilbert basis height for linear ordering polytopes",
+  "type": "Research note",
+  "summary": "The known four-bit obstruction gives the eight-label failure. The construction produces holes at every height from four on nine labels and shows quadratic growth of the maximal Hilbert basis height.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Florian Kohl, Yanxi Li, Johannes Rauh and Ruriko Yoshida. Semigroups - A Computational Approach",
+      "url": "https://arxiv.org/pdf/1608.03297#page=9",
+      "identifier": "arXiv 1608.03297"
+    },
+    {
+      "name": "Bernd Sturmfels and Volkmar Welker. Commutative Algebra of Statistical Ranking",
+      "url": "https://arxiv.org/pdf/1101.1597#page=17",
+      "identifier": "arXiv 1101.1597"
+    },
+    {
+      "name": "Aleksandr Maksimenko. Boolean quadric polytopes are faces of linear ordering polytopes",
+      "url": "https://arxiv.org/pdf/1704.06170#page=5",
+      "identifier": "arXiv 1704.06170"
+    },
+    {
+      "name": "Seth Sullivant. Normal binary graph models",
+      "url": "https://arxiv.org/pdf/0906.1784#page=5",
+      "identifier": "arXiv 0906.1784"
+    },
+    {
+      "name": "Florian Kohl. Lattice Polytopes - Applications and Properties. Ehrhart Theory, Graph Colorings, and Level Algebras",
+      "url": "https://refubium.fu-berlin.de/handle/fub188/22445",
+      "identifier": "handle/fub188/22445"
+    },
+    {
+      "name": "Mike Develin and Seth Sullivant. Markov bases of binary graph models",
+      "url": "https://arxiv.org/abs/math/0308280",
+      "identifier": "arXiv math/0308280"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A102 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A102/paper.md"
+    },
+    {
+      "name": "Aleksandr Maksimenko. Boolean quadric polytopes are faces of linear ordering polytopes",
+      "url": "https://arxiv.org/abs/1704.06170",
+      "identifier": "arXiv 1704.06170"
+    },
+    {
+      "name": "Seth Sullivant. Normal binary graph models",
+      "url": "https://arxiv.org/abs/0906.1784",
+      "identifier": "arXiv 0906.1784"
+    },
+    {
+      "name": "Bernd Sturmfels and Volkmar Welker. Commutative Algebra of Statistical Ranking",
+      "url": "https://arxiv.org/abs/1101.1597",
+      "identifier": "arXiv 1101.1597"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A101/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-023",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "The known four-bit obstruction gives the eight-label failure. The construction produces holes at every height from four on nine labels and shows quadratic growth of the maximal Hilbert basis height."
+    }
+  ],
+  "subjects": [
+    "Integer fibers and polyhedral complexity"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Computer Science"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O013"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F013"
+  ],
+  "references_path": "articles/PC-ESP-01-A101/references.bib",
+  "proof": "articles/PC-ESP-01-A101/paper.md",
+  "pdf": "articles/PC-ESP-01-A101/article.pdf",
+  "tex": "articles/PC-ESP-01-A101/article.tex",
+  "code": "articles/PC-ESP-01-A101/code/README.md"
+}

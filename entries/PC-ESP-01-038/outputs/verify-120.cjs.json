@@ -1,0 +1,17 @@
+{
+  "program": "verify-120.cjs",
+  "args": [
+    "0"
+  ],
+  "runtime": "v24.12.0",
+  "exit": 0,
+  "script_sha256": "48f3462eb2cce4c3245d9597b6b379594a20019dd962fc0a86baba5751f608c2",
+  "stdout_sha256": "005cf09d926fa502de659eab971c7d77812471d17d95b2cd37510846e3d5a9c0",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "comparison": "saved output",
+  "observation": "isolated repeat matched",
+  "seconds": 67.14,
+  "repeat_seconds": 124.02,
+  "repeat_stdout_sha256": "005cf09d926fa502de659eab971c7d77812471d17d95b2cd37510846e3d5a9c0",
+  "scope": "Initial classes and eight-column example only. No search of extension branches."
+}

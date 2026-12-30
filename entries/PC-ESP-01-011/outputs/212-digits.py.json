@@ -1,0 +1,14 @@
+{
+  "program": "212-digits.py",
+  "args": [],
+  "runtime": "3.11.9",
+  "exit": 0,
+  "script_sha256": "c4ffc4b31d2504ec7768abfaa8148e1100a777c662864fc98e6b0d034143418a",
+  "stdout_sha256": "776ab4bf388e9c3f1ab09a22d0c22d836fea966a490946c685c3f8372b21343a",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "comparison": "pre-existing JSON",
+  "observation": "isolated repeat matched",
+  "seconds": 67.78,
+  "repeat_seconds": 124.67,
+  "repeat_stdout_sha256": "776ab4bf388e9c3f1ab09a22d0c22d836fea966a490946c685c3f8372b21343a"
+}

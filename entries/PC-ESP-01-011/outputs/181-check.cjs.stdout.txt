@@ -1,0 +1,14 @@
+{
+  "factor": "11/5",
+  "scale": 512,
+  "roots": 12,
+  "splits": 11305,
+  "rank": 8502,
+  "hybrid": 2815,
+  "maxDepth": 27,
+  "minA": 604,
+  "maxZ": 870,
+  "brute": 330,
+  "calls": 22909,
+  "certificateSHA256": "7ef9a0dec4094f442ed3fda282ffa5eba431a756affb8dca6618e2e8f77b9c76"
+}

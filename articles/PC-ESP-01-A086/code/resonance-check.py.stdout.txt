@@ -1,0 +1,1 @@
+{"amplitude_limit": "1/50000", "contraction_bound": "7/10", "momentum_coverage": "151/100", "verified": true}

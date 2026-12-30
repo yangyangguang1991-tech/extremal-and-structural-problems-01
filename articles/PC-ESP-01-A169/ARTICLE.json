@@ -1,0 +1,122 @@
+{
+  "id": "PC-ESP-01-A169",
+  "title": "Polynomial curves, dense sets of parameters and discrete fractional integrals",
+  "type": "Research note",
+  "summary": "Wronskian intervals extend the counting argument to integer polynomial curves in at least four dimensions. The application covers averages, dense parameter sets and fractional summation.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Spyridon Dendrinos, Kevin Hughes and Marco Vitturi. Some subcritical estimates for the lp-improving problem for discrete curves",
+      "url": "https://arxiv.org/pdf/2012.06247",
+      "identifier": "arXiv 2012.06247"
+    },
+    {
+      "name": "Kevin Hughes. Subcritical paucity and lp-improving estimates for finite-type polynomial curves",
+      "url": "https://arxiv.org/pdf/2201.11468",
+      "identifier": "arXiv 2201.11468"
+    },
+    {
+      "name": "Jacob Glidewell. lp-improving for discrete fractional integrals and averages on the moment curve",
+      "url": "https://arxiv.org/pdf/2611.23137",
+      "identifier": "arXiv 2611.23137"
+    },
+    {
+      "name": "Spyridon Dendrinos, Kevin Hughes and Marco Vitturi. Some subcritical estimates for the lp-improving problem for discrete curves",
+      "url": "https://arxiv.org/pdf/2012.06247#page=1"
+    },
+    {
+      "name": "Kevin Hughes. Subcritical paucity and lp-improving estimates for finite-type polynomial curves",
+      "url": "https://arxiv.org/pdf/2201.11468#page=2"
+    },
+    {
+      "name": "Jacob Glidewell. lp-improving for discrete fractional integrals and averages on the moment curve",
+      "url": "https://arxiv.org/pdf/2611.23137#page=2"
+    },
+    {
+      "name": "Wouter Castryck, Raf Cluckers, Philip Dittmann and Kien Huu Nguyen. The dimension growth conjecture, polynomial in the degree and without logarithmic factors",
+      "url": "https://arxiv.org/pdf/1904.13109#page=17"
+    },
+    {
+      "name": "Aurelien Galateau and Cesar Martinez. A bound for the torsion on subvarieties of abelian varieties",
+      "url": "https://arxiv.org/pdf/1710.04577#page=6"
+    },
+    {
+      "name": "Marc Chardin and Patrice Philippon. Regularity and interpolation. Section 4",
+      "url": "https://webusers.imj-prg.fr/~marc.chardin/publications/textes/11.RI.pdf#page=6"
+    },
+    {
+      "name": "Luca Dehennin. Improved, sublinear projective Schwartz-Zippel and (sub)quadratic dimension growth bounds in arbitrary codimension",
+      "url": "https://arxiv.org/pdf/2602.23942#page=7"
+    },
+    {
+      "name": "Gal Binyamini, Raf Cluckers and Fumiharu Kato. Sharp bounds for the number of rational points on algebraic curves and dimension growth, over all global fields",
+      "url": "https://arxiv.org/pdf/2401.03982#page=5"
+    },
+    {
+      "name": "Per Salberger and Trevor D. Wooley. Rational points on complete intersections of higher degree, and mean values of Weyl sums",
+      "url": "https://www.math.purdue.edu/~twooley/publ/hyperqdb.pdf#page=9"
+    },
+    {
+      "name": "Wouter Castryck, Raf Cluckers, Philip Dittmann and Kien Huu Nguyen. The dimension growth conjecture, polynomial in the degree and without logarithmic factors",
+      "url": "https://arxiv.org/pdf/1904.13109#page=10"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A167 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A167/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A168 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A168/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A170 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A170/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A171 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A171/paper.md"
+    },
+    {
+      "name": "Michael Christ. Convolution, curvature, and combinatorics: a case study",
+      "url": "https://doi.org/10.1155/S1073792898000610",
+      "identifier": "DOI 10.1155/S1073792898000610"
+    },
+    {
+      "name": "Jongchon Kim. On discrete fractional integral operators and related Diophantine equations",
+      "url": "https://arxiv.org/pdf/1106.0203#page=2",
+      "identifier": "arXiv 1106.0203"
+    },
+    {
+      "name": "Jacob Glidewell. lp-improving for discrete fractional integrals and averages on the moment curve",
+      "url": "https://arxiv.org/pdf/2611.23137#page=1"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A169/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-035",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "Wronskian intervals extend the counting argument to integer polynomial curves in at least four dimensions. The application covers averages, dense parameter sets and fractional summation."
+    }
+  ],
+  "subjects": [
+    "Diagonal asymptotics in systems of powers"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O004"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F004"
+  ],
+  "references_path": "articles/PC-ESP-01-A169/references.bib",
+  "proof": "articles/PC-ESP-01-A169/paper.md",
+  "pdf": "articles/PC-ESP-01-A169/article.pdf",
+  "tex": "articles/PC-ESP-01-A169/article.tex",
+  "code": "articles/PC-ESP-01-A169/code/README.md"
+}

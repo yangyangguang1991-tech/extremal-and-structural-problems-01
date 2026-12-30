@@ -1,0 +1,3 @@
+Bijection [(5, 2), (6, 298), (7, 65), (8, 22), (9, 9)]
+All 13122 boundary words excluded. All 56 lower-bound triples covered.
+The alternate search must run to completion. The two-class traversal excludes all 396 initial classes. The bipartite search uses 22707306 nodes for sizes six through nine.

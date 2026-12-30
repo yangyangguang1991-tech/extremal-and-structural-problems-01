@@ -1,0 +1,4 @@
+Pairs, absolute distributions, gcd tests, odd divisors, centers, survivors
+Main 202 59815 4016 4 4 0
+Boundary 22 50041 2896 0 0 0
+Overlap 146 988119 33633 0 0 0

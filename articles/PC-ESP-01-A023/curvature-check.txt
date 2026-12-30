@@ -1,0 +1,11 @@
+Angular 41/50 43/50 log upper in millionths 51991
+Angular 43/50 22/25 log upper in millionths 53242
+Angular 22/25 89/100 log upper in millionths 53867
+Angular 89/100 9/10 log upper in millionths 54840
+Angular 9/10 91/100 log upper in millionths 55817
+Angular 91/100 23/25 log upper in millionths 56799
+Angular 23/25 93/100 log upper in millionths 57785
+Angular 93/100 47/50 log upper in millionths 58777
+Green 316 least margin in billionths 9849 at 29/40 23/25
+Projection 2244 least margin in billionths 138941 at 247/400 47/50
+Curvature and weighted radius comparisons passed.

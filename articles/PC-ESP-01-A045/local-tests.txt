@@ -1,0 +1,14 @@
+Coefficient 1839999985515407/1000000000000000 roots 20
+C 5948
+H 1028
+P 18393
+branches 3746
+clamped 1409
+depth 28
+direct 683
+maxsteps 50
+mixed 3083
+raised 30854
+second plane 3456
+six 9746
+Every required terminal comparison passed.

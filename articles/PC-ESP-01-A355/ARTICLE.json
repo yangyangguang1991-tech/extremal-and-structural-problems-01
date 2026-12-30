@@ -1,0 +1,61 @@
+{
+  "id": "PC-ESP-01-A355",
+  "title": "Phase classification at one-third of a period and alternating solutions",
+  "type": "Research note",
+  "summary": "The scaled budget of three halves yields constant or alternating phase patterns at large moduli. A positive budget leaves only the ordinary pattern.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Ron Graham and Kevin O'Bryant. A discrete Fourier kernel and Fraenkel's tiling conjecture",
+      "url": "https://arxiv.org/pdf/math/0407306#page=22"
+    },
+    {
+      "name": "Hu Tan and Ying Zhang. A proof of Fraenkel's conjecture",
+      "url": "https://arxiv.org/pdf/2609.01570v2#page=10"
+    },
+    {
+      "name": "Ron Graham and Kevin O'Bryant. A discrete Fourier kernel and Fraenkel's tiling conjecture",
+      "url": "https://arxiv.org/pdf/math/0407306#page=19"
+    },
+    {
+      "name": "Pietro Corvaja and Umberto Zannier. A lower bound for the height of a rational function at S-unit points",
+      "url": "https://arxiv.org/pdf/math/0311030#page=7"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A356 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A356/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A354 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A354/paper.md"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A355/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-060",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "The scaled budget of three halves yields constant or alternating phase patterns at large moduli. A positive budget leaves only the ordinary pattern."
+    }
+  ],
+  "subjects": [
+    "Vanishing sums at roots of unity"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O032"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F032"
+  ],
+  "proof": "articles/PC-ESP-01-A355/paper.md",
+  "pdf": "articles/PC-ESP-01-A355/article.pdf",
+  "tex": "articles/PC-ESP-01-A355/article.tex",
+  "code": "articles/PC-ESP-01-A355/code/README.md",
+  "references_path": "articles/PC-ESP-01-A355/references.bib"
+}

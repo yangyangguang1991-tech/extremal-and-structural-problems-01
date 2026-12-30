@@ -1,0 +1,30 @@
+All 448 triple occupancies agree.
+[20, 8, 8, 8, 8, 8, 5, 2] 20210489335/44960303143
+[36, 12, 12, 12, 12, 12, 4, 1] 6919701889537/17082424681921
+[18, 12, 10, 10, 10, 10, 10, 1] 56328957305/97960862169
+[72, 64, 8, 8, 8, 8, 8, 1] 7358843871903745/8497005096998401
+[9, 6, 3, 3, 3, 3, 3, 1] 343982053/705911761
+Bernstein identity on all three subintervals verified by degree.
+All 162 shifted coefficients nonnegative with positive constants.
+All 81 outer coefficients checked by direct multiplication.
+1 0 free 27 8 6 0 0
+1 1/12 free 32 15 7 0 0
+1 1/8 free 36 23 7 0 1
+1 1/4 free 80 33 9 1 31
+1 1/4 limited 29 24 7 3 0
+1 1/3 limited 29 20 7 4 0
+2 0 free 28 5 5 0 2
+2 1/12 free 39 14 7 5 1
+2 1/8 free 42 15 7 9 2
+2 1/4 free 44 21 7 15 2
+2 1/4 limited 41 16 7 16 0
+2 1/3 limited 61 22 8 27 0
+3 0 free 29 6 5 0 2
+3 1/12 free 58 15 7 4 4
+3 1/8 free 73 16 7 19 10
+3 1/4 free 145 18 10 73 16
+3 1/4 limited 141 10 10 77 0
+3 1/3 limited 1206 9 15 1051 0
+Ternary endpoints, accepted, empty, depth, requiring gap, special branch, least endpoint margin
+18 2140 290 15 1304 71 17748507695555027101908091/36534080377467693052559622144
+The normalized excess in the positive-triple case is greater than 1/2100.

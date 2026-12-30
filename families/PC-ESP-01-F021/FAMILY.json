@@ -1,0 +1,73 @@
+{
+  "id": "PC-ESP-01-F021",
+  "title": "Density laws in cellular automata",
+  "summary": "This family groups questions concerning a binary local rule under Bernoulli input. A rule with a larger radius tests a different quantifier than elementary radius-one rules. Separate finite-density experiments from asymptotics of generating functions.",
+  "type": "Problem family",
+  "sources": [
+    {
+      "name": "Henryk Fuks and Jose Manuel Gomez Soto. Exponential convergence to equilibrium in cellular automata asymptotically emulating identity",
+      "url": "https://arxiv.org/pdf/1306.1189#page=3",
+      "identifier": "arXiv 1306.1189"
+    },
+    {
+      "name": "Henryk Fuks and Jose Manuel Gomez Soto. Exponential convergence to equilibrium in cellular automata asymptotically emulating identity",
+      "url": "https://arxiv.org/pdf/1306.1189#page=4",
+      "identifier": "arXiv 1306.1189"
+    },
+    {
+      "name": "Henryk Fuks and Jose Manuel Gomez Soto. Exponential convergence to equilibrium in cellular automata asymptotically emulating identity",
+      "url": "https://arxiv.org/pdf/1306.1189#page=19",
+      "identifier": "arXiv 1306.1189"
+    },
+    {
+      "name": "Henryk Fuks and Jose Manuel Gomez Soto. Exponential convergence to equilibrium in cellular automata asymptotically emulating identity",
+      "url": "https://doi.org/10.25088/ComplexSystems.23.1.1",
+      "identifier": "DOI 10.25088/ComplexSystems.23.1.1"
+    },
+    {
+      "name": "Benjamin Hellouin de Menibus and Mathieu Sablik. Self-organisation in cellular automata with coalescent particles. Qualitative and quantitative approaches",
+      "url": "https://arxiv.org/abs/1602.06093",
+      "identifier": "arXiv 1602.06093"
+    },
+    {
+      "name": "Henryk Fuks and Jose Manuel Gomez Soto. Exponential convergence to equilibrium in cellular automata asymptotically emulating identity",
+      "url": "https://arxiv.org/pdf/1306.1189#page=17",
+      "identifier": "arXiv 1306.1189"
+    },
+    {
+      "name": "Henryk Fuks. Deterministic solutions of elementary cellular automata, rule 164",
+      "url": "https://lie.ac.brocku.ca/~hfuks/solvableca.html",
+      "identifier": "~hfuks/solvableca.html"
+    },
+    {
+      "name": "Henryk Fuks. Solvable Cellular Automata",
+      "url": "https://link.springer.com/book/10.1007/978-3-031-38700-5",
+      "identifier": "book/10.1007/978-3-031-38700-5"
+    },
+    {
+      "name": "Jonathan Breuer and Barry Simon. Natural Boundaries and Spectral Theory",
+      "url": "https://arxiv.org/pdf/1002.0823#page=5",
+      "identifier": "arXiv 1002.0823"
+    },
+    {
+      "name": "Henryk Fuks and Joel Midgley-Volpato. An example of a deterministic cellular automaton exhibiting linear-exponential convergence to the steady state",
+      "url": "https://arxiv.org/abs/1704.00716"
+    },
+    {
+      "name": "Henryk Fuks and Jose Manuel Gomez Soto. Exponential convergence to equilibrium in cellular automata asymptotically emulating identity",
+      "url": "https://wpmedia.wolfram.com/sites/13/2018/02/23-1-1.pdf#page=24",
+      "identifier": "sites/13/2018/02/23-1-1.pdf"
+    }
+  ],
+  "path": "families/PC-ESP-01-F021/README.md",
+  "subjects": [
+    "Density laws in cellular automata"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Computer Science"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O021"
+  ]
+}

@@ -1,0 +1,4 @@
+Interpolation, trace and both block equations verified
+Sturm root counts on (3/2,7) and (7,13): 0 and 1
+157 [114, 114]
+5 [1, 1, 2, 2, 6, 6, 18, 18, 18, 156]

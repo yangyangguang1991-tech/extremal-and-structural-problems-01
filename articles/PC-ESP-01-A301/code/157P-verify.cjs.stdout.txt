@@ -1,0 +1,26 @@
+OK drift
+OK potential
+OK B and v
+OK coth prefactor
+OK scaled H terms
+OK error multiplier
+OK small b denominator
+OK favorable rate
+positive ln(2) upper
+positive Mills comparison
+positive log x bound
+positive sqrt qx coefficient
+positive upper B
+positive upper log
+positive q small
+positive v/sqrt q
+positive v/q
+positive tail prefactor < 2^14
+positive 14 log 2 < 0.01 x
+positive P+2Q
+positive second coefficient order
+positive left sign
+positive derivative of E1
+positive right sign
+positive crossing
+157P PASS 25

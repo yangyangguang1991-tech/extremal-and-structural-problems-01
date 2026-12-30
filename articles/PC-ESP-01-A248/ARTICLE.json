@@ -1,0 +1,60 @@
+{
+  "id": "PC-ESP-01-A248",
+  "title": "Straight paths in a second four-qubit family and connections by two segments",
+  "type": "Research note",
+  "summary": "For class 159 the three line directions are complete. A local chart gives the maximizing surface, and two straight segments are both necessary and sufficient for the zero-radius bridge between the specified phase tables.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Jef Pauwels and Nicolas Gisin. Tunable families of multiqubit elegant joint measurements",
+      "url": "https://arxiv.org/pdf/2607.16020v2#page=9"
+    },
+    {
+      "name": "Jef Pauwels and Nicolas Gisin. Tunable families of multiqubit elegant joint measurements",
+      "url": "https://arxiv.org/pdf/2607.16020v2#page=2"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A247 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A247/paper.md"
+    },
+    {
+      "name": "Jef Pauwels and Nicolas Gisin. Tunable families of multiqubit elegant joint measurements",
+      "url": "https://arxiv.org/pdf/2607.16020#page=6",
+      "identifier": "arXiv 2607.16020"
+    },
+    {
+      "name": "Jef Pauwels and Nicolas Gisin. Tunable families of multiqubit elegant joint measurements",
+      "url": "https://arxiv.org/pdf/2607.16020#page=9",
+      "identifier": "arXiv 2607.16020"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A248/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-047",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "For class 159 the three line directions are complete. A local chart gives the maximizing surface, and two straight segments are both necessary and sufficient for the zero-radius bridge between the specified phase tables."
+    }
+  ],
+  "subjects": [
+    "Elegant joint measurements"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O025"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F025"
+  ],
+  "code": "articles/PC-ESP-01-A248/code/README.md",
+  "references_path": "articles/PC-ESP-01-A248/references.bib",
+  "proof": "articles/PC-ESP-01-A248/paper.md",
+  "pdf": "articles/PC-ESP-01-A248/article.pdf",
+  "tex": "articles/PC-ESP-01-A248/article.tex"
+}

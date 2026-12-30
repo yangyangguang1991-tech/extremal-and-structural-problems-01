@@ -1,0 +1,4 @@
+12 60
+42 842
+100 4900
+Three coordinates. The saving 9/100 leaves more than 1/1000 before losses.

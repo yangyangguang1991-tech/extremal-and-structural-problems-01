@@ -1,0 +1,65 @@
+{
+  "id": "PC-ESP-01-A325",
+  "title": "Baker's dimension problem at high powers of a fixed prime",
+  "type": "Research note",
+  "summary": "At high powers of one fixed prime the relative dimension tends to one. Each fixed pair of distinct words has exponentially decaying collision probability.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Keith Conrad. Infinite series in p-adic fields",
+      "url": "https://kconrad.math.uconn.edu/blurbs/gradnumthy/infseriespadic.pdf#page=33",
+      "identifier": "blurbs/gradnumthy/infseriespadic.pdf"
+    },
+    {
+      "name": "Salma Kuhlmann, Mickael Matusinski and Ahuva C. Shkop. A note on Schanuel's conjectures for exponential logarithmic power series fields",
+      "url": "https://arxiv.org/pdf/1204.0498#page=1",
+      "identifier": "arXiv 1204.0498"
+    },
+    {
+      "name": "Keith Conrad. Infinite series in p-adic fields",
+      "url": "https://kconrad.math.uconn.edu/blurbs/gradnumthy/infseriespadic.pdf#page=37",
+      "identifier": "blurbs/gradnumthy/infseriespadic.pdf"
+    },
+    {
+      "name": "Neelam Kandhil and Purusottam Rath. Around a question of Baker",
+      "url": "https://arxiv.org/pdf/2212.00358#page=6"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A326 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A326/paper.md"
+    },
+    {
+      "name": "M. Ram Murty and V. Kumar Murty. A problem of Chowla revisited",
+      "url": "https://doi.org/10.1016/j.jnt.2011.04.003",
+      "identifier": "doi:10.1016/j.jnt.2011.04.003"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A325/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-057",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "At high powers of one fixed prime the relative dimension tends to one. Each fixed pair of distinct words has exponentially decaying collision probability."
+    }
+  ],
+  "subjects": [
+    "Independence of special values"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O030"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F030"
+  ],
+  "references_path": "articles/PC-ESP-01-A325/references.bib",
+  "proof": "articles/PC-ESP-01-A325/paper.md",
+  "pdf": "articles/PC-ESP-01-A325/article.pdf",
+  "tex": "articles/PC-ESP-01-A325/article.tex",
+  "code": "articles/PC-ESP-01-A325/code/README.md"
+}

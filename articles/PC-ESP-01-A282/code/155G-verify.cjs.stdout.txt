@@ -1,0 +1,7 @@
+D >=3 coefficient 108/400 leaves 163 max depth 6
+D >=4 coefficient 112/400 leaves 313 max depth 7
+D >=5 coefficient 114/400 leaves 268 max depth 7
+D >=6 coefficient 116/400 leaves 997 max depth 9
+D >=8 coefficient 117/400 leaves 202 max depth 6
+D >=10 coefficient 118/400 leaves 202 max depth 6
+155G PASS all rectangles, including boundaries.

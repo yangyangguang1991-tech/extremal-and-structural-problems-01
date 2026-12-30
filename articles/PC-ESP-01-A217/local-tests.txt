@@ -1,0 +1,4 @@
+5 [1, 155, 868]
+6 [1, 651, 18228, 13888]
+7 [1, 2667, 330708, 1763776]
+Verified the normalized polynomial means in dimensions 1 through 40.

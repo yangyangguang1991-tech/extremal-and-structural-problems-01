@@ -1,0 +1,79 @@
+{
+  "id": "PC-ESP-01-A352",
+  "title": "Doubling cycles with bounded total denominator exponent and Conjecture 5.1",
+  "type": "Research note",
+  "summary": "A bounded scaled sum of direct exponents forces a zero subset under cancellation for sufficiently large moduli.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Ron Graham and Kevin O'Bryant. A discrete Fourier kernel and Fraenkel's tiling conjecture",
+      "url": "https://arxiv.org/pdf/math/0407306#page=22",
+      "identifier": "arXiv math/0407306"
+    },
+    {
+      "name": "Pietro Corvaja and Umberto Zannier. A lower bound for the height of a rational function at S-unit points",
+      "url": "https://arxiv.org/pdf/math/0311030#page=7",
+      "identifier": "arXiv math/0311030"
+    },
+    {
+      "name": "Ron Graham and Kevin O'Bryant. A discrete Fourier kernel and Fraenkel's tiling conjecture",
+      "url": "https://mathweb.ucsd.edu/~ronspubs/05_02_fraenkel_tiling.pdf#page=20"
+    },
+    {
+      "name": "Ron Graham and Kevin O'Bryant. A discrete Fourier kernel and Fraenkel's tiling conjecture",
+      "url": "https://mathweb.ucsd.edu/~ronspubs/05_02_fraenkel_tiling.pdf#page=21"
+    },
+    {
+      "name": "Hu Tan and Ying Zhang. A proof of Fraenkel's conjecture",
+      "url": "https://arxiv.org/pdf/2609.01570v2#page=10"
+    },
+    {
+      "name": "Ron Graham and Kevin O'Bryant. A discrete Fourier kernel and Fraenkel's tiling conjecture",
+      "url": "https://arxiv.org/pdf/math/0407306#page=19"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A361 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A361/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A353 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A353/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A354 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A354/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A355 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A355/paper.md"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A352/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-060",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "A bounded scaled sum of direct exponents forces a zero subset under cancellation for sufficiently large moduli."
+    }
+  ],
+  "subjects": [
+    "Vanishing sums at roots of unity"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O032"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F032"
+  ],
+  "code": "articles/PC-ESP-01-A352/code/README.md",
+  "references_path": "articles/PC-ESP-01-A352/references.bib",
+  "proof": "articles/PC-ESP-01-A352/paper.md",
+  "pdf": "articles/PC-ESP-01-A352/article.pdf",
+  "tex": "articles/PC-ESP-01-A352/article.tex"
+}

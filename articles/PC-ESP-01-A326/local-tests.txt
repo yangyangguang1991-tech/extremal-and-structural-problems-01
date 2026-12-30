@@ -1,0 +1,3 @@
+{"blocks": 642754, "changed": 104636, "columns": 2288780, "example": {"first": [3, 3], "m": 20, "q": 5, "second": [13, 2]}, "exponents": 117380, "matrices": 773, "modular": 2198, "nrows": 5998, "pairs": 1758578, "table": 8190, "total": 10200804}
+All labels checked in 2999 matrices and 5216520 destinations.
+The finite tests do not reconstruct rank pivots.

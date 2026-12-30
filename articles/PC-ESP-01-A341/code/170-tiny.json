@@ -1,0 +1,193 @@
+{
+  "summary": [
+    {
+      "q": 7,
+      "cnt": 8,
+      "accepted": 0
+    },
+    {
+      "q": 8,
+      "cnt": 3,
+      "accepted": 0
+    },
+    {
+      "q": 9,
+      "cnt": 9,
+      "accepted": 0
+    },
+    {
+      "q": 10,
+      "cnt": 3,
+      "accepted": 0
+    },
+    {
+      "q": 11,
+      "cnt": 42,
+      "accepted": 0
+    },
+    {
+      "q": 12,
+      "cnt": 3,
+      "accepted": 0
+    },
+    {
+      "q": 13,
+      "cnt": 87,
+      "accepted": 0
+    },
+    {
+      "q": 14,
+      "cnt": 9,
+      "accepted": 0
+    },
+    {
+      "q": 15,
+      "cnt": 26,
+      "accepted": 0
+    },
+    {
+      "q": 16,
+      "cnt": 25,
+      "accepted": 0
+    },
+    {
+      "q": 17,
+      "cnt": 353,
+      "accepted": 0
+    },
+    {
+      "q": 18,
+      "cnt": 9,
+      "accepted": 0
+    },
+    {
+      "q": 19,
+      "cnt": 670,
+      "accepted": 0
+    },
+    {
+      "q": 20,
+      "cnt": 25,
+      "accepted": 0
+    },
+    {
+      "q": 21,
+      "cnt": 141,
+      "accepted": 0
+    },
+    {
+      "q": 22,
+      "cnt": 67,
+      "accepted": 0
+    },
+    {
+      "q": 23,
+      "cnt": 2176,
+      "accepted": 12
+    },
+    {
+      "q": 24,
+      "cnt": 25,
+      "accepted": 0
+    },
+    {
+      "q": 25,
+      "cnt": 1601,
+      "accepted": 6
+    },
+    {
+      "q": 26,
+      "cnt": 163,
+      "accepted": 0
+    },
+    {
+      "q": 27,
+      "cnt": 1095,
+      "accepted": 0
+    },
+    {
+      "q": 28,
+      "cnt": 163,
+      "accepted": 0
+    },
+    {
+      "q": 29,
+      "cnt": 10981,
+      "accepted": 0
+    },
+    {
+      "q": 30,
+      "cnt": 26,
+      "accepted": 0
+    },
+    {
+      "q": 31,
+      "cnt": 18056,
+      "accepted": 0
+    },
+    {
+      "q": 32,
+      "cnt": 763,
+      "accepted": 0
+    },
+    {
+      "q": 33,
+      "cnt": 2431,
+      "accepted": 0
+    },
+    {
+      "q": 34,
+      "cnt": 815,
+      "accepted": 0
+    },
+    {
+      "q": 35,
+      "cnt": 6886,
+      "accepted": 0
+    },
+    {
+      "q": 36,
+      "cnt": 170,
+      "accepted": 0
+    },
+    {
+      "q": 37,
+      "cnt": 71847,
+      "accepted": 0
+    },
+    {
+      "q": 38,
+      "cnt": 1703,
+      "accepted": 0
+    },
+    {
+      "q": 39,
+      "cnt": 8288,
+      "accepted": 0
+    },
+    {
+      "q": 40,
+      "cnt": 904,
+      "accepted": 0
+    },
+    {
+      "q": 41,
+      "cnt": 168476,
+      "accepted": 0
+    }
+  ],
+  "reps": [
+    {
+      "q": 23,
+      "code": "1,10,11,16,17,21"
+    },
+    {
+      "q": 23,
+      "code": "1,3,15,17,18,21"
+    },
+    {
+      "q": 25,
+      "code": "1,11,17,18,19,23"
+    }
+  ]
+}

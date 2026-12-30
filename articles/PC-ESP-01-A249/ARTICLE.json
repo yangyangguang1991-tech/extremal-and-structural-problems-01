@@ -1,0 +1,51 @@
+{
+  "id": "PC-ESP-01-A249",
+  "title": "Cosine paths at maximal tetrahedral radius and an odd-cycle obstruction for five qubits",
+  "type": "Research note",
+  "summary": "Starting at the maximal radius is possible with affine phases at six sites and from eight upward. Five sites are obstructed. Analytic paths exist at five and seven. Cyclic seven-site paths with a common center fail for arbitrary initial angles.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Jef Pauwels and Nicolas Gisin. Tunable families of multiqubit elegant joint measurements",
+      "url": "https://arxiv.org/pdf/2607.16020v2#page=5",
+      "identifier": "arXiv 2607.16020v2"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A246 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A246/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A252 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A252/paper.md"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A249/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-047",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "Starting at the maximal radius is possible with affine phases at six sites and from eight upward. Five sites are obstructed. Analytic paths exist at five and seven. Cyclic seven-site paths with a common center fail for arbitrary initial angles."
+    }
+  ],
+  "subjects": [
+    "Elegant joint measurements"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O025"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F025"
+  ],
+  "code": "articles/PC-ESP-01-A249/code/README.md",
+  "references_path": "articles/PC-ESP-01-A249/references.bib",
+  "proof": "articles/PC-ESP-01-A249/paper.md",
+  "pdf": "articles/PC-ESP-01-A249/article.pdf",
+  "tex": "articles/PC-ESP-01-A249/article.tex"
+}

@@ -1,0 +1,209 @@
+{
+  "small": {
+    "first": 7,
+    "last": 1023,
+    "moduli": 1017,
+    "fixedPointScale": "100000000000000",
+    "increasing": {
+      "nodes": 575593533,
+      "tests": 1150327980,
+      "depth": 19,
+      "taylor": 2,
+      "records": 15,
+      "good": [
+        7,
+        15,
+        31,
+        63,
+        127,
+        255,
+        511,
+        1023
+      ],
+      "err": [
+        {
+          "q": 11,
+          "A": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "row": 1,
+          "upperNumerator": "98438960006103",
+          "fails": true
+        },
+        {
+          "q": 11,
+          "A": [
+            1,
+            2,
+            3,
+            5
+          ],
+          "row": 3,
+          "upperNumerator": "98438960006103",
+          "fails": true
+        },
+        {
+          "q": 33,
+          "reason": "cotangent"
+        },
+        {
+          "q": 65,
+          "reason": "cotangent"
+        },
+        {
+          "q": 129,
+          "reason": "cotangent"
+        },
+        {
+          "q": 257,
+          "reason": "cotangent"
+        },
+        {
+          "q": 513,
+          "reason": "cotangent"
+        }
+      ]
+    },
+    "fractional": {
+      "nodes": 66095,
+      "tests": 159006,
+      "depth": 11,
+      "taylor": 6,
+      "records": 20,
+      "good": [
+        7,
+        15,
+        31,
+        63,
+        127,
+        255,
+        511,
+        1023
+      ],
+      "err": [
+        {
+          "q": 11,
+          "A": [
+            1,
+            2,
+            3,
+            5
+          ],
+          "row": 3,
+          "upperNumerator": "98438960006103",
+          "fails": true
+        },
+        {
+          "q": 11,
+          "A": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "row": 1,
+          "upperNumerator": "98438960006103",
+          "fails": true
+        },
+        {
+          "q": 17,
+          "A": [
+            1,
+            2,
+            3,
+            4,
+            6
+          ],
+          "row": 3,
+          "upperNumerator": "96355737230638",
+          "fails": true
+        },
+        {
+          "q": 17,
+          "A": [
+            1,
+            2,
+            3,
+            5,
+            6
+          ],
+          "row": 1,
+          "upperNumerator": "93863937552690",
+          "fails": true
+        },
+        {
+          "q": 17,
+          "reason": "cotangent"
+        },
+        {
+          "q": 19,
+          "A": [
+            1,
+            2,
+            3,
+            4,
+            6
+          ],
+          "row": 1,
+          "upperNumerator": "93798312698263",
+          "fails": true
+        },
+        {
+          "q": 31,
+          "A": [
+            1,
+            2,
+            3,
+            4,
+            6,
+            7,
+            8
+          ],
+          "row": 1,
+          "upperNumerator": "95658555913461",
+          "fails": true
+        },
+        {
+          "q": 33,
+          "reason": "cotangent"
+        },
+        {
+          "q": 65,
+          "reason": "cotangent"
+        },
+        {
+          "q": 129,
+          "reason": "cotangent"
+        },
+        {
+          "q": 257,
+          "reason": "cotangent"
+        },
+        {
+          "q": 513,
+          "reason": "cotangent"
+        }
+      ]
+    }
+  },
+  "middle": {
+    "first": 1024,
+    "last": 16383,
+    "pairs": 201076,
+    "maxima": [
+      {
+        "q": 1121,
+        "y": 33,
+        "e": 991149352
+      },
+      {
+        "q": 1151,
+        "y": 384,
+        "value": 93643842
+      }
+    ]
+  }
+}

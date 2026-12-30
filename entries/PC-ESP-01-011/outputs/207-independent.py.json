@@ -1,0 +1,12 @@
+{
+  "program": "207-independent.py",
+  "args": [],
+  "runtime": "3.11.9",
+  "exit": 0,
+  "script_sha256": "1fe6de420959e342d4eb49cdea062d342f4e71656d2acf561a69fe3a243b0244",
+  "stdout_sha256": "e5524860ef0d33f42785e23bf63b866c4b093c83c7c431834831f9a281500f48",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "comparison": "pre-existing JSON",
+  "observation": "one run",
+  "seconds": 1.41
+}

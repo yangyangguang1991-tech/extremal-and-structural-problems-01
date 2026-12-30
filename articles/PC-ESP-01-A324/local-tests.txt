@@ -1,0 +1,5 @@
+Singleton moduli, others, total odd, nonsingleton odd, nonsingleton blocks, width
+8192 5992 2198 10200804 2288780 642754 729
+16384 11844 4538 40799668 9415015 2632495 1250
+32768 23470 9296 163193691 38410681 10671259 2187
+The last two rows count dimensions only and do not certify ranks.

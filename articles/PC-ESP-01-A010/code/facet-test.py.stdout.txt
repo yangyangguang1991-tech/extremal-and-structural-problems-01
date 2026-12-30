@@ -1,0 +1,2 @@
+valid periods 48, sign exclusions 47, odd obstruction 0 -1/25 -7/25 -13/25 -19/25
+period 12 {(3, 1): Fraction(1, 1), (12, 5): Fraction(2, 1)}

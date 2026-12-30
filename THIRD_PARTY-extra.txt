@@ -1,0 +1,1 @@
+The read-only preflight script in tools/check_volume.py is reproduced from the author-supplied PC-MPCS Hybrid Kit. See the MIT notice in LICENSES/MIT.txt.

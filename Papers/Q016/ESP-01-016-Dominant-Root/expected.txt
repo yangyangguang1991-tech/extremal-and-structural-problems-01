@@ -1,0 +1,14 @@
+degree 5 lower 1193/6048 upper 625/3456 gap 397/24192
+degree 6 lower 3841/12288 upper 729/16384 gap 13177/49152
+degree 7 lower 3438497/8800000 upper 352947/32000000 gap 133657463/352000000
+quadratic coefficients 22 -16 3 comparison 7/492
+coefficient checks 4947
+additional degree checks 1000
+degree 8 lower gap in thousandths 3
+degree 9 lower gap in thousandths 6
+degree 10 lower gap in thousandths 8
+degree 11 lower gap in thousandths 8
+Both induction bases and polynomial comparisons passed.
+Half-mass bounds for small targets and the two product estimates passed.
+Two large critical points. Upper bound on the discarded terms: 36087673182603/290877259090000
+Both strict distances and the transition at degree 64 passed the scalar checks.

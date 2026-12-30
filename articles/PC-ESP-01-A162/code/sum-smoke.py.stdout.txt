@@ -1,0 +1,12 @@
+degree 2 omitted 2 height 18 ordered off-diagonal 3264
+degree 2 omitted 1 height 18 ordered off-diagonal 156
+degree 3 omitted 3 height 12 ordered off-diagonal 1440
+degree 3 omitted 2 height 12 ordered off-diagonal 234
+degree 3 omitted 1 height 12 ordered off-diagonal 0
+degree 4 omitted 4 height 8 ordered off-diagonal 288
+degree 4 omitted 3 height 8 ordered off-diagonal 0
+degree 4 omitted 2 height 8 ordered off-diagonal 0
+degree 4 omitted 1 height 8 ordered off-diagonal 0
+odd orders 1 height 3 unpaired 104 with a zero 72
+odd orders 2 height 5 unpaired 120 with a zero 0
+degree 4 omitted 3 height 32 ordered off-diagonal 24480

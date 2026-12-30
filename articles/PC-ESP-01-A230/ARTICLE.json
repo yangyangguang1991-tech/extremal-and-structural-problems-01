@@ -1,0 +1,70 @@
+{
+  "id": "PC-ESP-01-A230",
+  "title": "Uniqueness of weighted point-evaluation extremizers under local perturbations",
+  "type": "Research note",
+  "summary": "Point evaluation has a unique real minimizer for real power weights and sufficiently small compactly supported perturbations of their logarithm. Bounded local test averages satisfy a square-root stability estimate.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Ole Fredrik Brevig, Andres Chirre, Joaquim Ortega-Cerda and Kristian Seip. Point evaluation in Paley-Wiener spaces",
+      "url": "https://arxiv.org/pdf/2210.13922#page=58",
+      "identifier": "arXiv 2210.13922"
+    },
+    {
+      "name": "Andriy Bondarenko, Joaquim Ortega-Cerda and Kristian Seip. The zeros of point evaluation extremals in Paley-Wiener spaces",
+      "url": "https://arxiv.org/pdf/2610.19132#page=3",
+      "identifier": "arXiv 2610.19132"
+    },
+    {
+      "name": "Sarah May Instanes. Point evaluation for polynomials on the circle",
+      "url": "https://link.springer.com/article/10.1007/s13348-026-00516-z",
+      "identifier": "article/10.1007/s13348-026-00516-z"
+    },
+    {
+      "name": "Joaquim Ortega-Cerda, Danylo Radchenko and Kristian Seip. Paley-Wiener extremals via conformal maps",
+      "identifier": "arXiv 2612.21879",
+      "url": "https://arxiv.org/pdf/2612.21879#page=4"
+    },
+    {
+      "name": "Joaquim Ortega-Cerda, Danylo Radchenko and Kristian Seip. Paley-Wiener extremals via conformal maps",
+      "url": "https://arxiv.org/pdf/2612.21879#page=2"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A220 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A220/paper.md"
+    },
+    {
+      "name": "Joaquim Ortega-Cerda. Some Fourier Extremal Problems, ICM lecture",
+      "url": "https://epubs.siam.org/doi/full/10.1137/25M1804261",
+      "identifier": "doi/full/10.1137/25M1804261"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A230/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-045",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "Point evaluation has a unique real minimizer for real power weights and sufficiently small compactly supported perturbations of their logarithm. Bounded local test averages satisfy a square-root stability estimate."
+    }
+  ],
+  "subjects": [
+    "Real point evaluation in Paley-Wiener spaces"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O024"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F024"
+  ],
+  "references_path": "articles/PC-ESP-01-A230/references.bib",
+  "proof": "articles/PC-ESP-01-A230/paper.md",
+  "pdf": "articles/PC-ESP-01-A230/article.pdf",
+  "tex": "articles/PC-ESP-01-A230/article.tex",
+  "code": "articles/PC-ESP-01-A230/code/README.md"
+}

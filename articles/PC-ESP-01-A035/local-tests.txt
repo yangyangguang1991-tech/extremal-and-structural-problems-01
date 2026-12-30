@@ -1,0 +1,1 @@
+Exact real frame comparisons 90 integer powers 8

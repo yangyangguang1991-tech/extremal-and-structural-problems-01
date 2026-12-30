@@ -1,0 +1,7 @@
+p=3 e=2 R=8 K=1 congruences=72
+p=3 e=2 R=8 K=3 congruences=72
+p=3 e=2 R=8 K=9 congruences=72
+p=3 e=1 R=26 K=9 congruences=48
+p=5 e=2 R=4 K=5 congruences=72
+p=5 e=1 R=24 K=25 congruences=48
+p=7 e=1 R=6 K=7 congruences=48

@@ -1,0 +1,238 @@
+{
+  "id": "PC-ESP-01-F022",
+  "title": "Moment problems for limited independence",
+  "summary": "This family groups questions concerning a distribution with k-wise uniform marginals. Avoiding a residue class and being supported on a residue class are opposite support restrictions. Check the parity of the moment order before rounding a quadrature node.",
+  "type": "Problem family",
+  "sources": [
+    {
+      "name": "Ravi Boppana, Johan Hastad, Chin Ho Lee and Emanuele Viola. Bounded independence versus symmetric tests",
+      "url": "https://people.kth.se/~johanh/bhlv.pdf#page=3",
+      "identifier": "~johanh/bhlv.pdf"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A210 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A210/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A211 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A211/paper.md"
+    },
+    {
+      "name": "Ravi Boppana, Johan Hastad, Chin Ho Lee and Emanuele Viola. Bounded Independence versus Symmetric Tests. ECCC TR16-102, revision 1",
+      "url": "https://eccc.weizmann.ac.il/report/2016/102/revision/1/download/#page=3",
+      "identifier": "report/2016/102/revision/1/download"
+    },
+    {
+      "name": "Ravi Boppana, Johan Hastad, Chin Ho Lee and Emanuele Viola. Bounded independence versus symmetric tests",
+      "url": "https://people.kth.se/~johanh/bhlv.pdf",
+      "identifier": "~johanh/bhlv.pdf"
+    },
+    {
+      "name": "Holger Dette. New bounds for Hahn and Krawtchouk polynomials",
+      "url": "https://arxiv.org/abs/math/9406223"
+    },
+    {
+      "name": "J. H. Pan and Roderick Wong. Asymptotics of discrete Chebyshev polynomials",
+      "url": "https://arxiv.org/abs/1302.7118"
+    },
+    {
+      "name": "NIST Digital Library of Mathematical Functions. Section 18.22. Hahn class, recurrence relations and differences",
+      "url": "https://dlmf.nist.gov/18.22"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A209 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A209/paper.md"
+    },
+    {
+      "name": "Ravi Boppana, Johan Hastad, Chin Ho Lee and Emanuele Viola. Bounded Independence vs. Moduli. APPROX/RANDOM, Article 24",
+      "url": "https://doi.org/10.4230/LIPIcs.APPROX-RANDOM.2016.24",
+      "identifier": "DOI 10.4230/LIPIcs.APPROX-RANDOM.2016.24"
+    },
+    {
+      "name": "Ravi Boppana, Johan Hastad, Chin Ho Lee and Emanuele Viola. Bounded independence versus symmetric tests. ACM Transactions on Computation Theory",
+      "url": "https://doi.org/10.1145/3337783",
+      "identifier": "DOI 10.1145/3337783"
+    },
+    {
+      "name": "Harm Derksen, Peter Ivanov, Chin Ho Lee and Emanuele Viola. Pseudorandomness, symmetry, smoothing II. ECCC TR25-021",
+      "url": "https://eccc.weizmann.ac.il/report/2025/021/download/#page=8",
+      "identifier": "report/2025/021/download"
+    },
+    {
+      "name": "Peter D. Dragnev and Edward B. Saff. Constrained energy problems with applications to orthogonal polynomials of a discrete variable",
+      "url": "https://www.math.vanderbilt.edu/saffeb/texts/168.pdf",
+      "identifier": "saffeb/texts/168.pdf"
+    },
+    {
+      "name": "Ravi Boppana, Johan Hastad, Chin Ho Lee and Emanuele Viola. Bounded independence versus symmetric tests",
+      "url": "https://people.kth.se/~johanh/bhlv.pdf#page=2"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A212 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A212/paper.md"
+    },
+    {
+      "name": "Ravi Boppana, Johan Hastad, Chin Ho Lee and Emanuele Viola. Bounded Independence versus Symmetric Tests. ECCC TR16-102, revision 1",
+      "url": "https://eccc.weizmann.ac.il/report/2016/102/revision/1/download/#page=2",
+      "identifier": "report/2016/102/revision/1/download"
+    },
+    {
+      "name": "Karl Liechty and Dong Wang. Nonintersecting Brownian motions on the unit circle",
+      "url": "https://math.depaul.edu/kliechty/Karl_Papers/BM_onCircle.pdf#page=31",
+      "identifier": "kliechty/Karl_Papers/BM_onCircle.pdf"
+    },
+    {
+      "name": "Karl Liechty and Dong Wang. Nonintersecting Brownian motions on the unit circle",
+      "url": "https://math.depaul.edu/kliechty/Karl_Papers/BM_onCircle.pdf#page=30"
+    },
+    {
+      "name": "Thierry Levy and Mylene Maida. On the Douglas-Kazakov phase transition. Weighted potential theory under constraint for probabilists",
+      "url": "https://arxiv.org/pdf/1503.00502#page=18"
+    },
+    {
+      "name": "Joris Pinkse. Positive weight Hermite and Legendre quadrature rules",
+      "url": "https://arxiv.org/pdf/2609.26840"
+    },
+    {
+      "name": "Maria Infusino and Luca Onnis. The truncated Z-moment problem",
+      "url": "https://arxiv.org/pdf/2611.34748#page=7"
+    },
+    {
+      "name": "Maria Infusino, Tobias Kuna, Joel L. Lebowitz and Eugene R. Speer. The truncated moment problem on N0",
+      "url": "https://arxiv.org/pdf/1504.02989"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A214 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A214/paper.md"
+    },
+    {
+      "name": "Michael R. Douglas and Vladimir A. Kazakov. Large N phase transition in continuum QCD2",
+      "url": "https://arxiv.org/abs/hep-th/9305047",
+      "identifier": "arXiv hep-th/9305047"
+    },
+    {
+      "name": "Thierry Levy and Mylene Maida. On the Douglas-Kazakov phase transition. Weighted potential theory under constraint for probabilists",
+      "url": "https://arxiv.org/pdf/1503.00502#page=26",
+      "identifier": "arXiv 1503.00502"
+    },
+    {
+      "name": "Thierry Levy and Mylene Maida. On the Douglas-Kazakov phase transition. Weighted potential theory under constraint for probabilists",
+      "url": "https://arxiv.org/pdf/1503.00502#page=27"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A213 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A213/paper.md"
+    },
+    {
+      "name": "Louay Bazzi. On the tightness of Tietavainen's bound for distributions with limited independence",
+      "url": "https://arxiv.org/pdf/1707.00552#page=19",
+      "identifier": "arXiv 1707.00552"
+    },
+    {
+      "name": "Peter Boyvalenkov, Ferruh Ozbudak and Maya Stoyanova. New bounds on the covering radius of orthogonal arrays of even strength",
+      "url": "https://arxiv.org/abs/2605.03589",
+      "identifier": "arXiv 2605.03589"
+    },
+    {
+      "name": "Ravi Boppana, Johan Hastad, Chin Ho Lee and Emanuele Viola. Bounded Independence versus Symmetric Tests. ECCC TR16-102",
+      "url": "https://eccc.weizmann.ac.il/report/2016/102/"
+    },
+    {
+      "name": "Ravi Boppana, Johan Hastad, Chin Ho Lee and Emanuele Viola. Bounded Independence versus Symmetric Tests. ECCC TR16-102, revision 1",
+      "url": "https://eccc.weizmann.ac.il/report/2016/102/revision/1/download/#page=4",
+      "identifier": "report/2016/102/revision/1/download"
+    },
+    {
+      "name": "Louay Bazzi. On the tightness of Tietavainen's bound for distributions with limited independence",
+      "url": "https://arxiv.org/abs/1707.00552",
+      "identifier": "arXiv 1707.00552"
+    },
+    {
+      "name": "Louay Bazzi. On the covering radius of small codes versus dual distance",
+      "url": "https://arxiv.org/pdf/1707.06628#page=2",
+      "identifier": "arXiv 1707.06628"
+    },
+    {
+      "name": "Peter Boyvalenkov, Ferruh Ozbudak and Maya Stoyanova. New bounds on the covering radius of orthogonal arrays of even strength",
+      "url": "https://arxiv.org/pdf/2605.03589#page=16",
+      "identifier": "arXiv 2605.03589"
+    },
+    {
+      "name": "Jose Felipe Voloch. On the duals of binary BCH codes",
+      "url": "https://web.ma.utexas.edu/users/voloch/Preprints/bch.pdf#page=2",
+      "identifier": "users/voloch/Preprints/bch.pdf"
+    },
+    {
+      "name": "Louay Bazzi. On the covering radius of small codes versus dual distance",
+      "url": "https://arxiv.org/pdf/1707.06628#page=8"
+    },
+    {
+      "name": "Philippe Delsarte and Jean-Marie Goethals. Alternating bilinear forms over GF(q)",
+      "url": "https://cir.nii.ac.jp/crid/1362262943463735424"
+    },
+    {
+      "name": "Aida Abiad, Gianira N. Alfarano and Alberto Ravagnani. Eigenvalue bounds and alternating rank-metric codes",
+      "url": "https://arxiv.org/pdf/2405.09254"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A215 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A215/paper.md"
+    },
+    {
+      "name": "Aida Abiad, Gianira N. Alfarano and Alberto Ravagnani. Eigenvalue bounds and alternating rank-metric codes",
+      "url": "https://arxiv.org/abs/2405.09254",
+      "identifier": "arXiv 2405.09254"
+    },
+    {
+      "name": "X.-S. Wang and R. Wong. Global asymptotics of the Meixner polynomials",
+      "url": "https://arxiv.org/abs/1101.4370",
+      "identifier": "arXiv 1101.4370"
+    },
+    {
+      "name": "Peter Boyvalenkov, Ferruh Ozbudak and Maya Stoyanova. New bounds on the covering radius of orthogonal arrays of even strength",
+      "url": "https://arxiv.org/pdf/2605.03589"
+    },
+    {
+      "name": "Ron Peled, Ariel Yadin and Amir Yehudayoff. The maximal probability that k-wise independent bits are all 1",
+      "url": "https://arxiv.org/abs/0801.0059"
+    },
+    {
+      "name": "Daniel Berend, Philip A. Ernst, Aryeh Kontorovich and Rishi Kumar. Exact expressions for the maximal probability that all k-wise independent bits are 1",
+      "url": "https://doi.org/10.1007/s10959-026-01487-4"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A219 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A219/paper.md"
+    },
+    {
+      "name": "Alexander Borichev, Karine Fouchet and Rachid Zarouf. On the Fourier coefficients of powers of a Blaschke factor and strongly annular functions",
+      "url": "https://arxiv.org/abs/2107.00405",
+      "identifier": "arXiv 2107.00405"
+    },
+    {
+      "name": "NIST Digital Library of Mathematical Functions. Section 9.9. Zeros of the Airy functions",
+      "url": "https://dlmf.nist.gov/9.9",
+      "identifier": "9.9"
+    },
+    {
+      "name": "NIST Digital Library of Mathematical Functions. Section 9.7. Asymptotic expansions of Airy functions",
+      "url": "https://dlmf.nist.gov/9.7",
+      "identifier": "9.7"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A218 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A218/paper.md"
+    }
+  ],
+  "path": "families/PC-ESP-01-F022/README.md",
+  "subjects": [
+    "Moment problems for limited independence"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Computer Science"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O022"
+  ]
+}

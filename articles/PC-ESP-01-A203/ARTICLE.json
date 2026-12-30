@@ -1,0 +1,70 @@
+{
+  "id": "PC-ESP-01-A203",
+  "title": "Semidefinite bounds for Armstrong codes and local nonorthogonality systems",
+  "type": "Research note",
+  "summary": "A positive semidefinite kernel extends integer sign tests to local vectors. A tridiagonal estimate yields a uniform upper ratio of one quarter when both parameters grow.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Y. M. Chee, H. Zhang and X. Zhang. Complexity of Dependences in Bounded Domains, Armstrong Codes, and Generalizations, Theorem 3 and Proposition 6",
+      "url": "https://ymchee66.github.io/home/PDF/armstrongjournal.pdf",
+      "identifier": "home/PDF/armstrongjournal.pdf"
+    },
+    {
+      "name": "Alexandrova, Boyvalenkov and Sali. New lower and upper bounds on Armstrong codes, text rendering",
+      "url": "https://www.researchgate.net/publication/350091029_New_lower_and_upper_bounds_on_Armstrong_codes",
+      "identifier": "publication/350091029_New_lower_and_upper_bounds_on_Armstrong_codes"
+    },
+    {
+      "name": "Alexandrova, Boyvalenkov and Sali. New lower and upper bounds on Armstrong codes",
+      "url": "https://doi.org/10.1109/ACCT51235.2020.9383381",
+      "identifier": "DOI 10.1109/ACCT51235.2020.9383381"
+    },
+    {
+      "name": "Alexander Barg and Dmitry Nogin. A functional view of upper bounds on codes",
+      "url": "https://arxiv.org/abs/0809.0091",
+      "identifier": "arXiv 0809.0091"
+    },
+    {
+      "name": "Wanchen Zhang, Zicheng Han, Fei Shi, Xiande Zhang. New constructions of multipartite entanglement resistant to particle loss (arXiv 2505.06567)",
+      "url": "https://arxiv.org/pdf/2505.06567#page=3"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A204 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A204/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A197 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A197/paper.md"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A203/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-038",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "A positive semidefinite kernel extends integer sign tests to local vectors. A tridiagonal estimate yields a uniform upper ratio of one quarter when both parameters grow."
+    }
+  ],
+  "subjects": [
+    "Combinatorial designs and attribute dependence"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Computer Science"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O020"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F020"
+  ],
+  "references_path": "articles/PC-ESP-01-A203/references.bib",
+  "proof": "articles/PC-ESP-01-A203/paper.md",
+  "pdf": "articles/PC-ESP-01-A203/article.pdf",
+  "tex": "articles/PC-ESP-01-A203/article.tex",
+  "code": "articles/PC-ESP-01-A203/code/README.md"
+}

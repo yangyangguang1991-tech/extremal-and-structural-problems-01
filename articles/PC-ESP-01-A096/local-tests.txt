@@ -1,0 +1,12 @@
+Finite test 3 4 3 172
+Finite test 4 4 3 860
+Finite test 4 5 3 1711
+Finite test 4 5 4 2437
+Finite test 4 6 4 4202
+Coefficient checks for 58 values through 20 colors passed.
+Example [5, 77, 287] 369
+Explicit failures 9860
+Five colors, six terms, three values 21476 (True, False, False)
+Violations in the three classes (False, False, False) 19
+Violations in the three classes (True, False, False) 1
+Violations in the three classes (True, True, True) 10

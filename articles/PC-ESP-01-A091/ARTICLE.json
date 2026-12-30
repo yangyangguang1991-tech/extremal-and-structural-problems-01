@@ -1,0 +1,51 @@
+{
+  "id": "PC-ESP-01-A091",
+  "title": "A proposed formula for two-color weak Schur numbers",
+  "type": "Research note",
+  "summary": "A proposed formula for the two-color weak Schur numbers changes its maximizing construction at twenty summands.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "T. Ahmed, L. Boza, M. P. Revuelta, M. I. Sanz. Exact values and lower bounds on the n-color weak Schur numbers for n=2,3",
+      "url": "https://doi.org/10.1007/s11139-023-00760-y",
+      "identifier": "DOI 10.1007/s11139-023-00760-y"
+    },
+    {
+      "name": "OEIS A365190. The weak Schur numbers for 2-coloring",
+      "url": "https://oeis.org/A365190",
+      "identifier": "A365190"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A092 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A092/paper.md"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A091/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-019",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "A proposed formula for the two-color weak Schur numbers changes its maximizing construction at twenty summands."
+    }
+  ],
+  "subjects": [
+    "Restricted monochromatic sums"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O011"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F011"
+  ],
+  "references_path": "articles/PC-ESP-01-A091/references.bib",
+  "proof": "articles/PC-ESP-01-A091/paper.md",
+  "pdf": "articles/PC-ESP-01-A091/article.pdf",
+  "tex": "articles/PC-ESP-01-A091/article.tex",
+  "code": "articles/PC-ESP-01-A091/code/README.md"
+}

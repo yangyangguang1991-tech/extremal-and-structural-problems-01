@@ -1,0 +1,7 @@
+{
+  tests: 20349,
+  fv: [ 115, 329, 330, 135, 21, 1 ],
+  triangles: 4,
+  threeFaceHistogram: [ 129, 0, 6 ],
+  supportRank: 15
+}

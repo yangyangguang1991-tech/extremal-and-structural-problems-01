@@ -1,0 +1,175 @@
+{
+  "method": "integer Bernstein subdivision and monotone Pauli lower bound",
+  "shiftedCoefficients": 162,
+  "cases": 18,
+  "nodes": 3296,
+  "empty": 210,
+  "leaves": 1447,
+  "withPauli": 800,
+  "withCut": 50,
+  "maxDepth": 22,
+  "details": [
+    {
+      "lowPosition": 1,
+      "times24": 0,
+      "cap": false,
+      "leaves": 16,
+      "empty": 8,
+      "withPauli": 0,
+      "withCut": 0
+    },
+    {
+      "lowPosition": 1,
+      "times24": 2,
+      "cap": false,
+      "leaves": 28,
+      "empty": 20,
+      "withPauli": 2,
+      "withCut": 0
+    },
+    {
+      "lowPosition": 1,
+      "times24": 3,
+      "cap": false,
+      "leaves": 28,
+      "empty": 16,
+      "withPauli": 1,
+      "withCut": 0
+    },
+    {
+      "lowPosition": 1,
+      "times24": 6,
+      "cap": false,
+      "leaves": 68,
+      "empty": 7,
+      "withPauli": 0,
+      "withCut": 30
+    },
+    {
+      "lowPosition": 1,
+      "times24": 6,
+      "cap": true,
+      "leaves": 18,
+      "empty": 9,
+      "withPauli": 1,
+      "withCut": 0
+    },
+    {
+      "lowPosition": 1,
+      "times24": 8,
+      "cap": true,
+      "leaves": 19,
+      "empty": 8,
+      "withPauli": 3,
+      "withCut": 0
+    },
+    {
+      "lowPosition": 2,
+      "times24": 0,
+      "cap": false,
+      "leaves": 30,
+      "empty": 6,
+      "withPauli": 0,
+      "withCut": 5
+    },
+    {
+      "lowPosition": 2,
+      "times24": 2,
+      "cap": false,
+      "leaves": 53,
+      "empty": 14,
+      "withPauli": 13,
+      "withCut": 3
+    },
+    {
+      "lowPosition": 2,
+      "times24": 3,
+      "cap": false,
+      "leaves": 51,
+      "empty": 16,
+      "withPauli": 19,
+      "withCut": 2
+    },
+    {
+      "lowPosition": 2,
+      "times24": 6,
+      "cap": false,
+      "leaves": 53,
+      "empty": 18,
+      "withPauli": 24,
+      "withCut": 1
+    },
+    {
+      "lowPosition": 2,
+      "times24": 6,
+      "cap": true,
+      "leaves": 51,
+      "empty": 16,
+      "withPauli": 25,
+      "withCut": 0
+    },
+    {
+      "lowPosition": 2,
+      "times24": 8,
+      "cap": true,
+      "leaves": 66,
+      "empty": 22,
+      "withPauli": 32,
+      "withCut": 0
+    },
+    {
+      "lowPosition": 3,
+      "times24": 0,
+      "cap": false,
+      "leaves": 33,
+      "empty": 6,
+      "withPauli": 0,
+      "withCut": 5
+    },
+    {
+      "lowPosition": 3,
+      "times24": 2,
+      "cap": false,
+      "leaves": 64,
+      "empty": 24,
+      "withPauli": 12,
+      "withCut": 2
+    },
+    {
+      "lowPosition": 3,
+      "times24": 3,
+      "cap": false,
+      "leaves": 67,
+      "empty": 14,
+      "withPauli": 23,
+      "withCut": 1
+    },
+    {
+      "lowPosition": 3,
+      "times24": 6,
+      "cap": false,
+      "leaves": 88,
+      "empty": 4,
+      "withPauli": 47,
+      "withCut": 1
+    },
+    {
+      "lowPosition": 3,
+      "times24": 6,
+      "cap": true,
+      "leaves": 86,
+      "empty": 2,
+      "withPauli": 48,
+      "withCut": 0
+    },
+    {
+      "lowPosition": 3,
+      "times24": 8,
+      "cap": true,
+      "leaves": 628,
+      "empty": 0,
+      "withPauli": 550,
+      "withCut": 0
+    }
+  ]
+}

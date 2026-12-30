@@ -1,0 +1,1 @@
+{"orbits": 24, "outcomes": {"binary": 2, "consistency": 12, "pair": 4, "row": 6}, "periods": [63, 127]}

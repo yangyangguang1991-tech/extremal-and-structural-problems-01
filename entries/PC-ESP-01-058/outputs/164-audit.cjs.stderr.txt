@@ -1,0 +1,1 @@
+{"scans":8813370,"reduced":515,"candidates":43}

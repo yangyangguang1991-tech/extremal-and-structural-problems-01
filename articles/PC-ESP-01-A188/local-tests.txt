@@ -1,0 +1,5 @@
+Lag 1 minors 70 smallest 1
+Lag 2 minors 35 smallest 1
+Lag 3 minors 15 smallest 1
+Lag 4 minors 5 smallest 1
+Support tests 4 05 16 27 38 048 02468

@@ -1,0 +1,68 @@
+{
+  "id": "PC-ESP-01-A157",
+  "title": "Asymptotic diameter bounds for integral ideal pairs and a strict gap from degree seven",
+  "type": "Research note",
+  "summary": "The limiting diameter constant is sharp through degree six. Paired roots near equality and an integral obstruction force a strict gap from degree seven. A finite real relaxation yields a terminating threshold algorithm.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Andras Kroo and Franz Peherstorfer. Asymptotic representation of weighted L-infinity and L1-minimal polynomials",
+      "url": "https://www.cambridge.org/core/journals/mathematical-proceedings-of-the-cambridge-philosophical-society/article/abs/asymptotic-representation-of-weighted-l-and-l1minimal-polynomials/91DD7566E4BAEC49814EC5E8F627FAEC",
+      "identifier": "article/abs/asymptotic-representation-of-weighted-l-and-l1minimal-polynomials/91DD7566E4BAEC49814EC5E8F627FAEC"
+    },
+    {
+      "name": "David Niedbala Giraudin. A Chebyshev bound for the constant in the Prouhet-Tarry-Escott problem",
+      "url": "https://hexagonmath.org/pdf/2611.00618v1",
+      "identifier": "pdf/2611.00618v1"
+    },
+    {
+      "name": "Timothy Werby. A sharp bound for the top gap of ideal Prouhet-Tarry-Escott solutions over the nonnegative reals",
+      "url": "https://hexagonmath.org/pdf/2612.02971v1"
+    },
+    {
+      "name": "Alden Mathieu. A theorem of Polya on polynomials",
+      "url": "https://irma.math.unistra.fr/~dotsenko/teaching/files/MA341C-1819/341CR6-1.pdf#page=3"
+    },
+    {
+      "name": "Math 6000. Consequences of quantifier elimination. University of Colorado Boulder, slides 8-9",
+      "url": "https://math.colorado.edu/~mayr/teaching/math6000spring26/mt27.pdf#page=8"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A156 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A156/paper.md"
+    },
+    {
+      "name": "Martin Aigner and Gunter M. Ziegler. A theorem of Polya on polynomials. Proofs from THE BOOK",
+      "url": "https://math.univ-cotedazur.fr/~pauly/Polya.pdf",
+      "identifier": "~pauly/Polya.pdf"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A157/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-033",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "The limiting diameter constant is sharp through degree six. Paired roots near equality and an integral obstruction force a strict gap from degree seven. A finite real relaxation yields a terminating threshold algorithm."
+    }
+  ],
+  "subjects": [
+    "Ideal solutions of equal power sums"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O002"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F002"
+  ],
+  "references_path": "articles/PC-ESP-01-A157/references.bib",
+  "proof": "articles/PC-ESP-01-A157/paper.md",
+  "pdf": "articles/PC-ESP-01-A157/article.pdf",
+  "tex": "articles/PC-ESP-01-A157/article.tex",
+  "code": "articles/PC-ESP-01-A157/code/README.md"
+}

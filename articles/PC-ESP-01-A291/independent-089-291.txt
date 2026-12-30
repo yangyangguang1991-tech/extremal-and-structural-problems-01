@@ -1,0 +1,33 @@
+A089 small cases and closed nodes 28 27182
+s k N nodes 3 3 24 55
+s k N nodes 3 4 35 21
+s k N nodes 3 5 48 19
+s k N nodes 3 6 63 19
+s k N nodes 3 7 80 19
+s k N nodes 3 8 99 19
+s k N nodes 4 4 52 211
+s k N nodes 4 5 68 71
+s k N nodes 4 6 86 69
+s k N nodes 4 7 106 69
+s k N nodes 4 8 128 69
+s k N nodes 4 9 152 69
+s k N nodes 5 6 117 255
+s k N nodes 5 7 141 251
+s k N nodes 5 8 167 251
+s k N nodes 5 9 195 251
+s k N nodes 5 10 225 251
+s k N nodes 6 7 185 927
+s k N nodes 6 8 216 923
+s k N nodes 6 9 249 923
+s k N nodes 6 10 284 923
+s k N nodes 6 11 321 923
+s k N nodes 7 8 275 3439
+s k N nodes 7 9 314 3431
+s k N nodes 7 10 355 3431
+s k N nodes 7 11 398 3431
+s k N nodes 7 12 443 3431
+s k N nodes 7 13 490 3431
+A089 pairs, triples, direct, distance, residual, prefixes 100749 33416790 33392606 24151 33 6974
+A089 prefix direct, distance, untreated 6464 510 0
+A291 intervals and least margin interval 2080 [ 99.95, 100 ]
+A291 lower margin in units of 10^-30 111209420020269728246401305

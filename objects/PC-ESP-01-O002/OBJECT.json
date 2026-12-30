@@ -1,0 +1,306 @@
+{
+  "id": "PC-ESP-01-O002",
+  "title": "The constant difference of two monic products",
+  "summary": "An ideal pair consists of two different multisets of n integers with matching powers of degrees one through n-1. The monic polynomials with these roots differ by a nonzero constant. The invariant C_n is the gcd of its absolute values.",
+  "type": "Research object",
+  "sources": [
+    {
+      "name": "Chen Shuwen. Equal Sums of Like Powers. Ideal prime solutions",
+      "url": "https://eslpower.org/eslp.htm",
+      "identifier": "eslp.htm"
+    },
+    {
+      "name": "Michael Filaseta and Maria Markovich. Newton polygons and the Prouhet-Tarry-Escott problem",
+      "url": "https://people.math.sc.edu/filaseta/papers/PTEProblemPaper2016Submitted.pdf#page=3",
+      "identifier": "filaseta/papers/PTEProblemPaper2016Submitted.pdf"
+    },
+    {
+      "name": "Don Coppersmith, Michael J. Mossinghoff, Danny Scheinerman and Jeffrey M. VanderKam. Ideal solutions in the Prouhet-Tarry-Escott problem",
+      "url": "https://arxiv.org/abs/2304.11254",
+      "identifier": "arXiv 2304.11254"
+    },
+    {
+      "name": "Timothy Caley. The Prouhet-Tarry-Escott problem. University of Waterloo doctoral thesis",
+      "identifier": "Theorem 4.0.5",
+      "url": "https://dspacemainprd01.lib.uwaterloo.ca/server/api/core/bitstreams/15979d95-3eb1-42e3-8101-ef89e4e9bbbe/content#page=35"
+    },
+    {
+      "name": "Michael Filaseta and Maria Markovich. Newton polygons and the Prouhet-Tarry-Escott problem",
+      "url": "https://people.math.sc.edu/filaseta/papers/PTEProblemPaper2016Submitted.pdf#page=4",
+      "identifier": "filaseta/papers/PTEProblemPaper2016Submitted.pdf"
+    },
+    {
+      "name": "Timothy Caley. The Prouhet-Tarry-Escott problem. University of Waterloo doctoral thesis",
+      "url": "https://dspacemainprd01.lib.uwaterloo.ca/server/api/core/bitstreams/15979d95-3eb1-42e3-8101-ef89e4e9bbbe/content#page=81",
+      "identifier": "server/api/core/bitstreams/15979d95-3eb1-42e3-8101-ef89e4e9bbbe/content"
+    },
+    {
+      "name": "David Niedbala Giraudin. The 2-adic valuation of the constant for symmetric ideal Prouhet-Tarry-Escott solutions",
+      "url": "https://hexagonmath.org/pdf/2611.00057v1#page=2",
+      "identifier": "pdf/2611.00057v1"
+    },
+    {
+      "name": "Don Coppersmith, Michael J. Mossinghoff, Danny Scheinerman and Jeffrey M. VanderKam. Ideal solutions in the Prouhet-Tarry-Escott problem",
+      "url": "https://arxiv.org/pdf/2304.11254#page=7"
+    },
+    {
+      "name": "Yu-Dai Tsai, Junseok Lee and Fuminobu Takahashi. Arithmetic Symmetry in Ideal Prouhet-Tarry-Escott Solutions",
+      "url": "https://arxiv.org/pdf/2606.07735#page=5"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A002 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A002/paper.md"
+    },
+    {
+      "name": "Equal Sums of Like Powers. Solutions for exponents 1 through 7",
+      "url": "https://eslpower.org/k1234567.htm",
+      "identifier": "k1234567.htm"
+    },
+    {
+      "name": "Equal Sums of Like Powers. Solutions for exponents 2, 4 and 6",
+      "url": "https://eslpower.org/k246.htm",
+      "identifier": "k246.htm"
+    },
+    {
+      "name": "Allan J. MacLeod. On Crussol's method for equal sums of four powers for exponents 2, 4 and 6. Rad HAZU 20, 19-26",
+      "url": "https://hrcak.srce.hr/file/244655#page=2",
+      "identifier": "file/244655"
+    },
+    {
+      "name": "Allan J. MacLeod. Small-degree parametric solutions for degree 6 and 7 ideal multigrades. Rad HAZU 26, 55-64",
+      "url": "https://hrcak.srce.hr/file/410920#page=6",
+      "identifier": "file/410920"
+    },
+    {
+      "name": "Ajai Choudhry. Ideal solutions of the Tarry-Escott Problem of degree seven (arXiv 2207.12726)",
+      "url": "https://arxiv.org/abs/2207.12726",
+      "identifier": "arXiv 2207.12726"
+    },
+    {
+      "name": "Michael J. Mossinghoff. Ideal solutions in the Prouhet-Tarry-Escott problem over the Eisenstein integers",
+      "url": "https://arxiv.org/pdf/2612.08505#page=4",
+      "identifier": "arXiv 2612.08505"
+    },
+    {
+      "name": "David Niedbala Giraudin. The 2-adic valuation of the constant for symmetric ideal Prouhet-Tarry-Escott solutions",
+      "url": "https://hexagonmath.org/pdf/2611.00057v1",
+      "identifier": "pdf/2611.00057v1"
+    },
+    {
+      "name": "David Niedbala Giraudin. The 2-adic valuation of the symmetric Prouhet-Tarry-Escott constant at sizes 13 and 15",
+      "url": "https://hexagonmath.org/pdf/2611.00571v1",
+      "identifier": "pdf/2611.00571v1"
+    },
+    {
+      "name": "Michael J. Mossinghoff. Ideal solutions in the Prouhet-Tarry-Escott problem over the Eisenstein integers",
+      "url": "https://arxiv.org/pdf/2612.08505#page=5",
+      "identifier": "arXiv 2612.08505"
+    },
+    {
+      "name": "Don Coppersmith, Michael J. Mossinghoff, Danny Scheinerman and Jeffrey M. VanderKam. Ideal solutions in the Prouhet-Tarry-Escott problem",
+      "url": "https://arxiv.org/pdf/2304.11254#page=10",
+      "identifier": "arXiv 2304.11254"
+    },
+    {
+      "name": "Edward Crane and Gene S. Kopp. Rubel's problem. From Hayman's list to the Chabauty method. LMS Newsletter 492",
+      "url": "https://www.lms.ac.uk/sites/lms.ac.uk/files/files/NLMS_492_for_web.pdf#page=25",
+      "identifier": "sites/lms.ac.uk/files/files/NLMS_492_for_web.pdf"
+    },
+    {
+      "name": "Joseph C. Foster. Polynomials, Primes and the PTE Problem. University of South Carolina doctoral dissertation",
+      "url": "https://scholarcommons.sc.edu/etd/6407/",
+      "identifier": "etd/6407"
+    },
+    {
+      "name": "David Niedbala Giraudin. The 2-adic valuation of the constant for symmetric ideal Prouhet-Tarry-Escott solutions",
+      "url": "https://hexagonmath.org/pdf/2611.00057v1#page=15",
+      "identifier": "pdf/2611.00057v1"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A145 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A145/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A141 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A141/paper.md"
+    },
+    {
+      "name": "David Niedbala Giraudin. Two improved lower bounds for the 2-adic valuation of the constant of the Prouhet-Tarry-Escott problem",
+      "url": "https://hexagonmath.org/pdf/2611.00058v1",
+      "identifier": "pdf/2611.00058v1"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A144 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A144/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A143 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A143/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A142 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A142/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A147 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A147/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A146 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A146/paper.md"
+    },
+    {
+      "name": "Don Coppersmith, Michael J. Mossinghoff, Danny Scheinerman and Jeffrey M. VanderKam. Ideal solutions in the Prouhet-Tarry-Escott problem",
+      "url": "https://arxiv.org/pdf/2304.11254#page=5",
+      "identifier": "arXiv 2304.11254"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A149 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A149/paper.md"
+    },
+    {
+      "name": "Don Coppersmith, Michael J. Mossinghoff, Danny Scheinerman and Jeffrey M. VanderKam. Ideal solutions in the Prouhet-Tarry-Escott problem",
+      "url": "https://arxiv.org/pdf/2304.11254",
+      "identifier": "arXiv 2304.11254"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A148 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A148/paper.md"
+    },
+    {
+      "name": "Timothy Caley. The Prouhet-Tarry-Escott problem. University of Waterloo doctoral thesis",
+      "url": "https://dspacemainprd01.lib.uwaterloo.ca/server/api/core/bitstreams/15979d95-3eb1-42e3-8101-ef89e4e9bbbe/content#page=40",
+      "identifier": "server/api/core/bitstreams/15979d95-3eb1-42e3-8101-ef89e4e9bbbe/content"
+    },
+    {
+      "name": "David Niedbala Giraudin. A Chebyshev bound for the constant in the Prouhet-Tarry-Escott problem",
+      "url": "https://hexagonmath.org/pdf/2611.00618v1",
+      "identifier": "pdf/2611.00618v1"
+    },
+    {
+      "name": "Timothy Caley. The Prouhet-Tarry-Escott problem. University of Waterloo doctoral thesis",
+      "url": "https://dspacemainprd01.lib.uwaterloo.ca/server/api/core/bitstreams/15979d95-3eb1-42e3-8101-ef89e4e9bbbe/content#page=59",
+      "identifier": "server/api/core/bitstreams/15979d95-3eb1-42e3-8101-ef89e4e9bbbe/content"
+    },
+    {
+      "name": "Michael Filaseta and Maria Markovich. Newton polygons and the Prouhet-Tarry-Escott problem",
+      "url": "https://people.math.sc.edu/filaseta/papers/PTEProblemPaper2016Submitted.pdf",
+      "identifier": "filaseta/papers/PTEProblemPaper2016Submitted.pdf"
+    },
+    {
+      "name": "Timothy Caley. The Prouhet-Tarry-Escott problem. University of Waterloo doctoral thesis",
+      "url": "https://dspacemainprd01.lib.uwaterloo.ca/server/api/core/bitstreams/15979d95-3eb1-42e3-8101-ef89e4e9bbbe/content#page=57"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A156 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A156/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A150 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A150/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A152 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A152/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A009 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A009/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A151 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A151/paper.md"
+    },
+    {
+      "name": "Elmer Rees and Christopher Smyth. On the constant in the Tarry-Escott problem. Lecture Notes in Mathematics 1415, 196-208",
+      "url": "https://doi.org/10.1007/BFb0084888",
+      "identifier": "DOI 10.1007/BFb0084888"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A154 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A154/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A155 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A155/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A153 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A153/paper.md"
+    },
+    {
+      "name": "Matthew L. Carlin and Jose Felipe Voloch. Plane curves with many points over finite fields",
+      "url": "https://web.ma.utexas.edu/users/voloch/Preprints/carlin.pdf#page=1",
+      "identifier": "users/voloch/Preprints/carlin.pdf"
+    },
+    {
+      "name": "Peter Borwein. Computational Excursions in Analysis and Number Theory. Chapter on the Prouhet-Tarry-Escott problem",
+      "url": "https://www.math.ucla.edu/~pak/hidden/Courses/Borwein-TEP.pdf#page=4",
+      "identifier": "~pak/hidden/Courses/Borwein-TEP.pdf"
+    },
+    {
+      "name": "Hideki Matsumura and Masanori Sawa. Ellipsoidal designs and the Prouhet-Tarry-Escott problem",
+      "url": "https://link.springer.com/article/10.1007/s11139-025-01247-8",
+      "identifier": "article/10.1007/s11139-025-01247-8"
+    },
+    {
+      "name": "Chen Shuwen. A survey of The Prouhet-Tarry-Escott Problem and its Generalizations",
+      "url": "https://arxiv.org/abs/2506.11429",
+      "identifier": "arXiv 2506.11429"
+    },
+    {
+      "name": "Timothy Werby. A sharp bound for the top gap of ideal Prouhet-Tarry-Escott solutions over the nonnegative reals",
+      "url": "https://hexagonmath.org/pdf/2612.02971v1"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A157 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A157/paper.md"
+    },
+    {
+      "name": "David Niedbala Giraudin. A Chebyshev bound for the constant in the Prouhet-Tarry-Escott problem",
+      "url": "https://hexagonmath.org/2611.00618v1",
+      "identifier": "2611.00618v1"
+    },
+    {
+      "name": "Andras Kroo and Franz Peherstorfer. Asymptotic representation of weighted L-infinity and L1-minimal polynomials",
+      "url": "https://www.cambridge.org/core/journals/mathematical-proceedings-of-the-cambridge-philosophical-society/article/abs/asymptotic-representation-of-weighted-l-and-l1minimal-polynomials/91DD7566E4BAEC49814EC5E8F627FAEC",
+      "identifier": "article/abs/asymptotic-representation-of-weighted-l-and-l1minimal-polynomials/91DD7566E4BAEC49814EC5E8F627FAEC"
+    },
+    {
+      "name": "Alden Mathieu. A theorem of Polya on polynomials",
+      "url": "https://irma.math.unistra.fr/~dotsenko/teaching/files/MA341C-1819/341CR6-1.pdf#page=3"
+    },
+    {
+      "name": "Math 6000. Consequences of quantifier elimination. University of Colorado Boulder, slides 8-9",
+      "url": "https://math.colorado.edu/~mayr/teaching/math6000spring26/mt27.pdf#page=8"
+    },
+    {
+      "name": "Martin Aigner and Gunter M. Ziegler. A theorem of Polya on polynomials. Proofs from THE BOOK",
+      "url": "https://math.univ-cotedazur.fr/~pauly/Polya.pdf",
+      "identifier": "~pauly/Polya.pdf"
+    },
+    {
+      "name": "Tae Coshida. Exact local minima for the size-eleven ideal Prouhet-Tarry-Escott constant (Hexagon 2612.03780v3)",
+      "url": "https://hexagonmath.org/pdf/2612.03780v3#page=1"
+    },
+    {
+      "name": "Ranjan Bera and Saranya G. Nair. Newton polygons and the constant associated with the Prouhet-Tarry-Escott problem (Acta Arithmetica 213, 75-95)",
+      "url": "https://www.impan.pl/en/publishing-house/journals-and-series/acta-arithmetica/all/213/1/115521/newton-polygons-and-the-constant-associated-with-the-prouhet-tarry-escott-problem"
+    },
+    {
+      "name": "G. H. Hardy and E. M. Wright. An Introduction to the Theory of Numbers, Section 21.10",
+      "url": "https://doi.org/10.1093/oso/9780199219858.001.0001"
+    },
+    {
+      "name": "M. Rigo. The Prouhet problem (translated title), Example 4",
+      "url": "https://orbi.uliege.be/bitstream/2268/149672/1/prouhet-losange.pdf#page=2"
+    }
+  ],
+  "path": "objects/PC-ESP-01-O002/README.md",
+  "subjects": [
+    "Ideal solutions of equal power sums"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ]
+}

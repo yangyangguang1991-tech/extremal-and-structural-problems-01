@@ -1,0 +1,102 @@
+{
+  "id": "PC-ESP-01-A058",
+  "title": "Local Clifford orbits of minimizing states at Schmidt rank eight",
+  "type": "Research note",
+  "summary": "In the three stated regimes all optimal physical states form one orbit under independent Clifford operations on the two whole registers.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Piotr Sierant. Spectral geometry of nonlocal stabilizer entropy",
+      "url": "https://arxiv.org/pdf/2609.13106",
+      "identifier": "arXiv 2609.13106"
+    },
+    {
+      "name": "Daegeon Kang. Computational-basis optimality of nonlocal stabilizer entropy for two three-qubit registers",
+      "url": "https://github.com/d3741141-arch/e27-stabilizer-entropy",
+      "identifier": "d3741141-arch/e27-stabilizer-entropy"
+    },
+    {
+      "name": "Open Quantum Problems. E27, computational-basis optimality of nonlocal stabilizer entropy",
+      "url": "https://openquantumproblems.com/p/E27"
+    },
+    {
+      "name": "Piotr Sierant. Spectral geometry of nonlocal stabilizer entropy",
+      "url": "https://arxiv.org/pdf/2609.13106#page=3"
+    },
+    {
+      "name": "Piotr Sierant. Spectral geometry of nonlocal stabilizer entropy",
+      "url": "https://arxiv.org/pdf/2609.13106#page=9"
+    },
+    {
+      "name": "Piotr Sierant. Spectral geometry of nonlocal stabilizer entropy",
+      "url": "https://arxiv.org/pdf/2609.13106#page=34"
+    },
+    {
+      "name": "Aryan Singh, project direction. Computational-basis optimality of nonlocal stabilizer entropy for rank-seven spectra and two exceptional amplitudes",
+      "url": "https://research.shunyaekam.com/papers/schmidt-rank-seven/"
+    },
+    {
+      "name": "Piotr Sierant. Spectral geometry of nonlocal stabilizer entropy",
+      "url": "https://arxiv.org/pdf/2609.13106#page=28"
+    },
+    {
+      "name": "Piotr Sierant. Spectral geometry of nonlocal stabilizer entropy",
+      "url": "https://arxiv.org/pdf/2609.13106#page=23"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A055 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A055/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A056 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A056/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A057 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A057/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A065 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A065/paper.md"
+    },
+    {
+      "name": "Saturnboots. Computational-basis optimality of nonlocal stabilizer entropy at Schmidt rank at most eight",
+      "url": "https://github.com/Saturnboots/quantum-research-notes/blob/c604ee71155751bda9935ba11f2447eb79ee8b4a/E27-rank-eight/paper.pdf",
+      "identifier": "Saturnboots/quantum-research-notes"
+    },
+    {
+      "name": "Piotr Sierant. Spectral geometry of nonlocal stabilizer entropy, p. 30",
+      "url": "https://arxiv.org/pdf/2609.13106#page=30",
+      "identifier": "arXiv 2609.13106"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A058/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-012",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "In the three stated regimes all optimal physical states form one orbit under independent Clifford operations on the two whole registers."
+    }
+  ],
+  "subjects": [
+    "Optimization of nonlocal stabilizer entropy"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O007"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F007"
+  ],
+  "code": "articles/PC-ESP-01-A058/code/README.md",
+  "references_path": "articles/PC-ESP-01-A058/references.bib",
+  "proof": "articles/PC-ESP-01-A058/paper.md",
+  "pdf": "articles/PC-ESP-01-A058/article.pdf",
+  "tex": "articles/PC-ESP-01-A058/article.tex"
+}

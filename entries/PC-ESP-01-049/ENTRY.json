@@ -1,0 +1,59 @@
+{
+  "id": "PC-ESP-01-049",
+  "title": "Simplex or cube faces in simple polytopes",
+  "type": "Question",
+  "summary": "How large must the dimension of a simple polytope be to force a simplex face of prescribed dimension or a cubical face of another prescribed dimension?",
+  "origin": "Reformulation",
+  "status": "Partially Resolved",
+  "verification": [
+    "Proof Proposed"
+  ],
+  "sources": [
+    {
+      "name": "Jesus A. De Loera, Ethan X. Fang, Shengtao Guo, Junwei Lu and Hailun Zheng. On Unavoidable Faces of High-Dimensional Polytopes",
+      "url": "https://arxiv.org/pdf/2609.00397#page=2",
+      "identifier": "arXiv 2609.00397"
+    },
+    {
+      "name": "Jesus A. De Loera, Ethan X. Fang, Shengtao Guo, Junwei Lu and Hailun Zheng. On Unavoidable Faces of High-Dimensional Polytopes",
+      "url": "https://arxiv.org/abs/2609.00397",
+      "identifier": "arXiv 2609.00397"
+    },
+    {
+      "name": "Jesus A. De Loera, Ethan X. Fang, Shengtao Guo, Junwei Lu and Hailun Zheng. On Unavoidable Faces of High-Dimensional Polytopes",
+      "url": "https://arxiv.org/pdf/2609.00397#page=5",
+      "identifier": "arXiv 2609.00397"
+    },
+    {
+      "name": "Jesus A. De Loera, Ethan X. Fang, Shengtao Guo, Junwei Lu and Hailun Zheng. On Unavoidable Faces of High-Dimensional Polytopes",
+      "url": "https://arxiv.org/pdf/2609.00397#page=8",
+      "identifier": "arXiv 2609.00397"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A261 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A261/paper.md"
+    },
+    {
+      "name": "Vadim Volodin. Geometric realization of gamma-vectors of 2-truncated cubes",
+      "url": "https://arxiv.org/abs/1210.0398",
+      "identifier": "arXiv 1210.0398"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A260 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A260/paper.md"
+    }
+  ],
+  "path": "entries/PC-ESP-01-049/README.md",
+  "subjects": [
+    "Minkowski decompositions and face structure"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O026"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F026"
+  ]
+}

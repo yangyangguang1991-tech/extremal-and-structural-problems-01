@@ -1,0 +1,99 @@
+{
+  "id": "PC-ESP-01-A009",
+  "title": "Gaussian integers and an eight-term ideal power-sum constant",
+  "type": "Research note",
+  "summary": "The two smallest valuations at size eight have exact residue profiles. Requiring an integral common mean gives gcd 1210809600 without a symmetry assumption. The unrestricted gcd is 302702400.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Chen Shuwen. Equal Sums of Like Powers. Ideal prime solutions",
+      "url": "https://eslpower.org/eslp.htm",
+      "identifier": "eslp.htm"
+    },
+    {
+      "name": "Michael Filaseta and Maria Markovich. Newton polygons and the Prouhet-Tarry-Escott problem",
+      "url": "https://people.math.sc.edu/filaseta/papers/PTEProblemPaper2016Submitted.pdf#page=3",
+      "identifier": "filaseta/papers/PTEProblemPaper2016Submitted.pdf"
+    },
+    {
+      "name": "Michael Filaseta and Maria Markovich. Newton polygons and the Prouhet-Tarry-Escott problem",
+      "url": "https://people.math.sc.edu/filaseta/papers/PTEProblemPaper2016Submitted.pdf#page=4",
+      "identifier": "filaseta/papers/PTEProblemPaper2016Submitted.pdf"
+    },
+    {
+      "name": "Timothy Caley. The Prouhet-Tarry-Escott problem. University of Waterloo doctoral thesis",
+      "url": "https://dspacemainprd01.lib.uwaterloo.ca/server/api/core/bitstreams/15979d95-3eb1-42e3-8101-ef89e4e9bbbe/content#page=81",
+      "identifier": "server/api/core/bitstreams/15979d95-3eb1-42e3-8101-ef89e4e9bbbe/content"
+    },
+    {
+      "name": "David Niedbala Giraudin. The 2-adic valuation of the constant for symmetric ideal Prouhet-Tarry-Escott solutions",
+      "url": "https://hexagonmath.org/pdf/2611.00057v1#page=2",
+      "identifier": "pdf/2611.00057v1"
+    },
+    {
+      "name": "Don Coppersmith, Michael J. Mossinghoff, Danny Scheinerman and Jeffrey M. VanderKam. Ideal solutions in the Prouhet-Tarry-Escott problem",
+      "url": "https://arxiv.org/pdf/2304.11254#page=7"
+    },
+    {
+      "name": "Yu-Dai Tsai, Junseok Lee and Fuminobu Takahashi. Arithmetic Symmetry in Ideal Prouhet-Tarry-Escott Solutions",
+      "url": "https://arxiv.org/pdf/2606.07735#page=5"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A002 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A002/paper.md"
+    },
+    {
+      "name": "Equal Sums of Like Powers. Solutions for exponents 1 through 7",
+      "url": "https://eslpower.org/k1234567.htm",
+      "identifier": "k1234567.htm"
+    },
+    {
+      "name": "Equal Sums of Like Powers. Solutions for exponents 2, 4 and 6",
+      "url": "https://eslpower.org/k246.htm",
+      "identifier": "k246.htm"
+    },
+    {
+      "name": "Allan J. MacLeod. On Crussol's method for equal sums of four powers for exponents 2, 4 and 6. Rad HAZU 20, 19-26",
+      "url": "https://hrcak.srce.hr/file/244655#page=2",
+      "identifier": "file/244655"
+    },
+    {
+      "name": "Allan J. MacLeod. Small-degree parametric solutions for degree 6 and 7 ideal multigrades. Rad HAZU 26, 55-64",
+      "url": "https://hrcak.srce.hr/file/410920#page=6",
+      "identifier": "file/410920"
+    },
+    {
+      "name": "Ajai Choudhry. Ideal solutions of the Tarry-Escott Problem of degree seven (arXiv 2207.12726)",
+      "url": "https://arxiv.org/abs/2207.12726",
+      "identifier": "arXiv 2207.12726"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A009/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-002",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "The two smallest valuations at size eight have exact residue profiles. Requiring an integral common mean gives gcd 1210809600 without a symmetry assumption. The unrestricted gcd is 302702400."
+    }
+  ],
+  "subjects": [
+    "Ideal solutions of equal power sums"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O002"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F002"
+  ],
+  "references_path": "articles/PC-ESP-01-A009/references.bib",
+  "proof": "articles/PC-ESP-01-A009/paper.md",
+  "pdf": "articles/PC-ESP-01-A009/article.pdf",
+  "tex": "articles/PC-ESP-01-A009/article.tex",
+  "code": "articles/PC-ESP-01-A009/code/README.md"
+}

@@ -1,0 +1,12 @@
+{
+  "program": "149A-projection.cjs",
+  "args": [],
+  "runtime": "v24.12.0",
+  "exit": 0,
+  "script_sha256": "33231bf87fa3bbfdd26451d587aa52ebefe5418127c0e0ad18431f9d7198ba75",
+  "stdout_sha256": "6c479acb97fe871248e1232669ca40a1ef48fb8c462e47da5a52998dde145a09",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "comparison": "saved output",
+  "observation": "one run",
+  "seconds": 325.94
+}

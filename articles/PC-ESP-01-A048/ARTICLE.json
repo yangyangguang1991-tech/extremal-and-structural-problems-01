@@ -1,0 +1,78 @@
+{
+  "id": "PC-ESP-01-A048",
+  "title": "Optimal Schmidt matchings and exactly two local Clifford orbits at rank eighteen",
+  "type": "Research note",
+  "summary": "An initial segment gives the optimal support up to affine equivalence. The specified rank-eighteen spectrum has exactly two physical optimizer orbits.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Piotr Sierant. Spectral geometry of nonlocal stabilizer entropy",
+      "url": "https://arxiv.org/pdf/2609.13106",
+      "identifier": "arXiv 2609.13106"
+    },
+    {
+      "name": "Jaime Nistal. Computational-basis ordering of Schmidt spectra, an exact Renyi-index dichotomy",
+      "url": "https://raw.githubusercontent.com/n1stal/conjecture-lab/7dca1f9cd67dd76c19b86631da162b494a3bd705/research/schmidt-reference-renyi/README.md",
+      "identifier": "n1stal/conjecture-lab/7dca1f9cd67dd76c19b86631da162b494a3bd705/research/schmidt-reference-renyi/README.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A046 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A046/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A047 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A047/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A070 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A070/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A051 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A051/paper.md"
+    },
+    {
+      "name": "Open Quantum Problems. Computational-basis optimality of nonlocal stabilizer entropy",
+      "url": "https://openquantumproblems.com/p/E27",
+      "identifier": "E27"
+    },
+    {
+      "name": "Jaime Nistal. Computational-basis ordering of Schmidt spectra, an exact Renyi-index dichotomy. Theorem 1",
+      "url": "https://conjectures.nist.al/papers/schmidt-reference-renyi/paper.pdf"
+    },
+    {
+      "name": "ChunJun Cao, Gong Cheng, Alioscia Hamma, Lorenzo Leone, William Munizzi and S. F. E. Oliviero. Gravitational Backreaction Is Magical. Theorem 4 and Appendix D.1",
+      "url": "https://arxiv.org/pdf/2403.07056v4#page=10",
+      "identifier": "arXiv 2403.07056v4"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A048/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-011",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "An initial segment gives the optimal support up to affine equivalence. The specified rank-eighteen spectrum has exactly two physical optimizer orbits."
+    }
+  ],
+  "subjects": [
+    "Optimization of nonlocal stabilizer entropy"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O007"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F007"
+  ],
+  "code": "articles/PC-ESP-01-A048/code/README.md",
+  "references_path": "articles/PC-ESP-01-A048/references.bib",
+  "proof": "articles/PC-ESP-01-A048/paper.md",
+  "pdf": "articles/PC-ESP-01-A048/article.pdf",
+  "tex": "articles/PC-ESP-01-A048/article.tex"
+}

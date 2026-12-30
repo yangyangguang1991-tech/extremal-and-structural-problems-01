@@ -1,0 +1,2 @@
+Pattern tests 694344 [('pair45', 36260), ('pair56', 41258), ('separate', 464044), ('short', 83104), ('swap', 69678)]
+Common multiplier rank tests 48

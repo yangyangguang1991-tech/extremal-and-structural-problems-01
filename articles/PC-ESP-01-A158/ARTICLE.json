@@ -1,0 +1,50 @@
+{
+  "id": "PC-ESP-01-A158",
+  "title": "Sampling perfect matchings in arrays with equal row and column products",
+  "type": "Research note",
+  "summary": "Sampling weighted perfect matchings gives a cube-root counting exponent for square arrays of absolute sums or differences with arbitrary integer offsets and equal products.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "R. C. Vaughan and T. D. Wooley. A special case of Vinogradov's mean value theorem",
+      "url": "https://www.math.purdue.edu/~twooley/publ/1997%20svmt.pdf",
+      "identifier": "~twooley/publ/1997%20svmt.pdf"
+    },
+    {
+      "name": "R. C. Vaughan and T. D. Wooley. A special case of Vinogradov's mean value theorem",
+      "url": "https://www.math.purdue.edu/~twooley/publ/1997%20svmt.pdf#page=1"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A159 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A159/paper.md"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A158/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-034",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "Sampling weighted perfect matchings gives a cube-root counting exponent for square arrays of absolute sums or differences with arbitrary integer offsets and equal products."
+    }
+  ],
+  "subjects": [
+    "Diagonal asymptotics in systems of powers"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O004"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F004"
+  ],
+  "references_path": "articles/PC-ESP-01-A158/references.bib",
+  "proof": "articles/PC-ESP-01-A158/paper.md",
+  "pdf": "articles/PC-ESP-01-A158/article.pdf",
+  "tex": "articles/PC-ESP-01-A158/article.tex",
+  "code": "articles/PC-ESP-01-A158/code/README.md"
+}

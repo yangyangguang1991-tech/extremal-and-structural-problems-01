@@ -1,0 +1,10 @@
+{
+  "coefficients": 81,
+  "negative": 2,
+  "positive_minima": [
+    "119/108",
+    "21/8",
+    "21/8"
+  ],
+  "half_vertex_margin": "61/2048"
+}

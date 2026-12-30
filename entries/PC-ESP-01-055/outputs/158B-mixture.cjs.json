@@ -1,0 +1,12 @@
+{
+  "program": "158B-mixture.cjs",
+  "args": [],
+  "runtime": "v24.12.0",
+  "exit": 0,
+  "script_sha256": "bcb4d77911bae8e42da2f0113e893517121d7f75504b45ca984c4fe62184fb4a",
+  "stdout_sha256": "b0645bfdf92ce803ed1423285956a55be95d101ee7c2b7bcd8aab6b7d953b2d9",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "comparison": "saved output",
+  "observation": "one run",
+  "seconds": 52.5
+}

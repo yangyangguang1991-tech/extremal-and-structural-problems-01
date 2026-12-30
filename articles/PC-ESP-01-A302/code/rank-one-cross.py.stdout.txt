@@ -1,0 +1,1 @@
+density grid 20, Newton interpolation at 27 points, ternary leaves 687 maximum depth 13

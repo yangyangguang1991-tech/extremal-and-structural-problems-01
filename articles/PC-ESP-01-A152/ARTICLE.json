@@ -1,0 +1,67 @@
+{
+  "id": "PC-ESP-01-A152",
+  "title": "Local and integral ideal Prouhet-Tarry-Escott constants in sizes three through eight",
+  "type": "Research note",
+  "summary": "The table gives the all-prime conditions and first integral failures in sizes three through eight. In size seven the search covers 1547 multipliers and leaves 74169 factorizations for the final division test.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Michael Filaseta and Maria Markovich. Newton polygons and the Prouhet-Tarry-Escott problem",
+      "url": "https://people.math.sc.edu/filaseta/papers/PTEProblemPaper2016Submitted.pdf#page=3",
+      "identifier": "filaseta/papers/PTEProblemPaper2016Submitted.pdf"
+    },
+    {
+      "name": "Timothy Caley. The Prouhet-Tarry-Escott problem. University of Waterloo doctoral thesis",
+      "url": "https://dspacemainprd01.lib.uwaterloo.ca/server/api/core/bitstreams/15979d95-3eb1-42e3-8101-ef89e4e9bbbe/content#page=57",
+      "identifier": "server/api/core/bitstreams/15979d95-3eb1-42e3-8101-ef89e4e9bbbe/content"
+    },
+    {
+      "name": "Chen Shuwen. Equal Sums of Like Powers. Ideal prime solutions",
+      "url": "https://eslpower.org/eslp.htm"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A002 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A002/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A009 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A009/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A150 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A150/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A151 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A151/paper.md"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A152/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-032",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "The table gives the all-prime conditions and first integral failures in sizes three through eight. In size seven the search covers 1547 multipliers and leaves 74169 factorizations for the final division test."
+    }
+  ],
+  "subjects": [
+    "Ideal solutions of equal power sums"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O002"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F002"
+  ],
+  "references_path": "articles/PC-ESP-01-A152/references.bib",
+  "proof": "articles/PC-ESP-01-A152/paper.md",
+  "pdf": "articles/PC-ESP-01-A152/article.pdf",
+  "tex": "articles/PC-ESP-01-A152/article.tex",
+  "code": "articles/PC-ESP-01-A152/code/README.md"
+}

@@ -1,0 +1,2 @@
+Five sites, three samples, exact 7 by 7 inverse. Correction below 9e-15.
+Lower bound with a ball of radius 1e-14: 4.6308355753205

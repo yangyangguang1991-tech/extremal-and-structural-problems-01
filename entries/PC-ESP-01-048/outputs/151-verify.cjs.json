@@ -1,0 +1,12 @@
+{
+  "program": "151-verify.cjs",
+  "args": [],
+  "runtime": "v24.12.0",
+  "exit": 0,
+  "script_sha256": "3495f8beb1458f6a3d47d5b33e2eca75fa2720e4dde83e171a3761a0be566411",
+  "stdout_sha256": "d3c8fe30e8abd8b1a3c2c884f67debe782cc92136b841301918c0885bd4487a1",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "comparison": "saved output",
+  "observation": "Original stdout hash matched",
+  "seconds": 0.31
+}

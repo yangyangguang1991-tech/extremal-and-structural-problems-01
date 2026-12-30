@@ -1,0 +1,7 @@
+Circuit checks passed for n=2,4,...,14 at four phases.
+Normalised binary supports for n=2,3,4,5: [ 1, 0, 3, 54 ]
+n = 2 full and difference ranks mod 101: [ 2, 2 ]
+n = 3 full and difference ranks mod 101: [ 7, 7 ]
+n = 4 full and difference ranks mod 101: [ 12, 11 ]
+n = 5 full and difference ranks mod 101: [ 15, 14 ]
+n = 6 full and difference ranks mod 101: [ 18, 17 ]

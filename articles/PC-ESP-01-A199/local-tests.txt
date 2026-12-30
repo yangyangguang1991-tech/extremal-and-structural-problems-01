@@ -1,0 +1,6 @@
+Eligible vectors 975 words 325 columns 65
+Pairs by agreement count [(1, 650), (3, 52000)]
+Triples by witness multiplicity [(1, 41600), (5, 2080)]
+3 64 16 21 65 325 2
+5 1024 64 337 1025 21525 14
+7 16384 256 5441 16385 1392725 62

@@ -1,0 +1,4 @@
+Seven sites, positive forms 216 remaining by opposite-sign count []
+Directed cut (42, 17, 164, 252)
+Directed cut (132, 68, 628, 924)
+Nine-site residual, inverse row norm and correction verified.

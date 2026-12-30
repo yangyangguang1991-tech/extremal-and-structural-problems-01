@@ -1,0 +1,53 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amsthm,mathtools,titlesec,amssymb,booktabs,geometry,xcolor,fancyhdr,microtype}
+\geometry{left=24mm,right=24mm,top=26mm,bottom=26mm,headheight=15pt}
+\definecolor{sea}{HTML}{00665C}
+\definecolor{ink}{HTML}{172C40}
+\usepackage[unicode,colorlinks=true,urlcolor=sea,linkcolor=sea,citecolor=sea]{hyperref}
+\hypersetup{pdfauthor={Yang-Guang Yang},pdftitle={The exact quantum value of the five-setting Bell grid under deletion constraints}}
+\hypersetup{pdfsubject={Extremal and Structural Problems, Volume I. PC-ESP-01-A373},pdfkeywords={Bell inequalities, deletion locality, quantum correlations, Schmidt rank, sum of squares},pdflang={en-US},pdfdisplaydoctitle=true}
+\ifdefined\pdfinfoomitdate\pdfinfoomitdate=1\fi
+\ifdefined\pdftrailerid\pdftrailerid{}\fi
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\small\color{sea}PC-ESP-01-A373\quad / \quad BELL CORRELATIONS}
+\fancyhead[R]{\sffamily\small\color{ink}Extremal and Structural Problems\quad / \quad I}
+\fancyfoot[L]{\sffamily\small Yang-Guang Yang\quad / \quad CC BY 4.0}
+\fancyfoot[R]{\sffamily\small\thepage}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\newcommand{\head}[1]{\par\medskip{\large\bfseries\color{ink}#1\par}}
+\hypersetup{bookmarksnumbered=true}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\RR}{\mathbb R}
+\newcommand{\CC}{\mathbb C}
+\newcommand{\id}{\mathbf 1}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\ran}{\operatorname{ran}}
+\newcommand{\vecs}{\operatorname{vec}}
+\newcommand{\ip}[1]{\langle #1\rangle}
+\newcommand{\norm}[1]{\lVert #1\rVert}
+\newcommand{\dd}{\mathrm d}
+\newcommand{\cD}{\mathcal D_{\mathrm{NS}}}
+\newcommand{\cW}{\mathcal W}
+\newcommand{\cP}{\mathcal P}
+\newcommand{\cH}{\mathcal H}
+\newcommand{\cE}{\mathcal E}
+\newcommand{\cS}{\mathcal S}
+\newcommand{\cG}{\mathcal G}
+\newcommand{\FF}{\mathrm F}
+\newcommand{\arx}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\allowdisplaybreaks[1]
+\setlength{\parskip}{3.2pt plus 0.4pt}
+\setlength{\emergencystretch}{3em}
+\clubpenalty=8500\widowpenalty=8500
+\titleformat{\section}{\large\bfseries\color{ink}}{\textcolor{sea}{\thesection}}{.65em}{}
+\titleformat{\subsection}{\normalsize\bfseries\color{ink}}{\textcolor{sea}{\thesubsection}}{.65em}{}
+\titlespacing*{\section}{0pt}{11pt plus 2pt}{4pt}
+\titlespacing*{\subsection}{0pt}{8pt plus 2pt}{3pt}
+\begin{document}
+\input{paper.tex}
+\end{document}

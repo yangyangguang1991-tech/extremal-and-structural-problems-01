@@ -1,0 +1,56 @@
+{
+  "id": "PC-ESP-01-A033",
+  "title": "Multiplicative subgroups and quadratic extensions in the construction of balanced triangles",
+  "type": "Research note",
+  "summary": "Subgroup conditions yield odd-modulus constructions at consecutive lengths. A quadratic trace recurrence and a reflected construction give further examples.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Keith Conrad. Gauss and Jacobi sums on finite fields and Z/mZ",
+      "url": "https://kconrad.math.uconn.edu/blurbs/gradnumthy/Gauss-Jacobi-sums.pdf#page=4",
+      "identifier": "blurbs/gradnumthy/Gauss-Jacobi-sums.pdf"
+    },
+    {
+      "name": "Jonathan Chappelon. A universal sequence of integers generating balanced Steinhaus figures modulo an odd number (arXiv 0908.2516)",
+      "url": "https://arxiv.org/pdf/0908.2516#page=25",
+      "identifier": "arXiv 0908.2516"
+    },
+    {
+      "name": "Jonathan Chappelon. Balanced Steinhaus triangles",
+      "url": "https://arxiv.org/html/2508.05159v1#S1",
+      "identifier": "2508.05159"
+    },
+    {
+      "name": "Hanfeng Lin. Molluzzo's Problem for Finite Abelian Groups, Hexagon preprint and electronic supplement",
+      "url": "https://hexagonmath.org/pdf/2612.01894v1"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A033/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-009",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "Subgroup conditions yield odd-modulus constructions at consecutive lengths. A quadratic trace recurrence and a reflected construction give further examples."
+    }
+  ],
+  "subjects": [
+    "Balanced triangles over residue rings"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O006"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F006"
+  ],
+  "references_path": "articles/PC-ESP-01-A033/references.bib",
+  "proof": "articles/PC-ESP-01-A033/paper.md",
+  "pdf": "articles/PC-ESP-01-A033/article.pdf",
+  "tex": "articles/PC-ESP-01-A033/article.tex",
+  "code": "articles/PC-ESP-01-A033/code/README.md"
+}

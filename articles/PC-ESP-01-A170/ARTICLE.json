@@ -1,0 +1,75 @@
+{
+  "id": "PC-ESP-01-A170",
+  "title": "Three polynomial coordinates and the extra term for five weighted moments",
+  "type": "Research note",
+  "summary": "Three coordinates give a strong averaging endpoint of 142/81. With fourth-difference weights all five-node solutions of the first three powers admit an exact count.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Spyridon Dendrinos, Kevin Hughes and Marco Vitturi. Some subcritical estimates for the lp-improving problem for discrete curves",
+      "url": "https://arxiv.org/pdf/2012.06247#page=1"
+    },
+    {
+      "name": "Kevin Hughes. Subcritical paucity and lp-improving estimates for finite-type polynomial curves",
+      "url": "https://arxiv.org/pdf/2201.11468#page=2"
+    },
+    {
+      "name": "Jacob Glidewell. lp-improving for discrete fractional integrals and averages on the moment curve",
+      "url": "https://arxiv.org/pdf/2611.23137#page=2"
+    },
+    {
+      "name": "Wouter Castryck, Raf Cluckers, Philip Dittmann and Kien Huu Nguyen. The dimension growth conjecture, polynomial in the degree and without logarithmic factors",
+      "url": "https://arxiv.org/pdf/1904.13109#page=17"
+    },
+    {
+      "name": "Gal Binyamini, Raf Cluckers and Fumiharu Kato. Sharp bounds for the number of rational points on algebraic curves and dimension growth, over all global fields",
+      "url": "https://arxiv.org/pdf/2401.03982#page=2"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A169 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A169/paper.md"
+    },
+    {
+      "name": "Michael Christ. Convolution, curvature, and combinatorics: a case study",
+      "url": "https://doi.org/10.1155/S1073792898000610",
+      "identifier": "DOI 10.1155/S1073792898000610"
+    },
+    {
+      "name": "Jongchon Kim. On discrete fractional integral operators and related Diophantine equations",
+      "url": "https://arxiv.org/pdf/1106.0203#page=2",
+      "identifier": "arXiv 1106.0203"
+    },
+    {
+      "name": "Jacob Glidewell. lp-improving for discrete fractional integrals and averages on the moment curve",
+      "url": "https://arxiv.org/pdf/2611.23137#page=1"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A170/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-035",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "Three coordinates give a strong averaging endpoint of 142/81. With fourth-difference weights all five-node solutions of the first three powers admit an exact count."
+    }
+  ],
+  "subjects": [
+    "Diagonal asymptotics in systems of powers"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O004"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F004"
+  ],
+  "proof": "articles/PC-ESP-01-A170/paper.md",
+  "pdf": "articles/PC-ESP-01-A170/article.pdf",
+  "tex": "articles/PC-ESP-01-A170/article.tex",
+  "code": "articles/PC-ESP-01-A170/code/README.md",
+  "references_path": "articles/PC-ESP-01-A170/references.bib"
+}

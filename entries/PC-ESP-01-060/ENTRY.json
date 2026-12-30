@@ -1,0 +1,142 @@
+{
+  "id": "PC-ESP-01-060",
+  "title": "Graham and O'Bryant's phased vanishing problem",
+  "type": "Question",
+  "summary": "For distinct positive unit denominator exponents below q, can a phased reciprocal sum vanish at a primitive qth root when the sum of the denominator exponents is smaller than q?",
+  "origin": "Reformulation",
+  "status": "Partially Resolved",
+  "verification": [
+    "Proof Proposed",
+    "Exact Computational Evidence"
+  ],
+  "sources": [
+    {
+      "name": "Ron Graham and Kevin O'Bryant. A discrete Fourier kernel and Fraenkel's tiling conjecture",
+      "url": "https://arxiv.org/pdf/math/0407306#page=22",
+      "identifier": "arXiv math/0407306"
+    },
+    {
+      "name": "Pietro Corvaja and Umberto Zannier. A lower bound for the height of a rational function at S-unit points",
+      "url": "https://arxiv.org/pdf/math/0311030#page=7",
+      "identifier": "arXiv math/0311030"
+    },
+    {
+      "name": "Ron Graham and Kevin O'Bryant. A discrete Fourier kernel and Fraenkel's tiling conjecture",
+      "url": "https://mathweb.ucsd.edu/~ronspubs/05_02_fraenkel_tiling.pdf#page=20"
+    },
+    {
+      "name": "Ron Graham and Kevin O'Bryant. A discrete Fourier kernel and Fraenkel's tiling conjecture",
+      "url": "https://mathweb.ucsd.edu/~ronspubs/05_02_fraenkel_tiling.pdf#page=21"
+    },
+    {
+      "name": "Hu Tan and Ying Zhang. A proof of Fraenkel's conjecture",
+      "url": "https://arxiv.org/pdf/2609.01570v2#page=10"
+    },
+    {
+      "name": "Ron Graham and Kevin O'Bryant. A discrete Fourier kernel and Fraenkel's tiling conjecture",
+      "url": "https://arxiv.org/pdf/math/0407306#page=19"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A361 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A361/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A353 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A353/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A354 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A354/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A355 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A355/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A352 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A352/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A357 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A357/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A356 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A356/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A372 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A372/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A359 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A359/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A358 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A358/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A370 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A370/paper.md"
+    },
+    {
+      "name": "Ron Graham and Kevin O'Bryant. A discrete Fourier kernel and Fraenkel's tiling conjecture",
+      "url": "https://arxiv.org/pdf/math/0407306#page=23",
+      "identifier": "arXiv math/0407306"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A360 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A360/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A363 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A363/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A362 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A362/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A366 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A366/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A367 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A367/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A365 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A365/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A368 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A368/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A369 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A369/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A364 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A364/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A371 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A371/paper.md"
+    }
+  ],
+  "path": "entries/PC-ESP-01-060/README.md",
+  "subjects": [
+    "Vanishing sums at roots of unity"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O032"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F032"
+  ]
+}

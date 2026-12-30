@@ -1,0 +1,78 @@
+{
+  "totals": {
+    "proofs": 27446,
+    "inequalities": 17721200,
+    "budgets": 253160,
+    "gaps": 97
+  },
+  "branches": {
+    "L": {
+      "dims": [
+        10,
+        15,
+        26
+      ],
+      "steps": 8,
+      "proofs": 3900,
+      "scalarTerms": 64257,
+      "siteTerms": 73016,
+      "inequalities": 2184000,
+      "budgets": 31200,
+      "gaps": 53,
+      "maxShareNumerator": "1007504",
+      "maxShareDenominator": "1211210",
+      "sha256": "75965a56b1a4b5562dcd15a9554a1e5831c3142b6a8c9cf7eec35c5f8848f8b6"
+    },
+    "R": {
+      "dims": [
+        19,
+        13,
+        25
+      ],
+      "steps": 10,
+      "proofs": 6175,
+      "scalarTerms": 109216,
+      "siteTerms": 148852,
+      "inequalities": 4322500,
+      "budgets": 61750,
+      "gaps": 44,
+      "maxShareNumerator": "737552",
+      "maxShareDenominator": "850680",
+      "sha256": "96928ecdc480236504bc739a3fba354146c27845793156257b8165781a64e62c"
+    },
+    "A": {
+      "dims": [
+        10,
+        15,
+        45
+      ],
+      "steps": 8,
+      "proofs": 6750,
+      "scalarTerms": 102509,
+      "siteTerms": 117850,
+      "inequalities": 3780000,
+      "budgets": 54000,
+      "gaps": 0,
+      "maxShareNumerator": "0",
+      "maxShareDenominator": "1",
+      "sha256": "b8cb5a9b076874bc5c5dfa9d8ad8d469237c9c39a04915f4d826864aa5437867"
+    },
+    "B": {
+      "dims": [
+        13,
+        19,
+        43
+      ],
+      "steps": 10,
+      "proofs": 10621,
+      "scalarTerms": 185356,
+      "siteTerms": 246830,
+      "inequalities": 7434700,
+      "budgets": 106210,
+      "gaps": 0,
+      "maxShareNumerator": "0",
+      "maxShareDenominator": "1",
+      "sha256": "bcb4f7a0da2ec6f3493c9352a187348e338ff664cacd10e49f458cd46f709d06"
+    }
+  }
+}

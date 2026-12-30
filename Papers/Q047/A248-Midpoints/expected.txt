@@ -1,0 +1,10 @@
+All 12 supports, signed counts and three segment identities agree.
+Components of absolute value 1/4 and number of midpoints
+2 2048
+4 13312
+6 4096
+8 10240
+10 2048
+12 1024
+Regular midpoints 1024
+Zero-radius midpoints 0

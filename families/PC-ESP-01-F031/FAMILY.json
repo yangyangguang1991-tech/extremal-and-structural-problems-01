@@ -1,0 +1,137 @@
+{
+  "id": "PC-ESP-01-F031",
+  "title": "Uniform covers by rational Beatty sequences",
+  "summary": "This family groups questions concerning a constant-multiplicity Beatty cover. A partition has multiplicity one. Work on partitions with distinct moduli cannot automatically be applied to covers with larger multiplicity.",
+  "type": "Problem family",
+  "sources": [
+    {
+      "name": "Ron Graham and Kevin O'Bryant. A discrete Fourier kernel and Fraenkel's tiling conjecture",
+      "url": "https://arxiv.org/pdf/math/0407306#page=7",
+      "identifier": "arXiv math/0407306"
+    },
+    {
+      "name": "Ron Graham and Kevin O'Bryant. A discrete Fourier kernel and Fraenkel's tiling conjecture",
+      "url": "https://arxiv.org/pdf/math/0407306#page=21",
+      "identifier": "arXiv math/0407306"
+    },
+    {
+      "name": "Ron Graham and Kevin O'Bryant. A discrete Fourier kernel and Fraenkel's tiling conjecture",
+      "url": "https://arxiv.org/pdf/math/0407306#page=20",
+      "identifier": "arXiv math/0407306"
+    },
+    {
+      "name": "Ron Graham and Kevin O'Bryant. A discrete Fourier kernel and Fraenkel's tiling conjecture. Acta Arithmetica",
+      "url": "https://www.impan.pl/shop/en/publication/transaction/download/product/83355#page=5",
+      "identifier": "shop/en/publication/transaction/download/product/83355"
+    },
+    {
+      "name": "Hu Tan and Ying Zhang. A proof of Fraenkel's conjecture",
+      "url": "https://arxiv.org/pdf/2609.01570v2#page=2"
+    },
+    {
+      "name": "Ron Graham and Kevin O'Bryant. A discrete Fourier kernel and Fraenkel's tiling conjecture",
+      "url": "https://arxiv.org/pdf/math/0407306#page=19"
+    },
+    {
+      "name": "Hu Tan and Ying Zhang. A proof of Fraenkel's conjecture",
+      "url": "https://arxiv.org/abs/2609.01570"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A334 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A334/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A333 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A333/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A341 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A341/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A336 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A336/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A343 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A343/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A335 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A335/paper.md"
+    },
+    {
+      "name": "Ron Graham and Kevin O'Bryant. A discrete Fourier kernel and Fraenkel's tiling conjecture",
+      "url": "https://mathweb.ucsd.edu/~ronspubs/05_02_fraenkel_tiling.pdf#page=20",
+      "identifier": "~ronspubs/05_02_fraenkel_tiling.pdf"
+    },
+    {
+      "name": "Ron Graham and Kevin O'Bryant. A discrete Fourier kernel and Fraenkel's tiling conjecture",
+      "url": "https://mathweb.ucsd.edu/~ronspubs/05_02_fraenkel_tiling.pdf#page=21",
+      "identifier": "~ronspubs/05_02_fraenkel_tiling.pdf"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A339 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A339/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A340 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A340/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A337 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A337/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A338 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A338/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A342 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A342/paper.md"
+    },
+    {
+      "name": "Ron Graham and Kevin O'Bryant. A discrete Fourier kernel and Fraenkel's tiling conjecture",
+      "url": "https://arxiv.org/pdf/math/0407306#page=23",
+      "identifier": "arXiv math/0407306"
+    },
+    {
+      "name": "trureturing. A refutation of the ordinary residue-set interpretation of Graham and O'Bryant's Conjecture 5.2",
+      "url": "https://www.trureturing.org/research/graham-obryant-inverse-sine-conjecture52-refutation/",
+      "identifier": "research/graham-obryant-inverse-sine-conjecture52-refutation"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A349 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A349/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A344 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A344/paper.md"
+    },
+    {
+      "name": "Ron Graham and Kevin O'Bryant. A discrete Fourier kernel and Fraenkel's tiling conjecture",
+      "url": "https://arxiv.org/pdf/math/0407306#page=3",
+      "identifier": "arXiv math/0407306"
+    },
+    {
+      "name": "Ron Graham and Kevin O'Bryant. A discrete Fourier kernel and Fraenkel's tiling conjecture",
+      "url": "https://arxiv.org/pdf/math/0407306#page=13",
+      "identifier": "arXiv math/0407306"
+    },
+    {
+      "name": "Ron Graham and Kevin O'Bryant. A discrete Fourier kernel and Fraenkel's tiling conjecture",
+      "url": "https://arxiv.org/pdf/math/0407306#page=24",
+      "identifier": "arXiv math/0407306"
+    }
+  ],
+  "path": "families/PC-ESP-01-F031/README.md",
+  "subjects": [
+    "Uniform covers by rational Beatty sequences"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O031"
+  ]
+}

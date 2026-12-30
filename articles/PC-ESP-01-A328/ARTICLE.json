@@ -1,0 +1,77 @@
+{
+  "id": "PC-ESP-01-A328",
+  "title": "Binary rank tests and logarithmic support bounds for prime squares",
+  "type": "Research note",
+  "summary": "A binary test covers all odd prime squares with prime at most 9000. The size of a support in an auxiliary relation grows at least logarithmically.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Neelam Kandhil and Purusottam Rath. Around a question of Baker",
+      "url": "https://arxiv.org/pdf/2212.00358#page=6",
+      "identifier": "arXiv 2212.00358"
+    },
+    {
+      "name": "Ron Graham and Kevin O'Bryant. A discrete Fourier kernel and Fraenkel's tiling conjecture",
+      "url": "https://arxiv.org/pdf/math/0407306#page=3"
+    },
+    {
+      "name": "Hu Tan and Ying Zhang. A proof of Fraenkel's conjecture",
+      "url": "https://arxiv.org/pdf/2609.01570v2#page=2"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A324 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A324/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A329 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A329/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A327 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A327/paper.md"
+    },
+    {
+      "name": "Ron Graham and Kevin O'Bryant. A discrete Fourier kernel and Fraenkel's tiling conjecture",
+      "url": "https://arxiv.org/abs/math/0407306",
+      "identifier": "arXiv math/0407306"
+    },
+    {
+      "name": "Hu Tan and Ying Zhang. A proof of Fraenkel's conjecture",
+      "url": "https://arxiv.org/pdf/2609.01570#page=2",
+      "identifier": "arXiv 2609.01570"
+    },
+    {
+      "name": "M. Ram Murty and V. Kumar Murty. A problem of Chowla revisited",
+      "url": "https://doi.org/10.1016/j.jnt.2011.04.003",
+      "identifier": "doi:10.1016/j.jnt.2011.04.003"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A328/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-057",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "A binary test covers all odd prime squares with prime at most 9000. The size of a support in an auxiliary relation grows at least logarithmically."
+    }
+  ],
+  "subjects": [
+    "Independence of special values"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O030"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F030"
+  ],
+  "code": "articles/PC-ESP-01-A328/code/README.md",
+  "references_path": "articles/PC-ESP-01-A328/references.bib",
+  "proof": "articles/PC-ESP-01-A328/paper.md",
+  "pdf": "articles/PC-ESP-01-A328/article.pdf",
+  "tex": "articles/PC-ESP-01-A328/article.tex"
+}

@@ -1,0 +1,148 @@
+[
+  {
+    "task": "171-cycles",
+    "name": "171-sparse.ps1",
+    "command": "& ./171-sparse.ps1 -Mode cycles -Lo 19 -Hi 20 -Jobs 2",
+    "inputs": {
+      "171-sparse.ps1": "90f77790f31a74b28b9c27de36451d13428de4dac1d73a3058569f08ee0070b8",
+      "171-sparse.cs": "534011167d7dbefb0b81a220ff89dddb8c6571b8cee6c554d790a6610cb5b8cd",
+      "171-seeds.jsonl": "4c6eec650df87a84362045cc2430982aa5a8180dee3b3d0840c2c7ab6a579927"
+    },
+    "file": "171-cycles.jsonl",
+    "seconds": 21.45,
+    "count": 540,
+    "exit": 0,
+    "reference_sha256": "1c0a7cbfab92ff021e8845398168f58658385f30b907daef97a0398a49a62b82",
+    "generated_sha256": "1c0a7cbfab92ff021e8845398168f58658385f30b907daef97a0398a49a62b82",
+    "canonical": "0ebbb678d558c50c299355b8ed1cb9f4f5a9836c376b2c55248034907fc9e706",
+    "equal": true,
+    "runtime": "7.7.0"
+  },
+  {
+    "task": "171-gap",
+    "name": "171-gap.ps1",
+    "command": "& ./171-gap.ps1 -D 3500 -H 3",
+    "inputs": {
+      "171-gap.ps1": "54913f38c6d64b1e9d86d4797af60416cd4ed0c7d8dd08caff1d1963bb7b9b88",
+      "171-gap.cs": "7930e09447e459f4550782b32108871d7cc849a7c0e39f5ba3f0262edbad02cc"
+    },
+    "file": "171-gap.json",
+    "seconds": 34.0,
+    "count": 1,
+    "exit": 0,
+    "reference_sha256": "a1bb0e237a5ac62c97b1aac4bdcc1d95f519483236d25db9049f0b80b856ba62",
+    "generated_sha256": "a1bb0e237a5ac62c97b1aac4bdcc1d95f519483236d25db9049f0b80b856ba62",
+    "canonical": "d01a0ac22041a4664a72386ecd38df1f2add8373a93515a24b83ad62ea5e3150",
+    "equal": true,
+    "runtime": "7.7.0"
+  },
+  {
+    "task": "171-main",
+    "name": "171-dual.ps1",
+    "command": "& ./171-dual.ps1 -Periods (35..1949) -Goal 17 -Jobs 3",
+    "inputs": {
+      "171-dual.ps1": "b99afb902d8a65bd684108eafa9d42ff6d3b026cd975a0378ba0da93fb99fc4b",
+      "171-dual.cs": "4ae5dd56e213a1db79551f58a0021befd233121b21b4a7f2188a30c7f39d24bf"
+    },
+    "file": "171-main.jsonl",
+    "seconds": 67.78,
+    "count": 1915,
+    "exit": 0,
+    "reference_sha256": "f8ce40b9a24a10bc62111590e8564659051a6cb8c565c5760fad1fd848723001",
+    "generated_sha256": "f8ce40b9a24a10bc62111590e8564659051a6cb8c565c5760fad1fd848723001",
+    "canonical": "520dde2dd3131948a56959f253c1640e6bf6c752bfc44a904771b013184ef6b5",
+    "equal": true,
+    "runtime": "7.7.0"
+  },
+  {
+    "task": "171-rerun",
+    "name": "171-sparse.ps1",
+    "command": "& ./171-sparse.ps1 -Mode direct -Lo 17 -Hi 18 -Jobs 2 -Min 35 -Max 1949",
+    "inputs": {
+      "171-sparse.ps1": "90f77790f31a74b28b9c27de36451d13428de4dac1d73a3058569f08ee0070b8",
+      "171-sparse.cs": "534011167d7dbefb0b81a220ff89dddb8c6571b8cee6c554d790a6610cb5b8cd"
+    },
+    "file": "171-rerun.jsonl",
+    "seconds": 476.56,
+    "count": 1915,
+    "exit": 0,
+    "reference_sha256": "1238291773e53c6ee84ae76cef23cde4ce68188d0d273226aecbfba2fc7bb7c1",
+    "generated_sha256": "1238291773e53c6ee84ae76cef23cde4ce68188d0d273226aecbfba2fc7bb7c1",
+    "canonical": "688c7278558f1bed073ea33a467a8c05ba29d82361b077b9d5894204abd13f07",
+    "equal": true,
+    "runtime": "7.7.0"
+  },
+  {
+    "task": "171-selftest",
+    "name": "171-selftest.ps1",
+    "command": "& ./171-selftest.ps1",
+    "inputs": {
+      "171-selftest.ps1": "32fe09d6e841af04455f086a773af9b9fb2afb8649a417248764de262e9bd436",
+      "171-wide.cs": "9cf14da3dafa4a45333d20b9739f125d066df194442ba5964ad900db09b01662",
+      "171-dual.cs": "4ae5dd56e213a1db79551f58a0021befd233121b21b4a7f2188a30c7f39d24bf"
+    },
+    "file": "171-selftest.jsonl",
+    "seconds": 9.39,
+    "count": 2,
+    "exit": 0,
+    "reference_sha256": "4e7ada5fbbaaa8f8e250a062c37a4f251ef77d95adfb5baea7f0e6bf1ff628e1",
+    "generated_sha256": "4e7ada5fbbaaa8f8e250a062c37a4f251ef77d95adfb5baea7f0e6bf1ff628e1",
+    "canonical": "09492828fdb0107f200184b1062369d0a6217e1402cae78645e3a6d3e83ca998",
+    "equal": true,
+    "runtime": "7.7.0"
+  },
+  {
+    "task": "171-test",
+    "name": "171-run.ps1",
+    "command": "& ./171-run.ps1 -Periods (43,89,113,149,181,211,257,331,509,883,1213,1879) -Goal 17 -Jobs 2",
+    "inputs": {
+      "171-run.ps1": "8265ae08ae007fef58abd3c7060f7fb661c4667f548c48fd9f40fc47872db2dc",
+      "171-sieve.cs": "0789f869f7701597360eac9ee854837dae05d755dba80772b9c9da7d1feb3aab"
+    },
+    "file": "171-test.jsonl",
+    "seconds": 34.3,
+    "count": 12,
+    "exit": 0,
+    "reference_sha256": "cec814b86f9b21a211e5e62a7100968f4dbb5d87e7fa9871e0d52809e17e1194",
+    "generated_sha256": "cec814b86f9b21a211e5e62a7100968f4dbb5d87e7fa9871e0d52809e17e1194",
+    "canonical": "f9b8d943c3e563b723b87aa3a3a794da944fc5a99656d8af5064ef9b5b2cac61",
+    "equal": true,
+    "runtime": "7.7.0"
+  },
+  {
+    "task": "171-testDual",
+    "name": "171-dual.ps1",
+    "command": "& ./171-dual.ps1 -Periods (43,89,113,149,181,211,257,331,509,883,1213,1879) -Goal 17 -Jobs 2",
+    "inputs": {
+      "171-dual.ps1": "b99afb902d8a65bd684108eafa9d42ff6d3b026cd975a0378ba0da93fb99fc4b",
+      "171-dual.cs": "4ae5dd56e213a1db79551f58a0021befd233121b21b4a7f2188a30c7f39d24bf"
+    },
+    "file": "171-testDual.jsonl",
+    "seconds": 5.98,
+    "count": 12,
+    "exit": 0,
+    "reference_sha256": "e4a8d6e63ccadf8a3378e05ace64246b6f6ed8a9bcf2989068dd0c3b1c9c7455",
+    "generated_sha256": "e4a8d6e63ccadf8a3378e05ace64246b6f6ed8a9bcf2989068dd0c3b1c9c7455",
+    "canonical": "38e3aaafe6a723b7dfeda642c9dc8099f084f444a1a324361464b9d91f774089",
+    "equal": true,
+    "runtime": "7.7.0"
+  },
+  {
+    "task": "171-wide",
+    "name": "171-wide.ps1",
+    "command": "& ./171-wide.ps1 -Periods (39..3499) -Goal 19 -Jobs 4",
+    "inputs": {
+      "171-wide.ps1": "d4c1c0df2328effaf3c5e6b1cf729640c4f0bafe443695841fd87641d1377e4c",
+      "171-wide.cs": "9cf14da3dafa4a45333d20b9739f125d066df194442ba5964ad900db09b01662"
+    },
+    "file": "171-wide.jsonl",
+    "seconds": 393.25,
+    "count": 3461,
+    "exit": 0,
+    "reference_sha256": "bac67920407bb51a69c92571d6a6ecb078a36a4f7fde2d3381ef994ca11c6834",
+    "generated_sha256": "bac67920407bb51a69c92571d6a6ecb078a36a4f7fde2d3381ef994ca11c6834",
+    "canonical": "ce6576d4317264b1578cee685e350f8aa44b53e6831b03260421727fa857dcbc",
+    "equal": true,
+    "runtime": "7.7.0"
+  }
+]

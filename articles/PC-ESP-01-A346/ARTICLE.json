@@ -1,0 +1,61 @@
+{
+  "id": "PC-ESP-01-A346",
+  "title": "Multiplicative dependence from congruences and weighted prime heights",
+  "type": "Research note",
+  "summary": "A weighted height bound and simultaneous congruences imply multiplicative dependence for sufficiently large moduli.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Pietro Corvaja and Umberto Zannier. A lower bound for the height of a rational function at S-unit points",
+      "url": "https://arxiv.org/abs/math/0311030",
+      "identifier": "arXiv math/0311030"
+    },
+    {
+      "name": "Zheng Xiao. Greatest common divisors for polynomials in almost units and applications to linear recurrence sequences",
+      "url": "https://arxiv.org/abs/2110.01751",
+      "identifier": "arXiv 2110.01751"
+    },
+    {
+      "name": "Jan-Hendrik Evertse. The p-adic Subspace Theorem",
+      "url": "https://pub.math.leidenuniv.nl/~evertsejh/dio2011-padicsubspace.pdf#page=1",
+      "identifier": "~evertsejh/dio2011-padicsubspace.pdf"
+    },
+    {
+      "name": "Zheng Xiao. Greatest common divisors for polynomials in almost units and applications to linear recurrence sequences",
+      "url": "https://arxiv.org/pdf/2110.01751#page=8",
+      "identifier": "arXiv 2110.01751"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A345 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A345/paper.md"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A346/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-059",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "A weighted height bound and simultaneous congruences imply multiplicative dependence for sufficiently large moduli."
+    }
+  ],
+  "subjects": [
+    "Vanishing sums at roots of unity"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O032"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F032"
+  ],
+  "code": "articles/PC-ESP-01-A346/code/README.md",
+  "references_path": "articles/PC-ESP-01-A346/references.bib",
+  "proof": "articles/PC-ESP-01-A346/paper.md",
+  "pdf": "articles/PC-ESP-01-A346/article.pdf",
+  "tex": "articles/PC-ESP-01-A346/article.tex"
+}

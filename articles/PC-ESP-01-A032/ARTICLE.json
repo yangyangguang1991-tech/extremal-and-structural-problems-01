@@ -1,0 +1,58 @@
+{
+  "id": "PC-ESP-01-A032",
+  "title": "Balanced Steinhaus triangles at three odd primes",
+  "type": "Research note",
+  "summary": "A direct formula and finite certificates cover every admissible side modulo eleven, thirteen and seventeen. For seventeen, sixteen progressions with endpoint corrections cover all sides congruent to minus one.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Jonathan Chappelon. Balanced Steinhaus triangles",
+      "url": "https://arxiv.org/html/2508.05159v1#S3.Thm4",
+      "identifier": "2508.05159"
+    },
+    {
+      "name": "Jonathan Chappelon. Balanced Steinhaus triangles",
+      "url": "https://arxiv.org/html/2508.05159v1#S1"
+    },
+    {
+      "name": "Hanfeng Lin. Molluzzo's Problem for Finite Abelian Groups, Hexagon preprint and electronic supplement",
+      "url": "https://hexagonmath.org/pdf/2612.01894v1"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A027 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A027/paper.md"
+    },
+    {
+      "name": "Hanfeng Lin. Molluzzo's Problem for Finite Abelian Groups, electronic supplement, Lemma S1 and Theorem S4",
+      "url": "https://hexagonmath.org/pdf/2612.01894v1#page=71"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A032/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-009",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "A direct formula and finite certificates cover every admissible side modulo eleven, thirteen and seventeen. For seventeen, sixteen progressions with endpoint corrections cover all sides congruent to minus one."
+    }
+  ],
+  "subjects": [
+    "Balanced triangles over residue rings"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O006"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F006"
+  ],
+  "references_path": "articles/PC-ESP-01-A032/references.bib",
+  "proof": "articles/PC-ESP-01-A032/paper.md",
+  "pdf": "articles/PC-ESP-01-A032/article.pdf",
+  "tex": "articles/PC-ESP-01-A032/article.tex",
+  "code": "articles/PC-ESP-01-A032/code/README.md"
+}

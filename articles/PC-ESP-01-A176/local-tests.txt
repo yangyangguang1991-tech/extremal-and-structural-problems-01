@@ -1,0 +1,2 @@
+Graph masks 1024 accepted 132 cycle orbit 132
+Four survivors, three central scaled diagonals 1 2 1

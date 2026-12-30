@@ -1,0 +1,2 @@
+Median bracket, large-tail constant, 13 quantile brackets and 26 strict signs verified.
+Minimum exponential difference, rounded down in trillionths: 6027817833

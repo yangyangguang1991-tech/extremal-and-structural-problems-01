@@ -1,0 +1,6 @@
+geometry 8 comparisons passed
+products 8 comparisons passed
+local 9 comparisons passed
+segments 22 comparisons passed
+endpoint 19 comparisons passed
+linear 19 comparisons passed

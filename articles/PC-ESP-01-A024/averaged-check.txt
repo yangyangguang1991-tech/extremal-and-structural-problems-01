@@ -1,0 +1,5 @@
+Cosine lower, millionths 142448
+Moderate margin, billionths 204763 at cell 400
+Far margin, billionths 8371484
+Pointwise second derivative loss, upper millionths 2365448
+Local margin, billionths 980289

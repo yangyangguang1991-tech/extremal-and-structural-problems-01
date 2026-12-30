@@ -1,0 +1,5 @@
+A153: six remainders and two signed identities verified.
+Main interval, main beyond the strict earlier interval, additional: 1042613 223542 9145
+A154: prime 19 degree 4 contact conditions 34 leading coefficient 10
+A154: prime 29 degree 6 contact conditions 34 leading coefficient 8
+A154: prime 43 degree 9 contact conditions 34 leading coefficient 32

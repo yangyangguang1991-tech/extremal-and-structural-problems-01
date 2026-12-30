@@ -1,0 +1,66 @@
+{
+  "id": "PC-ESP-01-A124",
+  "title": "A two-matrix reformulation of Lee's question and a lower bound in dimension eight",
+  "type": "Research note",
+  "summary": "A single spectral inequality on two positive matrices recovers the unrestricted supremum. Finite chains give lower bounds at exponent 3/2.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Evidence Press. Sharp constants for sums of matrix moduli when 1 < p < 2",
+      "url": "https://evidencepress.org/releases/schatten-sum-of-moduli-constants/",
+      "identifier": "releases/schatten-sum-of-moduli-constants"
+    },
+    {
+      "name": "Quanyu Tang and Shu Zhang. Generalizing Lee's conjecture on the sum of absolute values of matrices",
+      "url": "https://arxiv.org/abs/2510.16846"
+    },
+    {
+      "name": "Jean-Christophe Bourin and Teng Zhang. Matrix Triangle Inequalities. Past, Present, and Future",
+      "url": "https://arxiv.org/pdf/2610.30538#page=17"
+    },
+    {
+      "name": "Hongsen Qiu. Sharp Quasi-Reverse Minkowski Inequality for Schatten Norms",
+      "url": "https://arxiv.org/abs/2608.17565"
+    },
+    {
+      "name": "Zhekai Pang. Counterexamples to a conjectured Schatten norm inequality",
+      "url": "https://arxiv.org/abs/2608.18112"
+    },
+    {
+      "name": "Zijian Zeng, Houde Liu and Kurunathan Ratnavelu. A counterexample to the Tang Zhang Schatten norm conjecture and sharp positive results",
+      "url": "https://arxiv.org/abs/2608.15558"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A125 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A125/paper.md"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A124/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-028",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "A single spectral inequality on two positive matrices recovers the unrestricted supremum. Finite chains give lower bounds at exponent 3/2."
+    }
+  ],
+  "subjects": [
+    "Sharp Schatten norm comparisons"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O016"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F016"
+  ],
+  "references_path": "articles/PC-ESP-01-A124/references.bib",
+  "proof": "articles/PC-ESP-01-A124/paper.md",
+  "pdf": "articles/PC-ESP-01-A124/article.pdf",
+  "tex": "articles/PC-ESP-01-A124/article.tex",
+  "code": "articles/PC-ESP-01-A124/code/README.md"
+}

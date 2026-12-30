@@ -1,0 +1,60 @@
+{
+  "id": "PC-ESP-01-A109",
+  "title": "Degree and type bounds for tables with an equal-sided base",
+  "type": "Research note",
+  "summary": "Three consecutive moduli compress the base circuit. Box replacement then gives degree and type bounds and an interval of heights requiring full type.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Francisco Santos and Bernd Sturmfels. Higher Lawrence configurations",
+      "url": "https://arxiv.org/abs/math/0209326",
+      "identifier": "arXiv math/0209326"
+    },
+    {
+      "name": "Shmuel Onn, Apostolos Thoma and Marius Vladoiu. Asymptotic behavior of Markov complexity",
+      "url": "https://doi.org/10.1016/j.jpaa.2023.107589",
+      "identifier": "DOI 10.1016/j.jpaa.2023.107589"
+    },
+    {
+      "name": "Xiyao Yu. A sharp local threshold for integer feasibility in three-way transportation polytopes (Optimization Online, Section 5, Lemma 5.1)",
+      "url": "https://optimization-online.org/wp-content/uploads/2026/10/local_threshold_preprint.pdf#page=14"
+    },
+    {
+      "name": "Anders Houlberg. The Markov degree of multiway tables with fixed line sums and fixed alphabet size, aiXiv preprint",
+      "url": "https://aixiv.online/abs/2612.07830"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A110 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A110/paper.md"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A109/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-025",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "Three consecutive moduli compress the base circuit. Box replacement then gives degree and type bounds and an interval of heights requiring full type."
+    }
+  ],
+  "subjects": [
+    "Integer fibers and polyhedral complexity"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Computer Science"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O013"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F013"
+  ],
+  "references_path": "articles/PC-ESP-01-A109/references.bib",
+  "proof": "articles/PC-ESP-01-A109/paper.md",
+  "pdf": "articles/PC-ESP-01-A109/article.pdf",
+  "tex": "articles/PC-ESP-01-A109/article.tex",
+  "code": "articles/PC-ESP-01-A109/code/README.md"
+}

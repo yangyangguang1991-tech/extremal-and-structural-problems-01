@@ -1,0 +1,97 @@
+{
+  "id": "PC-ESP-01-A184",
+  "title": "Nine parties and three losses in local dimensions three and four",
+  "type": "Research note",
+  "summary": "Three losses among nine parties require dimension three for ordinary resistance. For strong resistance dimensions three and four bound the answer.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Formal Conjectures. Open Quantum Problem 35, construction credited to Moritz Firsching and Goran Zuzic",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/OpenQuantumProblems/35.lean",
+      "identifier": "google-deepmind/formal-conjectures/blob/main/FormalConjectures/OpenQuantumProblems/35.lean"
+    },
+    {
+      "name": "Lars Eirik Danielsen. On the classification of Hermitian self-dual additive codes over GF(9) (arXiv 1106.2428)",
+      "url": "https://arxiv.org/pdf/1106.2428#page=6",
+      "identifier": "arXiv 1106.2428"
+    },
+    {
+      "name": "Wolfram Helwig. Absolutely Maximally Entangled Qudit Graph States (arXiv 1306.2879)",
+      "url": "https://arxiv.org/abs/1306.2879",
+      "identifier": "arXiv 1306.2879"
+    },
+    {
+      "name": "Wanchen Zhang, Zicheng Han, Fei Shi, Xiande Zhang. New constructions of multipartite entanglement resistant to particle loss (arXiv 2505.06567)",
+      "url": "https://arxiv.org/pdf/2505.06567#page=3"
+    },
+    {
+      "name": "Owidiusz Makuta, Błażej Kuzaka, Remigiusz Augusiak. Fully non-positive-partial-transpose genuinely entangled subspaces (arXiv 2203.16902)",
+      "url": "https://arxiv.org/pdf/2203.16902#page=4"
+    },
+    {
+      "name": "Formal Conjectures. Open Quantum Problem 35, construction credited to Moritz Firsching and Goran Zuzic",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/OpenQuantumProblems/35.lean#L784-L797"
+    },
+    {
+      "name": "Zicheng Han, Wanchen Zhang, Xiande Zhang. A five-qubit 1-resistant graph state and stabilizer marginal certificates (arXiv 2606.08561)",
+      "url": "https://arxiv.org/pdf/2606.08561#page=8"
+    },
+    {
+      "name": "Gonçalo M. Quinta, Rui André. Genuinely multipartite entangled qudits: one rule to link them all (arXiv 2610.33160)",
+      "url": "https://arxiv.org/pdf/2610.33160#page=7"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A185 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A185/paper.md"
+    },
+    {
+      "name": "Wanchen Zhang, Zicheng Han, Fei Shi, Xiande Zhang. New constructions of multipartite entanglement resistant to particle loss (arXiv 2505.06567)",
+      "url": "https://arxiv.org/html/2505.06567v1#S4",
+      "identifier": "2505.06567"
+    },
+    {
+      "name": "Lars Eirik Danielsen. Graph-Based Classification of Self-Dual Additive Codes over Finite Fields (arXiv 0801.3773)",
+      "url": "https://arxiv.org/pdf/0801.3773#page=14",
+      "identifier": "arXiv 0801.3773"
+    },
+    {
+      "name": "Owidiusz Makuta, Błażej Kuzaka, Remigiusz Augusiak. Fully non-positive-partial-transpose genuinely entangled subspaces (arXiv 2203.16902)",
+      "url": "https://arxiv.org/abs/2203.16902",
+      "identifier": "arXiv 2203.16902"
+    },
+    {
+      "name": "Zicheng Han, Wanchen Zhang, Xiande Zhang. A five-qubit 1-resistant graph state and stabilizer marginal certificates (arXiv 2606.08561)",
+      "url": "https://arxiv.org/abs/2606.08561",
+      "identifier": "arXiv 2606.08561"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A184/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-036",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "Three losses among nine parties require dimension three for ordinary resistance. For strong resistance dimensions three and four bound the answer."
+    }
+  ],
+  "subjects": [
+    "Robustness of multipartite entanglement"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O019"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F019"
+  ],
+  "code": "articles/PC-ESP-01-A184/code/README.md",
+  "references_path": "articles/PC-ESP-01-A184/references.bib",
+  "proof": "articles/PC-ESP-01-A184/paper.md",
+  "pdf": "articles/PC-ESP-01-A184/article.pdf",
+  "tex": "articles/PC-ESP-01-A184/article.tex"
+}

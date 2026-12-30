@@ -1,0 +1,74 @@
+{
+  "id": "PC-ESP-01-A271",
+  "title": "Local second moments of near extremizers for a spherical Sobolev inequality",
+  "type": "Research note",
+  "summary": "The squared local second moment is controlled by the square of the positive error and lower norm scales, including an inverse logarithm when n equals p squared and p is at least two.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Yuxuan Zhou and Wenming Zou. Sharp Sobolev inequalities on the sphere, optimal powers and remainder estimates",
+      "url": "https://arxiv.org/pdf/2611.41329#page=5",
+      "identifier": "arXiv 2611.41329"
+    },
+    {
+      "name": "Rupert L. Frank, Tianling Jin, Hua-Yang Wang and Jingang Xiong. Sharp Sobolev inequalities under first moment constraints",
+      "url": "https://arxiv.org/pdf/2610.20001#page=7",
+      "identifier": "arXiv 2610.20001"
+    },
+    {
+      "name": "Rupert L. Frank, Tianling Jin, Hua-Yang Wang and Jingang Xiong. Sharp Sobolev inequalities under first moment constraints",
+      "url": "https://arxiv.org/pdf/2610.20001#page=4",
+      "identifier": "arXiv 2610.20001"
+    },
+    {
+      "name": "Alessio Figalli and Yi Ru-Ya Zhang. Sharp gradient stability for the Sobolev inequality",
+      "url": "https://arxiv.org/pdf/2003.04037#page=2",
+      "identifier": "arXiv 2003.04037"
+    },
+    {
+      "name": "Yuxuan Zhou and Wenming Zou. Sharp Sobolev inequalities on the sphere, optimal powers and remainder estimates",
+      "url": "https://arxiv.org/pdf/2611.41329#page=29",
+      "identifier": "arXiv 2611.41329"
+    },
+    {
+      "name": "Alessio Figalli and Yi Ru-Ya Zhang. Sharp gradient stability for the Sobolev inequality",
+      "url": "https://arxiv.org/pdf/2003.04037#page=3"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A270 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A270/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A273 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A273/paper.md"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A271/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-051",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "The squared local second moment is controlled by the square of the positive error and lower norm scales, including an inverse logarithm when n equals p squared and p is at least two."
+    }
+  ],
+  "subjects": [
+    "Sharp inequalities on spheres"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O028"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F028"
+  ],
+  "references_path": "articles/PC-ESP-01-A271/references.bib",
+  "proof": "articles/PC-ESP-01-A271/paper.md",
+  "pdf": "articles/PC-ESP-01-A271/article.pdf",
+  "tex": "articles/PC-ESP-01-A271/article.tex",
+  "code": "articles/PC-ESP-01-A271/code/README.md"
+}

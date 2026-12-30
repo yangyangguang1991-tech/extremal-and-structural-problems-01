@@ -1,0 +1,72 @@
+{
+  "id": "PC-ESP-01-A134",
+  "title": "Centroid alignment of convex bodies, family size, selection rules and stability",
+  "type": "Research note",
+  "summary": "The number of bodies needed to approach Feldman's worst efficiency is the dimension. The argument gives explicit near-equality bounds, optimality of the centroid under direct rigid motions and a sharp functional limit.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "David Victor Feldman. Arranging convex bodies for maximum intersection volume. The sharp efficiency of centroid alignment",
+      "url": "https://arxiv.org/pdf/2608.04516#page=10",
+      "identifier": "arXiv 2608.04516"
+    },
+    {
+      "name": "David Victor Feldman. Arranging convex bodies for maximum intersection volume. The sharp efficiency of centroid alignment",
+      "url": "https://arxiv.org/pdf/2608.04516#page=2"
+    },
+    {
+      "name": "Matthieu Fradelizi. Sections of convex bodies through their centroid. Archiv der Mathematik 69, 515-522. DOI 10.1007/s000130050154",
+      "url": "https://perso.math.u-pem.fr/fradelizi.matthieu/pdf/sectionarxiv.pdf#page=2"
+    },
+    {
+      "name": "Adrien Saumard and Jon A. Wellner. Log-concavity and strong log-concavity. A review",
+      "url": "https://arxiv.org/pdf/1404.5886#page=13"
+    },
+    {
+      "name": "Matthieu Fradelizi, Mokshay Madiman and Liyao Wang. Optimal Concentration of Information Content For Log-Concave Densities",
+      "url": "https://arxiv.org/pdf/1508.04093#page=12"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A135 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A135/paper.md"
+    },
+    {
+      "name": "Adrien Saumard and Jon A. Wellner. Log-concavity and strong log-concavity, a review",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4847755/",
+      "identifier": "articles/PMC4847755"
+    },
+    {
+      "name": "Thomas Rothvoss. Asymptotic Convex Geometry. Lecture notes",
+      "url": "https://sites.math.washington.edu/~rothvoss/lecturenotes/AsymptoticConvexGeometry.pdf#page=192",
+      "identifier": "~rothvoss/lecturenotes/AsymptoticConvexGeometry.pdf"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A134/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-029",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "The number of bodies needed to approach Feldman's worst efficiency is the dimension. The argument gives explicit near-equality bounds, optimality of the centroid under direct rigid motions and a sharp functional limit."
+    }
+  ],
+  "subjects": [
+    "Translation of convex bodies"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O017"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F017"
+  ],
+  "references_path": "articles/PC-ESP-01-A134/references.bib",
+  "proof": "articles/PC-ESP-01-A134/paper.md",
+  "pdf": "articles/PC-ESP-01-A134/article.pdf",
+  "tex": "articles/PC-ESP-01-A134/article.tex",
+  "code": "articles/PC-ESP-01-A134/code/README.md"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "PC-ESP-01-A322",
+  "title": "Dirichlet L-values of matching parity at overlapping moduli",
+  "type": "Research note",
+  "summary": "A row permutation gives independence at matching integer arguments above one even with overlapping moduli, subject to distinct inflated characters.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Neelam Kandhil and Purusottam Rath. Around a question of Baker",
+      "url": "https://arxiv.org/pdf/2212.00358#page=7",
+      "identifier": "arXiv 2212.00358"
+    },
+    {
+      "name": "Sanoli Gun, Neelam Kandhil and Patrice Philippon. On linear independence of Dirichlet L values. Journal of Number Theory",
+      "url": "https://doi.org/10.1016/j.jnt.2022.09.016",
+      "identifier": "DOI 10.1016/j.jnt.2022.09.016"
+    },
+    {
+      "name": "Sanoli Gun, Neelam Kandhil and Patrice Philippon. On linear independence of Dirichlet L values",
+      "url": "https://arxiv.org/pdf/2212.00366#page=2",
+      "identifier": "arXiv 2212.00366"
+    },
+    {
+      "name": "Ludovic Mistiaen. Linear independence of values of Dirichlet L functions",
+      "url": "https://arxiv.org/pdf/2512.02612#page=1"
+    },
+    {
+      "name": "Neelam Kandhil and Purusottam Rath. Around a question of Baker",
+      "url": "https://arxiv.org/pdf/2212.00358#page=6"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A324 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A324/paper.md"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A322/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-057",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "A row permutation gives independence at matching integer arguments above one even with overlapping moduli, subject to distinct inflated characters."
+    }
+  ],
+  "subjects": [
+    "Independence of special values"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O030"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F030"
+  ],
+  "code": "articles/PC-ESP-01-A322/code/README.md",
+  "references_path": "articles/PC-ESP-01-A322/references.bib",
+  "proof": "articles/PC-ESP-01-A322/paper.md",
+  "pdf": "articles/PC-ESP-01-A322/article.pdf",
+  "tex": "articles/PC-ESP-01-A322/article.tex"
+}

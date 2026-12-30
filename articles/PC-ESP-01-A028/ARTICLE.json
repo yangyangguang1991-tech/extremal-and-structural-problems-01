@@ -1,0 +1,50 @@
+{
+  "id": "PC-ESP-01-A028",
+  "title": "An infinite class of balanced triangles modulo eight",
+  "type": "Research note",
+  "summary": "Three boundary strips correct a periodic tile for sides congruent to 32 modulo 48 at modulus eight.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Jonathan Chappelon. Balanced Steinhaus triangles",
+      "url": "https://arxiv.org/html/2508.05159v1#S1",
+      "identifier": "2508.05159"
+    },
+    {
+      "name": "Hanfeng Lin. Molluzzo's Problem for Finite Abelian Groups, Hexagon preprint and electronic supplement",
+      "url": "https://hexagonmath.org/pdf/2612.01894v1"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A029 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A029/paper.md"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A028/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-009",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "Three boundary strips correct a periodic tile for sides congruent to 32 modulo 48 at modulus eight."
+    }
+  ],
+  "subjects": [
+    "Balanced triangles over residue rings"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O006"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F006"
+  ],
+  "references_path": "articles/PC-ESP-01-A028/references.bib",
+  "proof": "articles/PC-ESP-01-A028/paper.md",
+  "pdf": "articles/PC-ESP-01-A028/article.pdf",
+  "tex": "articles/PC-ESP-01-A028/article.tex",
+  "code": "articles/PC-ESP-01-A028/code/README.md"
+}

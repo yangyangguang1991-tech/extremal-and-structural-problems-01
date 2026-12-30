@@ -1,0 +1,64 @@
+{
+  "id": "PC-ESP-01-A097",
+  "title": "Output majorization for three depolarizing channels in arbitrary local dimension",
+  "type": "Research note",
+  "summary": "Swap sectors give a three-site output comparison at high noise and negative contraction. Additional qubit eigenvalue bounds give the full parameter range for local ranks at most two.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Zhiwei Song, Xin Wang, Marco Tomamichel and Kun Fang. Approximate majorization and high-order capacity of quantum depolarizing channels",
+      "url": "https://arxiv.org/pdf/2609.37240#page=2",
+      "identifier": "arXiv 2609.37240"
+    },
+    {
+      "name": "Zhiwei Song and Lin Chen. A counterexample to the strong spin alignment conjecture",
+      "url": "https://arxiv.org/pdf/2603.25410#page=3",
+      "identifier": "arXiv 2603.25410"
+    },
+    {
+      "name": "Lluis Eriksson. Exact Depolarizing Channel Output Majorization and Three-Qubit Spin Alignment, preprint",
+      "url": "https://airr.science/papers/ARR-2026-154SP63TGV9F7VES/"
+    },
+    {
+      "name": "Zhiwei Song, Xin Wang, Marco Tomamichel and Kun Fang. Approximate majorization and high-order capacity of quantum depolarizing channels",
+      "url": "https://arxiv.org/pdf/2609.37240#page=18"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A098 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A098/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A099 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A099/paper.md"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A097/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-021",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "Swap sectors give a three-site output comparison at high noise and negative contraction. Additional qubit eigenvalue bounds give the full parameter range for local ranks at most two."
+    }
+  ],
+  "subjects": [
+    "Majorization and correlations of quantum states"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O012"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F012"
+  ],
+  "references_path": "articles/PC-ESP-01-A097/references.bib",
+  "proof": "articles/PC-ESP-01-A097/paper.md",
+  "pdf": "articles/PC-ESP-01-A097/article.pdf",
+  "tex": "articles/PC-ESP-01-A097/article.tex",
+  "code": "articles/PC-ESP-01-A097/code/README.md"
+}

@@ -1,0 +1,3 @@
+dimension 24 ring 12 vertices 11239412
+dimension 28 ring 15 vertices 168591345
+dimension 2048 ring 1024 digits 602

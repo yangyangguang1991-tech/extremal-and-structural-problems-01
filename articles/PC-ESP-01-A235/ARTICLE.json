@@ -1,0 +1,67 @@
+{
+  "id": "PC-ESP-01-A235",
+  "title": "Finite-part identities and uniform density of zeros in the nonconvex range",
+  "type": "Research note",
+  "summary": "A finite-part identity at each root controls the derivative and gives a two-sided comparison with a positive convolution. A positive translated kernel excludes unbounded gaps.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Ole Fredrik Brevig, Andres Chirre, Joaquim Ortega-Cerda and Kristian Seip. Point evaluation in Paley-Wiener spaces",
+      "url": "https://arxiv.org/pdf/2210.13922#page=4",
+      "identifier": "arXiv 2210.13922"
+    },
+    {
+      "name": "Joaquim Ortega-Cerda, Danylo Radchenko and Kristian Seip. Paley-Wiener extremals via conformal maps",
+      "url": "https://arxiv.org/pdf/2612.21879#page=3"
+    },
+    {
+      "name": "Joaquim Ortega-Cerda, Danylo Radchenko and Kristian Seip. Paley-Wiener extremals via conformal maps",
+      "url": "https://arxiv.org/pdf/2612.21879#page=4"
+    },
+    {
+      "name": "Ole Fredrik Brevig, Andres Chirre, Joaquim Ortega-Cerda and Kristian Seip. Point evaluation in Paley-Wiener spaces",
+      "url": "https://arxiv.org/pdf/2210.13922#page=50"
+    },
+    {
+      "name": "Ole Fredrik Brevig, Andres Chirre, Joaquim Ortega-Cerda and Kristian Seip. Point evaluation in Paley-Wiener spaces",
+      "url": "https://arxiv.org/pdf/2210.13922"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A234 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A234/paper.md"
+    },
+    {
+      "name": "Joaquim Ortega-Cerda. Some Fourier Extremal Problems, ICM lecture",
+      "url": "https://epubs.siam.org/doi/full/10.1137/25M1804261",
+      "identifier": "doi/full/10.1137/25M1804261"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A235/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-046",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "A finite-part identity at each root controls the derivative and gives a two-sided comparison with a positive convolution. A positive translated kernel excludes unbounded gaps."
+    }
+  ],
+  "subjects": [
+    "Real point evaluation in Paley-Wiener spaces"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O024"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F024"
+  ],
+  "references_path": "articles/PC-ESP-01-A235/references.bib",
+  "proof": "articles/PC-ESP-01-A235/paper.md",
+  "pdf": "articles/PC-ESP-01-A235/article.pdf",
+  "tex": "articles/PC-ESP-01-A235/article.tex",
+  "code": "articles/PC-ESP-01-A235/code/README.md"
+}

@@ -1,0 +1,74 @@
+{
+  "id": "PC-ESP-01-A331",
+  "title": "A classification of constant coverings by eight rational Beatty sets",
+  "type": "Research note",
+  "summary": "Six numerator orbits survive the preliminary search at eight sets. A sharper trigonometric bound excludes all five nonbinary orbits.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Ron Graham and Kevin O'Bryant. A discrete Fourier kernel and Fraenkel's tiling conjecture. Acta Arithmetica",
+      "url": "https://www.impan.pl/shop/en/publication/transaction/download/product/83355#page=5",
+      "identifier": "shop/en/publication/transaction/download/product/83355"
+    },
+    {
+      "name": "Ron Graham and Kevin O'Bryant. A discrete Fourier kernel and Fraenkel's tiling conjecture",
+      "url": "https://arxiv.org/pdf/math/0407306#page=7"
+    },
+    {
+      "name": "Ron Graham and Kevin O'Bryant. A discrete Fourier kernel and Fraenkel's tiling conjecture",
+      "url": "https://arxiv.org/pdf/math/0407306#page=21"
+    },
+    {
+      "name": "Hu Tan and Ying Zhang. A proof of Fraenkel's conjecture",
+      "url": "https://arxiv.org/pdf/2609.01570v2#page=2"
+    },
+    {
+      "name": "Ron Graham and Kevin O'Bryant. A discrete Fourier kernel and Fraenkel's tiling conjecture",
+      "url": "https://arxiv.org/pdf/math/0407306#page=19"
+    },
+    {
+      "name": "Ron Graham and Kevin O'Bryant. A discrete Fourier kernel and Fraenkel's tiling conjecture",
+      "url": "https://arxiv.org/pdf/math/0407306#page=3"
+    },
+    {
+      "name": "Ron Graham and Kevin O'Bryant. A discrete Fourier kernel and Fraenkel's tiling conjecture",
+      "url": "https://arxiv.org/pdf/math/0407306#page=13"
+    },
+    {
+      "name": "Ron Graham and Kevin O'Bryant. A discrete Fourier kernel and Fraenkel's tiling conjecture",
+      "url": "https://arxiv.org/pdf/math/0407306#page=20"
+    },
+    {
+      "name": "Ron Graham and Kevin O'Bryant. A discrete Fourier kernel and Fraenkel's tiling conjecture",
+      "url": "https://arxiv.org/pdf/math/0407306#page=24"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A331/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-058",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "Six numerator orbits survive the preliminary search at eight sets. A sharper trigonometric bound excludes all five nonbinary orbits."
+    }
+  ],
+  "subjects": [
+    "Uniform covers by rational Beatty sequences"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O031"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F031"
+  ],
+  "code": "articles/PC-ESP-01-A331/code/README.md",
+  "references_path": "articles/PC-ESP-01-A331/references.bib",
+  "proof": "articles/PC-ESP-01-A331/paper.md",
+  "pdf": "articles/PC-ESP-01-A331/article.pdf",
+  "tex": "articles/PC-ESP-01-A331/article.tex"
+}

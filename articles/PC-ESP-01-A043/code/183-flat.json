@@ -1,0 +1,9 @@
+{
+  "factor": "4311/2500",
+  "splits": 610,
+  "leaves": 611,
+  "depth": 17,
+  "plateau": 605,
+  "edge": 6,
+  "brute": 32
+}

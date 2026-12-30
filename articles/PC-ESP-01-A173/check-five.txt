@@ -1,0 +1,10 @@
+r 2 sufficient N 8 residues 2 differences 38
+r 3 sufficient N 15 residues 3 differences 99
+r 4 sufficient N 18 residues 3 differences 168
+r 5 sufficient N 38 residues 4 differences 340
+r 6 sufficient N 50 residues 4 differences 508
+r 7 sufficient N 112 residues 5 differences 885
+r 8 sufficient N 149 residues 5 differences 1220
+r 9 sufficient N 296 residues 6 differences 1926
+r 10 sufficient N 401 residues 6 differences 2514
+Verified constants and 7698 exact difference conditions.

@@ -1,0 +1,47 @@
+{
+  "id": "PC-ESP-01-A075",
+  "title": "An eight-dimensional obstruction to a fixed-frame relaxation",
+  "type": "Research note",
+  "summary": "An explicit rank-one assignment rules out one fixed-frame relaxation in dimension eight.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Open Quantum Problems. E27, computational-basis optimality of nonlocal stabilizer entropy",
+      "url": "https://openquantumproblems.com/p/E27",
+      "identifier": "p/E27"
+    },
+    {
+      "name": "Piotr Sierant. Spectral geometry of nonlocal stabilizer entropy",
+      "url": "https://arxiv.org/abs/2609.13106"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A075/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-014",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "An explicit rank-one assignment rules out one fixed-frame relaxation in dimension eight."
+    }
+  ],
+  "subjects": [
+    "Optimization of nonlocal stabilizer entropy"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O007"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F007"
+  ],
+  "code": "articles/PC-ESP-01-A075/code/README.md",
+  "references_path": "articles/PC-ESP-01-A075/references.bib",
+  "proof": "articles/PC-ESP-01-A075/paper.md",
+  "pdf": "articles/PC-ESP-01-A075/article.pdf",
+  "tex": "articles/PC-ESP-01-A075/article.tex"
+}

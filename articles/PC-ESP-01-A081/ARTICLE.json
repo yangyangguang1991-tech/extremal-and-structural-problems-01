@@ -1,0 +1,53 @@
+{
+  "id": "PC-ESP-01-A081",
+  "title": "Quintic first integrals and the possible root configurations",
+  "type": "Research note",
+  "summary": "A closed action identity rules out an active critical point for a quintic momentum integral and more generally for any odd degree.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Michael Bialy. On Periodic solutions for a reduction of Benney chain (arXiv 0804.2187)",
+      "url": "https://arxiv.org/abs/0804.2187",
+      "identifier": "arXiv 0804.2187"
+    },
+    {
+      "name": "Michael Bialy, Andrey Mironov. In search of periodic solutions for a reduction of the Benney chain (arXiv 1706.05175)",
+      "url": "https://arxiv.org/abs/1706.05175",
+      "identifier": "arXiv 1706.05175"
+    },
+    {
+      "name": "Bernhard Albach, Jean-François Barraud, Misha Bialy, Johanna Bimmermann, Ana Chávez Cáliz, Mihai Damian, Lina Deschamps, Umberto Hryniewicz, Vincent Humilière, Boris Khesin, Levin Maier, Agustin Moreno, Alexandru Oancea, Olga Paris-Romaskevich, Alfonso Sorrentino, Serge Tabachnikov. Open problems in billiards and quantitative symplectic geometry (arXiv 2602.12896)",
+      "url": "https://arxiv.org/pdf/2602.12896#page=2",
+      "identifier": "arXiv 2602.12896"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A081/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-017",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "A closed action identity rules out an active critical point for a quintic momentum integral and more generally for any odd degree."
+    }
+  ],
+  "subjects": [
+    "Integrability on a space-time torus"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O010"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F010"
+  ],
+  "references_path": "articles/PC-ESP-01-A081/references.bib",
+  "proof": "articles/PC-ESP-01-A081/paper.md",
+  "pdf": "articles/PC-ESP-01-A081/article.pdf",
+  "tex": "articles/PC-ESP-01-A081/article.tex",
+  "code": "articles/PC-ESP-01-A081/code/README.md"
+}

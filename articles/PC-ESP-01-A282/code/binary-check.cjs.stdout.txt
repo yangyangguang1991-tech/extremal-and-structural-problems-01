@@ -1,0 +1,18 @@
+CR row group 2 squared upper numerator 311296183
+CR row group 3 squared upper numerator 298605716
+CR row group 4 squared upper numerator 291575565
+CR row group 5 squared upper numerator 287239072
+CR row group 6 squared upper numerator 284315637
+CR row group 7 squared upper numerator 282215212
+CR row group 8 squared upper numerator 310460436
+D >=3 coefficient 273/1000 leaves 1606 max depth 10
+D >=4 coefficient 283/1000 leaves 1768 max depth 10
+D >=5 coefficient 289/1000 leaves 1654 max depth 10
+D >=6 coefficient 293/1000 leaves 1252 max depth 9
+D >=8 coefficient 298/1000 leaves 955 max depth 9
+D >=10 coefficient 301/1000 leaves 700 max depth 8
+D >=15 coefficient 305/1000 leaves 592 max depth 8
+D >=20 coefficient 308/1000 leaves 2392 max depth 10
+D >=30 coefficient 310/1000 leaves 1294 max depth 9
+D >=80 coefficient 313/1000 leaves 2098 max depth 10
+PASS

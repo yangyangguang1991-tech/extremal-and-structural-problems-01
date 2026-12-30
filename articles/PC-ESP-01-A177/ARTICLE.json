@@ -1,0 +1,74 @@
+{
+  "id": "PC-ESP-01-A177",
+  "title": "Six surviving qubits and restrictions on symmetric pure states",
+  "type": "Research note",
+  "summary": "Six survivors can retain genuine entanglement with all five-site marginals separable at every size from twelve upward. A partial-transpose obstruction makes this sharp under symmetry.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Wanchen Zhang, Zicheng Han, Fei Shi, Xiande Zhang. New constructions of multipartite entanglement resistant to particle loss (arXiv 2505.06567)",
+      "url": "https://arxiv.org/pdf/2505.06567#page=3",
+      "identifier": "arXiv 2505.06567"
+    },
+    {
+      "name": "Gonçalo M. Quinta, Rui André. Genuinely multipartite entangled qudits: one rule to link them all (arXiv 2610.33160)",
+      "url": "https://arxiv.org/pdf/2610.33160#page=6",
+      "identifier": "arXiv 2610.33160"
+    },
+    {
+      "name": "Antoine Neven, John Martin, Thierry Bastin. Entanglement robustness against particle loss in multiqubit systems (arXiv 1809.00622)",
+      "url": "https://arxiv.org/abs/1809.00622",
+      "identifier": "arXiv 1809.00622"
+    },
+    {
+      "name": "B. Kraus, J. I. Cirac, S. Karnas and M. Lewenstein. Separability in 2xN composite quantum systems",
+      "url": "https://arxiv.org/abs/quant-ph/9912010"
+    },
+    {
+      "name": "R. Augusiak, J. Tura, J. Samsonowicz, M. Lewenstein. Entangled symmetric states of N qubits with all positive partial transpositions (arXiv 1206.3088)",
+      "url": "https://arxiv.org/abs/1206.3088"
+    },
+    {
+      "name": "Gonçalo M. Quinta, Rui André. Genuinely multipartite entangled qudits: one rule to link them all (arXiv 2610.33160)",
+      "url": "https://arxiv.org/pdf/2610.33160#page=7"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A187 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A187/paper.md"
+    },
+    {
+      "name": "Wanchen Zhang, Zicheng Han, Fei Shi, Xiande Zhang. New constructions of multipartite entanglement resistant to particle loss (arXiv 2505.06567)",
+      "url": "https://arxiv.org/html/2505.06567v1",
+      "identifier": "2505.06567"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A177/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-036",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "Six survivors can retain genuine entanglement with all five-site marginals separable at every size from twelve upward. A partial-transpose obstruction makes this sharp under symmetry."
+    }
+  ],
+  "subjects": [
+    "Robustness of multipartite entanglement"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O019"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F019"
+  ],
+  "references_path": "articles/PC-ESP-01-A177/references.bib",
+  "proof": "articles/PC-ESP-01-A177/paper.md",
+  "pdf": "articles/PC-ESP-01-A177/article.pdf",
+  "tex": "articles/PC-ESP-01-A177/article.tex",
+  "code": "articles/PC-ESP-01-A177/code/README.md"
+}

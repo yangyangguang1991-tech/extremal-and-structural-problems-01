@@ -1,0 +1,72 @@
+{
+  "id": "PC-ESP-01-A246",
+  "title": "Cosine families of elegant joint measurements on odd numbers of qubits",
+  "type": "Research note",
+  "summary": "An explicit selector gives the cosine family on every odd number of qubits at least five. The endpoint level is minimal among all real straight paths with that law. The local phase dimension is determined for all sizes at least four.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Jef Pauwels and Nicolas Gisin. Tunable families of multiqubit elegant joint measurements",
+      "url": "https://doi.org/10.1103/z4gv-ppkv",
+      "identifier": "DOI 10.1103/z4gv-ppkv"
+    },
+    {
+      "name": "Jef Pauwels and Nicolas Gisin. Tunable families of multiqubit elegant joint measurements",
+      "url": "https://arxiv.org/pdf/2607.16020v2#page=5",
+      "identifier": "arXiv 2607.16020v2"
+    },
+    {
+      "name": "Jef Pauwels and Nicolas Gisin. Tunable families of multiqubit elegant joint measurements",
+      "url": "https://arxiv.org/pdf/2607.16020v2#page=6",
+      "identifier": "arXiv 2607.16020v2"
+    },
+    {
+      "name": "Jef Pauwels and Nicolas Gisin. Tunable families of multiqubit elegant joint measurements",
+      "url": "https://arxiv.org/pdf/2607.16020v2#page=2",
+      "identifier": "arXiv 2607.16020v2"
+    },
+    {
+      "name": "Jef Pauwels and Nicolas Gisin. The Multiqubit Elegant Joint Measurement",
+      "url": "https://doi.org/10.1103/hm9n-mkb3",
+      "identifier": "DOI 10.1103/hm9n-mkb3"
+    },
+    {
+      "name": "Jef Pauwels, Cyril Branciard, Alejandro Pozas-Kerstjens and Nicolas Gisin. Symmetric Localizable Multipartite Quantum Measurements from Pauli Orbits",
+      "url": "https://doi.org/10.1103/ltz4-vx18",
+      "identifier": "DOI 10.1103/ltz4-vx18"
+    },
+    {
+      "name": "Shawn X. Cui, Daniel Gottesman and Anirudh Krishna. Diagonal gates in the Clifford hierarchy",
+      "url": "https://arxiv.org/abs/1608.06596"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A246/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-047",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "An explicit selector gives the cosine family on every odd number of qubits at least five. The endpoint level is minimal among all real straight paths with that law. The local phase dimension is determined for all sizes at least four."
+    }
+  ],
+  "subjects": [
+    "Elegant joint measurements"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O025"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F025"
+  ],
+  "code": "articles/PC-ESP-01-A246/code/README.md",
+  "references_path": "articles/PC-ESP-01-A246/references.bib",
+  "proof": "articles/PC-ESP-01-A246/paper.md",
+  "pdf": "articles/PC-ESP-01-A246/article.pdf",
+  "tex": "articles/PC-ESP-01-A246/article.tex"
+}

@@ -1,0 +1,13 @@
+OK squared coefficients
+OK weighted variance
+OK cubic change
+OK weighted second moment
+OK coordinate coercivity
+OK median square
+OK skewness coefficient
+OK two losses
+OK shifted mean
+OK conditional projection
+OK radial log derivative
+OK matrix projection
+157E PASS 12 identities

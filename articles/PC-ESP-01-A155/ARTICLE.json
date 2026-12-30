@@ -1,0 +1,75 @@
+{
+  "id": "PC-ESP-01-A155",
+  "title": "A divisibility interval for ideal Prouhet-Tarry-Escott constants from plane curve bounds",
+  "type": "Research note",
+  "summary": "A curve point count and a moment congruence give an endpoint 1 + n times rho/(rho - 1), where rho is the positive root of 8x^2 - 31x - 17. A separate program checks the narrow extra interval.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Elmer Rees and Christopher Smyth. On the constant in the Tarry-Escott problem. Lecture Notes in Mathematics 1415, 196-208",
+      "url": "https://doi.org/10.1007/BFb0084888",
+      "identifier": "DOI 10.1007/BFb0084888"
+    },
+    {
+      "name": "Don Coppersmith, Michael J. Mossinghoff, Danny Scheinerman and Jeffrey M. VanderKam. Ideal solutions in the Prouhet-Tarry-Escott problem",
+      "url": "https://arxiv.org/pdf/2304.11254#page=5",
+      "identifier": "arXiv 2304.11254"
+    },
+    {
+      "name": "Matthew L. Carlin and Jose Felipe Voloch. Plane curves with many points over finite fields",
+      "url": "https://web.ma.utexas.edu/users/voloch/Preprints/carlin.pdf#page=1",
+      "identifier": "users/voloch/Preprints/carlin.pdf"
+    },
+    {
+      "name": "Timothy Caley. The Prouhet-Tarry-Escott problem. University of Waterloo doctoral thesis",
+      "url": "https://dspacemainprd01.lib.uwaterloo.ca/server/api/core/bitstreams/15979d95-3eb1-42e3-8101-ef89e4e9bbbe/content#page=35",
+      "identifier": "server/api/core/bitstreams/15979d95-3eb1-42e3-8101-ef89e4e9bbbe/content"
+    },
+    {
+      "name": "Michael J. Mossinghoff. Ideal solutions in the Prouhet-Tarry-Escott problem over the Eisenstein integers",
+      "url": "https://arxiv.org/pdf/2612.08505#page=4",
+      "identifier": "arXiv 2612.08505"
+    },
+    {
+      "name": "David Niedbala Giraudin. A Chebyshev bound for the constant in the Prouhet-Tarry-Escott problem",
+      "url": "https://hexagonmath.org/pdf/2611.00618v1",
+      "identifier": "pdf/2611.00618v1"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A153 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A153/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A154 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A154/paper.md"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A155/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-032",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "A curve point count and a moment congruence give an endpoint 1 + n times rho/(rho - 1), where rho is the positive root of 8x^2 - 31x - 17. A separate program checks the narrow extra interval."
+    }
+  ],
+  "subjects": [
+    "Ideal solutions of equal power sums"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O002"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F002"
+  ],
+  "references_path": "articles/PC-ESP-01-A155/references.bib",
+  "proof": "articles/PC-ESP-01-A155/paper.md",
+  "pdf": "articles/PC-ESP-01-A155/article.pdf",
+  "tex": "articles/PC-ESP-01-A155/article.tex",
+  "code": "articles/PC-ESP-01-A155/code/README.md"
+}

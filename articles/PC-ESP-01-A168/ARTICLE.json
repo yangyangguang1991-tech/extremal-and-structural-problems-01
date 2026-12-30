@@ -1,0 +1,101 @@
+{
+  "id": "PC-ESP-01-A168",
+  "title": "Contact with tangent hyperplanes and a superlinear range for power sums",
+  "type": "Research note",
+  "summary": "Using the degree bound at each intermediate dimension gives an explicit test and permits a range of extra summands of order r log r divided by four log log r.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Trevor D. Wooley. Paucity problems and some relatives of Vinogradov's mean value theorem",
+      "url": "https://arxiv.org/pdf/2107.12238#page=1"
+    },
+    {
+      "name": "Morley Davidson and Trevor D. Wooley. Bombieri-Lang and the main conjecture for systems of diagonal equations",
+      "url": "https://hexagonmath.org/pdf/2612.01303v1#page=2"
+    },
+    {
+      "name": "Per Salberger and Trevor D. Wooley. Rational points on complete intersections of higher degree, and mean values of Weyl sums",
+      "url": "https://www.math.purdue.edu/~twooley/publ/hyperqdb.pdf#page=3"
+    },
+    {
+      "name": "Andrew V. Sutherland. Verification report for Vojta's conjecture and strong Bombieri-Lang",
+      "url": "https://math.mit.edu/~drew/vojta/"
+    },
+    {
+      "name": "Julia Brandes and Trevor D. Wooley. Structure and paucity in affine diagonal systems, I",
+      "url": "https://arxiv.org/pdf/2602.02911#page=1"
+    },
+    {
+      "name": "Spyridon Dendrinos, Kevin Hughes and Marco Vitturi. Some subcritical estimates for the lp-improving problem for discrete curves",
+      "url": "https://arxiv.org/pdf/2012.06247#page=2"
+    },
+    {
+      "name": "Jacob Glidewell. lp-improving for discrete fractional integrals and averages on the moment curve",
+      "url": "https://arxiv.org/pdf/2611.23137#page=2"
+    },
+    {
+      "name": "Wouter Castryck, Raf Cluckers, Philip Dittmann and Kien Huu Nguyen. The dimension growth conjecture, polynomial in the degree and without logarithmic factors",
+      "url": "https://arxiv.org/pdf/1904.13109#page=17"
+    },
+    {
+      "name": "Aurelien Galateau and Cesar Martinez. A bound for the torsion on subvarieties of abelian varieties",
+      "url": "https://arxiv.org/pdf/1710.04577#page=6"
+    },
+    {
+      "name": "Marc Chardin and Patrice Philippon. Regularity and interpolation. Section 4",
+      "url": "https://webusers.imj-prg.fr/~marc.chardin/publications/textes/11.RI.pdf#page=6"
+    },
+    {
+      "name": "Luca Dehennin. Improved, sublinear projective Schwartz-Zippel and (sub)quadratic dimension growth bounds in arbitrary codimension",
+      "url": "https://arxiv.org/pdf/2602.23942#page=6"
+    },
+    {
+      "name": "Gal Binyamini, Raf Cluckers and Fumiharu Kato. Sharp bounds for the number of rational points on algebraic curves and dimension growth, over all global fields",
+      "url": "https://arxiv.org/pdf/2401.03982#page=5"
+    },
+    {
+      "name": "Per Salberger and Trevor D. Wooley. Rational points on complete intersections of higher degree, and mean values of Weyl sums",
+      "url": "https://www.math.purdue.edu/~twooley/publ/hyperqdb.pdf#page=9"
+    },
+    {
+      "name": "Wouter Castryck, Raf Cluckers, Philip Dittmann and Kien Huu Nguyen. The dimension growth conjecture, polynomial in the degree and without logarithmic factors",
+      "url": "https://arxiv.org/pdf/1904.13109#page=10"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A167 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A167/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A169 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A169/paper.md"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A168/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-034",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "Using the degree bound at each intermediate dimension gives an explicit test and permits a range of extra summands of order r log r divided by four log log r."
+    }
+  ],
+  "subjects": [
+    "Diagonal asymptotics in systems of powers"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O004"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F004"
+  ],
+  "proof": "articles/PC-ESP-01-A168/paper.md",
+  "pdf": "articles/PC-ESP-01-A168/article.pdf",
+  "tex": "articles/PC-ESP-01-A168/article.tex",
+  "code": "articles/PC-ESP-01-A168/code/README.md",
+  "references_path": "articles/PC-ESP-01-A168/references.bib"
+}

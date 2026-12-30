@@ -1,0 +1,12 @@
+{
+  "program": "187-pairs-generate.cjs",
+  "args": [],
+  "runtime": "v24.12.0",
+  "exit": 0,
+  "script_sha256": "21c959f9784e3bc58653967810872cd6d26084891789e3e5901bfaadfb589780",
+  "stdout_sha256": "a701c2fd11153c097eafa5061fe45f9d7001a14cecea638c961f3c479161a773",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "comparison": "saved output",
+  "observation": "one run",
+  "seconds": 2.81
+}

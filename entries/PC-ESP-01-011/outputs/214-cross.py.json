@@ -1,0 +1,12 @@
+{
+  "program": "214-cross.py",
+  "args": [],
+  "runtime": "3.11.9",
+  "exit": 0,
+  "script_sha256": "f1c0988fc3870481447387a612b494fb0d213ea67169b414f248b70b79223369",
+  "stdout_sha256": "12b2f1209469857ec30f7896f09fbf31e7c936928af76847ae130b9b207683bb",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "comparison": "pre-existing JSON",
+  "observation": "one run",
+  "seconds": 0.59
+}

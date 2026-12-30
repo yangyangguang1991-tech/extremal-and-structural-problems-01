@@ -1,0 +1,4 @@
+Map bounds and first-zero gap verified.
+Taylor, clipping and logarithmic bounds verified.
+Radius exceeds 10^-219 on 53/50 through 11/10
+Radius exceeds 10^-219 on 11/10 through 1963/1000

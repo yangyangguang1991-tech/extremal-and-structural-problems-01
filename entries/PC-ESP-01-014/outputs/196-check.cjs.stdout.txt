@@ -1,0 +1,29 @@
+{
+  "dimension": 8,
+  "nonzero": 22,
+  "scalar": 280,
+  "occupation": 128,
+  "timesFourNormalizedTraceSquareDifference": {
+    "0": -28,
+    "2": 8,
+    "-2": 8
+  },
+  "atS2": {
+    "delta": "65536",
+    "twiceEigenvalues": [
+      "8224",
+      "2304",
+      "2304",
+      "384",
+      "384",
+      "1024",
+      "1024",
+      "1024"
+    ],
+    "differenceOfZ": "393216",
+    "Q": 2,
+    "maxQ": 1,
+    "rotatedTriple013LowerBound": "3/2",
+    "maxTriple": 1
+  }
+}

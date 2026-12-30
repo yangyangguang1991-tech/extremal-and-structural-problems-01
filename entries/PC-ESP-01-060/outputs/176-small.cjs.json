@@ -1,0 +1,12 @@
+{
+  "program": "176-small.cjs",
+  "args": [],
+  "runtime": "v24.12.0",
+  "exit": 0,
+  "script_sha256": "896233c44e084bf459906fd45407e58fc417fb714c7de676345b55a1dfdd6459",
+  "stdout_sha256": "0a18f8845afc21fed86170d2b60d318737adf96348e05d074ed4906bfd51aac1",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "comparison": "pre-existing JSON",
+  "observation": "one run",
+  "seconds": 11.67
+}

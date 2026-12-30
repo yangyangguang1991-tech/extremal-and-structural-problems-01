@@ -1,0 +1,7 @@
+Green 47/50 1 63 least margin in billionths 91559 at 7/10
+Green 1 26/25 40 least margin in billionths 346 at 3/4
+Green 26/25 53/50 18 least margin in billionths 13949 at 81/100
+Projection 47/50 1 277 least margin in billionths 570443 at 111/200
+Projection 1 26/25 300 least margin in billionths 1668388 at 249/400
+Projection 26/25 53/50 322 least margin in billionths 474807 at 67/100
+All paired-zero comparisons passed.

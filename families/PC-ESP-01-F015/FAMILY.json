@@ -1,0 +1,94 @@
+{
+  "id": "PC-ESP-01-F015",
+  "title": "Ferromagnetic graph covers",
+  "summary": "This family groups questions concerning the first Lee-Yang zero and rooted cumulants. Keep track of the number of sheets, repeated marks, connectedness and zero-free angle. Rooted inequalities and phase bounds are stronger assertions than comparing a single zero.",
+  "type": "Problem family",
+  "sources": [
+    {
+      "name": "Yusuke Watanabe. A Covering Conjecture for the First Lee-Yang Zero of the Ferromagnetic Ising Model",
+      "url": "https://arxiv.org/pdf/2612.02542",
+      "identifier": "arXiv 2612.02542"
+    },
+    {
+      "name": "Yusuke Watanabe. A Covering Conjecture for the First Lee-Yang Zero of the Ferromagnetic Ising Model",
+      "url": "https://arxiv.org/pdf/2612.02542#page=128"
+    },
+    {
+      "name": "Yusuke Watanabe. A Covering Conjecture for the First Lee-Yang Zero of the Ferromagnetic Ising Model",
+      "url": "https://arxiv.org/pdf/2612.02542#page=131"
+    },
+    {
+      "name": "Federico Camia, Jianping Jiang and Charles M. Newman. Monotonicity of Ursell functions in the Ising model",
+      "url": "https://arxiv.org/pdf/2207.12247"
+    },
+    {
+      "name": "Federico Camia, Jianping Jiang and Charles M. Newman. Erratum to Monotonicity of Ursell functions in the Ising model",
+      "url": "https://arxiv.org/pdf/2611.09151"
+    },
+    {
+      "name": "Yusuke Watanabe. A Covering Conjecture for the First Lee-Yang Zero of the Ferromagnetic Ising Model",
+      "url": "https://arxiv.org/pdf/2612.02542#page=16"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A121 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A121/paper.md"
+    },
+    {
+      "name": "Federico Camia, Jianping Jiang and Charles M. Newman. Monotonicity of Ursell functions in the Ising model",
+      "url": "https://arxiv.org/abs/2207.12247",
+      "identifier": "arXiv 2207.12247"
+    },
+    {
+      "name": "Yusuke Watanabe. A Covering Conjecture for the First Lee-Yang Zero of the Ferromagnetic Ising Model",
+      "url": "https://arxiv.org/pdf/2612.02542#page=25"
+    },
+    {
+      "name": "Yusuke Watanabe. A Covering Conjecture for the First Lee-Yang Zero of the Ferromagnetic Ising Model",
+      "url": "https://arxiv.org/pdf/2612.02542#page=17"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A117 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A117/paper.md"
+    },
+    {
+      "name": "Yusuke Watanabe. A Covering Conjecture for the First Lee-Yang Zero of the Ferromagnetic Ising Model",
+      "url": "https://arxiv.org/pdf/2612.02542#page=79"
+    },
+    {
+      "name": "Scott Schubr. First Lee-Yang zeros of three-sheeted covers of K3,4 with five coupling parameters. Luminary Research Archive, edition 2",
+      "url": "https://research.luminaryoddities.org/LO-2026-0437/v/2"
+    },
+    {
+      "name": "Yusuke Watanabe. A Covering Conjecture for the First Lee-Yang Zero of the Ferromagnetic Ising Model",
+      "url": "https://arxiv.org/pdf/2612.02542#page=70"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A118 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A118/paper.md"
+    },
+    {
+      "name": "Yusuke Watanabe. A Covering Conjecture for the First Lee-Yang Zero of the Ferromagnetic Ising Model",
+      "url": "https://arxiv.org/abs/2612.02542",
+      "identifier": "arXiv 2612.02542"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A122 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A122/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A120 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A120/paper.md"
+    }
+  ],
+  "path": "families/PC-ESP-01-F015/README.md",
+  "subjects": [
+    "Ferromagnetic graph covers"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O015"
+  ]
+}

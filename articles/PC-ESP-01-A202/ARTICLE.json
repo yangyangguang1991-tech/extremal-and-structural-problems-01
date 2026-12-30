@@ -1,0 +1,64 @@
+{
+  "id": "PC-ESP-01-A202",
+  "title": "Local repairs for a ternary obstruction and randomized symbol deletion",
+  "type": "Research note",
+  "summary": "A reserve symbol in each column repairs isolated obstructions for triple agreements. The proof treats draws without replacement and the possible dependence on reserves.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Alexandrova, Boyvalenkov and Sali. New lower and upper bounds on Armstrong codes, text rendering",
+      "url": "https://www.researchgate.net/publication/350091029_New_lower_and_upper_bounds_on_Armstrong_codes",
+      "identifier": "publication/350091029_New_lower_and_upper_bounds_on_Armstrong_codes"
+    },
+    {
+      "name": "Zeev Rudnick. Lecture notes on primes in fixed progressions",
+      "url": "https://www.math.tau.ac.il/~rudnick/courses/sieves2015/fixed%20progressions.pdf#page=2",
+      "identifier": "~rudnick/courses/sieves2015/fixed%20progressions.pdf"
+    },
+    {
+      "name": "Y. M. Chee, H. Zhang and X. Zhang. Complexity of Dependences in Bounded Domains, Armstrong Codes, and Generalizations, Theorem 3 and Proposition 6",
+      "url": "https://ymchee66.github.io/home/PDF/armstrongjournal.pdf"
+    },
+    {
+      "name": "Alexandrova, Boyvalenkov and Sali. New lower and upper bounds on Armstrong codes",
+      "url": "https://doi.org/10.1109/ACCT51235.2020.9383381"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A201 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A201/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A199 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A199/paper.md"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A202/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-038",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "A reserve symbol in each column repairs isolated obstructions for triple agreements. The proof treats draws without replacement and the possible dependence on reserves."
+    }
+  ],
+  "subjects": [
+    "Combinatorial designs and attribute dependence"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Computer Science"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O020"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F020"
+  ],
+  "references_path": "articles/PC-ESP-01-A202/references.bib",
+  "proof": "articles/PC-ESP-01-A202/paper.md",
+  "pdf": "articles/PC-ESP-01-A202/article.pdf",
+  "tex": "articles/PC-ESP-01-A202/article.tex",
+  "code": "articles/PC-ESP-01-A202/code/README.md"
+}

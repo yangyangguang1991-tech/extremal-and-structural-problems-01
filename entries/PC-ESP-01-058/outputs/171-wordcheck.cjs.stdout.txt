@@ -1,0 +1,8 @@
+{
+  "groups": 1162,
+  "checked": 260725,
+  "necklaces": 111300,
+  "chordFree": 759363,
+  "tried": 1048117,
+  "periods": 902
+}

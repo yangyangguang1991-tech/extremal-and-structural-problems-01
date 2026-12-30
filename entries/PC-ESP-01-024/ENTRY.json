@@ -1,0 +1,68 @@
+{
+  "id": "PC-ESP-01-024",
+  "title": "Universality with binary margins",
+  "type": "Question",
+  "summary": "Can every rational polytope be represented using a three-way transportation polytope with all prescribed line sums zero or one? What changes with only three layers?",
+  "origin": "Reformulation",
+  "status": "Proof proposed",
+  "verification": [
+    "Proof Proposed",
+    "Exact Computational Evidence"
+  ],
+  "sources": [
+    {
+      "name": "Xiyao Yu. A sharp local threshold for integer feasibility in three-way transportation polytopes",
+      "url": "https://optimization-online.org/wp-content/uploads/2026/10/local_threshold_preprint.pdf#page=22",
+      "identifier": "wp-content/uploads/2026/10/local_threshold_preprint.pdf"
+    },
+    {
+      "name": "Jesus De Loera and Shmuel Onn. All linear and integer programs are slim three-way transportation programs",
+      "url": "https://www.math.ucdavis.edu/~deloera/RECENT_WORK/universality.pdf",
+      "identifier": "~deloera/RECENT_WORK/universality.pdf"
+    },
+    {
+      "name": "Andrew Newman. Small simplicial complexes with prescribed torsion in homology",
+      "url": "https://arxiv.org/abs/1707.09271",
+      "identifier": "arXiv 1707.09271"
+    },
+    {
+      "name": "Jesus De Loera and Shmuel Onn. All linear and integer programs are slim three-way transportation programs",
+      "url": "https://www.math.ucdavis.edu/~deloera/RECENT_WORK/universality.pdf#page=2"
+    },
+    {
+      "name": "Xiyao Yu. A sharp local threshold for integer feasibility in three-way transportation polytopes",
+      "url": "https://optimization-online.org/wp-content/uploads/2026/10/local_threshold_preprint.pdf#page=3"
+    },
+    {
+      "name": "Xiyao Yu. A sharp local threshold for integer feasibility in three-way transportation polytopes",
+      "url": "https://optimization-online.org/wp-content/uploads/2026/10/local_threshold_preprint.pdf#page=20"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A104 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A104/paper.md"
+    },
+    {
+      "name": "Xiyao Yu. A sharp local threshold for integer feasibility in three-way transportation polytopes. Optimization Online",
+      "url": "https://optimization-online.org/2026/10/a-sharp-local-threshold-for-integer-feasibility-in-three-way-transportation-polytopes/",
+      "identifier": "2026/10/a-sharp-local-threshold-for-integer-feasibility-in-three-way-transportation-polytopes"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A103 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A103/paper.md"
+    }
+  ],
+  "path": "entries/PC-ESP-01-024/README.md",
+  "subjects": [
+    "Integer fibers and polyhedral complexity"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Computer Science"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O013"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F013"
+  ]
+}

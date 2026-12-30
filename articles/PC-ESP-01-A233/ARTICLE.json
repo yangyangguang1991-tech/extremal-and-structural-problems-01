@@ -1,0 +1,64 @@
+{
+  "id": "PC-ESP-01-A233",
+  "title": "A direct first variation and conformal uniqueness for power weights",
+  "type": "Research note",
+  "summary": "A direct complex variation gives a differential identity for real power weights. Disk Blaschke factors control variation before any zero separation is known. The normalized conformal domain proves uniqueness.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Ole Fredrik Brevig, Andres Chirre, Joaquim Ortega-Cerda and Kristian Seip. Point evaluation in Paley-Wiener spaces",
+      "url": "https://arxiv.org/pdf/2210.13922#page=1",
+      "identifier": "arXiv 2210.13922"
+    },
+    {
+      "name": "Ole Fredrik Brevig, Andres Chirre, Joaquim Ortega-Cerda and Kristian Seip. Point evaluation in Paley-Wiener spaces",
+      "url": "https://arxiv.org/pdf/2210.13922#page=4",
+      "identifier": "arXiv 2210.13922"
+    },
+    {
+      "name": "Joaquim Ortega-Cerda, Danylo Radchenko and Kristian Seip. Paley-Wiener extremals via conformal maps",
+      "url": "https://arxiv.org/pdf/2612.21879#page=2"
+    },
+    {
+      "name": "Joaquim Ortega-Cerda, Danylo Radchenko and Kristian Seip. Paley-Wiener extremals via conformal maps",
+      "url": "https://arxiv.org/pdf/2612.21879#page=7"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A230 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A230/paper.md"
+    },
+    {
+      "name": "Andriy Bondarenko, Joaquim Ortega-Cerda and Kristian Seip. The zeros of point evaluation extremals in Paley-Wiener spaces",
+      "url": "https://arxiv.org/pdf/2610.19132#page=3",
+      "identifier": "arXiv 2610.19132"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A233/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-045",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "A direct complex variation gives a differential identity for real power weights. Disk Blaschke factors control variation before any zero separation is known. The normalized conformal domain proves uniqueness."
+    }
+  ],
+  "subjects": [
+    "Real point evaluation in Paley-Wiener spaces"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O024"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F024"
+  ],
+  "references_path": "articles/PC-ESP-01-A233/references.bib",
+  "proof": "articles/PC-ESP-01-A233/paper.md",
+  "pdf": "articles/PC-ESP-01-A233/article.pdf",
+  "tex": "articles/PC-ESP-01-A233/article.tex",
+  "code": "articles/PC-ESP-01-A233/code/README.md"
+}

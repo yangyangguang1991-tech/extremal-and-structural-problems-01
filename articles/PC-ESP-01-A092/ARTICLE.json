@@ -1,0 +1,50 @@
+{
+  "id": "PC-ESP-01-A092",
+  "title": "The diagonal case in the two-color Schur argument",
+  "type": "Research note",
+  "summary": "A direct search tests the two-color weak Schur thresholds from eight through twelve summands. The general proof is included for independent use.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "OEIS A365190. The weak Schur numbers for 2-coloring",
+      "url": "https://oeis.org/A365190",
+      "identifier": "A365190"
+    },
+    {
+      "name": "T. Ahmed, L. Boza, M. P. Revuelta, M. I. Sanz. Exact values and lower bounds on the n-color weak Schur numbers for n=2,3",
+      "url": "https://doi.org/10.1007/s11139-023-00760-y"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A091 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A091/paper.md"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A092/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-019",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "A direct search tests the two-color weak Schur thresholds from eight through twelve summands. The general proof is included for independent use."
+    }
+  ],
+  "subjects": [
+    "Restricted monochromatic sums"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O011"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F011"
+  ],
+  "references_path": "articles/PC-ESP-01-A092/references.bib",
+  "proof": "articles/PC-ESP-01-A092/paper.md",
+  "pdf": "articles/PC-ESP-01-A092/article.pdf",
+  "tex": "articles/PC-ESP-01-A092/article.tex",
+  "code": "articles/PC-ESP-01-A092/code/README.md"
+}

@@ -1,0 +1,53 @@
+{
+  "id": "PC-ESP-01-A145",
+  "title": "Separating repeated roots at fixed levels and testing symmetric dyadic lifts",
+  "type": "Research note",
+  "summary": "A common perturbation separates multiple roots at prescribed split levels and can preserve reflection. Two programs test 476 centered dyadic pairs through degree forty.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Edward Crane and Gene S. Kopp. Rubel's problem. From Hayman's list to the Chabauty method. LMS Newsletter 492",
+      "url": "https://www.lms.ac.uk/sites/lms.ac.uk/files/files/NLMS_492_for_web.pdf#page=25"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A142 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A142/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A144 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A144/paper.md"
+    },
+    {
+      "name": "Tae Coshida. Exact local minima for the size-eleven ideal Prouhet-Tarry-Escott constant (Hexagon 2612.03780v3)",
+      "url": "https://hexagonmath.org/pdf/2612.03780v3#page=1"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A145/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-032",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "A common perturbation separates multiple roots at prescribed split levels and can preserve reflection. Two programs test 476 centered dyadic pairs through degree forty."
+    }
+  ],
+  "subjects": [
+    "Ideal solutions of equal power sums"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O002"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F002"
+  ],
+  "proof": "articles/PC-ESP-01-A145/paper.md",
+  "pdf": "articles/PC-ESP-01-A145/article.pdf",
+  "tex": "articles/PC-ESP-01-A145/article.tex",
+  "code": "articles/PC-ESP-01-A145/code/README.md",
+  "references_path": "articles/PC-ESP-01-A145/references.bib"
+}

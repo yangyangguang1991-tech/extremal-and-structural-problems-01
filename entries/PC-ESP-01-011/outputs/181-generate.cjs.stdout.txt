@@ -1,0 +1,1 @@
+{"roots":12,"splits":11305,"rank":8502,"hybrid":2815,"maxDepth":27,"cache":363778}

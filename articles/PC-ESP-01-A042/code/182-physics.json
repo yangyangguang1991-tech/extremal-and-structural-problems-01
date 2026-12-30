@@ -1,0 +1,9 @@
+{
+  "planeIdentities": 116480,
+  "pauliFourth": 10,
+  "orderedTuples": 66048,
+  "complexTuples": 59476,
+  "directPauliChecks": 1267,
+  "unequalChecks": 512,
+  "rankChecks": 131328
+}

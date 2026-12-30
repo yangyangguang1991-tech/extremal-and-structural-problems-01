@@ -1,0 +1,12 @@
+OK joint determinant
+OK quadratic trace
+OK third log coefficient
+OK fourth log coefficient
+OK real coefficient from square
+OK positive part correction
+OK worst signed skewness
+OK two factor second derivative
+OK conditional centered variance
+OK noncentral residual
+OK combined loss
+157D PASS 11 identities

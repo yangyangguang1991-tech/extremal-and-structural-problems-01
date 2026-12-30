@@ -1,0 +1,10 @@
+prime 2 size 1 modulus 16 second multisets 15 nonzero differences [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+prime 2 size 2 modulus 16 second multisets 120 nonzero differences [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+prime 2 size 3 modulus 16 second multisets 680 nonzero differences [4, 8, 12]
+prime 2 size 4 modulus 16 second multisets 3060 nonzero differences [4, 8, 12]
+prime 2 size 5 modulus 32 second multisets 324632 nonzero differences [16]
+prime 3 size 1 modulus 9 second multisets 8 nonzero differences [1, 2, 3, 4, 5, 6, 7, 8]
+prime 3 size 2 modulus 9 second multisets 36 nonzero differences [1, 2, 3, 4, 5, 6, 7, 8]
+prime 3 size 3 modulus 27 second multisets 3276 nonzero differences [3, 4, 5, 6, 9, 12, 13, 14, 15, 18, 21, 22, 23, 24]
+prime 3 size 4 modulus 27 second multisets 23751 nonzero differences [9, 18]
+Total 355578

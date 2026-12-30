@@ -1,0 +1,12 @@
+{
+  "program": "171-words.cjs",
+  "args": [],
+  "runtime": "v24.12.0",
+  "exit": 0,
+  "script_sha256": "845984af4645dc52a23987d987bf348c671db7d3a6552d0f5ae9fb17fd795fc4",
+  "stdout_sha256": "8e8ec35a720e539a590c4192dde24125c7519841b6cdbb221d35e08acca92d42",
+  "stderr_sha256": "a5bff1d87d1660f6efc858a3bd7e627fa529d457672467f37865227057654dc8",
+  "comparison": "saved output",
+  "observation": "JSON Lines and summary matched",
+  "seconds": 26.12
+}

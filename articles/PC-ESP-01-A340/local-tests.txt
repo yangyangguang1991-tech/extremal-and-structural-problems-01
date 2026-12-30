@@ -1,0 +1,3 @@
+Sine error 7/6 margin 14/9 terminal bounds 605/18 470/9 3025/36
+Uniform growth multiplier 34 verified for the stated recurrence.
+Construction rows checked using downward rounding: 11592

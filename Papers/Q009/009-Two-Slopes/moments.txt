@@ -1,0 +1,25 @@
+parity 0 reflection 0 rows 216 columns 177 target y^11
+leading coefficients -12 2
+seed 0 minor size 168 absolute determinant digits 852
+seed 1 minor size 168 absolute determinant digits 1016
+common divisor outside small primes 139
+all residual characteristics verified
+parity 0 reflection 1 rows 219 columns 188 target x^11
+leading coefficients -12 2
+seed 0 minor size 176 absolute determinant digits 873
+seed 1 minor size 176 absolute determinant digits 990
+common divisor outside small primes 139
+all residual characteristics verified
+parity 1 reflection 0 rows 216 columns 177 target y^11
+leading coefficients -12 20
+seed 0 minor size 176 absolute determinant digits 1391
+seed 1 minor size 176 absolute determinant digits 1562
+common divisor outside small primes 1
+all residual characteristics verified
+parity 1 reflection 1 rows 219 columns 188 target x^11
+leading coefficients -12 20
+seed 0 minor size 186 absolute determinant digits 1453
+seed 1 minor size 186 absolute determinant digits 1604
+common divisor outside small primes 67
+all residual characteristics verified
+Both slopes vanish in every characteristic greater than 31.

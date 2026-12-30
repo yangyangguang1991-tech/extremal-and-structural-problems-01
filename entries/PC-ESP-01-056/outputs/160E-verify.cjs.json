@@ -1,0 +1,14 @@
+{
+  "program": "160E-verify.cjs",
+  "args": [],
+  "runtime": "v24.12.0",
+  "exit": 0,
+  "script_sha256": "29027f81f930451baadedca028bc73c567c8ee967867529281343c1b3fb95a6d",
+  "stdout_sha256": "611d67adddb8fdca6e65ae5e5e18904fc2a4d6a7b53b5d187071d17befb13aa6",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "comparison": "saved output",
+  "observation": "isolated repeat matched",
+  "seconds": 60.55,
+  "repeat_seconds": 129.2,
+  "repeat_stdout_sha256": "611d67adddb8fdca6e65ae5e5e18904fc2a4d6a7b53b5d187071d17befb13aa6"
+}

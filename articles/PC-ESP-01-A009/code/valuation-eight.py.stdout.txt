@@ -1,0 +1,8 @@
+valuation 6 local profiles [(2, 0, 2), (2, 2, 0)]
+valuation 7 local profiles [(2, 1, 1)]
+signed constant 83288438828277883200 valuation 6 sum mod 8 4
+600445 collision 21542167602 [19, 67, 273, 385, 702, 814, 1020, 1068] [0, 130, 184, 474, 613, 903, 957, 1087]
+signed constant -3665689134307200 valuation 7 sum mod 8 4
+67405 collision 440724762 [0, 12, 118, 178, 189, 249, 355, 367] [4, 7, 133, 145, 222, 234, 360, 363]
+signed constant 1210809600 valuation 8 sum mod 8 0
+witness gcd 302702400

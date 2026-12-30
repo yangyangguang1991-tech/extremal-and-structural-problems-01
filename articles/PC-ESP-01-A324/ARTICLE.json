@@ -1,0 +1,47 @@
+{
+  "id": "PC-ESP-01-A324",
+  "title": "Certificates for moduli through 8192 and a block criterion in Baker's problem",
+  "type": "Research note",
+  "summary": "A block decomposition and modular rank certificates address rational independence for all moduli from 3 through 8192.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Neelam Kandhil and Purusottam Rath. Around a question of Baker",
+      "url": "https://arxiv.org/pdf/2212.00358#page=6",
+      "identifier": "arXiv 2212.00358"
+    },
+    {
+      "name": "M. Ram Murty and V. Kumar Murty. A problem of Chowla revisited",
+      "url": "https://doi.org/10.1016/j.jnt.2011.04.003",
+      "identifier": "doi:10.1016/j.jnt.2011.04.003"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A324/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-057",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "A block decomposition and modular rank certificates address rational independence for all moduli from 3 through 8192."
+    }
+  ],
+  "subjects": [
+    "Independence of special values"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O030"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F030"
+  ],
+  "code": "articles/PC-ESP-01-A324/code/README.md",
+  "references_path": "articles/PC-ESP-01-A324/references.bib",
+  "proof": "articles/PC-ESP-01-A324/paper.md",
+  "pdf": "articles/PC-ESP-01-A324/article.pdf",
+  "tex": "articles/PC-ESP-01-A324/article.tex"
+}

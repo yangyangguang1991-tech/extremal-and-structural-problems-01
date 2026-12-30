@@ -1,0 +1,12 @@
+{
+  "program": "213-enclose.py",
+  "args": [],
+  "runtime": "3.11.9",
+  "exit": 0,
+  "script_sha256": "08575c3c891b2c3c234096fb30b1cae67be43cdb48cdad4429553942d2e71534",
+  "stdout_sha256": "d10e4b335a56507c9d143057bbd8cdf763e296ec7bb549492763bf47411eda4b",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "comparison": "pre-existing JSON",
+  "observation": "one run",
+  "seconds": 0.22
+}

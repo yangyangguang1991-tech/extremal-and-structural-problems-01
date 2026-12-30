@@ -1,0 +1,3 @@
+Direct checks 330
+Rounds per leaf [(1, 3952), (2, 2387), (3, 2212), (4, 1641), (5, 962), (6, 558), (7, 321)]
+Depth 30 counts [('clamp', 2021), ('cuts', 85022), ('plane', 12033), ('rank', 17250), ('rounds', 32331), ('split', 29271)]

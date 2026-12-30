@@ -1,0 +1,16 @@
+{
+  "dims": [
+    13,
+    19
+  ],
+  "steps": 8,
+  "proofs": 247,
+  "scalarTerms": 5785,
+  "siteTerms": 6161,
+  "inequalities": 138320,
+  "budgets": 1976,
+  "gaps": 0,
+  "maxShareNumerator": "0",
+  "maxShareDenominator": "1",
+  "sha256": "8587beb387450a04e6d5ddd6ec3bfd8836a6836e40a38fe3d36e20e14b611e63"
+}

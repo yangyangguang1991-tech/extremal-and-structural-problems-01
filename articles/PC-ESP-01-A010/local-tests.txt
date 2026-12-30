@@ -1,0 +1,4 @@
+13 supporting lines, 14 counts certified
+48 feasible weight lists, 47 wrong signs, periods 5 and 12 verified
+Sums of certified rational ranks 496 496 496 496
+Isolated coefficients 180 period-neutral groups 135

@@ -1,0 +1,2 @@
+Small moduli 2041 search nodes 483877 survivors 17
+Middle pairs 997666 largest upper bound in billionths (954197699, 2081, 694)

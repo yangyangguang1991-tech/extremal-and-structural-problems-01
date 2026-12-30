@@ -1,0 +1,5 @@
+A0 9 ordinary and one improved bound 7 intervals
+Am 9 ordinary and one improved bound 7 intervals
+A1 9 ordinary and one improved bound 7 intervals
+G 45 ordinary and one improved bound 5 intervals
+B 13 ordinary and one improved bound 2 intervals

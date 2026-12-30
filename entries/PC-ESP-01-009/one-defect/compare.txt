@@ -1,0 +1,4 @@
+15 5 minimizers 88 unit orbits 11 example gap 14
+21 6 minimizers 24 unit orbits 2 example gap 20
+14 7 minimizers 1464 unit orbits 244 example gap 13
+18 8 minimizers 1908 unit orbits 318 example gap 3

@@ -1,0 +1,68 @@
+{
+  "id": "PC-ESP-01-A222",
+  "title": "Simple real zeros and Taylor signs for derivative extremizers in the convex range",
+  "type": "Research note",
+  "summary": "In the convex finite range a sign-change argument and a limit of periodic extremizers give simplicity of the zeros and strict Taylor signs for all orders of the appropriate parity.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Dmitry Gorbachev. Sharp Bernstein-Nikolskii inequalities for polynomials and entire functions of exponential type",
+      "url": "https://arxiv.org/pdf/2609.32072#page=37",
+      "identifier": "arXiv 2609.32072"
+    },
+    {
+      "name": "Dmitry Gorbachev. Sharp Bernstein-Nikolskii inequalities for polynomials and entire functions of exponential type",
+      "url": "https://arxiv.org/pdf/2609.32072#page=15",
+      "identifier": "arXiv 2609.32072"
+    },
+    {
+      "name": "Dmitry Gorbachev. Sharp Bernstein-Nikolskii inequalities for polynomials and entire functions of exponential type",
+      "url": "https://arxiv.org/pdf/2609.32072#page=16"
+    },
+    {
+      "name": "D. V. Gorbachev and I. A. Martyanov. Nikolskii-Bernstein constants for trigonometric polynomials and entire functions of exponential type, Chebyshevskii Sbornik 20, 143-153",
+      "url": "https://www.mathnet.ru/eng/cheb804"
+    },
+    {
+      "name": "D. V. Gorbachev and I. A. Martyanov. Letter to the Editor, Chebyshevskii Sbornik 21, 336-338",
+      "url": "https://www.mathnet.ru/eng/cheb946"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A221 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A221/paper.md"
+    },
+    {
+      "name": "D. V. Gorbachev and I. A. Martyanov. Nikolskii-Bernstein constants for trigonometric polynomials and entire functions of exponential type, Chebyshevskii Sbornik 20, 143-153",
+      "url": "https://www.mathnet.ru/links/883e14cef6235df8589608441a54242b/cheb804.pdf#page=6",
+      "identifier": "links/883e14cef6235df8589608441a54242b/cheb804.pdf"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A222/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-043",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "In the convex finite range a sign-change argument and a limit of periodic extremizers give simplicity of the zeros and strict Taylor signs for all orders of the appropriate parity."
+    }
+  ],
+  "subjects": [
+    "Extremal inequalities for entire functions"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O023"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F023"
+  ],
+  "references_path": "articles/PC-ESP-01-A222/references.bib",
+  "proof": "articles/PC-ESP-01-A222/paper.md",
+  "pdf": "articles/PC-ESP-01-A222/article.pdf",
+  "tex": "articles/PC-ESP-01-A222/article.tex",
+  "code": "articles/PC-ESP-01-A222/code/README.md"
+}

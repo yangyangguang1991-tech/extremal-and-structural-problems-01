@@ -1,0 +1,224 @@
+{
+  "tests": 30,
+  "labels": 4800,
+  "skew": 2220,
+  "pfaffians": 62580,
+  "values": [
+    {
+      "rank": 3,
+      "dimension": 8,
+      "frame": "coordinate",
+      "overlap": "0/1",
+      "pauli": "7/9"
+    },
+    {
+      "rank": 3,
+      "dimension": 8,
+      "frame": "complex",
+      "overlap": "0/1",
+      "pauli": "613110044359/1373291015625"
+    },
+    {
+      "rank": 4,
+      "dimension": 8,
+      "frame": "coordinate",
+      "overlap": "1/1",
+      "pauli": "1/1"
+    },
+    {
+      "rank": 4,
+      "dimension": 8,
+      "frame": "complex",
+      "overlap": "68769/390625",
+      "pauli": "81858662593/152587890625"
+    },
+    {
+      "rank": 5,
+      "dimension": 8,
+      "frame": "coordinate",
+      "overlap": "2/5",
+      "pauli": "89/125"
+    },
+    {
+      "rank": 5,
+      "dimension": 8,
+      "frame": "complex",
+      "overlap": "2/5",
+      "pauli": "12171228600857/19073486328125"
+    },
+    {
+      "rank": 6,
+      "dimension": 8,
+      "frame": "coordinate",
+      "overlap": "3/5",
+      "pauli": "7/9"
+    },
+    {
+      "rank": 6,
+      "dimension": 8,
+      "frame": "complex",
+      "overlap": "3/5",
+      "pauli": "1034312860039/1373291015625"
+    },
+    {
+      "rank": 7,
+      "dimension": 8,
+      "frame": "coordinate",
+      "overlap": "4/5",
+      "pauli": "43/49"
+    },
+    {
+      "rank": 7,
+      "dimension": 8,
+      "frame": "complex",
+      "overlap": "4/5",
+      "pauli": "6558243096043/7476806640625"
+    },
+    {
+      "rank": 8,
+      "dimension": 8,
+      "frame": "coordinate",
+      "overlap": "1/1",
+      "pauli": "1/1"
+    },
+    {
+      "rank": 8,
+      "dimension": 8,
+      "frame": "complex",
+      "overlap": "1/1",
+      "pauli": "1/1"
+    },
+    {
+      "rank": 3,
+      "dimension": 16,
+      "frame": "coordinate",
+      "overlap": "0/1",
+      "pauli": "7/9"
+    },
+    {
+      "rank": 3,
+      "dimension": 16,
+      "frame": "complex",
+      "overlap": "0/1",
+      "pauli": "630593870791/1373291015625"
+    },
+    {
+      "rank": 4,
+      "dimension": 16,
+      "frame": "coordinate",
+      "overlap": "1/1",
+      "pauli": "1/1"
+    },
+    {
+      "rank": 4,
+      "dimension": 16,
+      "frame": "complex",
+      "overlap": "7119955809/152587890625",
+      "pauli": "44621730529/152587890625"
+    },
+    {
+      "rank": 5,
+      "dimension": 16,
+      "frame": "coordinate",
+      "overlap": "2/5",
+      "pauli": "89/125"
+    },
+    {
+      "rank": 5,
+      "dimension": 16,
+      "frame": "complex",
+      "overlap": "5826910514/30517578125",
+      "pauli": "7089155654297/19073486328125"
+    },
+    {
+      "rank": 6,
+      "dimension": 16,
+      "frame": "coordinate",
+      "overlap": "3/5",
+      "pauli": "7/9"
+    },
+    {
+      "rank": 6,
+      "dimension": 16,
+      "frame": "complex",
+      "overlap": "163066168867/762939453125",
+      "pauli": "538114115399/1373291015625"
+    },
+    {
+      "rank": 7,
+      "dimension": 16,
+      "frame": "coordinate",
+      "overlap": "4/5",
+      "pauli": "43/49"
+    },
+    {
+      "rank": 7,
+      "dimension": 16,
+      "frame": "complex",
+      "overlap": "71832982908/213623046875",
+      "pauli": "24699414794221/52337646484375"
+    },
+    {
+      "rank": 8,
+      "dimension": 16,
+      "frame": "coordinate",
+      "overlap": "1/1",
+      "pauli": "1/1"
+    },
+    {
+      "rank": 8,
+      "dimension": 16,
+      "frame": "complex",
+      "overlap": "415834343191/1068115234375",
+      "pauli": "80212498177/152587890625"
+    },
+    {
+      "rank": 4,
+      "dimension": 8,
+      "frame": "tilt 16",
+      "overlap": "17940175437107558401/19031147999601100801",
+      "pauli": "17940175437107558401/19031147999601100801",
+      "distance": "1024/66049"
+    },
+    {
+      "rank": 4,
+      "dimension": 8,
+      "frame": "tilt 20",
+      "overlap": "643275286211112316801/668582463235588483201",
+      "pauli": "643275286211112316801/668582463235588483201",
+      "distance": "1600/160801"
+    },
+    {
+      "rank": 4,
+      "dimension": 8,
+      "frame": "tilt 32",
+      "overlap": "1199770552846501975941121/1218402897509918212890625",
+      "pauli": "1199770552846501975941121/1218402897509918212890625",
+      "distance": "4096/1050625"
+    },
+    {
+      "rank": 8,
+      "dimension": 16,
+      "frame": "tilt 16",
+      "overlap": "17940175437107558401/19031147999601100801",
+      "pauli": "17940175437107558401/19031147999601100801",
+      "distance": "1024/66049"
+    },
+    {
+      "rank": 8,
+      "dimension": 16,
+      "frame": "tilt 20",
+      "overlap": "643275286211112316801/668582463235588483201",
+      "pauli": "643275286211112316801/668582463235588483201",
+      "distance": "1600/160801"
+    },
+    {
+      "rank": 8,
+      "dimension": 16,
+      "frame": "tilt 32",
+      "overlap": "1199770552846501975941121/1218402897509918212890625",
+      "pauli": "1199770552846501975941121/1218402897509918212890625",
+      "distance": "4096/1050625"
+    }
+  ]
+}

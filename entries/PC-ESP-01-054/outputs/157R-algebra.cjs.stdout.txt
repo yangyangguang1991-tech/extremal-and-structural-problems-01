@@ -1,0 +1,6 @@
+OK equal shape potential
+OK endpoints and quartic
+OK first integrating factor exponent
+OK J1
+OK end behavior
+157R algebra PASS 5

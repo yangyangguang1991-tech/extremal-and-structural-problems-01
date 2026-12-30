@@ -1,0 +1,8 @@
+low-dimensional estimates passed 454127/234375
+degrees 12 extra 7 terms 19 score numerator 4282912 denominator 10000000
+degrees 16 extra 10 terms 26 score numerator 4318199 denominator 10000000
+degrees 20 extra 13 terms 33 score numerator 5380341 denominator 10000000
+degrees 40 extra 30 terms 70 score numerator 4363242 denominator 10000000
+degrees 100 extra 87 terms 187 score numerator 2079013 denominator 10000000
+degrees 400 extra 411 terms 811 score numerator 3398200 denominator 10000000
+four-block interpolation checks passed

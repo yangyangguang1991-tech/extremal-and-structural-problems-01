@@ -1,0 +1,79 @@
+{
+  "id": "PC-ESP-01-A245",
+  "title": "Monotone spacing and sharp bounds for the zeros of weighted extremizers",
+  "type": "Research note",
+  "summary": "Each positive zero increases with weight exponent and decreases with power. The gap lengths vary strictly toward one off the critical line. A positive integral representation fixes the sign of the first correction.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Ole Fredrik Brevig, Andres Chirre, Joaquim Ortega-Cerda and Kristian Seip. Point evaluation in Paley-Wiener spaces",
+      "url": "https://arxiv.org/pdf/2210.13922#page=58",
+      "identifier": "arXiv 2210.13922"
+    },
+    {
+      "name": "Andriy Bondarenko, Joaquim Ortega-Cerda and Kristian Seip. The zeros of point evaluation extremals in Paley-Wiener spaces",
+      "url": "https://arxiv.org/abs/2610.19132"
+    },
+    {
+      "name": "Joaquim Ortega-Cerda, Danylo Radchenko and Kristian Seip. Paley-Wiener extremals via conformal maps",
+      "url": "https://arxiv.org/pdf/2612.21879#page=3"
+    },
+    {
+      "name": "Joaquim Ortega-Cerda, Danylo Radchenko and Kristian Seip. Paley-Wiener extremals via conformal maps",
+      "url": "https://arxiv.org/pdf/2612.21879#page=15"
+    },
+    {
+      "name": "Ole Fredrik Brevig, Andres Chirre, Joaquim Ortega-Cerda and Kristian Seip. Point evaluation in Paley-Wiener spaces",
+      "url": "https://arxiv.org/pdf/2210.13922#page=4"
+    },
+    {
+      "name": "Joaquim Ortega-Cerda, Danylo Radchenko and Kristian Seip. Paley-Wiener extremals via conformal maps",
+      "url": "https://arxiv.org/pdf/2612.21879#page=2"
+    },
+    {
+      "name": "Ole Fredrik Brevig, Andres Chirre, Joaquim Ortega-Cerda and Kristian Seip. Point evaluation in Paley-Wiener spaces",
+      "url": "https://arxiv.org/pdf/2210.13922#page=1"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A244 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A244/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A233 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A233/paper.md"
+    },
+    {
+      "name": "Andriy Bondarenko, Joaquim Ortega-Cerda and Kristian Seip. The zeros of point evaluation extremals in Paley-Wiener spaces",
+      "url": "https://arxiv.org/pdf/2610.19132#page=1",
+      "identifier": "arXiv 2610.19132"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A245/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-046",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "Each positive zero increases with weight exponent and decreases with power. The gap lengths vary strictly toward one off the critical line. A positive integral representation fixes the sign of the first correction."
+    }
+  ],
+  "subjects": [
+    "Real point evaluation in Paley-Wiener spaces"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O024"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F024"
+  ],
+  "references_path": "articles/PC-ESP-01-A245/references.bib",
+  "proof": "articles/PC-ESP-01-A245/paper.md",
+  "pdf": "articles/PC-ESP-01-A245/article.pdf",
+  "tex": "articles/PC-ESP-01-A245/article.tex",
+  "code": "articles/PC-ESP-01-A245/code/README.md"
+}

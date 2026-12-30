@@ -1,0 +1,3 @@
+Global cutoffs. Smallest margin in billionths 281821
+Local rectangle through exponent 1/8 checked.
+Exterior restriction. Minimum endpoint margin in billionths 293678

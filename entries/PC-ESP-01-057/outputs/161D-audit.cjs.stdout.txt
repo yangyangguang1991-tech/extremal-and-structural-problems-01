@@ -1,0 +1,1 @@
+{"table":8190,"modular":2198,"total":10200804,"columns":2288780,"blocks":642754,"nrows":5998,"exponents":117380,"matrices":773,"pairs":1758578,"changed":104636,"example":{"q":5,"m":20,"first":[3,3],"second":[13,2]}}

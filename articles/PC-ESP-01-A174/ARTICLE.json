@@ -1,0 +1,62 @@
+{
+  "id": "PC-ESP-01-A174",
+  "title": "Nonexistence ranges for resistant qubit states and bounds on local dimension",
+  "type": "Research note",
+  "summary": "For at least twice the loss count plus four sites, pure-state resistance is equivalent to an agreement condition on product rows. This excludes qubits and determines the dimension for one loss.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Gonçalo M. Quinta, Rui André, Adam Burchardt, Karol Życzkowski. Cut-resistant links and multipartite entanglement resistant to particle loss (arXiv 1908.10390)",
+      "url": "https://arxiv.org/abs/1908.10390",
+      "identifier": "arXiv 1908.10390"
+    },
+    {
+      "name": "Wanchen Zhang, Zicheng Han, Fei Shi, Xiande Zhang. New constructions of multipartite entanglement resistant to particle loss (arXiv 2505.06567)",
+      "url": "https://arxiv.org/pdf/2505.06567#page=7",
+      "identifier": "arXiv 2505.06567"
+    },
+    {
+      "name": "Zicheng Han, Wanchen Zhang, Xiande Zhang. A five-qubit 1-resistant graph state and stabilizer marginal certificates (arXiv 2606.08561)",
+      "url": "https://arxiv.org/abs/2606.08561",
+      "identifier": "arXiv 2606.08561"
+    },
+    {
+      "name": "Gonçalo M. Quinta, Rui André. Genuinely multipartite entangled qudits: one rule to link them all (arXiv 2610.33160)",
+      "url": "https://arxiv.org/pdf/2610.33160#page=7",
+      "identifier": "arXiv 2610.33160"
+    },
+    {
+      "name": "Wanchen Zhang, Zicheng Han, Fei Shi, Xiande Zhang. New constructions of multipartite entanglement resistant to particle loss (arXiv 2505.06567)",
+      "url": "https://arxiv.org/pdf/2505.06567#page=3"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A174/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-036",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "For at least twice the loss count plus four sites, pure-state resistance is equivalent to an agreement condition on product rows. This excludes qubits and determines the dimension for one loss."
+    }
+  ],
+  "subjects": [
+    "Robustness of multipartite entanglement"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O019"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F019"
+  ],
+  "references_path": "articles/PC-ESP-01-A174/references.bib",
+  "proof": "articles/PC-ESP-01-A174/paper.md",
+  "pdf": "articles/PC-ESP-01-A174/article.pdf",
+  "tex": "articles/PC-ESP-01-A174/article.tex",
+  "code": "articles/PC-ESP-01-A174/code/README.md"
+}

@@ -1,0 +1,7 @@
+nonzero rational roots 1 2
+nonzero rational roots 1 2
+nonzero rational roots -2 -1 1 2
+nonzero rational roots 1 2
+nonzero rational roots -1 1 2
+nonzero rational roots 1 2
+Exceptional trace and cubic witness verified

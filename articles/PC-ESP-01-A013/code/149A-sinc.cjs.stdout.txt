@@ -1,0 +1,1 @@
+All 19 small-height nodes and all power comparisons passed.

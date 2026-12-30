@@ -1,0 +1,7 @@
+box 4 weighted total 4
+box 5 weighted total 9
+box 10 weighted total 42
+box 12 weighted total 60
+box 20 weighted total 180
+box 42 weighted total 842
+quartic primitive signed directions in box 8 24

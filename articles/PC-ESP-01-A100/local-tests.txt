@@ -1,0 +1,3 @@
+curvature 3/14 intervals 16 coefficients 23 floor at scale 10^10 7433820
+curvature 267/1250 intervals 128 coefficients 35 floor at scale 10^10 73054
+Improved gap constant 449/7500

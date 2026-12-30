@@ -1,0 +1,15 @@
+{
+  "program": "205-independent.py",
+  "args": [],
+  "runtime": "Python 3.11.9",
+  "exit": 0,
+  "script_sha256": "66d9a8e7216800e6b48014f37c8d1c5ae5cadcfae9ab2ff7678066cb54e286e2",
+  "stdout_sha256": "a7f8944e3adf934c1714838946afc7273e95764823523022723b4ad0c4172b34",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "comparison": "pre-existing JSON",
+  "observation": "isolated repeat matched (corrected coefficient, JSON comparison)",
+  "method": "Two isolated runs of the corrected threshold comparison",
+  "seconds": 2.891,
+  "repeat_seconds": 3.109,
+  "repeat_stdout_sha256": "a7f8944e3adf934c1714838946afc7273e95764823523022723b4ad0c4172b34"
+}

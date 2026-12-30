@@ -1,0 +1,23 @@
+[
+  {
+    "file": "190-dual.json",
+    "name": "190-generate.py",
+    "arguments": [
+      "--save"
+    ],
+    "runtime": "3.12.14",
+    "highspy": "1.16.1",
+    "numpy": "2.3.5",
+    "inputs": {
+      "189-generate.py": "496a066ddb16e6e034b42aae5dba3f0fcb2c6a19dae6d2c10eb6132417740aa1",
+      "190-generate.py": "508234248d97ebedbb2972ebdfd1a4c6cbfa90d7d5c28908ba8c07208d54abb6"
+    },
+    "seconds": 14.5,
+    "equal": true,
+    "reference_sha256": "b94256be5922222d33a5eebafc37700ee31caaa227d52cf791a10e11285a5bbb",
+    "generated_sha256": "b94256be5922222d33a5eebafc37700ee31caaa227d52cf791a10e11285a5bbb",
+    "generated_canonical": "91c3587189aa478c4c6c153223dbf42fa164c34be4f7d621fc7692cc924fa55a",
+    "reference_canonical": "91c3587189aa478c4c6c153223dbf42fa164c34be4f7d621fc7692cc924fa55a",
+    "exit": 0
+  }
+]

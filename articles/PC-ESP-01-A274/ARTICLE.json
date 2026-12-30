@@ -1,0 +1,123 @@
+{
+  "id": "PC-ESP-01-A274",
+  "title": "Exact moment checks on eight spherical designs and Sobolev applications",
+  "type": "Research note",
+  "summary": "Integer and quadratic-field calculations verify eight classical spherical designs and their nonnegative mass tests. Each satisfies the hypotheses of the accompanying analytic transfer argument.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Dmitriy Bilyk, Alexey Glazyrin, Ryan Matzke, Josiah Park and Oleksandr Vlasiuk. Optimal measures for p-frame energies on spheres. Revista Matematica Iberoamericana 38, 1129-1160",
+      "url": "https://ems.press/content/serial-article-files/39046#page=12",
+      "identifier": "content/serial-article-files/39046"
+    },
+    {
+      "name": "Eli Putterman. Cubature formulas and Sobolev inequalities",
+      "url": "https://arxiv.org/pdf/2012.08109#page=7",
+      "identifier": "arXiv 2012.08109"
+    },
+    {
+      "name": "Wolfram MathWorld. Leech lattice",
+      "url": "https://mathworld.wolfram.com/LeechLattice.html",
+      "identifier": "LeechLattice.html"
+    },
+    {
+      "name": "Yuxuan Zhou and Wenming Zou. Sharp Sobolev inequalities on the sphere, optimal powers and remainder estimates",
+      "url": "https://arxiv.org/pdf/2611.41329#page=5"
+    },
+    {
+      "name": "Rupert L. Frank, Tianling Jin, Hua-Yang Wang and Jingang Xiong. Sharp Sobolev inequalities under first moment constraints",
+      "url": "https://arxiv.org/pdf/2610.20001#page=2"
+    },
+    {
+      "name": "Juncheng Wei, Zetian Yan and Zikai Ye. Sharp Aubin inequalities on the sphere, version 2",
+      "url": "https://arxiv.org/abs/2610.23069v2"
+    },
+    {
+      "name": "Yuxuan Zhou and Wenming Zou. Improved Sobolev and Moser-Trudinger-Onofri inequalities under constraints, sharpness and quantitative remainders",
+      "url": "https://arxiv.org/pdf/2610.26691#page=6"
+    },
+    {
+      "name": "Yimei Li. Sharp Sobolev trace inequalities on the unit ball under moment constraints",
+      "url": "https://arxiv.org/pdf/2612.16167#page=3"
+    },
+    {
+      "name": "Yuxuan Zhou and Wenming Zou. Sharp Sobolev inequalities on the sphere, optimal powers and remainder estimates",
+      "url": "https://arxiv.org/pdf/2611.41329#page=9"
+    },
+    {
+      "name": "Rupert L. Frank, Tianling Jin, Hua-Yang Wang and Jingang Xiong. Sharp Sobolev inequalities under first moment constraints",
+      "url": "https://arxiv.org/pdf/2610.20001#page=4"
+    },
+    {
+      "name": "Alessio Figalli and Yi Ru-Ya Zhang. Sharp gradient stability for the Sobolev inequality",
+      "url": "https://arxiv.org/pdf/2003.04037#page=3"
+    },
+    {
+      "name": "Rupert L. Frank, Tianling Jin, Hua-Yang Wang and Jingang Xiong. Sharp Sobolev inequalities under first moment constraints",
+      "url": "https://arxiv.org/pdf/2610.20001#page=7"
+    },
+    {
+      "name": "Yuxuan Zhou and Wenming Zou. Sharp Sobolev inequalities on the sphere, optimal powers and remainder estimates",
+      "url": "https://arxiv.org/pdf/2611.41329#page=29"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A270 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A270/paper.md"
+    },
+    {
+      "name": "Fengbo Hang and Xiaodong Wang. Improved Sobolev inequality under constraints",
+      "url": "https://arxiv.org/pdf/2010.10654#page=2",
+      "identifier": "arXiv 2010.10654"
+    },
+    {
+      "name": "Yuxuan Zhou and Wenming Zou. Sharp Sobolev inequalities on the sphere, optimal powers and remainder estimates",
+      "url": "https://arxiv.org/pdf/2611.41329#page=6"
+    },
+    {
+      "name": "Yuxuan Zhou and Wenming Zou. Improved Sobolev and Moser-Trudinger-Onofri inequalities under constraints, sharpness and quantitative remainders",
+      "url": "https://arxiv.org/pdf/2610.26691#page=7"
+    },
+    {
+      "name": "Yuxuan Zhou and Wenming Zou. Improved Sobolev and Moser-Trudinger-Onofri inequalities under constraints, sharpness and quantitative remainders",
+      "url": "https://arxiv.org/pdf/2610.26691#page=8"
+    },
+    {
+      "name": "Eli Putterman. Cubature formulas and Sobolev inequalities",
+      "url": "https://arxiv.org/pdf/2012.08109#page=3",
+      "identifier": "arXiv 2012.08109"
+    },
+    {
+      "name": "Eli Putterman. Cubature formulas and Sobolev inequalities",
+      "url": "https://arxiv.org/pdf/2012.08109#page=10",
+      "identifier": "arXiv 2012.08109"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A274/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-051",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "Integer and quadratic-field calculations verify eight classical spherical designs and their nonnegative mass tests. Each satisfies the hypotheses of the accompanying analytic transfer argument."
+    }
+  ],
+  "subjects": [
+    "Sharp inequalities on spheres"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O028"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F028"
+  ],
+  "code": "articles/PC-ESP-01-A274/code/README.md",
+  "references_path": "articles/PC-ESP-01-A274/references.bib",
+  "proof": "articles/PC-ESP-01-A274/paper.md",
+  "pdf": "articles/PC-ESP-01-A274/article.pdf",
+  "tex": "articles/PC-ESP-01-A274/article.tex"
+}

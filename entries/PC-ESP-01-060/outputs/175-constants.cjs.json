@@ -1,0 +1,12 @@
+{
+  "program": "175-constants.cjs",
+  "args": [],
+  "runtime": "v24.12.0",
+  "exit": 0,
+  "script_sha256": "b27cbabf410bbc6e7955c3f13eeff4e8fea4a9c98851f809483dd1f40677dee8",
+  "stdout_sha256": "7a142903186256e0cb8b114e41a9d68bd76a5900038775a9e1837a44619584a2",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "comparison": "pre-existing JSON",
+  "observation": "one run",
+  "seconds": 1.92
+}

@@ -1,0 +1,21 @@
+3 2 normalized margin above 5714 millionths
+3 3 normalized margin above 27132 millionths
+3 4 normalized margin above 47057 millionths
+3 5 normalized margin above 940626 millionths
+3 6 normalized margin above 952384 millionths
+3 7 normalized margin above 958639 millionths
+3 8 normalized margin above 962769 millionths
+3 9 normalized margin above 965859 millionths
+3 10 normalized margin above 968343 millionths
+3 11 normalized margin above 970427 millionths
+4 2 normalized margin above 2737 millionths
+4 3 normalized margin above 14195 millionths
+4 4 normalized margin above 53638 millionths
+4 5 normalized margin above 769859 millionths
+4 6 normalized margin above 828646 millionths
+4 7 normalized margin above 860968 millionths
+4 8 normalized margin above 881685 millionths
+4 9 normalized margin above 896302 millionths
+4 10 normalized margin above 907293 millionths
+4 11 normalized margin above 915933 millionths
+PASS

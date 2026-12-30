@@ -1,0 +1,9 @@
+Ambient dimension 5 strictly between 1186385622 1186385623 in billionths
+Ambient dimension 6 strictly between 1857363597 1857363598 in billionths
+Ambient dimension 7 strictly between 3356834343 3356834344 in billionths
+Ambient dimension 8 strictly between 6350255050 6350255051 in billionths
+Ambient dimension 9 strictly between 12014164981 12014164982 in billionths
+Ambient dimension 10 strictly between 22398512390 22398512391 in billionths
+Ambient dimension 11 strictly between 41073508980 41073508981 in billionths
+Ambient dimension 12 strictly between 74257820645 74257820646 in billionths
+Ambient dimension 13 strictly between 132776497045 132776497046 in billionths

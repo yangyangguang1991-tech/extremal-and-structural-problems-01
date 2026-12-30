@@ -1,0 +1,3 @@
+Endpoint and quadrature tests passed [('-11.75', '-11.74'), ('0.78', '0.79'), ('-41', '-17')]
+Endpoint and quadrature tests passed [('-0.83', '-0.82'), ('11.69', '11.70'), ('17', '41')]
+Mass enclosed between the supplied truncation and its successor.

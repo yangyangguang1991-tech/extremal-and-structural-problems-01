@@ -1,0 +1,59 @@
+{
+  "id": "PC-ESP-01-A306",
+  "title": "A heat equation comparison of interior and exterior tails",
+  "type": "Research note",
+  "summary": "The sign of the exterior pair advantage is the sign of one minus the sum of the volumes, with strict concavity at fixed volume sum.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Steven Heilman. Low correlation noise stability of symmetric sets",
+      "url": "https://arxiv.org/pdf/1511.00382#page=4",
+      "identifier": "arXiv 1511.00382"
+    },
+    {
+      "name": "Steven Heilman. Low correlation noise stability of symmetric sets",
+      "url": "https://arxiv.org/pdf/1511.00382#page=5"
+    },
+    {
+      "name": "Aziz LMoudden and Eric Marchand. Bayesian estimation and prediction for certain type of mixtures, Example 1.1",
+      "url": "https://www.usherbrooke.ca/mathematiques/fileadmin/sites/mathematiques/documents/Recherche/Publications/Rapports_de_recherche/rr171.pdf#page=2"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A308 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A308/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A303 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A303/paper.md"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A306/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-055",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "The sign of the exterior pair advantage is the sign of one minus the sum of the volumes, with strict concavity at fixed volume sum."
+    }
+  ],
+  "subjects": [
+    "Symmetric Gaussian noise stability"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O029"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F029"
+  ],
+  "references_path": "articles/PC-ESP-01-A306/references.bib",
+  "proof": "articles/PC-ESP-01-A306/paper.md",
+  "pdf": "articles/PC-ESP-01-A306/article.pdf",
+  "tex": "articles/PC-ESP-01-A306/article.tex",
+  "code": "articles/PC-ESP-01-A306/code/README.md"
+}

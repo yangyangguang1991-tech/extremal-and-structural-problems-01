@@ -1,0 +1,3 @@
+Order 2 checked 75 repeated 15 minimum 1944/133225
+Order 4 checked 525 repeated 465 minimum 27468381744/869696130625
+Order 6 checked 1890 repeated 1890 minimum 194483507017433472/1135479616624653125

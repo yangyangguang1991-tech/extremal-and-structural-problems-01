@@ -1,0 +1,11 @@
+Band 0.94 1 cost 63 minimum 0.000091571
+Band 0.94 1 projection 277 minimum 0.000601422
+Band 1 1.04 cost 40 minimum 0.000000357
+Band 1 1.04 projection 300 minimum 0.001696522
+Band 1.04 1.06 cost 18 minimum 0.000013954
+Band 1.04 1.06 projection 322 minimum 0.000498421
+Trial 1.44 0.94 numerical log estimate 0.051951840
+Trial 1.44 1 numerical log estimate 0.054323399
+Trial 1.4 1 numerical log estimate 0.055256741
+Trial 1.4 1.04 numerical log estimate 0.058842094
+Trial 1.4 1.06 numerical log estimate 0.061414134

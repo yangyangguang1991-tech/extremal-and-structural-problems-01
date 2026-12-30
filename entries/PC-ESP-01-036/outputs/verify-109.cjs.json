@@ -1,0 +1,12 @@
+{
+  "program": "verify-109.cjs",
+  "args": [],
+  "runtime": "v24.12.0",
+  "exit": 0,
+  "script_sha256": "b79500b1a190475c35b6cbce3b798fd9fb859ad8ad6188af76ac703c0bc8c8f3",
+  "stdout_sha256": "8098af9d3bee3ac8883a8125cd14f3602f01314bb51dcb69f25277b7f158dc31",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "comparison": "saved output",
+  "observation": "one run",
+  "seconds": 1.38
+}

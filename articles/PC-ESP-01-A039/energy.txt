@@ -1,0 +1,5 @@
+99 nodes, 50 terminal intervals, maximum depth 47
+Quadratic check completed on 69 nodes.
+22140 initial-interval triples checked directly.
+Witness 180660490005489 has energy 4181861109133476110662458205267882478428065
+0.70921849584750325396358981347 < infimum < 0.70921849584750325396358981348

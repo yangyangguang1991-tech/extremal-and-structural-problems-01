@@ -1,0 +1,66 @@
+{
+  "id": "PC-ESP-01-A263",
+  "title": "Boundary area density and scalar curvature deficit for conformal balls",
+  "type": "Research note",
+  "summary": "Three boundary tests and an integrated variance bound imply the area estimate and rigidity for conformal balls with scalar and mean curvature lower bounds.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Xiaodong Wang. On compact Riemannian manifolds with convex boundary and Ricci curvature bounded from below",
+      "url": "https://arxiv.org/pdf/1908.03069#page=5",
+      "identifier": "arXiv 1908.03069"
+    },
+    {
+      "name": "Xiaodong Wang. On compact Riemannian manifolds with convex boundary and Ricci curvature bounded from below",
+      "url": "https://arxiv.org/pdf/1908.03069#page=11",
+      "identifier": "arXiv 1908.03069"
+    },
+    {
+      "name": "Yimei Li. A sharp Sobolev trace inequality in the unit ball",
+      "url": "https://arxiv.org/pdf/2612.10882#page=2",
+      "identifier": "arXiv 2612.10882"
+    },
+    {
+      "name": "Yimei Li. A sharp Sobolev trace inequality in the unit ball",
+      "url": "https://arxiv.org/abs/2612.10882",
+      "identifier": "arXiv 2612.10882"
+    },
+    {
+      "name": "Fagui Li and Yuhang Zhao. Conformal boundary deformations under Ricci lower bounds, version 1 with area obstructions",
+      "url": "https://arxiv.org/pdf/2608.25391v1#page=11",
+      "identifier": "arXiv 2608.25391v1"
+    },
+    {
+      "name": "Fagui Li and Yuhang Zhao. Conformal boundary deformations under Ricci lower bounds, version 2 on eigenvalue counterexamples",
+      "url": "https://arxiv.org/abs/2608.25391v2"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A263/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-050",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "Three boundary tests and an integrated variance bound imply the area estimate and rigidity for conformal balls with scalar and mean curvature lower bounds."
+    }
+  ],
+  "subjects": [
+    "Boundary comparison and geometric rigidity"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O027"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F027"
+  ],
+  "references_path": "articles/PC-ESP-01-A263/references.bib",
+  "proof": "articles/PC-ESP-01-A263/paper.md",
+  "pdf": "articles/PC-ESP-01-A263/article.pdf",
+  "tex": "articles/PC-ESP-01-A263/article.tex",
+  "code": "articles/PC-ESP-01-A263/code/README.md"
+}

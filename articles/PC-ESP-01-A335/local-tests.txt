@@ -1,0 +1,29 @@
+3 [1, 1] 2
+4 [1, 0, 1] 2
+5 [1, 2, 2, 1] 6
+6 [1, 1, 2, 1, 1] 6
+7 [1, 3, 5, 5, 3, 1] 18
+8 [1, 0, 5, 4, 5, 0, 1] 16
+9 [1, 4, 6, 13, 13, 6, 4, 1] 48
+10 [1, 2, 9, 10, 16, 10, 9, 2, 1] 60
+11 [1, 5, 14, 28, 40, 40, 28, 14, 5, 1] 176
+12 [1, 1, 8, 17, 35, 20, 35, 17, 8, 1, 1] 144
+13 [1, 6, 22, 55, 99, 132, 132, 99, 55, 22, 6, 1] 630
+14 [1, 3, 21, 39, 106, 122, 172, 122, 106, 39, 21, 3, 1] 756
+15 [1, 7, 22, 81, 164, 258, 367, 367, 258, 164, 81, 22, 7, 1] 1800
+Multiplicity three 50 274
+Multiplicity three 51 308
+Multiplicity three 52 241
+Multiplicity three 53 442
+Multiplicity three 54 251
+Multiplicity three 55 452
+Multiplicity three 56 255
+Multiplicity three 57 393
+Multiplicity three 58 399
+Multiplicity three 59 551
+Multiplicity three 60 201
+Multiplicity three 61 590
+Multiplicity three 62 465
+Multiplicity three 63 467
+Multiplicity three 64 340
+Multiplicity three 65 672

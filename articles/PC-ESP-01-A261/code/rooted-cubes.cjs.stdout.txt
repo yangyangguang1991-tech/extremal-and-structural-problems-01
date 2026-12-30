@@ -1,0 +1,10 @@
+{
+  minimal: 2001,
+  squareOnly: 3604,
+  examples: 685,
+  faces: 342887,
+  incidences: 2192860,
+  exceptions: 19175,
+  flag: 180,
+  cubes: 230181
+}

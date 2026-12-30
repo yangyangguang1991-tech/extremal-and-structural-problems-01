@@ -1,0 +1,102 @@
+{
+  "id": "PC-ESP-01-A238",
+  "title": "Gap integrals, edge amplitudes and complete interpolation at small exponents",
+  "type": "Research note",
+  "summary": "For exponent below one the reciprocal gap integral determines a sine amplitude. A scaling argument determines the spectral edge coefficient. The interpolation criterion allows any finite real completion of the zero set and a separate sampling exponent.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Ole Fredrik Brevig, Andres Chirre, Joaquim Ortega-Cerda and Kristian Seip. Point evaluation in Paley-Wiener spaces",
+      "url": "https://arxiv.org/pdf/2210.13922#page=59",
+      "identifier": "arXiv 2210.13922"
+    },
+    {
+      "name": "Yurii Lyubarskii and Kristian Seip. Complete interpolating sequences for Paley-Wiener spaces and Muckenhoupt's A_p condition",
+      "url": "https://arxiv.org/pdf/math/9511212#page=5",
+      "identifier": "arXiv math/9511212"
+    },
+    {
+      "name": "Ole Fredrik Brevig, Andres Chirre, Joaquim Ortega-Cerda and Kristian Seip. Point evaluation in Paley-Wiener spaces",
+      "url": "https://arxiv.org/pdf/2210.13922#page=58",
+      "identifier": "arXiv 2210.13922"
+    },
+    {
+      "name": "Andriy Bondarenko, Joaquim Ortega-Cerda and Kristian Seip. The zeros of point evaluation extremals in Paley-Wiener spaces",
+      "url": "https://arxiv.org/pdf/2610.19132#page=2",
+      "identifier": "arXiv 2610.19132"
+    },
+    {
+      "name": "Joaquim Ortega-Cerda, Danylo Radchenko and Kristian Seip. Paley-Wiener extremals via conformal maps",
+      "url": "https://arxiv.org/pdf/2612.21879#page=2"
+    },
+    {
+      "name": "Joaquim Ortega-Cerda, Danylo Radchenko and Kristian Seip. Paley-Wiener extremals via conformal maps",
+      "url": "https://arxiv.org/pdf/2612.21879#page=3"
+    },
+    {
+      "name": "Yurii Lyubarskii and Kristian Seip. Complete interpolating sequences for Paley-Wiener spaces and Muckenhoupt's A_p condition",
+      "url": "https://arxiv.org/pdf/math/9511212#page=2"
+    },
+    {
+      "name": "Ole Fredrik Brevig, Andres Chirre, Joaquim Ortega-Cerda and Kristian Seip. Point evaluation in Paley-Wiener spaces",
+      "url": "https://arxiv.org/pdf/2210.13922#page=4"
+    },
+    {
+      "name": "Joaquim Ortega-Cerda, Danylo Radchenko and Kristian Seip. Paley-Wiener extremals via conformal maps",
+      "url": "https://arxiv.org/pdf/2612.21879#page=4"
+    },
+    {
+      "name": "Ole Fredrik Brevig, Andres Chirre, Joaquim Ortega-Cerda and Kristian Seip. Point evaluation in Paley-Wiener spaces",
+      "url": "https://arxiv.org/pdf/2210.13922#page=50"
+    },
+    {
+      "name": "Ole Fredrik Brevig, Andres Chirre, Joaquim Ortega-Cerda and Kristian Seip. Point evaluation in Paley-Wiener spaces",
+      "url": "https://arxiv.org/pdf/2210.13922"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A235 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A235/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A237 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A237/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A239 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A239/paper.md"
+    },
+    {
+      "name": "Kristin M. Flornes. Sampling and interpolation in the Paley-Wiener spaces, Theorem 2.2",
+      "url": "https://ddd.uab.cat/pub/pubmat/pubmat_a1998v42n1/pubmat_a1998v42n1p103.pdf#page=2",
+      "identifier": "doi:10.5565/PUBLMAT_42198_04"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A238/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-046",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "For exponent below one the reciprocal gap integral determines a sine amplitude. A scaling argument determines the spectral edge coefficient. The interpolation criterion allows any finite real completion of the zero set and a separate sampling exponent."
+    }
+  ],
+  "subjects": [
+    "Real point evaluation in Paley-Wiener spaces"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O024"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F024"
+  ],
+  "references_path": "articles/PC-ESP-01-A238/references.bib",
+  "proof": "articles/PC-ESP-01-A238/paper.md",
+  "pdf": "articles/PC-ESP-01-A238/article.pdf",
+  "tex": "articles/PC-ESP-01-A238/article.tex",
+  "code": "articles/PC-ESP-01-A238/code/README.md"
+}

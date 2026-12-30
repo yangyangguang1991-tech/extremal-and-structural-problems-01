@@ -1,0 +1,12 @@
+{
+  "program": "139-verify-prolate.cjs",
+  "args": [],
+  "runtime": "v24.12.0",
+  "exit": 0,
+  "script_sha256": "5279e7777d1805af0b7d89e390e11183b633fe780c388565a48ebec919449a60",
+  "stdout_sha256": "48630d82deae0acf8cff2dd3d68be5df41e83a5071a24cb5e41ee57f229504ee",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "comparison": "saved output",
+  "observation": "one run",
+  "seconds": 19.17
+}

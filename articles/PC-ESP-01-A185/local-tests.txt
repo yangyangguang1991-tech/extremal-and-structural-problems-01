@@ -1,0 +1,10 @@
+Prefixes [1, 16, 75, 51, 0]
+9 sites, enumerator [1, 0, 0, 0, 0, 252, 1176, 3672, 7794, 6788] failed 12
+9 sites, enumerator [1, 0, 0, 0, 0, 252, 1176, 3672, 7794, 6788] failed 12
+9 sites, enumerator [1, 0, 0, 0, 0, 252, 1176, 3672, 7794, 6788] failed 66
+9 sites, enumerator [1, 0, 0, 0, 0, 252, 1176, 3672, 7794, 6788] failed 66
+Map dimension histogram {0: 432}
+Map dimension histogram {1: 54}
+4 sites, enumerator [1, 0, 0, 32, 48] failed 0
+5 sites, enumerator [1, 0, 0, 20, 90, 132] failed 0
+7 sites, enumerator [1, 0, 0, 0, 70, 336, 812, 968] failed 0

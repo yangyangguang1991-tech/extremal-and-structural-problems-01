@@ -1,0 +1,65 @@
+{
+  "id": "PC-ESP-01-A298",
+  "title": "Dimension dependence of the noise stability of half-measure balls",
+  "type": "Research note",
+  "summary": "At half volume the ball score increases strictly with dimension for every nonzero correlation in the open interval. The comparison of gamma shapes includes all real shapes at least one and shape one half.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Steven Heilman. Research statement, Conjecture 4",
+      "url": "https://stevenheilman.org/~heilman/recentv13.pdf#page=12",
+      "identifier": "~heilman/recentv13.pdf"
+    },
+    {
+      "name": "Christian Berg and Henrik L. Pedersen. The Chen-Rubin conjecture in a continuous setting",
+      "url": "https://arxiv.org/pdf/math/0411282#page=2",
+      "identifier": "arXiv math/0411282"
+    },
+    {
+      "name": "Aziz LMoudden and Eric Marchand. Bayesian estimation and prediction for certain type of mixtures, Example 1.1",
+      "url": "https://www.usherbrooke.ca/mathematiques/fileadmin/sites/mathematiques/documents/Recherche/Publications/Rapports_de_recherche/rr171.pdf#page=2"
+    },
+    {
+      "name": "Christian Berg and Henrik L. Pedersen. Convexity of the median in the gamma distribution",
+      "url": "https://arxiv.org/pdf/math/0609442#page=1"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A297 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A297/paper.md"
+    },
+    {
+      "name": "Christian Berg and Henrik L. Pedersen. Convexity of the median in the gamma distribution",
+      "url": "https://arxiv.org/abs/math/0609442",
+      "identifier": "arXiv math/0609442"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A298/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-054",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "At half volume the ball score increases strictly with dimension for every nonzero correlation in the open interval. The comparison of gamma shapes includes all real shapes at least one and shape one half."
+    }
+  ],
+  "subjects": [
+    "Symmetric Gaussian noise stability"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O029"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F029"
+  ],
+  "code": "articles/PC-ESP-01-A298/code/README.md",
+  "references_path": "articles/PC-ESP-01-A298/references.bib",
+  "proof": "articles/PC-ESP-01-A298/paper.md",
+  "pdf": "articles/PC-ESP-01-A298/article.pdf",
+  "tex": "articles/PC-ESP-01-A298/article.tex"
+}

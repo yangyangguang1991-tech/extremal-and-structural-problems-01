@@ -1,0 +1,50 @@
+{
+  "id": "PC-ESP-01-A364",
+  "title": "Two frequency constraints and doubling predecessors for odd moduli",
+  "type": "Research note",
+  "summary": "Under the stated integral-ratio condition, a predecessor is forced up to one in 392. Both successors are forced up to one in 512, or one in 392 for odd representatives.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Ron Graham and Kevin O'Bryant. A discrete Fourier kernel and Fraenkel's tiling conjecture",
+      "url": "https://arxiv.org/pdf/math/0407306#page=22",
+      "identifier": "arXiv math/0407306"
+    },
+    {
+      "name": "Hu Tan and Ying Zhang. A proof of Fraenkel's conjecture",
+      "url": "https://arxiv.org/pdf/2609.01570v2#page=10"
+    },
+    {
+      "name": "Ron Graham and Kevin O'Bryant. A discrete Fourier kernel and Fraenkel's tiling conjecture",
+      "url": "https://arxiv.org/pdf/math/0407306#page=19"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A364/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-060",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "Under the stated integral-ratio condition, a predecessor is forced up to one in 392. Both successors are forced up to one in 512, or one in 392 for odd representatives."
+    }
+  ],
+  "subjects": [
+    "Vanishing sums at roots of unity"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O032"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F032"
+  ],
+  "code": "articles/PC-ESP-01-A364/code/README.md",
+  "references_path": "articles/PC-ESP-01-A364/references.bib",
+  "proof": "articles/PC-ESP-01-A364/paper.md",
+  "pdf": "articles/PC-ESP-01-A364/article.pdf",
+  "tex": "articles/PC-ESP-01-A364/article.tex"
+}

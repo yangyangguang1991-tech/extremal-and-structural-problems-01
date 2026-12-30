@@ -1,0 +1,1821 @@
+{\sffamily\small\bfseries\color{sea}QUESTION 062\quad / \quad BELL POLYTOPES\par}\vspace{5pt}
+{\raggedright\LARGE\bfseries\color{ink}One-sided Bell facet catalogues and sharp output bounds for two fixed measurements\par}
+
+{\large\href{https://orcid.org/0000-0001-9236-7544}{Yang-Guang Yang}\par}{\small\href{https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/tree/main/articles/PC-ESP-01-A374}{Article PC-ESP-01-A374 and supporting data}\par}
+
+\pdfbookmark[1]{Abstract}{abstract}\head{Abstract}
+We classify facets of the local Bell polytope when Alice has two measurements and Bob may use any finite collection of finite measurements. We retain Alice's outcome labels and identify facets under relabeling, removal of inactive Bob settings and merging of identical Bob outputs. For \((2,v)\) we give complete lists through \(v=8\). Beyond positivity there are \(63\,704\) classes for seven labels and \(22\,270\,302\) for eight. In both cases five is the sharp bound on the number of distinct outputs at one Bob setting. We recover the \(114\) classes for \((3,3)\) and match them to Titov's atlas. For \((3,4)\) we recover the known cutoff of seven active Bob settings. The sharp bounds on the number of distinct outputs are nine at a single setting and twenty-eight in total. A computer-assisted enumeration gives \(150\,177\,535\) classes, including \(450\) with repeated Alice outputs. The supporting programs generate representatives and recover inequalities in probability coordinates.
+
+\section{The classification problem}
+Alice has two measurements with \(p\) and \(q\) outcomes. Bob may choose any finite number of settings, each with its own finite outcome set. We ask for a list that works for \emph{every} such choice. At a fixed scenario we take facets relative to the affine hull of the local deterministic behaviors. We identify positive rescalings and expressions that agree on this hull.
+
+The two parties retain their roles. We keep all of Alice's labels, allow permutations within each measurement and exchange her measurements only if \(p=q\). On Bob's side we remove inactive settings, merge outputs with identical scores and quotient by permutations of settings and outputs. In the table, a class is distinct on Alice's side when no two outputs of the same measurement have identical scores. Counts throughout exclude ordinary joint-event positivity inequalities.
+\begin{center}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Alice & All classes & Distinct on Alice & With copies & Active Bob settings\\
+\midrule
+\((2,2)\) & 1 & 1 & 0 & 2\\
+\((2,3)\) & 2 & 1 & 1 & 2--3\\
+\((2,4)\) & 7 & 4 & 3 & 2--4\\
+\((2,5)\) & 35 & 24 & 11 & 2--5\\
+\((2,6)\) & 723 & 623 & 100 & 2--6\\
+\((2,7)\) & 63,704 & 60,383 & 3,321 & 2--7\\
+\((2,8)\) & 22,270,302 & 21,858,403 & 411,899 & 2--8\\
+\((3,3)\) & 114 & 111 & 3 & 2--5\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\begin{theorem}\label{thm:counts}
+The eight lists above are complete in the stated convention. After removing one-outcome measurements, inject the active settings into settings of sufficient size and apply surjective output maps. These lifts and joint-event positivity give every facet when at least one Bob setting remains. Otherwise only Alice marginal positivity is needed.
+\end{theorem}
+The contact test in Section~\ref{sec:contact} justifies reduction and recovery. Sections~\ref{sec:2v} and~\ref{sec:ternary-circuit-catalogue} prove the enumeration statements by exact finite constructions. The mixed alphabet requires a separate argument.
+
+\clearpage
+\begin{theorem}\label{thm:mixed}
+For Alice \((3,4)\), let \(m\) be the number of active Bob settings and \(k_y\) their reduced output counts. Every facet beyond positivity satisfies
+\[
+ m\le7,\qquad \max_y k_y\le9,\qquad \sum_y k_y\le28.
+\]
+All three bounds are sharp. With all Alice labels retained, the complete list has \(150\,177\,535\) classes. Exactly \(450\) have repeated Alice outputs. The distribution by \(m\) is
+\[
+\begin{array}{c|rrrrrr}
+m&2&3&4&5&6&7\\ \hline
+\text{Classes}&5&70\,239&5\,977\,583&46\,359\,708&72\,439\,191&25\,330\,809
+\end{array}
+\]
+The same lifting prescription applies as in Theorem~\ref{thm:counts}.
+\end{theorem}
+Section~\ref{sec:fixed34} proves these assertions. Three of the five two-setting classes have repeated Alice outputs. Section~\ref{sec:totals} combines the disjoint profiles.
+
+\paragraph{Prior work.}
+The binary starting point is CHSH~\cite{CHSH,AllCHSH}. Zambrini Cruzeiro and Gisin~\cite{ZG} proved the sharp uniform-alphabet setting cutoff and classified the binary-opponent double-ternary case. Yang and Qian~\cite[Theorems~3.1, 3.2 and 7.1]{YQ} give the source construction, its inverse test and the threshold representation, including the signed-minor search. Zhang~\cite[Theorem~2]{Zhang} also uses minimal positive dependencies and regrouping in a finite generating list. For all nine alphabets the maximum number of active Bob settings is already known. For fixed arities \(p,q\), Yang and Qian~\cite[Theorem~4.1]{YQ} give \((p-1)(q-1)+1\), attained with binary Bob measurements. Steffinlongo and Renner~\cite[Section~VI]{SR} independently obtain the upper bound by applying Helly's theorem to the compatible distributions on Alice's deterministic responses. The rank budget of Yang and Qian~\cite[Lemma~2.1 and Eq.~(2.5)]{YQ} applies also to unequal arities. We apply these methods to explicit label and output profiles. We compare with the finite scenarios of Jesus and Zambrini Cruzeiro~\cite{JZG} and with Titov's public enumeration~\cite{Titov}. Sampling adjacent facets of a fixed polytope, as in~\cite{Staufenbiel}, addresses a different computational problem.
+
+
+\section{Deterministic scores and the contact reduction}\label{sec:contact}
+We work with at least one nontrivial Bob measurement. A one-output setting may be deleted since its probabilities are fixed by the other marginals. If no nontrivial setting remains, the polytope is a product of Alice simplices with the usual marginal positivity facets.
+
+\subsection{Coordinates and facet criterion}
+Let $X=[p]\times[q]$ be the set of Alice's deterministic words, where $[p]=\{0,\ldots,p-1\}$ and similarly for $[q]$. Write $x=(i,j)$, $N=pq$, and $D=p+q-1$. The row vector $\phi_x$ consists of the constant $1$ and the non-reference outcome indicators for the two measurements. Put $V=\col\Phi$, with $\Phi=(\phi_x)_{x\in X}$. Equivalently, $V$ is the space of additive scores $u(i)+v(j)$ on $X$. It has dimension $D$.
+
+Bob has $m$ settings with arities $k_y\ge2$. His deterministic words are $b=(b_1,\ldots,b_m)$. On the affine hull, choose a reference outcome $0$ at every Bob setting. Each affine functional then has a unique expression of the form
+\begin{equation}\label{eq:score}
+ F(x,b)=g(x)+\sum_{y=1}^m f_{y,b_y}(x),\qquad g,f_{ya}\in V,\quad f_{y0}=0.
+\end{equation}
+Products of one-party indicator bases are linearly independent on the Cartesian product of deterministic words. Thus the homogeneous feature dimension is $H=D(1+\sum_y(k_y-1))$ and the polytope has affine dimension $H-1$. We orient a valid inequality as $F\ge0$. Its zero deterministic words span a hyperplane exactly when the vector space of admissible scores vanishing on all those words has dimension one.
+
+For any valid $F$, let $T=\{x:\min_bF(x,b)=0\}$, the tight projection, and write $s=N-|T|$. Normalize on $T$ by
+\begin{equation}\label{eq:slack}
+ S_{ya}(x)= f_{ya}(x)-\min_c f_{yc}(x).
+\end{equation}
+All entries on $T$ are nonnegative with zero minimum for every $x$ at each setting. The tight Bob completions over $x\in T$ are the Cartesian product of the locally minimizing answers. Since $g+\sum_y\min_a f_{ya}=0$ on $T$, the score restricted to $T$ is the sum of local slacks.
+
+\begin{lemma}[Full rank of tight projection]\label{lem:span}
+If $F$ is a facet and Bob has at least one nontrivial setting, $\rank\Phi_T=D$.
+\end{lemma}
+\begin{proof}
+Otherwise there exists nonzero $u\in V$ vanishing on $T$. Both $u(x)$ and $u(x)\mathbf1[b_y=a]$, for a nonconstant outcome indicator, are admissible and vanish on the tight set. They are independent since Bob's answer can be changed for a word where $u\ne0$. This contradicts the one-dimensional annihilator criterion.
+\end{proof}
+
+View $T$ as a subgraph of the complete bipartite graph $K_{p,q}$, where a cell is an edge. After changing the sign convention on the second part, additive potential evaluation becomes graph incidence evaluation. Hence Lemma~\ref{lem:span} says exactly that $T$ is connected and spanning. Choose a full-row-rank rational matrix $C_T$ whose kernel is $V|_T$. Its row count is
+\[
+ \beta=|T|-D=(p-1)(q-1)-s .
+\]
+For example, any spanning tree of $T$ provides a basis of its cycle space, and alternating sums along the corresponding fundamental cycles give a matrix $C_T$. Different bases of the cycle space amount to invertible changes of quotient coordinates.
+
+For $y,a$, put $E_{ya}=\supp S_{ya}\subseteq T$, the strict-positive positions. The zero-contact graph for this output is $T\setminus E_{ya}$. All slacks at a given setting have the same quotient height
+\begin{equation}\label{eq:height}
+ h_y=C_TS_{ya},\qquad\sum_y h_y=0.
+\end{equation}
+The first assertion follows from $S_{ya}-S_{yc}=f_{ya}-f_{yc}\in V|_T$; the second follows by summing a reference answer at every setting and using the vanishing minimum.
+
+\subsection{The contact-space test}
+We adapt the tight projection, independent-support argument and kernel
+criterion of Titov~\cite[Sections~1--3]{Titov} from the ternary grid
+to \(K_{p,q}\). We keep the roles of the two parties as in Section~1.
+Here the contact cycles supply explicit coordinates for the general
+rank formula of Yang and Qian~\cite[Section~2.2]{YQ}.
+\begin{lemma}[Local contacts]\label{lem:contact}
+For a non-positivity facet, each column support $E_{ya}$ is independent in the columns of $C_T$. Equivalently, every zero-contact graph $T\setminus E_{ya}$ contains a spanning tree.
+\end{lemma}
+\begin{proof}
+If an additive nonzero function $u$ on $T$ were supported on $E_{ya}$, extend it uniquely to $V$ by Lemma~\ref{lem:span}. The score $u(x)\mathbf1[b_y=a]$ vanishes on every tight word, so $F$ is proportional to it. Validity permits orientation with $u\ge0$ on all $X$. Any nonnegative additive function $u(i,j)=r_i+c_j$ decomposes as a sum of nonnegative one-party indicator functions: subtract $\min_i r_i$ and add it to each $c_j$. Extremality then forces an individual joint-event positivity inequality. The equivalence follows because a nonzero additive potential vanishing on the contacts exists exactly when the contact rows of $\Phi$ fail to have full rank.
+\end{proof}
+
+Now assume independent supports. For each setting define an intrinsic space
+\begin{equation}\label{eq:U}
+ U_y=\bigcap_{a}\Span\{(C_T)_e:e\in E_{ya}\}\subseteq\R^\beta.
+\end{equation}
+On each support $E_{ya}$, the representation of any $z_y\in U_y$ as a column combination is unique.
+
+\begin{proposition}[Exact quotient criterion]\label{prop:kernel}
+Given a prescribed tight projection $T$ of full rank, independent supports of nonnegative local slacks covering $T$ by their zero sets at each setting, and quotient heights satisfying \eqref{eq:height}, there is a unique admissible score on the full grid agreeing with their sum on $T$. It is constructed by extending the sum of the reference slacks and each single-answer difference additively. If the minimum at each omitted cell is strictly positive, it is a valid inequality with exactly the prescribed tight set. It is a facet iff
+\begin{equation}\label{eq:kernel}
+ \dim\ker\left(\bigoplus_y U_y\longrightarrow\R^\beta,\quad (z_y)_y\longmapsto\sum_y z_y\right)=1 .
+\end{equation}
+\end{proposition}
+\begin{proof}
+The quotient equations make the reference sum and all outcome differences additive on $T$; full-rank interpolation extends them uniquely to all cells. Minima separate over Bob's settings, so the strict omitted-cell test is exactly validity plus the chosen tight projection.
+
+For the rank test, a score vanishing on all tight deterministic words has constant equal values within each local minimizing set at every $x\in T$: compare two Bob completions differing only at that setting. Subtract those local values so that each local component is supported on $E_{ya}$. The remaining constant part vanishes on $T$. Its quotient heights are common within each setting and have sum zero. Conversely any tuple in the kernel yields unique supported vectors at all settings; their reference sum and outcome differences extend to an admissible vanishing score, by the preceding argument. These two linear maps are inverse (the local values are recovered by changing one answer from a tight word). Thus the dimension of the kernel is exactly the dimension of the space of vanishing scores.
+\end{proof}
+
+See also the finite generating construction in~\cite{Zhang}. The graph structure makes $U_y$ computable from literal cycle equations: fixing additive corrections on a spanning tree of each zero-contact graph, the remaining contact edges impose alternating cycle sums of the height equal to zero. Their joint normal span is the annihilator of $U_y$.
+
+\begin{corollary}[Finite reduction]\label{cor:bound}
+In a one-sided reduced non-positivity facet with $m$ active Bob settings, $h_y\ne0$ for all $y$, $d_y=\dim U_y\ge1$, and
+\begin{equation}\label{eq:budget}
+ m\le\sum_y d_y\le\beta+1=(p-1)(q-1)+1-s .
+\end{equation}
+Each local outcome is determined by its contact tree, therefore the number of distinct local outcomes is at most the number of spanning trees of $T$ (in particular at most $p^{q-1}q^{p-1}$). With one active setting only positivity can be a facet.
+\end{corollary}
+\begin{proof}
+When $h_y=0$, independence forces every supported slack to vanish on $T$. All outcome differences then vanish globally by full rank, making that setting inactive. Repeated slacks yield identical outcome differences globally and can be merged. For a facet the nullity in \eqref{eq:kernel} is one, giving \eqref{eq:budget} by rank-nullity. Connected contact graphs determine the additive correction uniquely at each tree. Finally, with one active Bob measurement any nonsignalling behavior is local by sampling Bob's outcome and conditionally coupling Alice's two outcomes. Unused measurements are standard setting lifts. Hence only positivity is needed on that scenario.
+\end{proof}
+
+\subsection{Physical equivalence and proof of recovery}
+A one-sided reduction does not collapse Alice outcomes. Two scores equivalent modulo the affine hull and positive scaling have the same tight words; conversely two facets with identical tight words differ by a positive scalar. Thus one may canonicalize their exact slack records, or equivalently their tight-response masks together with the missing cells. We use independent permutations of Alice's labels within each measurement, the swap of her two measurements exactly when their sizes agree, and permutations of Bob's settings and outputs. At $(3,3)$ the Alice group has 72 elements; at $(3,4)$ it has 144 elements. Bob's permutations are removed by sorting the local families and then sorting the settings. A primitive integer normalization fixes positive scale when literal coefficient records are used. This defines a key for a physical direction independently of its choice of generating basis.
+
+Standard setting and outcome lifting preserve facetness \cite{Pironio}. In the present reduction this also follows directly from Proposition~\ref{prop:kernel}: duplicate a local slack on its independent support, forcing any height perturbation to determine the two copies equally; or add an inactive local family of zero slacks, which contributes zero to the kernel. To recover facets for specified larger Bob alphabets, inject each list of active settings into those alphabets and assign every actual outcome to a reduced one, with all reduced outcomes represented. Add positivity for singleton joint events. This is why no catalogue entry needs to contain redundant Bob labels, while distinct Alice outcome-copy patterns must be retained.
+
+For completeness, consider a positivity equality for Alice event \(A\) and Bob event \(B\). Any score vanishing whenever \(B\) fails has the form \(u(x)\mathbf 1_B\), by varying the other Bob settings and then his remaining outputs. Vanishing also whenever \(A\) fails forces the additive \(u\) to be a multiple of \(\mathbf 1_A\). The equality therefore defines a facet. If \(p\ne q\), choosing different Alice measurements can give inequivalent positivity directions.
+
+
+\section{Complete catalogues for one binary measurement and one \texorpdfstring{$v$}{v}-outcome measurement}
+\label{sec:2v}
+We use the threshold representation of Yang and Qian \cite[Theorem 7.1]{YQ} for arbitrary $v$. We enumerate the resulting classes for $2\le v\le8$. Section~\ref{sec:threshold-extension} identifies the overlap with the seven-label binary catalogue of Yang and Qian. The case $v=2$ is the known CHSH classification \cite{AllCHSH}. We keep the fixed party's outcome labels even in copies of smaller facets, and distinguish genuine classes from Alice outcome-copy lifts.
+
+\subsection{Threshold parametrization and exact rank}
+Write Alice's deterministic word as $(u,z)$, with $u\in\{0,1\}$ the binary answer and $z$ a label of the second setting. Bob's active settings have strictly increasing thresholds
+\[
+ 0=\tau_{i0}<\tau_{i1}<\cdots<\tau_{ir_i}=a_i,
+ \qquad s=\sum_i r_i,\qquad W=\sum_i a_i,qquad 0<k<W.
+\]
+The second Alice label is represented by a vector $z\in\prod_i[0,a_i]$ with $\sum_i z_i=k$. On Bob answers $t_i\in\Theta_i=\{\tau_{ih}\}$ the deterministic slack is
+\begin{equation}\label{eq:threshold}
+ F(u,z,\mathbf t)=\sum_i(z_i-t_i)_++u\left(\sum_i t_i-k\right)\ge0.
+\end{equation}
+For $u=1$ this equals $\sum_i(t_i-z_i)_+$, using $\sum_i z_i=k$; for $u=0$ it is the displayed sum of positive parts. Its expectation is admissible in the full Bell probability coordinates: the first sum uses joint probabilities with Alice's label measurement, the second uses joint probabilities with her binary measurement and the last uses her binary marginal. In the reduced fixed-side core the vectors $z$ are distinct; duplicate vectors give outcome-copy lifts and no new core.
+
+A label is \emph{complete} if $z_i\in\Theta_i$ for every $i$. Let $g(z)$ count strict gaps $z_i\notin\Theta_i$ and set $C=\{z:g(z)=0\}$. Form the complete-row matrix
+\[
+ A_C=\left(-1,\,\bigl([z_i=\tau_{ih}]\bigr)_{i,h\ge1}\right)_{z\in C}.
+\]
+Theorem 7.1 of \cite{YQ} proves that every nontrivial reduced facet in this scenario has representation \eqref{eq:threshold}, and its tight annihilator dimension is
+\begin{equation}\label{eq:thresholdrank}
+ s+1-\rank A_C+\sum_z\max(0,g(z)-1).
+\end{equation}
+Consequently the exact facet conditions are $\rank A_C=s$ and $g(z)\le1$ for all labels. The full positive threshold normal $(k,\tau_{11},\ldots,\tau_{ir_i},\ldots)$ spans the kernel of $A_C$. In particular $s\le v$; this bounds both the number of active settings and their total excess alphabets before enumeration. Every threshold-form facet has $T=X$, by choosing all upper or all lower endpoints according to the binary outcome.
+
+\paragraph{Derivation of the threshold test.}
+Here is a direct proof of the criterion of Yang and Qian~\cite[Theorem~7.1]{YQ}
+in our coordinates. Temporarily denote an Alice label by $\ell$.
+Write the slack as $A_\ell(\mathbf b)+uD(\mathbf b)$, where both functions
+are additive in Bob's answers and $D$ is independent of $\ell$.
+For each fixed $\ell$, the Bob words appearing in tight completions span
+Bob's homogeneous feature space. Otherwise a nonzero additive function
+of $\mathbf b$ vanishing on this projection, multiplied by $[\ell]$,
+would vanish on the whole tight set. The facet would have to be
+proportional to this product. Validity makes its Bob factor nonnegative
+after orientation. Subtracting the minimum of each local summand expresses
+that factor as a nonnegative combination of Bob outcome indicators.
+Extremality would give joint-event positivity.
+
+For each $\ell$ both binary answers occur tightly. Indeed, if only $u=0$
+occurred, the spanning property would give $A_\ell=0$ identically,
+hence $D\ge0$. This decomposes the score into the valid functions
+$A_{\ell'}$ and $uD$ on the whole scenario. Both terms are sums of
+nonnegative joint-event scores by the same minimum subtraction, using
+each $\ell'$ separately for the first term. Only positivity could be
+extreme. Interchanging the binary answers treats the other case.
+
+Normalize $D=\sum_i t_i(b_i)-k$ with $\min t_i=0$ and $\max t_i=a_i$.
+For each $\ell$ the minimum of $A_\ell$ is zero, so write
+$A_\ell=\sum_i B_{i\ell}(b_i)$ with $\min B_{i\ell}=0$.
+Put $z_i=\min_b(B_{i\ell}(b)+t_i(b))$. Then $0\le z_i\le a_i$,
+and tightness at $u=1$ gives $\sum_i z_i=k$.
+Necessarily $B_{i\ell}(b)\ge(z_i-t_i(b))_+$. Strict inequality at any
+answer would exclude the joint event $(\ell,b)$ at setting $i$ from
+every tight word for both binary values. Its positivity score would
+annihilate the tight set, forcing a joint-event positivity facet.
+Equality gives~\eqref{eq:threshold}. Equal thresholds give identical
+Bob scores. The endpoint levels $k=0,W$ would force every Alice label
+to have the same vector and leave only the binary measurement active.
+
+For the dimension calculation, write an arbitrary vanishing score as
+\[
+ c_\ell+\sum_i B_{i\ell}(t_i)
+       +u\left(-K+\sum_i H_i(t_i)\right),
+ \qquad B_{i\ell}(a_i)=H_i(0)=0 .
+\]
+At $u=0$ the all-maximum choice and its tight single changes give
+$c_\ell=0$ and $B_{i\ell}(t)=0$ for $t\ge z_i$.
+At $u=1$ the all-zero choice and its tight single changes give
+$\sum_i w_{i\ell}=K$ and $B_{i\ell}(t)=w_{i\ell}-H_i(t)$ for
+$t\le z_i$, where $w_{i\ell}=B_{i\ell}(0)$. These equations are
+sufficient because the tight fibers are Cartesian products.
+At a threshold the two rules coincide exactly if $w_{i\ell}=H_i(z_i)$.
+In a gap $w_{i\ell}$ is free. Thus complete labels impose $A_C$ on
+$(K,(H_i(t))_{i,t>0})$. Each remaining label loses exactly one of
+its label-specific variables to its sum equation. This proves
+\eqref{eq:thresholdrank}, with separate variables even for repeated labels.
+
+\subsection{Two finite enumerations and canonical keys}
+For each $s=2,\ldots,6$, enumerate all nondecreasing integer partitions $r_1+\cdots+r_m=s$ with $m\ge2$. A complete row is specified by a discrete index vector $x\in\prod_i\{0,\ldots,r_i\}$. Its vector $f(x)$ contains the one-hot nonreference indicators. The $s$ complete independent rows promised by \eqref{eq:thresholdrank} are pairwise incomparable in the componentwise order on index vectors, since the thresholds are strictly increasing and all rows have the same total $k$. We enumerate all $s$-element antichains in this finite grid. For each, subtract the first $f(x)$ from the others, take alternating $(s-1)$-minors, and require every threshold coordinate to be strictly increasing from zero within its setting. Recover $k$ by evaluation on the first row. Normalize the integral vector by the gcd, and discard if the positive interval or rank test fails. Every admissible threshold plane occurs because $A_C$ has an independent row basis. Conversely all retained planes have a complete-row rank-$s$ set.
+
+A second plane enumeration does not choose a basis of complete rows. Any primitive vector in the kernel is proportional to the signed maximal minors of an $s\times(s+1)$ row matrix with first column $-1$ and all other entries zero or one. Changing the sign of the first column gives a binary matrix. The elementary bordering argument for a binary determinant bounds each $s$-minor in absolute value by
+\[
+ H_s=\left\lfloor\frac{(s+1)^{(s+1)/2}}{2^s}\right\rfloor.
+\]
+For a binary matrix $B$ of order $s$, border $\mathbf 1-2B$ above and
+on the left by ones. Subtracting the first row from every subsequent row
+gives determinant $(-2)^s\det B$. Hadamard's inequality gives the bound. Hence the primitive normal's $k$ and all thresholds are at most $H_s$, taking values $1,2,3,6,14$ for $s=2,3,4,5,6$. Enumerate all strictly increasing integral thresholds in that range, every possible level $k$ realized by complete rows with rank $s$, and test primitivity. This independent bounded-normal scan and the antichain-minor scan give exactly the same 153 threshold planes after symmetry.
+
+For a given plane, all possible complete vectors are the threshold grid points on its level $k$. All possible single-gap labels are recovered by fixing every coordinate except one to a threshold and solving the remaining coordinate from the level equation, accepting only a strict interior nonthreshold value. Enumerate every subset of complete labels of rank $s$ and every subset of these single-gap labels, retaining distinct vectors and total cardinality at most six. By \eqref{eq:thresholdrank} these are precisely the nontrivial genuine cores needed for $v\le6$. A separate Python implementation performs the label subset and physical orbit enumeration independently from the C++ generators.
+
+The physical quotient is particularly simple. Differences across the two binary answers recover the ordered threshold values up to common reference shifts; flipping the binary answers simultaneously reverses all thresholds and reflects $z_i\mapsto a_i-z_i$, $k\mapsto W-k$. Along with positive normal scale this accounts for Bob's independent outcome relabelings: the threshold ordering removes them, except the common reversal. Alice's label permutations are removed by sorting the rows; Bob setting permutations by sorting the threshold sequences and enumerating permutations within identical sequences. Compare the reflected and unreflected normalized keys. For $v=2$ the optional exchange of equal-size Alice measurements does not change the unique CHSH class. This quotient is a quotient of actual score functions, not a count of generating bases.
+
+For clarity, $D=F(1,\ell,\cdot)-F(0,\ell,\cdot)$ determines
+$k=-\min D$ and $t_i(b)=\min_{\mathbf b:b_i=b} D(\mathbf b)+k$.
+Then $z_i=\min_{\mathbf b:t_i(b_i)=0}F(0,\ell,\mathbf b)$.
+Thus no further identifications of parameters are possible.
+
+Finally, starting from each genuine core of $h\le v$ distinct Alice label vectors, distribute the $v$ labels among these vectors with arbitrary positive multiplicities summing to $v$. Canonicalize again; multiplicities related by the stabilizer of the core are identical, and no other identifications are made. This is the exact restoration of Alice outcome-copy lifts for the fixed $v$-label convention, as distinguished from standard Bob lifts.
+
+\subsection{Counts for two through six labels}
+\begin{center}
+\begin{tabular}{r r r r r r}
+\toprule
+$v$&Retained&Distinct Alice&Copies&Max Bob inputs&Max Bob arity\\
+\midrule
+2&1&1&0&2&2\\
+3&2&1&1&3&2\\
+4&7&4&3&4&3\\
+5&35&24&11&5&3\\
+6&723&623&100&6&4\\
+\bottomrule
+\end{tabular}
+\end{center}
+These are counts of reduced non-positivity classes. Joint-event positivity is separate. For $v=3$ the two classes are the CHSH lift and Pironio's three-label family~\cite[Eq.~(4) and Theorem~4]{AllCHSH}, recovered as the singleton incidence rows (thresholds $0,1$ and level one).
+
+For transparency the following table groups the retained classes by Bob's active inputs; the entries in each row are disjoint, and the detailed histogram of all heterogeneous alphabet profiles is supplied as JSON.
+\begin{center}
+\begin{tabular}{r rrrrr r}
+\toprule
+$v$&$m=2$&$m=3$&$m=4$&$m=5$&$m=6$&Total\\
+\midrule
+2&1&0&0&0&0&1\\
+3&1&1&0&0&0&2\\
+4&2&2&3&0&0&7\\
+5&2&5&14&14&0&35\\
+6&3&15&128&341&236&723\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The independent check for $2\le v\le6$ covers 768 representatives, counting each lift in its own fixed scenario. Their affine coefficient tensors were reconstructed from reference words and mixed differences in ordinary full-probability coordinates, and all 418,640 deterministic scores evaluated. Of these, 69,008 are tight. The homogeneous evaluation rank of the tight set is $ (v+1)(s+1)-1$ in every case, certified over both prime fields $\mathbb F_{1009}$ and $\mathbb F_{1013}$. The exact valid nonzero integer normal supplies the matching rational upper rank, so the finite-field computations certify facetness. The class keys from the two plane scans and the independent label-orbit implementation agree byte for byte. The complete coefficient tensors and reproduction code accompany the paper.
+\paragraph{An independent finite check.}
+The program \texttt{independent.py} also scans the bounded primitive normals. Reflection takes \(k\) to \(W-k\) by an integral invertible transformation of the complete-row equations. Hence \(W-k\le H_s\) as well. Each maximum threshold occurs in a complete row, since a missing indicator would supply a second kernel vector. Applying this to both orientations bounds each maximum by \(\min(k,W-k)\). In the grid, the coefficient of \(t^k\) in \(\prod_i\sum_{\tau\in\Theta_i}t^\tau\) counts complete rows. Evaluating at \(128\) stores all coefficients without carries because the grid has at most \(2^s\le64\) rows. Rank is then checked over the rationals. Enumerating all complete subsets of full rank together with possible gaps and copies gives \(34\,292\) label multisets over the chosen plane orientations. Expanding the supplied classes under the residual symmetries gives exactly these multisets.
+
+
+\subsection{Extending the classification to seven and eight labels}\label{sec:threshold-extension}
+
+The number of complete labels needed to fix the normal is independent of
+the number of retained labels. This separates the calculation into two
+parts. At $v>s$ one can extend a smaller table. At $v=s$ every label
+must belong to an independent complete basis, and the incidence pattern
+alone determines all thresholds.
+
+With one setting all complete rows would have the same coordinate $k$.
+Rank forces $s\le1$, leaving no threshold strictly between $0$ and $W$.
+With two settings of arities $p,q$, projection onto either coordinate
+is injective on a complete basis. Thus $p+q-2=s\le\min(p,q)$, forcing
+$p=q=2$.
+
+\paragraph{Extending a smaller table.}
+Every threshold occurs on \emph{each} basis of $s$ complete labels.
+A missing positive threshold gives a zero column. A missing zero threshold
+makes the constant a sum of the indicator columns from a single setting.
+Either would give a second null direction, since the true normal has
+nonzero coordinates at every active setting and $m\ge2$.
+When $v>s$, reserve a basis and delete any label occurrence outside it.
+The rank and all active settings survive. Conversely, one may append
+any complete row, any single-gap row, or a copy of an existing row.
+In a gap the missing coordinate is $k$ minus the other coordinates,
+so the candidate list is finite. A row need only be tried on the
+chosen representative of its parent, since relabeling the parent
+transports the entire candidate list. Canonicalize the resulting
+\emph{whole multiset}. Different deletions can lead to different parents
+of the same class.
+
+Thus the planes for $s\le6$ suffice for the lower part of the seven-label
+list. For eight labels the lower part uses $s\le7$ and can be obtained from
+the seven-label list. Equivalently, on any such plane choose a spanning
+complete support, include any subset of the gap rows, and give every
+chosen vector a positive multiplicity with sum $v$. The two descriptions
+have the same image by the deletion argument.
+
+\paragraph{Full rank with no spare label.}
+For $v=s$ we can start from set partitions. In each setting partition
+the $s$ labels according to their threshold levels. Fix a reference label,
+omit the block containing it in every partition, and delete its all-zero
+row from the matrix of the remaining block indicators. This leaves an
+$(s-1)\times s$ binary matrix $D$. The precise tests are
+\[
+ \rank D=s-1,\qquad
+ Dq=0,\quad q\ne0,\qquad
+ \big|\{0,q_{i1},\ldots,q_{ir_i}\}\big|=r_i+1\quad\text{for all }i.
+\]
+Here $q$ lists the coefficients of the nonreference blocks. To prove
+necessity, changing the omitted block is an invertible integral change of
+coordinates together with the constant column. Subtract the reference
+level in each setting. The common sum becomes zero and the remaining
+levels give the kernel generator. Conversely, choose either sign of the
+primitive generator, subtract the minimum within each setting and order
+the levels. All row sums become $k$, the negative sum of the minima.
+Because every block is occupied, neither $k=0$ nor $k=W$ is possible.
+The augmented incidence rank is $1+\rank D=s$. The two signs give
+simultaneously reflected lists. It follows that the quotient on partition
+tuples consists exactly of one common permutation of the labels and
+permutations of settings of equal arity. Reordering the blocks has already
+been factored out. This test does not apply to arbitrary multisets at
+$v>s$.
+
+\paragraph{Partition searches used in the census.}
+For the two profiles with $h=2$ or $3$ ternary settings and the rest
+binary, first choose the ternary partitions up to common row permutation
+and permutation of these $h$ settings. No partition can be repeated in
+these profiles, since two identical columns would give a dependence
+on a proper subset. There are $966$ three-block and $127$ two-block
+partitions on eight labels. In each ordered tuple, minimize successively
+under the stabilizer of the earlier choices. Testing all $h!$ orders
+removes the ordering. This leaves $123$ pairs and $8\,745$ triples. A separate orbit count
+checks these numbers. For a row permutation $\pi$, let $f_j$ count
+three-block partitions fixed by $\pi^j$ and put
+$c_j=(f_j-f_1)/j$ for $j=2,3$. The fixed pairs and triples number
+$\binom{f_1}{2}+c_2$ and $\binom{f_1}{3}+f_1c_2+c_3$, respectively,
+by splitting them into cycles. Average over $S_8$. To obtain $f_j$,
+count surjections from the rows to three colors intertwining $\pi^j$
+with a permutation of the colors, sum over all six color permutations
+and divide by six. Each invariant partition has six colorings, each
+inducing one such permutation.
+For each retained tuple, reduce the remaining binary partitions under
+the \emph{setwise} stabilizer of the ternary family. Indeed, any row
+permutation relating two completions with the same ternary family must
+lie in this stabilizer, and every such permutation is allowed.
+
+Let $T$ be the $2h$ nonreference ternary columns of $D$ and $B$ its
+$d=8-2h$ binary columns. Complete $T$ by unit columns to an invertible
+matrix $H$ of order seven. If this is impossible, discard the tuple.
+Write
+\[
+ H^{-1}D=
+ \begin{pmatrix} I_{2h}& X\\ 0&Y\end{pmatrix},
+ \qquad Y\in\Q^{(d-1)\times d}.
+\]
+Let $\lambda$ be the vector of alternating maximal minors of $Y$.
+Expansion on the identity block gives the signed maximal minors
+of $D$ as $\det(H)(-X\lambda,\lambda)$ up to a common sign.
+A zero entry of $\lambda$ disqualifies the tuple. Otherwise the rank
+is seven and the remaining tests require the two entries for each
+ternary setting to be nonzero and unequal. Calculating in
+$\mathbb F_{257}$ is exact after multiplication by $\det H$, since
+each original minor has magnitude at most $32$ and the difference
+of two has magnitude at most $64$. In the integer version, replacing
+$H^{-1}B$ by $\operatorname{adj}(H)B$ and multiplying the binary part
+of the resulting vector by $\det H$ gives the same list of minors
+times $(\det H)^{d-1}$. Divide by the common gcd before translating
+to nonnegative levels.
+
+\paragraph{Binary expansion and bounds.}
+Another complete search replaces each level index $j$ by the $r_i$
+bits $[h\le j]$, $1\le h\le r_i$. This triangular substitution has
+determinant one. The positive binary weights are the successive
+increments of the thresholds. For $s$ independent complete rows let
+$X$ denote the resulting square binary matrix and $w$ the list of
+increments. Then $Xw=k\mathbf 1$, so the constant column is redundant
+and $X$ is nonsingular. Conversely, on such a binary basis, group its
+columns into disjoint chains of strictly nested supports, in decreasing
+order within a chain. Every row then has the required prefixes.
+Cumulative sums of the increments recover the thresholds, with the
+same rank. This recovers every mixed profile at $v=s$. The grouping
+is part of the data. Two groupings of one binary basis need not be
+equivalent, and the final quotient is taken on the grouped tables.
+
+With $H_j$ as above, primitive integer parameters satisfy
+\[
+  w_h\le H_{s-1},\qquad k,\ W-k\le H_s,\qquad
+  H_6=14,\quad H_7=32,\quad H_8=76.
+\]
+Indeed, the maximal minors of $(-\mathbf1,X)$ give a common integral
+multiple of the primitive normal. For an increment cofactor, subtract
+the first row from the others and change the signs of the remaining
+columns whose first entry was one. Expansion on the constant column
+leaves a binary determinant of order $s-1$. For $k$ use $\det X$,
+and for $W-k$ use the complemented rows. Complementation is unimodular
+on the augmented coordinates. Since each bit takes both values,
+$w_h\le\min(k,W-k)$. One can therefore sort the weights, try primitive
+vectors with $\max_h w_h\le k\le W/2$ and $W-k\le H_s$, and keep
+only layers $\{x\in\{0,1\}^s:w\cdot x=k\}$ of rank $s$.
+Permutations of equal weights act within a layer. At $2k=W$ one
+also uses simultaneous complementation. Only a spanning subset of
+size $s$ is needed at $v=s$.
+
+For seven binary coordinates there are $560$ spanning layers in
+this convention. Choosing seven independent rows gives $15\,925$
+classes, in agreement with Yang and Qian~\cite[Section~8.1, Table~2]{YQ}.
+Their $16\,249$ separating circuits on seven labels include cases with
+fewer than seven coordinates. We count those $15\,925$ classes once. Grouping at least two coordinates gives another $39\,180$
+classes with $s=7$. For eight binary coordinates the search gives
+$21\,809$ spanning layers and $4\,553\,727$ inequivalent eight-row
+bases before considering any merging.
+
+\paragraph{Arithmetic and orbit tests.}
+For complete-row rank one may negate the constant column and work with
+a binary matrix. Every minor of order at most eight has magnitude at most
+$76$, so rank over any prime field of characteristic greater than $76$
+agrees with rational rank. A test in smaller characteristic can certify
+independence when it succeeds, but dependence there requires a second
+test. To recover signed cofactors of $D$ from residues one needs a
+modulus greater than twice their absolute bound. The prime $257$
+suffices. These determinant bounds apply to the indicated binary
+matrices, not to arbitrary elimination intermediates.
+
+On a plane, one may generate a whole orbit by repeated application of
+the generators of its stabilizer. Alternatively, in a search by increasing
+row indices reject a prefix if a stabilizer element sends it to a
+lexicographically smaller sorted prefix. Its image is contained in the
+image of every extension. The first entries of the latter, after sorting,
+can only be smaller still or equal to that image prefix. Hence no
+canonical representative is lost. A final minimality test must use the
+whole stabilizer, including a reflection followed by a setting permutation
+when their composition fixes the plane.
+
+\subsection{Smaller searches for the mixed profiles}
+
+The preceding constructions give finite tests without profile-specific
+assumptions. The following reductions avoid enumerating most of the
+partitions for the larger mixed profiles. Here $d$ is the number of
+binary Bob settings, $w$ their positive weights, and $x\in\{0,1\}^d$
+a binary word.
+
+\paragraph{One further setting.}
+Suppose the remaining setting has $r+1$ levels. Complete rows split
+into groups according to the value $w\cdot x$. Each level occurs,
+and the set $U$ of chosen sums has size $r+1$. We have
+$k=\max U$ and the remaining threshold list is $k-U$ in increasing
+order. The constant and the $r$ level indicators span the group
+indicators. Subtracting one chosen row in each group from its companions
+gives
+\[
+ \rank A_C=r+1+
+ \dim\Span\{x-y:\ x,y\text{ occur in the same group}\}.
+\]
+In particular the differences must have rank $d-1$. Conversely,
+this rank suffices. For finding planes take all cube words in the
+selected groups, then choose bases if $v=s$.
+
+The weights are determined up to scale by $d-1$ independent differences
+in $\{-1,0,1\}^d$. Their primitive normalization is that of the whole
+normal, since all remaining parameters are integral combinations of
+the weights. A minor of order $j=d-1$ has absolute value maximized
+over the entry cube at a sign matrix, by multilinearity. At a sign
+matrix the determinant is a multiple of $2^{j-1}$ by row subtraction,
+and its magnitude is at most $j^{j/2}$. Consequently the weight bounds
+$4,16,48$ suffice for $d=4,5,6$, respectively. One enumerates the
+sorted primitive weight vectors in these boxes, the attained sums,
+and all sets $U$ of the required size. The reflection is
+$U\mapsto\sum_i w_i-U$. Screening for difference rank $d-1$ on
+\emph{all} groups before selecting $U$ is necessary but does not replace
+the rank test after selection.
+
+\paragraph{Arithmetic in the searches.}
+For six binary weights in nondecreasing order, at least
+one equal-sum difference must involve the last coordinate. Otherwise all differences would lie in both $w^\perp$
+and the last coordinate hyperplane, of intersection dimension four.
+Thus the largest weight is the absolute difference of two subset sums
+of the first five and is at most their sum. The within-group differences
+for this profile have rank at most five, and every minor of order at
+most five has magnitude at most $48$ by the sign-matrix bound.
+Consequently rank modulo $101$ is exact for this test as well.
+
+For the integer row reductions with gcd normalization, a live residual
+row after elimination of a fixed set of pivot columns is proportional
+to the list of bordered minors obtained by appending the original row
+and one surviving column to the pivot submatrix. This follows by
+solving in the pivot columns and expanding the bordered determinant.
+Primitive integral normalization therefore bounds the residual entries
+by the largest such minor. In the fraction-free determinant calculations
+the entries after exact division are themselves minors. On the binary
+matrices above even the differences of two products before normalization
+are bounded by $2\cdot76^2$. For the partition computations, entries of
+$\operatorname{adj}(H)B$ are determinants with one column replaced
+and so have magnitude at most $32$. A $3\times3$ determinant on
+residues in $[0,256]$ is bounded in magnitude by $6\cdot256^3$,
+within signed 32-bit range. Products with larger intermediate sums
+in the integer computation use signed 64-bit arithmetic.
+
+\paragraph{Two further settings.}
+Assume $d\ge1$. Let the additional lists be $P=(P_0,\ldots,P_{p-1})$ and
+$Q=(Q_0,\ldots,Q_{q-1})$, both starting at zero. Form a bipartite
+multigraph on the $p+q$ levels. A complete row contributes an edge
+$(i,j)$ with label $x$ whenever $w\cdot x+P_i+Q_j=k$.
+The constant and the two sets of nonreference indicators span the
+columns of the full vertex incidence matrix. Its rank is $p+q-c$ for
+$c$ connected components, by reversing the signs on one side, with
+isolated vertices included. If $c>1$ there is a dependence supported
+on these columns alone, independent of the normal with positive binary
+coordinates. Thus the graph must be connected.
+
+Choose a spanning tree. For every other edge take the alternating sum
+around its fundamental cycle, including two-edge cycles of parallel
+edges. This cancels the incidence part, leaving a signed sum of binary
+words. Tree rows have independent incidence parts, so the rank is
+$p+q-1$ plus the rank of these residuals. The latter must equal $d-1$.
+Each residual annihilates $w$ and has entries bounded in absolute value
+by $\min(p,q)$. The cofactor argument just given, with the entry cube
+rescaled, bounds $w_i$ by $18$ for $(d,p,q)=(3,3,4)$ and by $108$
+for $(4,3,3)$. To see that primitive binary weights suffice, subtract
+edge equations at a shared vertex. All differences of levels on a given
+side are integral combinations of the weights by connectedness.
+Since $P_0=Q_0=0$, this holds for the levels and for $k$.
+
+With $M=\sum_i w_i$, the projected graph on the $p$ levels is connected
+and each step changes a level by at most $M$. Hence
+$P_{p-1}\le(p-1)M$ and likewise $Q_{q-1}\le(q-1)M$.
+For $S=\{w\cdot x:x\in\{0,1\}^d\}$ the level $k$ belongs to
+$(P+S)\cap(Q+S)$ by occupancy of the two zero levels. These finite
+ranges followed by the connectivity, rank and orbit tests are exhaustive.
+When $p=q$ the exchange of the two lists must be included.
+For $(3,3,4)$ the implementation enumerates levels, with full rank enforcing connectivity.
+For $(4,3,3)$ it uses the equivalent partition test above.
+
+\subsection{Counts and sharpness for the two larger alphabets}\label{sec:sharp-threshold}
+
+The following counts use disjoint classes. A power in a profile indicates repetition
+of a Bob output count. For $v=7$ the first two rows separate the
+propagation step from the basis search. For $v=8$ we also
+separate every profile with $s=8$ and at least five settings.
+\begin{center}
+\small
+\begin{tabular}{@{}ccclrr@{}}
+\toprule
+$v$ & $m$ & $s$ & Profile & Classes & With copies\\
+\midrule
+7 & $2$--$6$ & $\le6$ & All & $8\,599$ & $3\,321$\\
+7 & $3$--$7$ & $7$ & All & $55\,105$ & $0$\\
+\midrule
+8 & $2$--$4$ & $\le7$ & All & $17\,511$ & $10\,036$\\
+8 & $2$--$4$ & $8$ & All & $24\,233$ & $0$\\
+8 & $5$ & $\le7$ & All & $275\,392$ & $94\,547$\\
+8 & $6$ & $\le7$ & All & $980\,324$ & $204\,725$\\
+8 & $7$ & $7$ & $2^7$ & $794\,112$ & $102\,591$\\
+8 & $5$ & $8$ & $2^4,5$ & $1\,427$ & $0$\\
+8 & $5$ & $8$ & $2^3,3,4$ & $184\,236$ & $0$\\
+8 & $5$ & $8$ & $2^2,3^3$ & $618\,428$ & $0$\\
+8 & $6$ & $8$ & $2^5,4$ & $325\,106$ & $0$\\
+8 & $6$ & $8$ & $2^4,3^2$ & $4\,930\,017$ & $0$\\
+8 & $7$ & $8$ & $2^6,3$ & $9\,565\,789$ & $0$\\
+8 & $8$ & $8$ & $2^8$ & $4\,553\,727$ & $0$\\
+\bottomrule
+\end{tabular}
+\end{center}
+For $s=8$ the number of outputs beyond two per setting, summed over settings,
+is $8-m$. For $m=5,6,7,8$ its partitions give respectively three, two,
+one and one profiles. For $m\le4$ the product-grid antichain search
+above applies through $s=8$. Its largest grid has $3^4=81$ points.
+There is no one-setting term. Grouping by the number of active settings gives
+\begin{center}
+\begin{tabular}{@{}rrr@{}}
+\toprule
+$m$ & $v=7$ & $v=8$\\
+\midrule
+2 & $3$ & $4$\\
+3 & $44$ & $200$\\
+4 & $1\,751$ & $41\,540$\\
+5 & $14\,806$ & $1\,079\,483$\\
+6 & $31\,175$ & $6\,235\,447$\\
+7 & $15\,925$ & $10\,359\,901$\\
+8 & $0$ & $4\,553\,727$\\
+\midrule
+Total & $63\,704$ & $22\,270\,302$\\
+Distinct on Alice & $60\,383$ & $21\,858\,403$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\paragraph{Sharp bounds.}
+For both values of $v$, the maximum number of active settings is $v$
+and the maximum total number of Bob outputs is $2v$. Indeed,
+$m\le s\le v$ and $\sum_i(r_i+1)=s+m$.
+Both bounds are attained by $v$ binary settings with unit weights,
+$k=1$ and the $v$ unit vectors as labels.
+
+The largest number of outputs at one Bob setting is five for each alphabet. To see the
+upper bound without using the enumeration, suppose a setting has
+$b\ge6$ outputs. The other settings then have total excess at most
+three. Project a basis of $s$ complete rows onto these other settings.
+This projection is injective since the omitted coordinate is forced
+by the common sum. With just one other setting of arity $r$ there
+are only $r<b+r-2=s$ possible projections. With two others there
+are at most $2\cdot3=6$ projections, whereas $s\ge7$.
+
+The only remaining possibility is three binary settings. By the
+one-additional-setting rank formula their three positive weights
+are annihilated by two independent vectors in $\{-1,0,1\}^3$.
+Up to sign, each such relation equates two weights or expresses
+one as the sum of the other two. There can be at most one relation
+of the second kind. Hence two weights coincide, and either all
+three coincide or the third is twice the common weight.
+There are at most five distinct subset sums, too few to represent
+all $b$ levels.
+
+For attainment take three binary weights $(1,1,2)$,
+one list $(0,1,2,3,4)$ and $k=4$. For each binary word $x$ take the
+label
+\[
+ (x_1,x_2,2x_3,4-x_1-x_2-2x_3).
+\]
+At $v=7$ omit $x=(1,0,1)$, and at $v=8$ keep all words.
+All five levels occur. The two pairs of words
+$(1,0,0),(0,1,0)$ and $(0,0,1),(1,1,0)$ give independent
+within-group differences. Thus the complete-row rank is $5+2=7$,
+and the example has distinct labels in both cases.
+
+\paragraph{Recovering the coefficients and a tight minor.}
+Take a reference Alice label $z^0$ and Bob's zero thresholds as
+references. Write $\ell_j$ for the indicator of Alice label $z^j$ and
+$b_{ih}$ for that of threshold $\tau_{ih}$. In the constant, binary,
+nonreference label, Bob and two interaction blocks the coefficients are
+\[
+\begin{array}{c|rrrr}
+ & 1 & u & \ell_j & b_{ih}\\ \hline
+ & k & -k & 0 & -\min(z_i^0,\tau_{ih})
+\end{array}
+\qquad
+\begin{aligned}
+ [u b_{ih}]F&=\tau_{ih},\\
+ [\ell_j b_{ih}]F&=\min(z_i^0,\tau_{ih})-\min(z_i^j,\tau_{ih}).
+\end{aligned}
+\]
+This follows from $(z_i-t_i)_+=z_i-\min(z_i,t_i)$ and the common
+row sum. All gap coordinates are integral in the primitive normalization.
+The normal is primitive because its entries include $k$ and every
+positive threshold. The exact number of tight deterministic words is
+\[
+ \sum_z\left(
+ \prod_i|\{t\in\Theta_i:t\ge z_i\}|
+ +\prod_i|\{t\in\Theta_i:t\le z_i\}|
+ \right),
+\]
+where the sum counts every label occurrence.
+
+The binary tight-minor argument of Yang and Qian~\cite[Section~8.1]{YQ}
+extends to these coordinates. Use one indicator per label occurrence, including copies, and $u$
+as an Alice basis. For each complete label take $u=0$ and $t=z$,
+then change one component to each other threshold, with $u=1$ for a
+decrease and $u=0$ for an increase. For a gap use the adjacent lower
+and upper thresholds as two anchors, with $u=1$ and $u=0$ respectively.
+In the gap coordinate include all other levels on the corresponding side.
+In every other coordinate change to each other threshold, using the lower
+anchor for a decrease and the upper one for an increase.
+These $s+1$ tight words per label project to a unimodular block on
+Bob's homogeneous coordinates. Indeed, after subtraction of the relevant
+anchors the differences in each simplex are the edge vectors of a tree
+on its levels, with the edge between the anchors included in the gap
+simplex. Deleting a reference coordinate from a tree incidence matrix
+gives absolute determinant one by leaf elimination.
+
+Finally choose $s$ independent complete labels and add $u=1,t=z$
+for each. Subtracting their original base rows leaves only the shared
+$u$ block. Its nonreference columns have rank $s$ because the positive
+common sum makes the constant column redundant. Thus deleting the
+column for $u$ alone gives a nonzero minor of order
+$v(s+1)+s=(v+1)(s+1)-1$. This certifies the facet rank in probability
+coordinates even when Alice labels repeat.
+
+\subsection{Comparison with known binary families}\label{sec:overlap}
+
+Count a class in the copies column if Alice has a repeated row. Of the remaining classes, put those with at least one nonbinary Bob setting in the mixed column. Split the binary classes according to whether every row uses only listed thresholds or some row contains a gap. The four columns are disjoint.
+\begin{center}
+\small
+\begin{tabular}{@{}rrrrrr@{}}
+\toprule
+\(v\) & Complete binary & Binary with gaps & Mixed & Copies & Total\\
+\midrule
+2 & 1 & 0 & 0 & 0 & 1\\
+3 & 1 & 0 & 0 & 1 & 2\\
+4 & 3 & 0 & 1 & 3 & 7\\
+5 & 15 & 1 & 8 & 11 & 35\\
+6 & 245 & 32 & 346 & 100 & 723\\
+7 & 16,249 & 2,649 & 41,485 & 3,321 & 63,704\\
+8 & 4,594,434 & 677,996 & 16,585,973 & 411,899 & 22,270,302\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+For \(v=2\), Pironio~\cite[Theorem~1]{AllCHSH} allows arbitrary opposite alphabets. For two active settings on each side, Suko~\cite[Theorems~1 and~4]{Suko} gives a locality criterion and identifies the maximal proper exposed faces. Eriksson~\cite[Theorems~1 and~2]{Eriksson} gives a flow formulation and a count before relabeling. In our quotient, a CHSH lift with two active Bob settings is determined by the unordered split of the \(v\) labels between the two CHSH rows. This gives \(\lfloor v/2\rfloor\) classes. The singleton family attaining \(m=v\) is Pironio's~\cite[Eq.~(4) and Theorem~4]{AllCHSH}, as observed in~\cite[Section~9]{YQ}.
+
+For \(v=4\), the sole mixed class without copies has profile \((2,2,3)\). Indeed, the two-setting case is binary, and the excess bound then forces this profile with four independent complete rows. Projection to the two binary coordinates is injective by the common sum. It uses all four words. For the third coordinate to have exactly three values, the two binary weights must agree. Primitive normalization gives level two and third list \((0,1,2)\). The rows \((0,0,2),(0,1,1),(1,0,1),(1,1,0)\) have incidence rank four.
+
+For three through seven labels the first numerical column reproduces the separating circuits of Yang and Qian~\cite[Theorem~8.1 and Table~2]{YQ}. At seven labels the contributions with five, six and seven settings are \(7,317,15\,925\). At eight labels the contributions with five through eight settings are \(3,\ 381,\ 40\,323,\ 4\,553\,727\), respectively. The overlap extends beyond this column. Example~7.2 of~\cite{YQ} contains two gap rows at six labels. Deleting either gives the unique five-label class in the gap column up to relabeling. All these searches build on the signed-minor construction following Theorem~7.1 of~\cite{YQ}.
+
+\section{Complete classification opposite two ternary measurements}
+\label{sec:ternary-circuit-catalogue}
+
+Titov~\cite{Titov} classified this entire family, allowing different alphabet sizes at different Bob settings. We give another enumeration using the circuit construction of Yang and Qian~\cite[Theorem~3.1]{YQ}. We include responses without a tight completion and compare the resulting directions with Titov's atlas.
+
+\begin{theorem}\label{thm:ternary-114}
+Fix Alice's two measurements, each with three outcomes, and allow Bob an arbitrary finite number of measurements with arbitrary finite, possibly heterogeneous, outcome numbers of at least two (one-outcome settings are omitted). Up to physical relabelings, positive scaling, deletion of inactive Bob settings, and identification of repeated Bob outcome scores, there are exactly $114$ non-positivity classes of facets, in addition to one joint-probability positivity class. Alice's three labels at each measurement are retained in this convention, even if two have identical scores. The numbers with $2,3,4,5$ active Bob settings are $2,29,55,28$, respectively. Every active Bob measurement has at most four distinct outcome scores. Both upper bounds are sharp. Exactly $9$ classes have binary Bob measurements throughout, and $105$ require a nonbinary Bob measurement. Of the $114$ classes, $111$ genuinely distinguish all three Alice labels at both measurements, while three are Alice-outcome lifts. In $113$ classes every fixed response has a tight completion; the remaining class has precisely one missing tight response.
+\end{theorem}
+
+\paragraph{Response matrix and Gale quotient.}
+Let $X=\{0,1,2\}^{2}$, with $x=(i,j)$ in row-major order. The additive score matrix has rows
+\[
+ \phi_{ij}=(1,\mathbf 1_{i=1},\mathbf 1_{i=2},
+                 \mathbf 1_{j=1},\mathbf 1_{j=2}),
+ \qquad V=\operatorname{col}\Phi.
+\]
+Thus $|X|=9$, $D=\dim V=5$, and $\dim(\mathbb R^X/V)=4$. Use the explicit Gale projection $G:\mathbb R^9\to\mathbb R^4$ with components
+\[
+ (Gh)_{ab}=h_{ab}-h_{a0}-h_{0b}+h_{00},\qquad a,b\in\{1,2\}.
+\]
+The zero row and column gauge gives a unique height representative for every quotient vector. The $4\times9$ matrix $G$ has $81$ nonsingular four-column bases, all of determinant $\pm1$. For a quotient height $r$, enumerate the vertices of the polyhedron
+\begin{equation}
+ \mathcal P(r)=\{z\in\mathbb R^9:z\geq0,\ Gz=r\}.
+ \label{eq:ternary-gale-fibre}
+\end{equation}
+For each invertible four-column basis, solve the four equations on that basis and set all other entries to zero; retain nonnegative solutions and remove identical vectors. Every vertex occurs: its positive support is linearly independent and extends to a basis. For a fixed height representative $h$ with $Gh=r$, the resulting $h-z$ are precisely the lower affine planes whose contact sets span $V$. Indeed, subtracting an affine plane from $h$ gives such a nonnegative vector, and the rows of $\Phi$ indexed by the zero coordinates have rank five if and only if the complementary positive columns of $G$ are independent.
+
+For a height, the linear span of its secondary cone consists of heights affine on each maximal contact cell. In the quotient it is
+\[
+ L(r)=\bigcap_{z\in\operatorname{vert}\mathcal P(r)}
+          \operatorname{span}\{G_{x}:z_x>0\}.
+\]
+A one-dimensional span is exactly the ray test: the strict inequalities outside each actual maximal cell leave a relative neighbourhood in this span, and the corresponding cone is pointed (a height and its negative cannot both have the same supporting cells unless globally affine). Enumerating the hyperplanes spanned by three independent columns of $G$ gives $15$ distinct hyperplanes. Every one-dimensional intersection of the contact spans is the intersection of three independent such hyperplanes: each span of a subset of a basis is the intersection of complementary hyperplanes extending that subset. Their primitive integral kernel generators, in both directions, give $78$ candidate rays. Testing $\dim L(r)=1$ by \eqref{eq:ternary-gale-fibre} retains $30$ secondary-fan rays.
+
+\paragraph{Positive circuits and grouping.}
+A circuit consists of distinct retained rays $r_1,\ldots,r_s$ with rank $s-1$ and a strictly positive dependence
+\[
+       \sum_{a=1}^s t_a r_a=0.
+\]
+As the quotient dimension is four, $2\leq s\leq5$. We enumerate every subset of these sizes, compute its one-dimensional kernel using alternating minors, and require nonzero coefficients of one sign and the full four-row equation. The numbers are $15,52,234,1008$, a total of $1309$ oriented, fixed-response-labeled circuits.
+
+For each circuit enumerate every set partition into at least two blocks and sum the weighted heights within each block. Discard any zero block. For each of the resulting settings take every lower affine plane of its summed height with affinely spanning contacts, computed afresh by \eqref{eq:ternary-gale-fibre}. Their total height is affine, hence the complete table is valid. Here we allow every grouping, even if the grouped rays are not compatible; this is a harmless overenumeration because we subsequently require the complete table to be a facet. In a compatible grouping, the maximal cells are full-rank intersections of the respective constituent cells, and each summed plane is a sum of constituent planes. Thus every genuine merging permitted by the generation theorem occurs among the tested partitions.
+
+\paragraph{Completeness and exact contact test.}
+Write \(h_y=-\min_a f_{ya}\) on \(X\), and let \(\rho=g-\sum_y h_y\ge0\). Set \(H_1=h_1+\rho\) and \(H_y=h_y\) otherwise. Then \(\sum_y H_y=g\), so using the planes \(-f_{ya}\) gives the original score as the sum of the slacks \(H_y+f_{ya}\). Every old plane still touches a spanning set in \(T\), where \(\rho=0\).
+
+Complete the first setting by including all full-dimensional lower planes. Every other setting already covers \(X\) by contacts. A score vanishing on the enlarged tight set restricts to a multiple of the old facet. Subtract this multiple of the extended facet. The remainder is supported only on new outputs, with an additive coefficient vanishing on the spanning contacts of each. Thus it vanishes identically. Full lower cells cover all vertices. The other settings can now be completed in turn by the same argument.
+
+In a complete table, Proposition~\ref{prop:kernel} identifies the
+tight-face annihilator with the kernel of addition on the direct sum
+of the secondary-cone spans. Each quotient height is nonzero, since
+its restriction to $T$ already has nonzero class by Corollary~\ref{cor:bound}.
+Let $h$ be in the relative interior of its closed secondary cone $C$
+of dimension at least two. Choose an extreme generator $r$ and take
+$\lambda=\max\{t\ge0:h-tr\in C\}$. This maximum is positive and finite
+by relative interiority and pointedness. The nonzero vector
+$q=h-\lambda r$ lies on a proper face. A supporting form nonnegative
+on $C$ vanishing at $q$ but positive at $h$ is positive at $r$.
+It vanishes on the span of the minimal face containing $q$.
+To see why it also vanishes on $L(q)$, note that the old full cells
+survive at $q$, possibly inside larger cells. Their old contact
+equalities still hold. Any extra equality active at $q$ comes from
+an edge in one of those larger contacts and is therefore preserved
+by every perturbation in $L(q)$. Small perturbations of either sign
+in $L(q)$ stay in $C$, since the remaining inequalities are strict.
+Thus $L(q)$ lies in the span of that face. The same argument at the
+extreme ray gives $L(r)=\mathbb R r$.
+Thus the two new perturbation spans have trivial intersection.
+Their sum lies in $\operatorname{span} C$, so adding the two components
+injects the new kernel into the old one. The new heights still sum to
+zero in the quotient and give a nonzero kernel vector. Taking all lower
+planes of each height therefore gives a complete facet again.
+The number of active settings increases at every split and cannot
+exceed five. The final one-dimensional spaces give a positive circuit.
+Two proportional directions would already give a two-term dependence,
+so no oriented ray repeats. Reversing the splits restores each grouped
+height and hence its complete lower-plane family, after which deleting
+the added answers restores the original facet. This is the construction
+of~\cite[Section~3.1]{YQ} in the present gauge.
+
+For the explicit contact test, let $C_{ya}$ denote the full-grid contacts of the selected lower plane for outcome $a$ in setting $y$. The rows that admit a simultaneous tight completion are
+\[
+ T=\bigcap_y\bigcup_a C_{ya}.
+\]
+For each selected outcome require the rows of $\Phi$ on $C_{ya}\cap T$ to have rank five. Otherwise its coefficient block admits a nonzero perturbation vanishing on all tight words, which is independent of a non-positivity facet. In particular $\Phi_T$ has rank five. Choose a basis of five rows in $T$ and set its height values to zero, so the quotient $\mathbb R^T/\operatorname{col}\Phi_T$ has $k_T=|T|-5$ coordinates. Let $U_y$ be the subspace of quotient heights restricting to an affine function on every $C_{ya}\cap T$. A basis of each cell gives all its linear interpolation constraints. Every annihilator of the tight face gives one quotient height per setting, since tied outcomes agree at each row in $T$, and the sum of those heights is affine. Conversely these quotient heights determine all column differences and the remaining affine coefficient uniquely, by interpolation and the full rank of $\Phi_T$; the reference-plane gauges do not change the slack. Thus the exact facet criterion is
+\[
+  \dim\ker\left(\bigoplus_y U_y\xrightarrow{\ \sum\ }
+        \mathbb R^T/\operatorname{col}\Phi_T\right)=1.
+\]
+The rank test is carried out with integer elimination on a matrix having $m k_T\leq20$ columns. In particular candidate rejection does not rely on numerical rank tolerances. All retained complete tables are subsequently tested on every subset of distinct outcomes with at least two per active setting. Together with the generation argument this covers all reduced facets, including the case $T\neq X$. With one active Bob setting the local polytope coincides with the corresponding one-setting nonsignalling slice, whose facets are positivity constraints; inactive and repeated Bob scores are precisely the usual input and outcome liftings \cite{Pironio}.
+
+All small determinants in the first implementation are exact even
+in binary64 arithmetic. Indeed $G$ contains the four unit columns.
+Any nonzero square minor extends to a maximal minor by adjoining
+unit columns in the complementary rows. Its magnitude is therefore
+one. Hence each primitive hyperplane normal has entries of magnitude
+at most one, and the three-row determinants for candidate rays are
+bounded by $3!=6$. Circuit minors are bounded by
+$4!\,6^4=31\,104$, even before cancellation. Each grouped height has
+coordinates bounded by $M=5\cdot 6\cdot31\,104=933\,120$.
+An inverse basis of $G$ has entries of magnitude at most one,
+so every fiber entry is bounded by $4M$ and each plane entry by $5M$.
+Even summing five planes or taking pairwise differences stays below
+$25M$. The interpolation matrices for $\Phi$ have order at most five,
+binary entries and nonzero determinants of magnitude one. Their
+cofactors are bounded by $4!$. All these integer operations are well
+within the exact range $[-2^{53},2^{53}]$. Rank elimination itself
+uses arbitrary-precision integers.
+
+\paragraph{Enumeration and checks.}
+The explicit run tests $54,907$ nonzero grouped partitions (before removing duplicates), giving $10,219$ distinct normalized labeled height tuples. Of these, $2,533$ pass the complete-table facet test; physical relabelings identify them into $72$ complete tables. All $7,258$ outcome subsets of these representatives are tested, with $136$ successful tests before final equivalence reduction and exactly $114$ different physical keys. Canonical equivalence uses the group of order $72$ generated by row and column permutations and interchange of Alice's two measurements, independent permutations of Bob settings and of each outcome list, and primitive positive normalization of the full slack. It retains Alice's labels and does not identify distinct Alice-outcome multiplicities. No fixed-party/variable-party exchange is used. For every representative the supplementary verification enumerates all deterministic local vertices in probability coordinates, checks the coefficient identity and nonnegativity, and computes the tight-row rank by exact integer elimination and separately over two prime fields. The $55,062$ deterministic evaluations include $8,611$ tight evaluations. In each scenario with Bob arities $b_1,\ldots,b_m$, the rank of the augmented tight rows is exactly
+\[
+  5\left(1+\sum_y(b_y-1)\right)-1,
+\]
+the affine dimension of the local polytope. Because each nonzero valid slack annihilates the tight rows, this is the full facet rank. An independent implementation reconstructs the same fan rays and positive circuit weights by spanning-tree interpolation and Gaussian elimination rather than Gale-fibre bases and maximal minors, and repeats all regrouping and deletion tests in a different response gauge, computing the dimension of the addition kernel from bases of the individual spaces. Both routes agree on every coefficient key and on all intermediate counts. The exact integer coefficients and all replay inputs are supplied in the accompanying catalogue. The count by sorted Bob arity is shown in Table~\ref{tab:ternary-114-profiles}.
+
+\begin{table}[t]
+\centering
+\caption{Complete reduced non-positivity catalogue with Alice's two ternary label sets retained. A string denotes the sorted list of distinct Bob outcome counts.}
+\label{tab:ternary-114-profiles}
+\begin{tabular}{c r@{\qquad}c r@{\qquad}c r}
+\hline
+Profile & Count & Profile & Count & Profile & Count\\
+\hline
+22&1&2222&3&22222&2\\
+33&1&2223&6&22223&3\\
+222&3&2224&1&22233&10\\
+223&3&2233&13&22333&7\\
+224&1&2234&3&23333&6\\
+233&7&2333&15&&\\
+234&3&2334&6&&\\
+244&1&3333&6&&\\
+333&5&3334&2&&\\
+334&5&&&&\\
+344&1&&&&\\
+\hline
+\end{tabular}
+\end{table}
+
+\paragraph{Relation to known lists.}
+The sharp five-setting cutoff for this fixed ternary scenario and the nine non-positivity binary classes are already known from Zambrini Cruzeiro and Gisin \cite{ZG}, Section~8.6. Our direct conversion of the nine non-positivity rows (classes 2--10) of their Table~2 into the primitive slack key matches the binary subset coefficient by coefficient. The catalogue also includes the known CHSH and CGLMP$_3$ facets~\cite{CHSH,CGLMP,Masanes} (the only two reduced non-positivity classes with two active Bob settings). The published fixed finite scenarios $(3,2,3,3)$ and $(2,2,3,5)$ in Jesus and Zambrini Cruzeiro \cite[Sects.~IV.D and IV.G]{JZG} correspond, after choosing the fixed ternary side, to Bob arities $(3,3,3)$ and $(5,5)$. Explicit outcome-copy multiplicity enumeration and exact orbit--stabilizer counting in these profiles reproduce $38$ and $15$ physical classes including positivity, and $793,854$ and $286,260$ labeled facets, respectively. Their union contains twenty reduced non-positivity cores, sixteen of which require a nonbinary Bob measurement. Titov's catalogue covers the other eighty-nine multioutput classes as well.
+
+Collins and Gisin~\cite[Eq.~(39) and discussion]{CG} already identify the CHSH and CGLMP$_3$ types for the two-setting ternary scenario. For three binary Bob settings the five orbit sizes including positivity are \(36,216,288,288,432\), summing to \(1\,260\), as in Cope and Colbeck~\cite[Tables~I and~III]{CC}.
+
+Titov's public computational report~\cite{Titov} uses quotient supports and spanning trees. Each search generates the classes without reading the atlas. The comparison then uses its coefficient data. After interchanging the party names and passing to primitive slack keys, all 114 keys agree. His additional party symmetry for the two-by-two ternary scenario has no effect on the count here. The only reduced class with Bob profile \((3,3)\) is the CGLMP$_3$ class and is invariant under that exchange up to relabeling.
+
+\section{Two fixed measurements with three and four outcomes}\label{sec:fixed34}
+Here \(X=\{0,1,2\}\times\{0,1,2,3\}\) and \(D=6\). Alice's group has order \(3!\,4!=144\). Let \(W_T=\mathbb R^T/(V|_T)\), and write \(d_y=\dim U_y\). The kernel criterion gives
+\[
+ m\le\sum_y d_y\le7-s,\qquad s=12-|T|.
+\]
+Every proper subcollection of the \(U_y\) has injective summation. Otherwise a nonzero relation on that subcollection would be independent of the facet relation, which has a nonzero component at every active setting.
+
+\subsection{A finite search for a specified stratum}
+Fix a spanning tree of \(T\). Choose a linear section of \(W_T\) by setting the tree entries of a representative height to zero. The remaining entries are independent coordinates. In this gauge heights whose classes sum to zero also sum to zero as vectors. The following search is exhaustive for a given \(m,s\) and dimension multiset.
+\begin{enumerate}
+\item For each $m=2,\ldots,7$, enumerate $s=0,\ldots,7-m$ and representatives of $s$ missing cells under $S_3\times S_4$. Reject disconnected $T$. Enumerate all simple cycles of $T$ and their alternating normals in $W_T$. There are $42$ primitive unoriented normals for the full grid (eighteen squares and twenty-four hexagons), and $24$ for one missing cell.
+\item Enumerate the candidate spaces $U$ as kernels of spans of subsets of these normals. Use exact rational row spaces (or finite-field row spaces only with a verified minor bound). Enumerate every dimension multiset with positive entries satisfying the budget above, and every corresponding support of candidate spaces modulo the physical label group. Generate all tuples for which summation has a one-dimensional kernel with a nonzero vector in every block. Proper-subcollection injectivity is a safe pruning rule. Exact maximal minors or an independently selected quotient basis determine the primitive integral height relation; both overall signs are tested. Thus no continuous height parameter is left after the local spaces are fixed.
+\item For every recovered height and prescribed local space, generate all connected-contact nonnegative tables on $T$. This is finite: choose any spanning tree of $T$, solve the zero equations on its six edges for additive potentials, and retain the table if it is nonnegative on $T$. Every admissible output contact graph contains one of these trees, so every possible output table occurs. Remove duplicate tables, enumerate all subsets of at least two distinct outputs, and retain exactly those covering $T$ by zeros and whose joint cycle-normal annihilator is the prescribed space. The independent local engine instead chooses two row-pair ties in common columns which connect the three Alice rows, solves the relative row potentials, fixes each column potential by the minimum, and checks that the zero graph is connected. Every connected contact graph induces a connected row graph and therefore admits such a pair. This is a distinct exhaustive parametrization of the same literal table set. For the full grid the tree route uses all $432$ spanning trees, and for one hole it uses all $216$.
+\item Restore the tables on $X\setminus T$ by the canonical convention that every height vanishes there. The additive potentials recovered on the contact trees then give the uniquely forced full table entries. Since the heights already sum to zero on $T$, their extensions sum to zero on $X$. Thus $F(x,\mathbf b)=\sum_y S_{y,b_y}(x)$ is an ordinary Bell slack everywhere. It is valid and has exactly the prescribed tight-cell set if and only if the sum of the individual table minima is strictly positive at \emph{each} missing cell. No sign constraint on an individual local table outside $T$ is imposed: its negative entries are permissible before the total sum is formed. A zero sum belongs to a different tight-cell stratum, not to this one.
+\item Restore the prescribed primitive positive scales, sort the literal output tables within each measurement and the local families across Bob measurements, and compare all actual Alice relabelings that preserve the chosen missing-cell representative. Reapply the spanning-tree height gauge after each such relabeling. On $T$ the normalization by pointwise minima is unique, and the ordinary additive extension is unique by full rank of $V|_T$. Thus the canonical normalized literal array determines the physical coefficient tuple up to exactly the allowed equivalences. Different hole counts or dimension multisets cannot give the same physical facet.
+\end{enumerate}
+
+For example, the tree counts just used follow from the spanning-tree formula \(3^3 4^2=432\) for \(K_{3,4}\) and edge transitivity. Each tree uses six of the twelve edges, so exactly half survive a prescribed single deletion.
+\subsection{Output bounds from local cells and the two-setting catalogue}
+\label{sec:local-arity}
+
+For the rest of this subsection \(k_y\) is the number of distinct outcomes at
+an active Bob setting. Write \(d_y=\dim U_y\), \(s=12-|T|\) and
+\(\beta=6-s\). The bounds below require only local contact calculations and a
+two-setting search. They do not use the aggregate counts for larger numbers of
+settings.
+
+\begin{lemma}\label{lem:facet-volume}
+Every active setting satisfies \(k_y\le 4+d_y\).
+\end{lemma}
+\begin{proof}
+Identify the twelve cells with the vertices of
+\(\Delta_2\times\Delta_3\) in the lattice obtained by dropping one coordinate
+from each barycentric vector. The normalized volume is
+\(5!/(2!3!)=10\). The connected spanning graph \(T\) gives a five-dimensional
+convex hull. Reinserting each of the \(s\) omitted vertices increases the
+normalized volume by at least one. Indeed, the vertex lies outside the old
+convex hull, and a visible facet contains a lattice simplex of dimension four
+whose cone to the new vertex has normalized volume at least one. Hence
+\(\operatorname{Vol}_{\mathbb Z}(\operatorname{conv} T)\le 10-s\).
+
+Choose a representative height \(H\) on \(T\) for the class of setting \(y\).
+Each output slack equals \(H\) minus an additive function. It is nonnegative
+on \(T\) and zero on a connected spanning contact graph. The contacts are
+therefore the vertices of a full-dimensional lower cell of the lifted
+configuration. Different reduced outputs give distinct cells with disjoint
+relative interiors. If a contact graph has \(e_a\) edges, its cell has
+\(e_a\) vertices. A triangulation using these vertices has at least
+\(e_a-5\) simplices. Indeed, the adjacency graph through shared facets is
+connected, as a generic segment inside the cell shows. Starting with six
+vertices, every subsequent simplex in a spanning-tree order introduces at
+most one new vertex. Each lattice simplex has normalized volume at least one.
+
+The cycle normals of the contact graph span a space of dimension \(e_a-6\).
+All outputs together impose codimension \(\beta-d_y\) on the local height.
+Consequently
+\[
+ 10-s\ \ge\ \sum_a(e_a-5)
+       = k_y+\sum_a(e_a-6)
+       \ \ge\ k_y+\beta-d_y .
+\]
+This gives the claimed bound.
+\end{proof}
+
+\paragraph{The finite local test.}
+Call a setting rigid if \(d_y=1\). Its height line is the common kernel of
+\(\beta-1\) independent cycle normals. With two active settings the heights
+must be opposite, and the kernel in Proposition~\ref{prop:kernel} identifies
+with \(U_1\cap U_2\). A two-setting facet therefore also has a height line of
+this form, using the union of the two collections of cycle normals. This
+observation gives a single short search for both questions.
+
+The accompanying program \texttt{local\_rays.py} uses the following exact
+enumeration. It chooses one missing-cell set in every orbit under
+\(S_3\times S_4\), for \(0\le s\le 5\), and keeps the connected spanning
+complements. A lexicographic spanning tree fixes a gauge with zero heights
+on the tree. For each square or hexagon in \(T\), record its alternating
+signs on the \(\beta\) edges off the tree. These are all simple cycles.
+Starting with the scalar \(1\), successively take exterior products with each
+normal, discarding zero products and keeping a single primitive vector of
+minors up to sign at each stage for each resulting span. Expansion by the
+last row gives these minors using integer arithmetic. Proportional nonzero
+exterior products represent the same row space, since a vector belongs to
+that space exactly when wedging it with the product gives zero. After
+\(\beta-1\) steps the signed complementary minors yield every candidate
+line. When \(\beta=1\) the empty product already gives the unique line.
+
+For either orientation of a line, write a local table as
+\(H_{ij}-p_i-q_j\). A connected contact graph gives a connected graph
+on the three rows by joining rows tied in a common column. Take the middle
+row of a spanning path and choose the two shared columns, which may be the
+same. The two ties determine all row potentials up to a constant. Set
+\[
+ q_j=\min_{i:(i,j)\in T}(H_{ij}-p_i).
+\]
+This is forced because every column must have a contact. Test connectivity
+again and deduplicate by the contact set. These steps recover every possible
+output. All lower cells together cover \(T\). Here every point of \(T\) is a
+vertex of its convex hull, hence a vertex of at least one lower cell.
+If some subfamily gives a rigid setting, the whole family has the same
+intrinsic dimension. Adding the contact conditions from other outputs can only shrink the
+space, and the nonzero height is still present. Thus the number of outputs
+of the whole family bounds every rigid subfamily.
+
+\begin{center}
+\begin{tabular}{rrrrrr}
+\toprule
+\(s\)&Connected orbits&Lines&\(k=2\)&\(k=3\)&\(k=4\)\\
+\midrule
+0&1&3,537&42&72&72\\
+1&1&217&20&24&18\\
+2&3&95&39&34&6\\
+3&5&41&38&20&3\\
+4&9&26&40&10&0\\
+5&8&8&14&2&0\\
+\bottomrule
+\end{tabular}
+\end{center}
+The line counts sum over the chosen representatives. The last three columns
+count oriented heights whose full local family is rigid, before quotienting
+by the stabilizer of \(T\). No larger rigid family occurs.
+
+\paragraph{Two active settings.}
+For each line take the two opposite orientations, one for each setting.
+Testing one order suffices since the settings can be exchanged. If the joint
+cycle rank of all contacts is below \(\beta-1\), no subsets can qualify.
+Otherwise enumerate every pair of covering subfamilies with at least two
+outputs each. Require joint cycle rank exactly \(\beta-1\) and a strictly
+positive sum of the two local minima at each omitted cell, extending both
+heights by zero there. The two tests are necessary and sufficient by
+Proposition~\ref{prop:kernel}. The file \texttt{pairs.txt} supplies the
+five resulting keys in the format of Section~\ref{sec:projected-search}. Encode a contact set by a bit mask with bit
+\(4i+j\) for cell \((i,j)\). Sort the masks within each family and the
+resulting two tuples, and minimize lexicographically over the stabilizer of
+the holes. These masks determine the tight deterministic words and hence the
+physical facet up to positive scale. The five keys printed by the program
+all have \(T=X\). The profiles are \((2,2)\) twice and \((3,3),(3,4),(4,4)\)
+once each. Thus the maximum individual and total arities in this layer are
+four and eight.
+
+\paragraph{Earlier two-setting examples.}
+The two binary profiles lift CHSH, and the \((3,3)\) profile lifts CGLMP$_3$. The other two types can be compared with the four-outcome lists in Jesus and Zambrini Cruzeiro~\cite[Table~XX, rows~18--23]{JZG}. To obtain four outcomes everywhere, double a label in each ternary measurement. For the \((3,4)\) Bob profile there are nine choices, and for \((4,4)\) there are three. The two reduced stabilizers have order four, allowing party exchange when the profiles agree. The duplication orbits have sizes \(1,2,2,4\) and \(1,2\), respectively. This gives four and two classes, or \(1\,492\,992\) and \(995\,328\) labeled facets. The comparison concerns types and multiplicities.
+
+\paragraph{Consequences for every layer.}
+For \(m\ge3\), the budget gives \(d_y\le8-m-s\), so that
+\(k_y\le12-m-s\). For \(m=7\) all settings are rigid and thus have at most
+four outcomes. Summing Lemma~\ref{lem:facet-volume} first gives
+\(\sum_y k_y\le4m+7-s\). A second estimate uses
+\(k_y\le4+2(d_y-1)\), which follows from the rigid test when \(d_y=1\)
+and the lemma otherwise. It gives
+\[
+ \sum_y k_y\le4m+2(7-s-m)=2m+14-2s .
+\]
+For \(m=6\) in particular, at most one setting can have \(d_y=2\) and all
+others must be rigid, so the total is at most \(5\cdot4+6=26\).
+Taking the better bounds yields the following ceilings, independently of
+any enumeration of facets with three or more active settings.
+\[
+\begin{array}{c|rrrrrr}
+m&2&3&4&5&6&7\\ \hline
+\max_y k_y&4&9&8&7&6&4\\
+\sum_y k_y&8&19&22&24&26&28
+\end{array}
+\]
+In particular the reduced arity is at most nine and the total arity is at
+most twenty-eight. The explicit witnesses with profiles \((4,4,9)\) and
+\((4,4,4,4,4,4,4)\), respectively, attain these two global bounds.
+
+
+\subsection{All classes with repeated Alice outputs}\label{sec:copies}
+Merge Alice labels with identical scores within a measurement. The resulting lower-alphabet direction is a facet. Indeed, any two independent affine scores vanishing on the reduced tight words would pull back to two such scores upstairs, still independent by surjectivity. Equality of two Bob scores downstairs would likewise give equality upstairs. If only one nontrivial Alice measurement remained, only positivity facets could occur. Thus, up to assigning the two axes, the possible distinct cores are
+\[
+ (2,2),\quad (2,3),\quad (2,4),\quad (3,3).
+\]
+They are all available in the preceding catalogues. Conversely, duplicating outputs preserves facetness by outcome lifting~\cite{Pironio}.
+
+For each core we assign the two axes in both possible orders whenever they fit, and enumerate all ordered positive multiplicities summing to three and four on the respective axes. Every surjection is a permutation of a map with contiguous fibers. We recompute the tight masks after each lift and minimize under all 144 Alice permutations, sorting Bob's outcomes and settings. We also recompute the tight rank and the local dimensions. Introduce one unknown height per tight cell and six additive coefficients per output. Equate the height to that output's plane on every contact. Connectivity makes each plane unique for its given height, and subtracting the six additive gauge dimensions from the nullity gives \(d_y\).
+\[
+\begin{array}{c|rrrrrr|r}
+m&2&3&4&5&6&7&\text{Total}\\ \hline
+\text{Classes with copies}&3&101&244&102&0&0&450
+\end{array}
+\]
+The resulting coefficient file has \(46\,683\) tight deterministic words summed over its representatives. Among the \(244\) four-setting directions, \(242\) have full tight projection, one omits a single cell and one omits two. The comparison uses all 41 nonempty rows of the copy portion of the census. This independent generation proves the copy count, including its overlap with the two-setting classification.
+
+\paragraph{Sources of the copies.}
+Merging all repeated Alice labels in these \(450\) classes gives \(2,5,6,437\) occurrences of the smaller alphabets \((2,2),(2,3),(2,4),(3,3)\), respectively, up to exchange of the axes. Multiple lifts may have the same reduced core. In particular the last group uses the ternary classification~\cite{Titov}.
+
+For comparison, consider two four-outcome Alice measurements with a repeated label in at least one measurement. Deleting a copy reduces the problem to our mixed grid. Conversely, duplicate one ternary label, restore any inactive binary Bob settings and allow exchange of Alice's measurements. There are \(2,7,36\) reduced binary keys on the mixed grid with two, three and four settings. Lifting them and removing duplicates gives \(3,6,80\) classes by active setting count. For \(n\) labeled binary settings, divide the group order \(2(4!)^2 n!2^n\) by the stabilizer order, including the factor \((n-m)!2^{n-m}\) for inactive settings. Adding joint-event positivity gives \(10\) classes and \(24\,840\) labeled facets for \(n=3\), and \(90\) classes and \(10\,099\,312\) facets for \(n=4\). These agree with the totals in~\cite{Omar} after removing the \(185\) full-outcome classes with \(66\,945\,024\) facets in the latter case. See also~\cite[Appendix~D.2]{YQ} for \(n=3\). This is an aggregate check.
+
+\subsection{Witnesses for the global bounds}
+The primitive coefficient arrays in \texttt{sharp-witnesses.json} give the following exact tests. The first reaches nine outputs at one setting. The second simultaneously attains seven active settings and twenty-eight outputs in total.
+\begin{center}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Bob arities & \(H\) & Deterministic words & Tight words & Tight rank\\
+\midrule
+\((4,4,9)\)&90&1,728&231&89\\
+\((4,4,4,4,4,4,4)\)&132&196,608&3,320&131\\
+\bottomrule
+\end{tabular}
+\end{center}
+For each response \(x\), minimize the local score separately at each Bob setting. Check the sum, multiply the numbers of minimizing outputs when the sum is zero, and retain a single minimizing tuple and all its one-coordinate minimizing variations. These rows span the entire tight fiber. Indeed each feature row there is the base row plus the sum of the differences obtained by the corresponding single changes. Exact row reduction gives the ranks above. Distinct output differences in every active block establish reduction. This proves attainment of each global bound. Section~\ref{sec:seven-rigid} proves the exact seven-setting count.
+
+
+
+\paragraph{Attainment at every number of settings.}
+For two settings use the four-by-four class in Section~\ref{sec:local-arity}. For the intermediate values of \(m\), the following additional full-grid witnesses attain the remaining ceilings. Here \(H=6(1+\sum_y(k_y-1))\) is the homogeneous dimension. The two separate objectives need not use the same witness.
+\begin{center}
+\begin{tabular}{@{}llrrr@{}}
+\toprule
+Arities & Sorted dimensions & Total outputs & Tight words & Rank\\
+\midrule
+\(6,6,7\)&\(2,2,3\)&19&329&101\\
+\(4,4,4,8\)&\(1,1,1,4\)&20&440&101\\
+\(4,6,6,6\)&\(1,2,2,2\)&22&623&113\\
+\(4,4,4,4,7\)&\(1,1,1,1,3\)&23&936&113\\
+\(4,4,4,6,6\)&\(1,1,1,2,2\)&24&1,080&119\\
+\(4,4,4,4,4,6\)&\(1,1,1,1,1,2\)&26&2,000&125\\
+\bottomrule
+\end{tabular}
+\end{center}
+The script \texttt{attain.py} specifies each height on the six positions \((1,1),(1,2),(1,3),(2,1),(2,2),(2,3)\) in this order and sets all other coordinates to zero. For example, take the three rows
+\[
+\begin{pmatrix}
+1&1&2&2&0&2\\
+2&1&1&2&2&0\\
+-3&-2&-3&-4&-2&-2
+\end{pmatrix}.
+\]
+They sum to zero. The program uses two row ties with a common root and computes each column minimum as in Section~\ref{sec:local-arity}. This gives the same supporting planes as interpolation on all contact trees. Taking differences from a reference output recovers the ordinary coefficients in \texttt{attainment.json}. The same rank test as above verifies the resulting facets.
+
+
+\subsection{An exhaustive seven-setting census}
+\label{sec:seven-rigid}
+
+When \(m=7\), the budget forces \(T=X\) and \(d_y=1\) at every
+setting. For each rigid direction of the full grid from
+Section~\ref{sec:local-arity}, we examine all subsets of the corresponding
+lower cells that cover \(T\), contain at least two cells and impose five
+independent contact-cycle equations. The calculation in
+\texttt{make\_dictionary.py} finds a unique qualifying subset in each
+case. Both orientations occur on each of 93 projective lines. The
+contact masks determine the signed permutations of these lines under the
+144 row and column relabelings. A relabeling sends a primitive height to a
+primitive height because it acts invertibly on the integral height lattice
+modulo integral additive functions. The spanning-tree gauge realizes this
+quotient lattice as \(\mathbb Z^6\).
+
+By Proposition~\ref{prop:kernel}, seven oriented heights give a facet if
+and only if their sum map has a one-dimensional kernel generated by a
+vector with strictly positive entries. Each six of the seven directions
+must then be independent. In particular, no projective line can repeat.
+Conversely, given seven projective lines with every six independent,
+choose one primitive vector per line. Their unique relation up to scale
+has no zero coefficient. Orient the vectors by the coefficient signs
+and take the absolute values as weights. This constructs the required
+positive relation. Reversing all seven orientations gives the only other
+choice before relabeling.
+
+\paragraph{Exhaustion of the supports.}
+The program \texttt{seven.cpp} orders the lines in contiguous group
+orbits. It tests increasing supports for lexicographic minimality under the
+144 permutations, keeping only independent prefixes of lengths up to six.
+Every initial segment of a minimal support is itself minimal, since a
+strictly smaller image of the segment would give a strictly smaller sorted
+image of the full support. The first selected line must be the minimum of
+its orbit. Since the orbits are contiguous, a competing permutation must
+map a selected member of that orbit to this minimum. The program tests all
+such permutations. For a complete support, a stabilizer element interchanges
+the two orientations exactly when it reverses the induced sign at the
+first line. Testing one sign suffices because the relation is unique.
+Thus an unsigned orbit contributes one physical class if there is such
+a stabilizer element and two otherwise.
+
+\paragraph{Exact circuit arithmetic.}
+After selecting five independent columns, fraction-free elimination
+transforms them to \(d e_1,\ldots,d e_5\) with \(d\ne0\). Let \(u,v\)
+denote the last two transformed columns. The seven coefficients
+\[
+ (v_i u_6-u_i v_6)_{i=1}^{5},\quad d v_6,\quad -d u_6
+\]
+give a relation. Requiring all seven entries to be nonzero is exactly
+the condition that each six columns be independent. At each elimination
+step, swapping unused rows to choose a pivot \(p\), the pivot row is
+retained and other rows are updated by
+\((p a_{ij}-a_{ik}a_{kj})/d\) with the previous common diagonal \(d\)
+and selected pivot column \(k\). The new diagonal is \(p\). These are
+the bordered-minor identities for fraction-free elimination, also obtained
+by Cramer's rule on the selected rows and columns. Every division is
+checked for exactness. The input coordinates have absolute value at most
+three. Every minor has magnitude at most \((3\sqrt{6})^6=157\,464\)
+by Hadamard's inequality, and every numerator is bounded by twice the
+square of this number. Signed 64-bit arithmetic therefore suffices.
+
+\paragraph{Reconstruction.}
+An optional binary stream stores seven bytes for each physical class.
+Byte \(2i\) specifies the positive orientation of dictionary row \(i\)
+and byte \(2i+1\) its negative, with indices starting at zero. The first
+nonzero coordinate of the positive representative is positive. The
+dictionary records both contact families. The program \texttt{decode.py}
+computes all seven signed maximal minors afresh and divides their absolute
+values by their greatest common divisor. It interpolates each weighted
+slack on its contacts and checks the additive expansions of the reference
+sum and all output differences. Thus each record reconstructs the entire
+ordinary Bell coefficient array.
+
+\paragraph{Count and consistency checks.}
+The search gives \(12\,670\,090\) unsigned support orbits, with
+\(9\,371\) admitting sign reversal. The physical count is therefore
+\[
+      2\cdot12\,670\,090-9\,371=25\,330\,809.
+\]
+All seven-setting directions distinguish every pair of labels on each
+Alice measurement. Indeed, deleting a copied label would leave a facet
+with the same active Bob settings: the original inequality is a pullback
+under the affine surjection that merges the copied labels. The codimension
+of a preimage face is at least that of its image face, so a facet with a
+nonconstant reduced functional projects to a facet. All distinct Bob
+profiles survive because the omitted Alice label repeats the retained
+one. The smaller Alice alphabets \((2,4)\) and \((3,3)\) allow at most
+four and five active settings, respectively.
+
+The arity histogram has all \(36\) possible profiles over \(2,3,4\)
+outputs, including \(16\,629\) classes with seven four-output settings.
+For each class the deterministic count is \(12\prod_y k_y\) and the
+tight count is \(\sum_{x\in X}\prod_y n_y(x)\), where \(n_y(x)\) is
+the number of contact masks containing \(x\) in family \(y\).
+The totals are \(1\,075\,691\,237\,088\) and \(30\,963\,810\,456\).
+These integer sums use the Cartesian-product formula. They require no
+traversal of individual deterministic words.
+
+
+\subsection{All rigid profiles with three through six settings}
+\label{sec:rigid-lower}
+
+The same construction applies to profiles with \(d_y=1\) for
+\(3\le m\le6\). The bound \(m+s\le7\) leaves the 19 connected grid
+representatives with \(0\le s\le4\) in Section~\ref{sec:local-arity}.
+There is an important difference from the full seven-setting case.
+On a punctured grid, a signed ray may admit several local families, or
+only one of its two orientations may occur. Therefore
+\texttt{make\_rigid.py} keeps \emph{every} covering subfamily of at least
+two outputs with contact-cycle rank \(5-s\). For each it records the
+minima at each omitted cell, calculated with height zero there.
+The action on families is computed directly on contact masks, using the
+stabilizer of the grid.
+
+By the one-dimensional addition kernel, the \(m\) projective lines must
+be distinct and every proper subcollection independent. For each sorted
+support, \texttt{rigid.cpp} uses the same minimal-prefix rule and
+fraction-free pivots as the seven-setting computation. After the first
+\(m-2\) columns become \(d\) times coordinate vectors, let \(u,v\)
+denote the last two transformed columns. Their tails in the remaining
+coordinates must be nonzero and proportional. At any common nonzero
+tail coordinate \(t\), the relation coefficients are
+\[
+   (v_i u_t-u_i v_t)_{i=1}^{m-2},\qquad d v_t,\qquad -d u_t .
+\]
+Testing all tail coordinates verifies proportionality. Testing all
+coefficients for nonvanishing verifies minimal dependence. For each
+of the two orientations, enumerate the Cartesian product of the eligible
+local families. Require the sum of their minima, each weighted by the
+absolute relation coefficient, to be positive separately at every
+missing cell. This permits individual negative summands. The input minima
+are checked to have magnitude at most \(64\), so the preceding minor
+bound suffices for the weighted sums as well.
+
+Among the survivors keep the least sorted family list under the stabilizer
+of the projective support. Distinct supports are compared before family
+lists. This tests exactly the permitted physical equivalences because the
+contact masks and missing cells determine the tight words, and these words
+determine the facet up to positive scale. A pair of Alice labels are
+copies exactly when exchanging them fixes every individual contact mask
+without permuting Bob outcomes. Indeed, equality of the scores implies this
+invariance. Conversely, invariance fixes the tight words and hence preserves
+the facet up to positive scale. The exchange is an involution, so the scale
+equals one.
+
+In the optional text stream each line gives the bit mask of \(T\), the
+number of active settings and the zero-based family indices in that grid's
+dictionary. The decoder \texttt{decode\_rigid.py} uses exact minors, solves
+for each table on its contacts, checks the omitted cells and recovers the
+ordinary reference coefficients.
+
+The nonempty rigid profiles are as follows. All entries correspond to
+the local dimension multiset consisting entirely of ones.
+\begin{center}
+\begin{tabular}{rrrr}
+\toprule
+\(m\)&\(s\)&Classes&Distinct Alice labels\\
+\midrule
+3&0&24&15\\
+4&0&367&334\\
+4&1&4&3\\
+4&2&1&0\\
+5&0&11,306&11,204\\
+5&1&39&39\\
+5&2&1&1\\
+6&0&494,239&494,239\\
+6&1&504&504\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+
+\subsection{Projection onto a direct sum of local spaces}
+\label{sec:projected-search}
+
+We enumerate every case with three settings. The same method applies
+to four more profiles, namely \(1113\), \(1114\), \(1123\) and \(11113\).
+The digits list the dimensions \(d_y\) in nondecreasing order. In each
+of these four profiles the largest dimension occurs only once.
+
+\paragraph{Which planes must be tried?}
+Put \(\beta=6-s\) and use the spanning-tree coordinates on \(T\).
+The dimension-one list is the set of projective lines obtained in
+Section~\ref{sec:local-arity}, including a line whenever at least one of
+its orientations has full-cell cycle rank \(\beta-1\).
+For a two-dimensional local space \(U\), consider all heights in \(U\)
+realizing a fixed family of its output contacts. On each contact graph,
+fit an additive function along a tree. The other contact equalities hold
+throughout \(U\), and all off-contact inequalities on \(T\) are strict
+at the height in question. These strict inequalities define a nonempty
+relatively open subset of \(U\).
+
+Choose a height in this subset away from all cycle hyperplanes not
+containing \(U\). Add \emph{all} full-dimensional lower cells at that
+height to the family. Their cycle equalities still annihilate \(U\).
+The weak inequalities preserving those cells define a full-dimensional
+closed cone in \(U\). It is pointed, since if opposite heights both
+satisfy them, the fitted slack for even one cell vanishes throughout
+\(T\), giving zero in the quotient. On either boundary ray an additional
+off-contact equality becomes tight. The added edge closes a cycle with
+the contact tree, and this new equation is independent of the equations
+defining \(U\), since it was strict at the chosen height. For a nonzero boundary height, the old full cells are contained in
+full lower cells with the same supporting planes refitted to the new
+height. Their old cycles and the additional cycle all annihilate that
+height, giving rank at least \(\beta-1\) and hence exactly \(\beta-1\).
+Thus both boundary rays occur in the oriented dimension-one list.
+
+The sum of primitive generators of the two rays lies in the relative
+interior of the cone. At this sum the full-dimensional cells have
+exactly their original contacts. Indeed, all formerly strict inequalities
+are strict again, and the retained full cells already cover the convex
+hull, leaving no room for an additional full cell with disjoint interior.
+Consequently their joint cycle rank is precisely \(\beta-2\).
+This proves the plane search in \texttt{three.py}. For each pair of
+oriented primitive generators, require rank \(\beta-2\) at their sum
+and require the normals to annihilate both generators. Retain the span,
+with repeated spans removed. For \(\beta=6\) this gives 93 projective
+lines and 403 planes. For dimension three the program uses the larger
+list of all kernels of three independent cycle normals, giving 3327
+candidate spaces on the full grid.
+
+\paragraph{Determining the missing setting.}
+Omit the last setting from the dimension-ordered profile. The spaces
+of the remaining settings must sum directly. A dependence among them
+would lie in the addition kernel with a zero last component, whereas
+its unique generator has no zero component. Write \(A\) for the matrix
+whose columns concatenate their bases, and \(k\) for its column count.
+When \(m=3\), the inequality \(d_1+2d_2\le\beta+1\le7\) leaves only
+\(11,12,13,22\) as possible first pairs. For \(13\) the grid must be
+full. In every search here \(2\le k\le4\).
+
+The last height is \(-Az\), with the coordinates of \(z\) split among
+the preceding settings. If \(N\) has the last family's cycle normals as
+rows, the addition kernel identifies with \(\ker(NA)\). Hence
+\(\operatorname{rank}(NA)=k-1\). Project \emph{all} cycle normals on
+\(T\) by right multiplication with \(A\). Every required line for \(z\)
+is the common kernel of \(k-1\) independent projected rows. Enumerate
+these lines by signed maximal minors, remove repetitions, exclude zero
+component blocks and try both signs.
+
+At each resulting height, enumerate the full-dimensional lower cells
+and all covering subfamilies with at least two members. For a preceding
+setting, require that the selected cycle normals annihilate its basis
+and have rank \(\beta-d_y\). For the last setting require projected rank
+\(k-1\), using the unprojected rank to recover its local dimension.
+Require the prescribed dimension order and, separately at each missing
+cell, strict positivity of the sum of the minimum slacks. If a height
+was reduced to primitive integers, multiply its minimum by the removed
+positive factor. These tests are sufficient by the contact criterion.
+They also show why counting just the projected lines would overcount some
+candidates and miss multiplicities of local output families.
+
+\paragraph{Equivalence and arithmetic.}
+Encode a contact by the mask whose bit \(4i+j\) marks the cell \((i,j)\)
+with zero-based indices. Sort the masks within each setting and then
+sort the settings by arity and mask list.
+For \(m=3\), \texttt{three.cpp} fixes one representative of the first
+space under the stabilizer of \(T\), tries all admissible second spaces,
+and minimizes the resulting lists under the entire stabilizer of \(T\).
+Duplicate minima are removed even when two dimensions agree.
+
+For the four larger profiles, \texttt{higher.cpp} first minimizes the
+unordered tuple of preceding spaces under this group. Each space is
+determined by its annihilating cycles, so their permutations suffice.
+The omitted setting is distinguished by its unique largest dimension.
+A successful list determines all its local spaces and its oriented
+height relation up to positive scale. Hence two lists at the same
+canonical tuple are equivalent exactly when their sorted contact
+lists agree under its stabilizer. With trivial stabilizer no repetitions
+are possible, since the preceding spaces are distinct, the kernel line
+is unique, and each contact subfamily is visited once. In particular, opposite signs cannot yield the same family. The slack on every contact tree depends linearly on the height, and some off-contact entry is strictly positive. With nontrivial
+stabilizer the program explicitly removes repeated minima. Two Alice outputs of the same measurement are copies exactly when
+transposing them fixes every labeled contact. Indeed, the transposition then preserves the tight
+set, so the corresponding primitive facet score is unchanged. The
+converse follows from equality of the deterministic score functions.
+
+Cycle entries have magnitude at most \(1\). The input bounds every
+basis entry by \(32\), so projected entries have magnitude at most
+\(192\). The rank calculations for cycle rows, preceding bases and
+active projected rows use minors of orders at most \(6,4,3\),
+respectively. The last bound follows because the accepted height
+line lies in the common kernel of the active projected rows even
+before the rank test. These rank ceilings also justify testing the
+union of all eligible cells first. A deficient union cannot attain the
+target rank after deleting cells, and a union cannot exceed the target because
+all its normals annihilate the prescribed space for a preceding setting
+or the nonzero projected line for the final setting. The bounds
+\[
+   6!,\qquad 4!\,32^4,\qquad 3!\,192^3
+\]
+are all smaller than the prime \(1\,000\,000\,007\) used for rank.
+The cofactor construction of lines is over the integers. With
+\(H=4\cdot32\cdot 3!\,192^3\), the absolute values of heights before
+primitive reduction are at most \(H\). Taking a common row root for
+two ties bounds row potentials by \(2H\), column potentials by \(3H\)
+and each rescaled slack by \(6H\). All sums of at most five such slacks
+and all modular elimination products and differences fit in signed
+64-bit integers.
+
+\paragraph{Recovery.}
+A record consists of the mask of \(T\), the concatenated dimension
+digits in nondecreasing order, and one block per setting. A block is
+the arity followed by the contact masks in increasing order.
+The dimension digits record the multiset, not the order of the blocks.
+The program \texttt{decode.py} refits the additive function on each
+contact tree and takes the remaining contact equations as constraints
+on the height variables. Imposing that the heights sum to zero leaves
+a single line. The sign is fixed by the off-contact inequalities on
+\(T\), and the omitted-cell minima are checked again. The sum of the
+first output slacks is the base score. Subtracting each setting's first
+output slack from its other output slacks gives the remaining additive
+blocks. In this way a record determines the primitive integer coefficients
+without a stored list of labeled deterministic words.
+
+
+\subsection{One two-dimensional space with four to six settings}
+\label{sec:one-plane}
+
+Suppose exactly one \(U_y\) is a plane \(P\), all other active settings
+are rigid, and \(4\le m\le6\). The dimension budget gives \(m+s\le6\).
+Thus the search needs only the full grid, the grid with one hole and the
+three orbits with two holes. The plane setting is intrinsically
+distinguished, even when its number of outcomes agrees with that of
+a rigid setting.
+
+\paragraph{Plane representatives.}
+Use the two-dimensional spaces constructed in Section~\ref{sec:projected-search}.
+The dictionary built by \texttt{three.py} uses this test. The program
+\texttt{make\_six.py} takes the orbits of the resulting planes under
+the grid stabilizer by applying the cell permutations, restoring the
+tree gauge and reducing the two basis vectors over the rationals.
+The five grid masks \(4095,4094,4092,4078,4062\), in that order, have
+\(10,16,9,5,10\) plane orbits.
+
+\paragraph{Search at a fixed plane.}
+Write \(k=m-1\). Choose a basis of \(P\) and \(k\) distinct projective
+rigid lines. The lines must be distinct since repeating one would
+yield a relation missing a setting. In the quotient by \(P\), every
+proper subcollection of the lines must be independent for the same
+reason. Apply the fraction-free pivots of Section~\ref{sec:seven-rigid}
+to the two plane vectors and the first \(k-2\) rigid vectors.
+They become \(d\) times the first \(k\) coordinate vectors. Write \(u,v\)
+for the last two transformed rigid vectors. Require nonzero proportional
+tails beyond position \(k\). With \(t>k\) a common nonzero coordinate,
+the relation coefficients are
+\[
+ (v_i u_t-u_i v_t)_{i=1}^{k},\qquad d v_t,\qquad -d u_t .
+\]
+Require every rigid coefficient to be nonzero and the first two
+coefficients \(a,b\) not to vanish simultaneously. The rank is then
+\(k+1\) and the relation uses every setting. Both global signs are tested.
+
+At the resulting plane height, enumerate the lower cells afresh by the
+two row ties of Section~\ref{sec:local-arity}. This step includes heights
+on boundaries, where additional cycles on unselected outputs could
+otherwise change the answer. Retain all covering subfamilies of at least
+two cells whose contact cycles annihilate both plane vectors and have
+rank \(\beta-2\). The code divides \(a,b\) by their positive greatest
+common divisor when generating the cells, then restores that scale for
+the missing-cell tests. Each compatible choice of rigid families is
+tested with the plane family by requiring the sum of minima to be
+strictly positive at every hole. These conditions suffice by
+Proposition~\ref{prop:kernel}.
+
+Within the plane stabilizer the program first minimizes the sorted
+projective support, with the same prefix rule as before. Its stabilizer
+then minimizes the sorted rigid family list. The remaining subgroup
+minimizes the sorted plane contact masks. Any symmetry fixing the rigid
+families preserves their oriented weights up to common positive scale,
+by uniqueness of the relation. The plane height is then fixed up to that
+same scale. Hence these successive minima remove exactly the physical
+duplicates. Alice copies are detected as in Section~\ref{sec:rigid-lower}.
+
+\paragraph{Arithmetic and counts.}
+Rank tests on cycle normals use the prime \(1009\). Every square minor
+has magnitude at most \(6^3=216\) by Hadamard's bound, so the rank is exact.
+The plane and line coordinates are bounded by three in absolute value.
+As in Section~\ref{sec:seven-rigid}, each relation coefficient is therefore
+bounded by \(C=2(157\,464)^2\). Before primitive rescaling, plane heights
+have magnitude at most \(6C\), row potentials at most \(12C\) with the
+central row fixed at zero, and column potentials at most \(18C\).
+The weighted plane minimum at a hole is bounded in magnitude by \(30C\).
+Each rigid summand is at most \(64C\) in magnitude.
+Signed 64-bit integers suffice also for the counts, as at most
+\(50\cdot 2\cdot255\sum_{j=3}^5\binom{255}{j}\) choices are tested
+in the final family enumeration. The program checks the bounds of
+255 rigid families per grid and 255 plane families per oriented height.
+
+\begin{center}
+\begin{tabular}{rrrr}
+\toprule
+\(m\)&\(s\)&Classes&Distinct Alice labels\\
+\midrule
+4&0&13,227&13,020\\
+4&1&27&27\\
+4&2&0&0\\
+5&0&995,807&995,807\\
+5&1&767&767\\
+6&0&71,944,448&71,944,448\\
+\bottomrule
+\end{tabular}
+\end{center}
+The program \texttt{six.cpp} can write one eight-byte record for each of
+the \(72\,954\,276\) classes. The decoder \texttt{decode\_six.py}
+recomputes the relation from signed maximal minors and reconstructs the
+ordinary Bell coefficients from the contact masks.
+For a separate check, \texttt{check\_six.py} takes the first, middle
+and last records of each nonempty block indexed by plane and setting
+count. On these \(144\) sample facets it enumerates all \(763\,296\)
+deterministic words, including \(41\,865\) tight words. Each slack is
+nonnegative, and the tight reference rows have rank one below their
+number of columns modulo \(1009\). This lower bound certifies the exact
+rational rank, since the nonzero coefficient vector annihilates the rows.
+
+
+\subsection{Two or three planes and the remaining rigid lines}
+The program \texttt{four.cpp} reconstructs the profiles \(1122\),
+\(1222\), and \(11122\), including \(1122\) with one omitted response.
+These are all allowable profiles with at least four settings, at least
+two planes and all other spaces one-dimensional. Indeed, writing \(a\)
+for the number of planes and \(r\) for the number of lines, one needs
+\(a+r\ge4\) and \(2a+r\le7-s\).
+
+Choose the unordered set of planes first and the unordered set of
+rigid lines second. Repeated spaces are impossible by injectivity on
+proper subcollections. Every space is uniquely specified by the simple
+cycles annihilating it, so permutations of the grid induce exact actions
+on both lists. Minimize the plane set lexicographically, then the line
+set under its stabilizer, and finally the sorted contact families under
+the joint stabilizer. A lexicographically smaller image of a sorted
+prefix would give a smaller image of its completion. This justifies
+pruning at each prefix. Every physical class now has one representative:
+the masks recover the intrinsic spaces and the tight words, hence also
+the facet direction.
+
+For the copy counts, a swap of two Alice labels within one measurement
+fixes the score precisely when it preserves every contact mask separately.
+Indeed, invariance of the score preserves the minimizing answers and
+their tight projection. Conversely, mask invariance preserves every
+tight deterministic word up to that swap, hence the facet direction.
+The positive proportionality factor is one since the swap is an involution.
+This is equivalent to equality of the two label scores with all other
+labels and answers held fixed.
+
+Concatenate the plane bases and the rigid generators. The first
+\(2a+r-1\) columns must be independent since the final setting is a line.
+Fraction-free elimination makes them \(D e_i\) with \(D\ne0\).
+The last transformed column \(v\) must vanish below these pivots.
+The unique relation then has coefficients
+\((-v_1,\ldots,-v_{2a+r-1},D)\).
+Reject zero blocks and test both overall signs. For each plane divide
+its coefficient pair by its positive greatest common divisor before
+the local table search. Restore this factor when summing the minima
+at any missing response. The local search keeps exactly those covering
+families whose contact cycles annihilate the chosen space and have rank
+equal to its codimension. These requirements give the prescribed
+intrinsic spaces. The one-dimensional kernel and strict missing-cell test
+then give precisely the required facets.
+
+The program checks that input basis entries have magnitude at most six.
+By Hadamard's bound the minors in fraction-free elimination are bounded
+by \(M=(6\sqrt6)^6=10\,077\,696\), with intermediate numerators bounded
+by \(2M^2\). Every division is checked. Each height has entries of
+magnitude at most \(12M\) after restoring scale. The row and column
+potentials are bounded respectively by \(24M\) and \(36M\), giving a
+bound of \(300M\) for any sum of omitted-cell minima. These quantities
+fit in signed 64-bit integers. The cycle rank calculation uses the prime
+\(1\,000\,000\,007\), larger than the bound \(6!\) for all relevant
+cycle minors.
+
+
+
+
+\subsection{Combining the disjoint searches}\label{sec:totals}
+For \(m=2\) use the five contact pairs in Section~\ref{sec:local-arity}.
+For \(m=3\) use the projection search, including all \(24\) rigid classes.
+The latter provide an overlap check with the independent rigid search.
+For \(m\ge4\), subtracting one from each local dimension leaves a
+sum at most \(7-m-s\le3\). A dimension of at least three thus leaves at
+most one further unit of excess dimension. This gives exactly the four
+possible profiles \(1113,1114,1123,11113\) containing such a dimension.
+In all other profiles only planes and lines occur. This exhausts the
+possibilities even on punctured grids.
+
+\begin{center}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Part of the classification&Classes&With copies\\
+\midrule
+Two settings&5&3\\
+Three settings&70,239&101\\
+Rigid, four through six settings&506,461&137\\
+One plane and lines, \(m\ge4\)&72,954,276&207\\
+Multiple planes and lines, \(m\ge4\)&43,933,936&0\\
+A space of dimension at least three, \(m\ge4\)&7,381,809&2\\
+Seven settings&25,330,809&0\\
+\midrule
+Total&150,177,535&450\\
+\bottomrule
+\end{tabular}
+\end{center}
+The first column of counts partitions the physical classes, since the
+tight projection and the local dimensions are invariant under relabeling.
+The copy counts agree with the independent construction in
+Section~\ref{sec:copies}. Removing these \(450\) classes leaves
+\(150\,177\,085\) directions with pairwise distinct Alice scores within
+each measurement. Tables~\ref{tab:34counts}--\ref{tab:34holes} give the
+breakdown. This proves Theorem~\ref{thm:mixed}.
+
+
+\par
+\section{Coefficient examples and reproducibility}\label{sec:reproduce}
+\subsection{An explicit seven-setting inequality}
+To illustrate how the catalogue specifies conventional probabilities, use $(p,q)=(3,4)$ and the Alice feature vector $\phi=(1,[a_1=1],[a_1=2],[a_2=1],[a_2=2],[a_2=3])$. For Bob's seven binary settings with outputs 0 and 1, the following primitive coefficient table is one representative, with slack
+\[
+ F(a,b)=\phi c_0+\sum_{y=1}^7 [b_y=1]\phi c_y\ge0.
+\]
+\begin{center}
+\begin{tabular}{r rrrrrr}
+\toprule
+ &1&$a_1=1$&$a_1=2$&$a_2=1$&$a_2=2$&$a_2=3$\\
+\midrule
+$c_0$&0&3&3&0&0&0\\
+$c_1$&0&-2&0&2&0&0\\
+$c_2$&0&0&-1&1&1&0\\
+$c_3$&0&0&-1&1&0&1\\
+$c_4$&1&0&-1&0&-1&-1\\
+$c_5$&1&-1&-1&-1&-1&0\\
+$c_6$&1&-1&-1&-1&0&-1\\
+$c_7$&0&-1&-1&0&1&1\\
+\bottomrule
+\end{tabular}
+\end{center}
+The expectation is an ordinary linear Bell functional, with the column headed 1 contributing the constant in $c_0$ or Bob marginal in $c_y$ and the other entries contributing Alice marginals or joint probabilities. Direct integer evaluation of all $12\cdot2^7=1,536$ deterministic words gives 162 tight words. Their homogeneous evaluation rank over $\mathbb F_{1013}$ is 47. Since the nonzero valid affine slack annihilates all tight words in a homogeneous dimension-48 space, the real rank is exactly 47. Thus the inequality defines a facet with seven active Bob settings. All Alice labels are distinguished.
+
+A second decoded representative has arities $(4,4,4,4,4,4,3)$. For this example $H=126$ and there are 147,456 deterministic words and 2,704 tight words. Direct score reconstruction and rank 125 were verified independently. Both integer records, including their ordinary reference-gauge coefficient vectors, are provided as \texttt{example\_last.json} and \texttt{example0.json}. The script \texttt{check\_examples.py} directly verifies these coefficients and ranks without using the catalogue generation program.
+
+
+\subsection{Reconstructing the lists}
+Run \texttt{python -B code/check.py} from the article directory to
+verify the inputs, profile totals and small catalogues.
+Add \mbox{\texttt{\mbox{-}\mbox{-}enumerate \mbox{-}\mbox{-}binary-cpp}} for the searches through six
+labels, both two-ternary searches, the mixed $(3,4)$ enumeration
+and a scan of the larger threshold catalogues. The software uses the
+Python standard library, Node.js and a C++17 compiler. The bibliography,
+all mathematical inputs, the atlas and the exact programs are included.
+The searches run in a temporary directory. The optional streams and
+their decoders recover individual inequalities without requiring a
+download of a precomputed mixed catalogue.
+
+The two ternary searches reconstruct the facet directions before
+comparison with the atlas. For the mixed case the programs generate
+contact classes and compare their output histograms with the joint
+distribution. They also reconstruct the \(450\) repeated-label
+directions by an independent lifting calculation. The verifier also reconciles Theorem~\ref{thm:mixed} and the three appendix tables with the joint census. This check tests the transcription. Completeness requires the exhaustive searches and the arguments in Sections~2--5.
+
+
+
+\paragraph{Seven and eight labels.}
+The compressed lists contain one representative per class, with all
+Alice occurrences retained. In \texttt{code/catalogue}, the manifest
+gives the order of the files and \texttt{profiles.csv} groups the
+classes by Bob arities. Indices start at one. To recover the first eight-label inequality, run
+\par\noindent \mbox{\texttt{python -B code/catalogue/read.py \mbox{-}\mbox{-}labels 8 \mbox{-}\mbox{-}index 1}}\par\noindent
+The program returns the thresholds, the label vectors, the probability
+coefficients, and the counts of deterministic and tight words.
+The option \mbox{\texttt{\mbox{-}\mbox{-}only records}} of \texttt{code/check.py} decodes
+every representative, checks its primitive normal, row sums, gaps
+and complete-row rank, and recomputes the profile totals.
+The separate driver \texttt{code/extended/generate.py} reconstructs
+the lists from the finite searches. The calculation guide describes
+how to compare their orbits with the stored representatives.
+Checking membership and uniqueness alone would not detect an omitted
+orbit.
+
+\subsection{A repeated label and a gap in one inequality}
+
+The two types of exceptional row can occur together. To reproduce
+the following example, select eight labels and index 81 in the reader.
+Take $k=3$ and $\Theta_1=\Theta_2=(0,1,2)$, $\Theta_3=(0,1,3)$.
+The eight rows, in catalogue order, are
+\[
+\begin{array}{c|cccccccc}
+ j&0&1&2&3&4&5&6&7\\ \hline
+ z_1^j&0&0&0&0&1&1&2&2\\
+ z_2^j&0&0&1&2&1&2&0&1\\
+ z_3^j&3&3&2&1&1&0&1&0\\ \hline
+ \text{Tight words}&12&12&10&12&16&12&12&12
+\end{array}
+\]
+Labels 0 and 1 coincide in score. Label 2 has a single gap at the
+third setting. In particular, with $u=0$ this label is tight on
+$3\cdot2\cdot1=6$ words, and with $u=1$ it is tight on
+$1\cdot2\cdot2=4$. For the six distinct complete rows in the
+displayed order, the nonreference indicator matrix is
+\[
+ \begin{pmatrix}
+ 0&0&0&0&0&1\\
+ 0&0&0&1&1&0\\
+ 1&0&1&0&1&0\\
+ 1&0&0&1&0&0\\
+ 0&1&0&0&1&0\\
+ 0&1&1&0&0&0
+ \end{pmatrix}.
+\]
+Its determinant is $-3$. Thus $s=6$ and the complete rows have
+the required rank. Equation~\eqref{eq:threshold} gives a nonnegative
+slack on all $2\cdot8\cdot3^3=432$ words. The $98$ tight words have
+homogeneous rank $9\cdot7-1=62$. In the seven-label list, index 988
+gives the five-output example of Section~\ref{sec:sharp-threshold}.
+
+\paragraph{Aggregate checks.}
+The seven-label list occupies 22 arity profiles. Of the $4\,903$
+classes with a gap, $234$ also have a repeated label. For eight labels
+the corresponding numbers are 36 profiles, $1\,580\,419$ classes with
+a gap and $31\,830$ with both features. Summing the two product counts
+of tight words over all representatives gives $9\,996\,447$ out of
+$83\,204\,156$ words for seven labels and $5\,746\,052\,490$ out of
+$64\,868\,606\,192$ for eight. These counts treat each label occurrence
+separately, including a repeated row.
+
+\clearpage
+\appendix
+\section{Mixed-alphabet census}
+For each pair \((m,s)\) the dimension profile concatenates the sorted values of \(d_y\). An output profile is the sorted list of arities \(k_y\). The two kinds of profiles index different distributions. In all three tables the distinct count excludes Alice copies. The file \texttt{arity-dimension-census.csv} gives the joint distribution, including the split by copies.
+
+The \(1\,074\) nonempty rows of the joint distribution refine the counts
+in Section~\ref{sec:totals}. Each class is counted once for a given
+choice of Alice labels up to the equivalence in Section~2.
+
+\begin{center}\captionsetup{type=table}\small
+\centering
+\caption{Numbers of classes and output profiles.}
+\label{tab:34counts}
+\small\begin{tabular}{r|r r|r r r}
+\hline
+$m$ & All classes & Distinct on Alice &
+$\max_y k_y$ & $\max\sum_y k_y$ & Profiles\\
+\hline
+2 & 5 & 2 & 4 & 8 & 4\\
+3 & 70,239 & 70,138 & 9 & 19 & 56\\
+4 & 5,977,583 & 5,977,339 & 8 & 22 & 94\\
+5 & 46,359,708 & 46,359,606 & 7 & 24 & 96\\
+6 & 72,439,191 & 72,439,191 & 6 & 26 & 70\\
+7 & 25,330,809 & 25,330,809 & 4 & 28 & 36\\
+\hline
+Total & 150,177,535 & 150,177,085 & 9 & 28 & --\\
+\hline
+\end{tabular}
+\end{center}
+\begin{center}\captionsetup{type=table}\small
+\centering
+\caption{Counts with full tight projection, by dimension profile.}
+\label{tab:34full}
+\begin{tabular}{r l|r r@{\qquad}r l|r r}
+\hline
+$m$&Profile&Retained&Distinct&$m$&Profile&Retained&Distinct\\
+\hline
+2&11&4&1&4&1111&367&334\\
+2&12&1&1&4&1112&13,227&13,020\\
+3&111&24&15&4&1113&43,819&43,817\\
+3&112&165&140&4&1114&67,862&67,862\\
+3&113&279&276&4&1122&319,759&319,759\\
+3&114&216&216&4&1123&2,315,026&2,315,026\\
+3&115&447&447&4&1222&3,217,335&3,217,335\\
+3&122&1,658&1,594&5&11111&11,306&11,204\\
+3&123&7,147&7,147&5&11112&995,807&995,807\\
+3&124&6,099&6,099&5&11113&4,955,094&4,955,094\\
+3&133&9,057&9,057&5&11122&40,396,694&40,396,694\\
+3&222&5,608&5,608&6&111111&494,239&494,239\\
+3&223&39,537&39,537&6&111112&71,944,448&71,944,448\\
+&&&&7&1111111&25,330,809&25,330,809\\
+\hline
+\end{tabular}
+\end{center}
+\begin{center}\captionsetup{type=table}\small
+\centering
+\caption{Counts with omitted Alice responses.}
+\label{tab:34holes}
+\begin{tabular}{r r l|r r}
+\hline
+$m$&Holes $s$&Profile&All classes&Distinct on Alice\\
+\hline
+3&1&112&1&1\\
+3&1&222&1&1\\
+4&1&1111&4&3\\
+4&1&1112&27&27\\
+4&1&1113&8&8\\
+4&1&1122&148&148\\
+4&2&1111&1&0\\
+5&1&11111&39&39\\
+5&1&11112&767&767\\
+5&2&11111&1&1\\
+6&1&111111&504&504\\
+\hline
+\end{tabular}
+\end{center}
+
+\clearpage
+\begin{thebibliography}{99}
+\bibitem{CHSH} John F. Clauser, Michael A. Horne, Abner Shimony, Richard A. Holt. \href{https://doi.org/10.1103/PhysRevLett.23.880}{Proposed experiment to test local hidden-variable theories}. Physical Review Letters \textbf{23}, 880--884 (1969).
+\bibitem{Pironio} Stefano Pironio. \href{https://doi.org/10.1063/1.1928727}{Lifting {Bell} inequalities}. Journal of Mathematical Physics \textbf{46}, 062112 (2005).
+\bibitem{ZG} Emmanuel {Zambrini Cruzeiro}, Nicolas Gisin. \href{https://arxiv.org/abs/2611.37893v1}{How many settings can a tight {Bell} inequality require?} arXiv:2611.37893v1 (2026).
+\bibitem{JZG} Jos{\'e} Jesus, Emmanuel {Zambrini Cruzeiro}. \href{https://doi.org/10.1103/PhysRevA.108.052220}{Tight {Bell} inequalities from polytope slices}. Physical Review A \textbf{108}, 052220 (2023).
+\bibitem{YQ} Yang-Guang Yang, Chen Qian. \href{https://arxiv.org/abs/2612.25647v1}{Generation of {Bell} facets and exact quantum bounds}. arXiv:2612.25647v1 (2026).
+\bibitem{Zhang} Yu-Xuan Zhang. \href{https://doi.org/10.5281/zenodo.25191164}{Algebraic formulas and a finite list for tight {Bell} inequalities}. Zenodo, version 3 (2026).
+\bibitem{Titov} Denis Titov. \href{https://github.com/DTitovAI/physics-commons-research/blob/bda27109042b4fd50c9e2fd9e7630362b4898d39/pc-863-two-ternary-facets/proof.md}{All bipartite local facets opposite two ternary measurements}. Physics Commons, issue 7936 (2026).
+\bibitem{Staufenbiel} Christian Staufenbiel. \href{https://arxiv.org/abs/2604.22859v1}{{Bell} inequalities from polyhedral sampling}. arXiv:2604.22859v1 (2026).
+\bibitem{CGLMP} Daniel Collins, Nicolas Gisin, Noah Linden, Serge Massar, Sandu Popescu. \href{https://doi.org/10.1103/PhysRevLett.88.040404}{{Bell} inequalities for arbitrarily high-dimensional systems}. Physical Review Letters \textbf{88}, 040404 (2002).
+\bibitem{AllCHSH} Stefano Pironio. \href{https://doi.org/10.1088/1751-8113/47/42/424020}{All {CHSH} polytopes}. Journal of Physics A: Mathematical and Theoretical \textbf{47}, 424020 (2014).
+\bibitem{Masanes} Lluis Masanes. \href{https://doi.org/10.26421/QIC3.4-4}{Tight {Bell} inequality for {$d$}-outcome measurements correlations}. Quantum Information and Computation \textbf{3}, 345--358 (2003).
+\bibitem{Suko} Junnichi Suko. \href{https://doi.org/10.5281/zenodo.24582426}{Coarse-grained CHSH inequalities decide locality in two-setting Bell scenarios with a dichotomic measurement: a Lean 4 proof}. Zenodo, version 1.0.0 (2026).
+\bibitem{Eriksson} Lluis Eriksson. \href{https://airr.science/papers/ARR-2026-1X82H8DY11914SK5/versions/v1/}{A Four-Stage Max-Flow Min-Cut and Polymatroid-Intersection Resolution of Pironio's Conjecture on All CHSH Polytopes}. AIRR Science, preprint, version 1 (2026).
+\bibitem{CG} Daniel Collins, Nicolas Gisin. \href{https://doi.org/10.1088/0305-4470/37/5/021}{A relevant two qubit Bell inequality inequivalent to the CHSH inequality}. Journal of Physics A: Mathematical and General \textbf{37}, 1775--1787 (2004).
+\bibitem{CC} Thomas Cope, Roger Colbeck. \href{https://doi.org/10.1103/PhysRevA.100.022114}{Bell inequalities from no-signaling distributions}. Physical Review A \textbf{100}, 022114 (2019).
+\bibitem{Omar} omar7550. \href{https://github.com/omar7550/bell-polytope-complete-facets}{Exact Complete Facet Classifications of the (2,2,4,4), (2,3,4,2), (2,4,4,2), and (3,3,4,2) Local Bell Polytopes}. GitHub repository, results table.
+\bibitem{SR} Anna Steffinlongo, Martin J. Renner. \href{https://arxiv.org/abs/2612.17107v1}{An alternative approach to nonlocality: The one-sided Bell polytope}. arXiv:2612.17107v1 (2026).
+\end{thebibliography}

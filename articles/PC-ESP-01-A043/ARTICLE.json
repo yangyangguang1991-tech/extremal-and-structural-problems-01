@@ -1,0 +1,56 @@
+{
+  "id": "PC-ESP-01-A043",
+  "title": "A five-state count for flat Schmidt spectra",
+  "type": "Research note",
+  "summary": "A five-state count and a dyadic interval certificate bound the flat-spectrum purity ratio by 1.72435161. The proof also quantifies the limit of this particular estimate.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Open Quantum Problems. E27, computational-basis optimality of nonlocal stabilizer entropy",
+      "url": "https://openquantumproblems.com/p/E27",
+      "identifier": "p/E27"
+    },
+    {
+      "name": "Donahue, Nonlocal magic spectral frontier",
+      "url": "https://github.com/0thernes/nonlocal-magic-spectral-frontier",
+      "identifier": "0thernes/nonlocal-magic-spectral-frontier"
+    },
+    {
+      "name": "Piotr Sierant. Spectral geometry of nonlocal stabilizer entropy",
+      "url": "https://arxiv.org/abs/2609.13106"
+    },
+    {
+      "name": "Zirun Nie. Schmidt ordering is within one bit of optimal for nonlocal stabilizer entropy",
+      "url": "https://github.com/GhoulRabbit/schmidt-ordering-one-bit/blob/284f78d364387c9c07a0856637855abe99e6cb96/paper.pdf"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A043/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-011",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "A five-state count and a dyadic interval certificate bound the flat-spectrum purity ratio by 1.72435161. The proof also quantifies the limit of this particular estimate."
+    }
+  ],
+  "subjects": [
+    "Optimization of nonlocal stabilizer entropy"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O007"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F007"
+  ],
+  "code": "articles/PC-ESP-01-A043/code/README.md",
+  "references_path": "articles/PC-ESP-01-A043/references.bib",
+  "proof": "articles/PC-ESP-01-A043/paper.md",
+  "pdf": "articles/PC-ESP-01-A043/article.pdf",
+  "tex": "articles/PC-ESP-01-A043/article.tex"
+}

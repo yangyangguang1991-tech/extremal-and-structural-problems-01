@@ -1,0 +1,7 @@
+{ from: 2.1, to: 2.2, rows: 24, integerTestSlack: 0.003815 }
+{ from: 2.2, to: 2.4, rows: 23, integerTestSlack: 0.009067 }
+{ from: 2.4, to: 2.75, rows: 21, integerTestSlack: 0.020411 }
+{ from: 2.75, to: 3.25, rows: 19, integerTestSlack: 0.038883 }
+{ from: 3.25, to: 3.75, rows: 16, integerTestSlack: 0.075087 }
+{ from: 3.75, to: 4.2, rows: 14, integerTestSlack: 0.116981 }
+Verified all 117 kernels and 234 endpoint inequalities.

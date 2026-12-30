@@ -1,0 +1,3 @@
+tested through 300 first missing, first simple, first missing with simplicity 48 12 4
+degree five modulo seven, distinct moment vectors 462
+membership mod 7 alone does not fix the minimum valuation

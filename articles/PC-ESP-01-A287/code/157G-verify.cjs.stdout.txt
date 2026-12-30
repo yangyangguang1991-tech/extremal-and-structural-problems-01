@@ -1,0 +1,9 @@
+OK log density ratio
+OK d w / d log t
+OK d log K / d log t
+OK slope of log h
+OK exponential sign threshold
+OK series difference
+OK kernel ratio
+OK derivative of H/t
+157G PASS 8 identities, 1200 series terms, 41860 ratio tests

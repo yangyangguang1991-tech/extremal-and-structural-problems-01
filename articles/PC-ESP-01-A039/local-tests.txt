@@ -1,0 +1,3 @@
+Direct checks 330
+Extremes 604 870
+Depth 27 counts [('hybrid', 2815), ('rank', 8502), ('split', 11305)]

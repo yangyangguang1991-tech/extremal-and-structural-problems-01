@@ -1,0 +1,1 @@
+A189 64 distinct agreement sets, 1568 third-word tests

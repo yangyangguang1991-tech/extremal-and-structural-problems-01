@@ -1,0 +1,9 @@
+Width, padded examples, independently summed rows 2 12 678
+Width, padded examples, independently summed rows 3 16 1400
+Width, padded examples, independently summed rows 4 20 2450
+Width, padded examples, independently summed rows 5 24 3876
+Width, padded examples, independently summed rows 6 28 5726
+Width, padded examples, independently summed rows 7 32 8048
+Width, padded examples, independently summed rows 8 36 10890
+Width, padded examples, independently summed rows 9 40 14300
+Width, padded examples, independently summed rows 10 44 18326

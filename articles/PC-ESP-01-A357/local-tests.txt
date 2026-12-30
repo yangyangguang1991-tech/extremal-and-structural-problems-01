@@ -1,0 +1,5 @@
+Sets through 80, strict and inclusive 1919193 2113227
+Passing inclusive integer test [(7, (1, 2, 3)), (11, (1, 2, 3, 4)), (11, (1, 2, 3, 5)), (15, (1, 2, 4, 7)), (31, (1, 2, 4, 8, 15)), (33, (1, 2, 4, 8, 16)), (63, (1, 2, 4, 8, 16, 31)), (65, (1, 2, 4, 8, 16, 32))]
+At eleven, ceilings scaled by 10^18 967162085323104723 967136742208932619
+All representative, sign and budget tests passed
+Short orbits 206364 114 70 [(5, 33, 5, 49)]

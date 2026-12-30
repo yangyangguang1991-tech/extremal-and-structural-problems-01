@@ -1,0 +1,4 @@
+Schur tests passed 123/50
+Schur tests passed 7/2
+Closed intervals 23 maximum Taylor subdivision depth 4
+Closed intervals 52 maximum Taylor subdivision depth 6

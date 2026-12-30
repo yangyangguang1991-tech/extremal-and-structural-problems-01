@@ -1,0 +1,92 @@
+{
+  "id": "PC-ESP-01-A282",
+  "title": "Logarithmic HLS stability on real and CR spheres and a uniform distance bound",
+  "type": "Research note",
+  "summary": "Sharp density estimates in two geometries imply a uniform squared L1 coefficient of 0.273, with ten dimension ranges certified by integer interval arithmetic.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Eric A. Carlen. Stability for the logarithmic Hardy-Littlewood-Sobolev inequality with application to the Keller-Segel equation",
+      "url": "https://arxiv.org/pdf/2312.00614#page=16",
+      "identifier": "arXiv 2312.00614"
+    },
+    {
+      "name": "Eric A. Carlen. Stability for the logarithmic Hardy-Littlewood-Sobolev inequality with application to the Keller-Segel equation",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0022123624005068",
+      "identifier": "science/article/abs/pii/S0022123624005068"
+    },
+    {
+      "name": "Thomas P. Branson, Luigi Fontana and Carlo Morpurgo. Moser-Trudinger and Beckner-Onofri inequalities on the CR sphere",
+      "url": "https://arxiv.org/pdf/0712.3905#page=43",
+      "identifier": "arXiv 0712.3905"
+    },
+    {
+      "name": "Lu Chen and Guozhen Lu. Sharp Moser-Onofri inequality on the CR sphere under zero-moment constraints and its application to the stability of the CR Moser-Onofri inequality",
+      "url": "https://arxiv.org/pdf/2610.29877#page=4",
+      "identifier": "arXiv 2610.29877"
+    },
+    {
+      "name": "Lu Chen and Guozhen Lu. Sharp Moser-Onofri inequality on the CR sphere under zero-moment constraints and its application to the stability of the CR Moser-Onofri inequality",
+      "url": "https://arxiv.org/pdf/2610.29877#page=9",
+      "identifier": "arXiv 2610.29877"
+    },
+    {
+      "name": "Eric A. Carlen. Stability for the logarithmic Hardy-Littlewood-Sobolev inequality with application to the Keller-Segel equation",
+      "url": "https://arxiv.org/pdf/2312.00614#page=14"
+    },
+    {
+      "name": "Changfeng Gui, Tuoxin Li, Juncheng Wei and Zikai Ye. A positive answer to the generalized Chang-Yang conjecture on the sphere",
+      "url": "https://arxiv.org/pdf/2608.13497#page=4"
+    },
+    {
+      "name": "Lu Chen and Guozhen Lu. Sharp Moser-Onofri inequality on the CR sphere under zero-moment constraints and its application to the stability of the CR Moser-Onofri inequality",
+      "url": "https://arxiv.org/pdf/2610.29877#page=8"
+    },
+    {
+      "name": "Rupert L. Frank and Elliott H. Lieb. A new, rearrangement-free proof of the sharp Hardy-Littlewood-Sobolev inequality",
+      "url": "https://arxiv.org/pdf/1010.5821#page=3"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A279 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A279/paper.md"
+    },
+    {
+      "name": "Changfeng Gui and Amir Moradifam. The Sphere Covering Inequality and Its Applications",
+      "url": "https://arxiv.org/pdf/1605.06481#page=5",
+      "identifier": "arXiv 1605.06481"
+    },
+    {
+      "name": "Tuoxin Li and Jingxuan Sun. Sharp CR Beckner-Onofri inequalities under high-order holomorphic moment constraints",
+      "url": "https://arxiv.org/pdf/2610.31092#page=4",
+      "identifier": "arXiv 2610.31092"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A282/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-052",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "Sharp density estimates in two geometries imply a uniform squared L1 coefficient of 0.273, with ten dimension ranges certified by integer interval arithmetic."
+    }
+  ],
+  "subjects": [
+    "Sharp inequalities on spheres"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O028"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F028"
+  ],
+  "code": "articles/PC-ESP-01-A282/code/README.md",
+  "references_path": "articles/PC-ESP-01-A282/references.bib",
+  "proof": "articles/PC-ESP-01-A282/paper.md",
+  "pdf": "articles/PC-ESP-01-A282/article.pdf",
+  "tex": "articles/PC-ESP-01-A282/article.tex"
+}

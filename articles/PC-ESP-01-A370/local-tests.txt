@@ -1,0 +1,6 @@
+Uniform constants verified
+Prime cutoff 7 chain bound 617802796
+Prime cutoff 5 chain bound 692556933756
+Prime cutoff 3 chain bound 2770920291954756
+Unit budget constants verified
+Path and cycle constants verified

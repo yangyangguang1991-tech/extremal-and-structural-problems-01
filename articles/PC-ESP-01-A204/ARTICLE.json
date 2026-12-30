@@ -1,0 +1,46 @@
+{
+  "id": "PC-ESP-01-A204",
+  "title": "Integer Plotkin bounds for Armstrong codes after fixing columns",
+  "type": "Research note",
+  "summary": "Integer balancing after fixing columns gives sharper classical upper bounds at agreement counts four and six.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Y. M. Chee, H. Zhang and X. Zhang. Complexity of Dependences in Bounded Domains, Armstrong Codes, and Generalizations, Theorem 3 and Proposition 6",
+      "url": "https://ymchee66.github.io/home/PDF/armstrongjournal.pdf"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A203 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A203/paper.md"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A204/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-038",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "Integer balancing after fixing columns gives sharper classical upper bounds at agreement counts four and six."
+    }
+  ],
+  "subjects": [
+    "Combinatorial designs and attribute dependence"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Computer Science"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O020"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F020"
+  ],
+  "proof": "articles/PC-ESP-01-A204/paper.md",
+  "pdf": "articles/PC-ESP-01-A204/article.pdf",
+  "tex": "articles/PC-ESP-01-A204/article.tex",
+  "code": "articles/PC-ESP-01-A204/code/README.md",
+  "references_path": "articles/PC-ESP-01-A204/references.bib"
+}

@@ -1,0 +1,252 @@
+\renewcommand{\articleid}{PC-ESP-01-A004}
+\setcounter{page}{1}
+{\sffamily\bfseries\small\color{accent}RESEARCH NOTE\quad / \quad PC-ESP-01-004\par}
+\vspace{8pt}
+{\LARGE\bfseries\color{deep}Simplicity in the realization of Ehrhart coefficient periods\par}
+\vspace{8pt}
+{\large Yang-Guang Yang\par}
+{\small\href{https://orcid.org/0000-0001-9236-7544}{ORCID 0000-0001-9236-7544}\quad / \quad Research manuscript\par}
+
+\section*{\color{deep}Statement}
+
+Keep the notation of \emph{the base paper (PC-ESP-01-A003, included below)}. A full-dimensional polytope in $\mathbb R^n$ is \textbf{simple} if exactly $n$ facets meet at each vertex.
+
+\textbf{Theorem.} Let $n\ge1$, let $G$ be any finite subgroup of $\mathrm{GL}_n(\mathbb Z)$, and let positive integers $p_i,m_i$ satisfy
+
+\equbox{p_n=m_n=1,\qquad m_{i+1}\mid m_i,\quad p_i\mid m_i\ (0\le i<n), \qquad m_{n-1}=p_{n-1}.}
+
+There is a full-dimensional simple $G$-invariant convex rational polytope having these Ehrhart coefficient periods and these face indices.
+
+The necessary conditions, the $n=1$ case and the convex assembly lemma are in \emph{base paper (PC-ESP-01-A003, included below)}. \href{https://hexagonmath.org/2612.03939v1}{Luca Blanchi, Theorem 1 and Proposition 5} also uses caps and descending correction for the convex classification. Here the modified caps have simple nonintegral vertices. We then resolve the remaining vertices by equivariant truncations that preserve the prescribed periods and indices.
+
+\section*{\color{deep}1. Caps with simple top vertices}
+
+Fix $n\ge2$, a period parameter $p>1$, $D=p-1$, and $0\le i\le n-1$. Write $r=n-1-i$. Use coordinates $(x,y,z)$ with $i$ active coordinates $x_j$, $r$ further coordinates $y_j$, and a height $z$. Impose
+
+\equbox{z\ge0,\quad s=D-pz,\quad 0\le x_j\le 1+s,\quad y_j\ge0,\quad \sum_{j=1}^{r}d_j y_j\le s, \qquad d_j\in\{1,D\}. \qquad (1)}
+
+When $r=0$ the last inequality reads $0\le s$. If $r>0$, one of the $y$-axes may instead have cost $y_j/3$ with $y_j\ge0$, or cost $D|y_j|$ with its sign unrestricted. Only one modification is made in each cap.
+
+Let $R$ be the set in the $y$-coordinates given by the cost budget one. Without the absolute-value modification it is a simplex with vertices zero and the positive intercepts $e_j/d_j$, with the possible replacement $3e_j$. With the absolute-value modification the vertices are $\pm e_j/D$ and the remaining positive intercepts. The origin lies between the two signed intercepts. In either case $DR$ is integral. For $r=0$ use a point. The section of the cap at a height with budget $s$ is
+
+\equbox{[0,1+s]^i\times sR.}
+
+It is the Minkowski interpolation of the two end sections, so the cap is the convex hull of its lattice base and its top $[0,1]^i\times\{0\}^r\times\{D/p\}$. Every nonempty top face has index $p$. The strict direction condition in the assembly lemma follows by taking positive horizontal components and a sufficiently negative height component.
+
+At a top vertex, each active coordinate contributes exactly one tight bound. The remaining $r+1$ independent inequalities are those defining the cone over the simplex $R$. In the absolute-value case these are the $r-1$ sign restrictions and the two linear inequalities from the absolute value. For $r=0$ there is just the height bound. Thus there are exactly $n$ independent tight inequalities, and the vertex is simple. The assembly lemma identifies a neighborhood of each top vertex with a neighborhood in its cap because the top height is strictly positive. All vertices outside the tops are integral.
+
+\section*{\color{deep}2. Exact downward correction of the unwanted terms}
+
+The change in active coordinate bounds creates periodic terms in lower degrees. We show that those can be removed with positive integer numbers of additional caps at the same $p$.
+
+Write $A_d(t)=(1-t^d)^{-1}$ and $A=A_1$. For a $y$-axis use the cost series $F_j=A_{d_j}$ in the ordinary case. The two modifications have series
+
+\equbox{B=3A-2,\qquad H_D=2A_D-1.}
+
+Indeed when a third of an integer occurs all other costs are integral, so rounding that single cost up is exact for every integer budget. Define
+
+\equbox{R_0(t)=A(t)\prod_{j=1}^r F_j(t),\qquad E=t\frac{d}{dt}.}
+
+The initial $A$ counts unused budget. In the $k$-th dilation, budget $q=Dk-pz$ leaves $k+q+1$ choices on each active axis. Hence
+
+\equbox{L_C(k)=[t^{Dk}]\frac{(k+1+E)^i R_0(t)}{1-t^p}. \qquad (2)}
+
+The operator acts only on $R_0$. All poles other than the nontrivial $p$-th roots are $D$-th roots. The numerator is proper as a rational function of $t$, since $R_0$ vanishes at infinity and $E$ preserves that property. As in \emph{the base paper (PC-ESP-01-A003, included below)}, reduction modulo ordinary polynomials gives
+
+\equbox{L_C(k)\equiv \frac1p\sum_{\substack{\zeta^p=1\\\zeta\ne1}} \zeta^k\left[(k+1+E)^i R_0(t)\right]_{t=\zeta}. \qquad (3)}
+
+Perform every differentiation before substituting $t=\zeta$.
+
+For $0\le h\le i$ the coefficient of $k^h$ inside the brackets is
+$\binom ih (1+E)^{i-h}R_0$. Each $E A_d=d(A_d^2-A_d)$, so differentiation preserves integral polynomial expressions in $A,A_D$, raises total degree by at most one, and preserves divisibility by $A$. Initially $R_0$ has total degree at most $r+1=n-i$ and is divisible by $A$. At a nontrivial $p$-th root, $A_D=1-A$. Therefore each coefficient of $k^h$ in the brackets is the evaluation at $X=A(\zeta)$ of a polynomial in the lattice
+
+\equbox{\mathcal L_h=\{X V(X): V\in\mathbb Z[X],\ \deg V\le n-1-h\}. \qquad (4)}
+
+The same polynomial works simultaneously at all nontrivial $p$-th roots.
+
+For caps with $h$ active axes, put $b=n-1-h$. Their unmodified highest coefficient in (3) can be chosen as any of
+
+\equbox{X^{a+1}(1-X)^{b-a},\qquad 0\le a\le b, \qquad (5)}
+
+by choosing $a$ costs of weight one and $b-a$ costs of weight $D$. These polynomials form an integral basis of $\mathcal L_h$ by a triangular change of basis with diagonal one. For $p=2$ the two cost choices coincide. The formal basis identities still apply after evaluation at $X=1/2$.
+
+If $h\le n-2$ then $b\ge1$ and one may reverse the sign of any expression (5) at its highest degree. At a nontrivial $p$-th root the identities are
+
+\equbox{-X=B+2H_D,\qquad -(1-X)=B+H_D.}
+
+Select one $y$-axis, replace just that factor according to its weight, and use the indicated positive numbers of modified caps. These identities are required only in the highest coefficient. All lower coefficients continue to belong to (4).
+
+Start with a single ordinary cap having $i$ active axes and all $d_j=1$. Its degree-$i$ contribution in the brackets is $X^{n-i}$. In descending order $h=i-1,\ldots,0$, compute the current degree-$h$ polynomial, express its negative in the basis (5) and add the caps just described. No step changes a higher coefficient. Thus the final list contributes precisely
+
+\equbox{\frac{k^i}{p}\sum_{\substack{\zeta^p=1\\\zeta\ne1}} \frac{\zeta^k}{(1-\zeta)^{n-i}} \pmod{\mathbb Q[k]}. \qquad (6)}
+
+Every primitive $p$-th root occurs with nonzero coefficient. The resulting coefficient has least period $p$.
+
+To supply an extra index $p$ in dimension $j\le n-2$, start with a $j$-active ordinary cap and add its sign-reversing list in degree $j$. Correct all lower degrees in descending order as before. This gives a list with ordinary polynomial total count and a top of dimension $j$ and index $p$. All added tops have dimension at most $j$ and index $p$.
+
+Apply (6) for each $p_i>1$, and the index construction for $p=m_j>1$ in every $j\le n-2$. The top of dimension $n-1$ is provided by $p_{n-1}=m_{n-1}$ when needed. Use the convex assembly lemma from \emph{the base paper (PC-ESP-01-A003, included below)} with the prescribed $G$. Its face argument gives precisely the required indices, and the factor $|G|$ leaves the least periods unchanged. If there are no caps, take any full-dimensional $G$-invariant lattice polytope. We now have a polytope with every nonintegral vertex simple.
+
+\section*{\color{deep}3. Integral cuts}
+
+Let $P$ be a $G$-invariant rational polytope for which every nonintegral vertex is simple. Suppose that $F$ is a nonempty face with a nonsimplicial normal cone. Here the normal cone consists of all linear forms maximized on all of $F$. Since the cone is a face of the normal cone of each vertex of $F$, no vertex of $F$ can be simple. Hence every vertex of $F$ is a lattice point.
+
+Let $a$ be the sum of the primitive integral outer normals of the facets containing $F$. It is in the relative interior of the normal cone. The supporting value $b=\max_P a\cdot x$ is integral. For every edge leaving $F$ at a vertex $v$, write its initial ray as $v+t u$ with $u$ a primitive integral vector and $t\ge0$. Then $-a\cdot u$ is a positive integer. Choose a positive integer $\delta$ divisible by all these integers.
+
+First dilate $P$ by a sufficiently large integer $L\equiv1\pmod{m_0}$. Keep the half-space
+
+\equbox{a\cdot x\le Lb-\delta. \qquad (7)}
+
+All vertices off $LF$ satisfy (7) strictly when $L$ is large enough. Every new vertex is the intersection with an edge leaving $LF$. Its coordinates are
+
+\equbox{Lv+\frac{\delta}{-a\cdot u}\,u\ \in\ \mathbb Z^n. \qquad (8)}
+
+Thus both the new section and the discarded closed piece are lattice polytopes. The latter has only the new integral vertices and the integral vertices of $LF$. Inclusion-exclusion gives $L_{\mathrm{kept}}(k)\equiv L_P(Lk)$.
+
+This operation can be performed simultaneously on a $G$-stable collection of pairwise disjoint such faces. The normal $a$ transforms by the contragredient action, since lattice automorphisms preserve primitivity. The choice as a sum ensures invariance under the stabilizer. A common $\delta$ can be used throughout. On scaling back to $P$, the discarded closed pieces lie in arbitrarily small neighborhoods of their respective faces as $L\to\infty$, so they are pairwise disjoint for sufficiently large $L$. The result remains $G$-invariant.
+
+\textbf{Preservation of the data.} All coefficient periods and all face indices divide $m_0$. Hence the dilation replaces $c_i(k)$ by $L^i c_i(k)$ and preserves all periods. For a face of index $d$, its dilated index is $d/\gcd(d,L)=d$. Adding ordinary polynomials to the count preserves the coefficient periods.
+
+Every face of index greater than one has only nonintegral vertices. All those vertices survive strictly inside every retained half-space, so such faces of $LP$ survive unchanged. Conversely, a new face meeting a cut plane contains a vertex of the integral section, since their intersection is a face of that section. Any face avoiding all cut planes is an old face. To see the last point, take a relative interior point and the smallest old face containing it. Its intersection with the retained half-spaces is the new face, since no new constraint is tight at that point. If any part of the old face were lost, a segment from the point to that part would first hit a cut plane on the new face. This contradicts avoidance. Thus the indices are preserved exactly. Also every remaining nonintegral vertex still has its old simple normal cone.
+
+\section*{\color{deep}4. Finishing the resolution equivariantly}
+
+For clarity, here is a finite cutting order that avoids simultaneous cuts at intersecting faces. Work in the original normal fan. Mark precisely its nonsimplicial cones. In descending order of their dimensions, perform the cuts for all marked cones of the current dimension. No new cone is marked.
+
+A cut of the form (7) performs the stellar subdivision at the normal cone $\sigma$ of $F$, inserting the ray through $a$. Indeed the old vertices outside $F$ keep their normal cones. A new vertex on an edge leaving $F$ has normal cone spanned by $a$ and the old normal cone of that edge, since these are exactly its tight inequalities. These edge cones are the facets of vertex cones incident to $F$ that do not contain $\sigma$. Taking all faces gives the stated subdivision.
+
+We justify the descending order. After the earlier steps every current cone has a description as the positive span of the following data.
+
+\par\textbullet\quad An unprocessed original cone $\tau$, possibly zero or simplicial.
+\par\textbullet\quad Rays inserted at a strict chain of processed original cones, each strictly containing $\tau$ and each contained in the next.
+
+The span is a direct sum of the span of $\tau$ and the indicated independent ray directions, since each new ray lies in the relative interior of its original cone and the preceding cone is a proper face. Initially there are no inserted rays. Any original unprocessed cone contained in such a current cone lies in $\tau$. In fact it is a face of the largest original cone in the chain and must be a proper face since that cone was processed. A nonnegative combination using the interior ray of the largest cone with a positive coefficient cannot belong to a proper face. Removing those rays one by one proves the assertion.
+
+Now take a marked original cone $\sigma$ of the next dimension to process. It is still a cone in the current fan because all earlier subdivisions were at strictly larger original cones. If a current cone contains $\sigma$, then $\sigma\subseteq\tau$. A simplicial $\tau$ is impossible because $\sigma$ would be a face of it. A larger nonsimplicial $\tau$ would already have been processed. Hence $\tau=\sigma$. In particular no current cone contains two distinct marked cones at this level. Their dual faces in the current polytope are pairwise disjoint, as any common vertex would give such a containing cone.
+
+Perform the cuts simultaneously, using Section 3. On each affected cone the stellar subdivision replaces $\sigma$ by its interior ray and a proper face of $\sigma$, leaving the previous chain rays in place. This proves the description for the next stage, including all faces of the new cones. The marked set at each level is $G$-stable. After finitely many levels every residual $\tau$ is simplicial, hence so is every cone in the resulting fan. The final polytope is simple, is $G$-invariant and has all the prescribed periods and indices. $\square$
+
+\textbf{Boundary of the conclusion.} Simplicity here is a statement about the number of incident facets. A requirement that the primitive facet normals at each vertex form an integer basis would be stronger. For example, when $m_{n-1}=1$, integral supporting constants and such a basis at every vertex force all vertices to be integral. Consequently that stronger condition would rule out some admissible index sequences.\clearpage\section*{Supporting paper \quad PC-ESP-01-A003}
+\textbf{Prescribing all coefficient periods of a convex rational polytope}
+
+\section*{\color{deep}Abstract}
+
+Let $p_0,\ldots,p_{n-1}$ be arbitrary positive integers. We construct a full-dimensional convex rational polytope in $\mathbb R^n$ whose Ehrhart coefficient of degree $i$ has least positive period $p_i$ for every $i<n$. We can prescribe the face indices at the same time, subject exactly to their divisibility relations, McMullen's coefficient bounds, and the equality for the second leading coefficient due to Beck, Sam and Woods. We can also impose invariance under any given finite subgroup of $\mathrm{GL}_n(\mathbb Z)$. The construction uses a finite difference of local counting functions. Three actual polytopes realize each required negative summand modulo an ordinary polynomial. A unimodular placement argument then assembles all summands into one convex body.
+
+\section*{\color{deep}1. Question, comparisons and statement}
+
+For a full-dimensional convex rational polytope $P\subseteq\mathbb R^n$, write
+
+\equbox{L_P(k)=\#(kP\cap\mathbb Z^n)=\sum_{i=0}^n c_i(k)k^i,\qquad k=1,2,\ldots.}
+
+By Ehrhart's theorem, the $c_i$ are rational-valued periodic functions. Their uniqueness follows by comparing polynomials on each common residue class. Write $p_i(P)$ for the least positive period of $c_i$, taking $1$ for a constant.
+
+McAllister and Rochais ask in Section 1 of \href{https://arxiv.org/pdf/2601.22992}{\emph{Periods of Ehrhart coefficients of rational polytopes}} what period sequences can occur. Their paper \href{https://doi.org/10.37236/6059}{appeared in 2018}. We address the following precise convex version.
+
+\begin{quote}For fixed $n\ge 1$, which tuples $(p_0,\ldots,p_n)$ occur for a full-dimensional convex rational polytope in $\mathbb R^n$?\end{quote}
+
+Here are distinctions relevant to that question.
+
+\par\textbf{\href{https://arxiv.org/pdf/math/0310255}{McAllister and Woods, Theorem 2.2}}\quad Prescribes the overall minimum period and denominator in dimension at least two. The overall period is the least common multiple of the coefficient periods. Their Example 3.3 already disproves monotonicity of coefficient periods.
+\par\textbf{\href{https://arxiv.org/pdf/math/0702242}{Beck, Sam and Woods, Theorems 1--3}}\quad Gives the index bounds, constructions with maximal coefficient periods, and the equality for the second leading coefficient.
+\par\textbf{\href{https://arxiv.org/pdf/2601.22992}{McAllister and Rochais, Theorems 1.3--1.4}}\quad Gives convex examples with sequence $(1,p,1,\ldots,1)$ and additional examples allowing nonconvexity.
+\par\textbf{\href{https://arxiv.org/pdf/2002.03257}{McAllister, Theorems 1.1--1.2}}\quad Gives convex examples with sequence $(p_0,p_1,1,\ldots,1)$ in all dimensions $n\ge2$ and arbitrary sequences for rational polytopal balls allowing nonconvexity. This already covers the entire convex question in dimension two.
+
+Related work concerns \href{https://arxiv.org/abs/2611.15122}{alternating inequalities}, \href{https://arxiv.org/abs/2612.08810}{algorithms for the overall period} and \href{https://arxiv.org/abs/2610.17988}{equivariant series for involutions}. \href{https://hexagonmath.org/2612.03939v1}{Luca Blanchi, Theorem 1 and Proposition 5} gives the convex period and index classification, including central symmetry. Here the prescribed finite group acts on the entire polytope.
+
+For a nonempty face $F$ let $d(F)$ be the least positive integer $a$ with
+$\operatorname{aff}(aF)\cap\mathbb Z^n\ne\varnothing$. Define
+
+\equbox{m_i(P)=\operatorname{lcm}_{\dim F=i} d(F).}
+
+\textbf{Theorem.} Given $n\ge1$ and a finite subgroup $G\le\mathrm{GL}_n(\mathbb Z)$, the possible pairs of sequences $(p_i(P))_{i=0}^n$ and $(m_i(P))_{i=0}^n$ for full-dimensional $G$-invariant convex rational polytopes are exactly the positive integer sequences satisfying
+
+\equbox{p_n=m_n=1,\qquad m_{i+1}\mid m_i,\quad p_i\mid m_i\quad(0\le i<n),\qquad p_{n-1}=m_{n-1}. \qquad (1)}
+
+In particular, given arbitrary $p_0,\ldots,p_{n-1}$, set $p_n=1$ and $m_i=\operatorname{lcm}(p_i,\ldots,p_n)$. This yields the requested periods, with the smallest possible denominator $m_0$. Taking the full group of signed coordinate permutations gives an origin-symmetric example invariant under all permutations of coordinates.
+
+\textbf{Necessity.} For $\operatorname{aff}(F)=x+V$, the integers $a$ for which $ax+V$ meets the lattice form a nonzero subgroup of $\mathbb Z$. Thus $d(F)$ divides every positive such $a$. Face inclusion gives $m_{i+1}\mid m_i$. Full dimension gives $m_n=p_n=1$. The remaining assertions are McMullen's divisibility theorem and the equality of Beck, Sam and Woods, stated as Theorems 1 and 3 in the paper linked above.
+
+For $n=1$ the interval $[-1/p_0,1/p_0]$ works. Henceforth $n\ge2$. We write $f\equiv g$ if $f-g$ is an ordinary polynomial on the positive integers.
+
+\section*{\color{deep}2. Convex assembly}
+
+A cap $C$ will mean a full-dimensional convex rational polytope with coordinates $(x,z)\in\mathbb R^{n-1}\times\mathbb R$, described by $z\ge0$ and finitely many other inequalities $a\cdot(x,z)\le b$. We require that
+
+1. its base $B=C\cap\{z=0\}$ is an $(n-1)$-dimensional lattice polytope containing the origin,
+2. the open cone of vectors $v$ satisfying $v_z<0$ and $a\cdot v<0$ for every other inequality is nonempty.
+
+\textbf{Lemma 1.} For any finite list of caps $C_s$, one can place $|G|$ copies of each by integer translations and unimodular linear maps so that the copies are disjoint and their union with a full-dimensional lattice polytope $K$ is a $G$-invariant convex polytope $P$. Each copy meets $K$ in precisely its base. In particular
+
+\equbox{L_P\equiv |G|\sum_s L_{C_s}. \qquad (2)}
+
+\textbf{Proof.} Every nonempty open cone defined by strict homogeneous linear inequalities contains a basis of $\mathbb Z^n$. Choose a primitive integer vector inside, extend it to a lattice basis, and add large positive integer multiples of the first vector to the others.
+
+We first choose a full-dimensional $G$-invariant lattice polytope $S$ with at least one free vertex orbit for each cap. Average a Euclidean inner product over $G$, then choose sufficiently many points on its unit sphere in distinct free orbits, including $n+1$ affinely independent points. This is possible since the fixed subspace of every nonidentity element is proper and the sphere has positive dimension. Every selected point and its images are strictly exposed among the finite set by strict convexity. Perturb the representatives to rational points, propagating each perturbation by the group action. Strict exposure, affine independence of the chosen $n+1$ points, and freeness persist for sufficiently small perturbations. Clear denominators and take the convex hull.
+
+Assign each cap to a different orbit representative $v_s$. For this vertex the integral covectors strictly positive on every $w-v_s$, $w$ another vertex of $S$, can be chosen as a lattice basis by the open-cone observation in the dual space. In its dual vector basis $b_1,\ldots,b_n$, all these differences have strictly positive coordinates. Let $U_s$ take a lattice basis in the open cone of $C_s$ to $b_1,\ldots,b_n$. Then $U_s^{-1}(w-v_s)$ satisfies every strict direction inequality for the cap. Use the placements
+
+\equbox{T_{s,g}(y)=M g v_s+g U_s y,\qquad g\in G,}
+
+where $M$ is a sufficiently large positive integer. Freeness ensures that distinct placements use distinct vertices. At any one placement, each other cap vertex in local coordinates has the form
+$M U_s^{-1}(w-v_s)+O(1)$ after applying $g^{-1}$, for some other vertex $w$. Hence all other caps lie strictly in $z<0$ and strictly satisfy all the other local inequalities. The same holds for the other vertices of $MS$. One $M$ suffices because only finitely many strict inequalities and vertices occur. The vertex at this placement belongs to the base.
+
+Take the convex hull $P$ of $MS$ and all placed caps. In the coordinates of each placement, the inequalities other than $z\ge0$ hold on all of $P$. Consequently
+
+\equbox{P\cap\{z\ge0\}=C,\qquad P\cap\{z=0\}=B \qquad (3)}
+
+in those coordinates. The caps are disjoint. Let $K$ be the intersection of $P$ with the half-spaces $z\le0$ from all placements. It contains $MS$. A vertex of $K$ off every cutting plane is a vertex of $P$ and comes from $MS$. A vertex on a cutting plane is a vertex of the corresponding lattice base by (3), since all other cutting planes strictly miss that base. Thus $K$ is a lattice polytope. Inclusion-exclusion for positive dilations subtracts just the base counts. Those and $L_K$ are ordinary polynomials, proving (2). $\square$
+
+\section*{\color{deep}3. Caps that realize both signs}
+
+Fix $p\ge2$, set $D=p-1$, and choose $u_j\in\{0,1\}$ for $1\le j<n$. Put $y_+=\max(y,0)$ and define
+
+\equbox{C(u)=\{x_j\ge0,\ z\ge0,\quad pz+\sum_{j=1}^{n-1}(x_j-u_j)_+\le D\}.}
+
+If $u_j=0$ we may modify this one axis in either of two ways.
+
+\par\textbullet\quad In $C^{(3)}$ replace its cost $x_j$ by $x_j/3$.
+\par\textbullet\quad In $C^{(\pm)}$ remove the condition $x_j\ge0$ and replace its cost by $D|x_j|$.
+
+All costs are maxima of finitely many affine functions. Taking the horizontal direction components equal to one and the last component sufficiently negative meets the strict direction requirements of Lemma 1.
+
+Put $U=\prod_j[0,u_j]$. Each of the three polytopes is the convex hull of
+
+\equbox{(U+D R)\times\{0\} \quad\text{and}\quad U\times\{D/p\}. \qquad (4)}
+
+Here $R$ is the convex hull of zero and the ordinary axis endpoints $e_j$, replacing the modified endpoint by $3e_j$ or the pair $\pm e_j/D$. Indeed the horizontal section at height $z$ is $U+(D-pz)R$, by separating the part inside the box from each coordinate's excess. The base is integral. The top is a box of dimension $\sum_j u_j$ in a plane of reduced height denominator $p$, and dilation by $p$ makes its vertices integral. Thus each nonempty face of the top has index exactly $p$.
+
+For an integer height $z$ of $kC$, the available cost is $Dk-pz$. Let $A(t)=(1-t)^{-1}$. The ordinary coordinate has $u_j k+1$ zero-cost choices and one choice for each positive integer cost. In the first modification all other costs are integral, so we can round $x_j/3$ up, giving three choices per positive integer cost. The second modification gives two choices at each positive multiple of $D$. The respective cost series are
+
+\equbox{F_j(t;k)=u_jk+A(t),\qquad B(t)=1+\frac{3t}{1-t},\qquad H_D(t)=\frac{1+t^D}{1-t^D}.}
+
+Summing unused cost and height gives the exact formula
+
+\equbox{L_C(k)=[t^{Dk}]\frac{A(t)\prod_j F_j(t;k)}{1-t^p}. \qquad (5)}
+
+Treat $k$ temporarily as a parameter. The rational function is proper. Poles at $D$-th roots of unity contribute an ordinary polynomial in $k$ upon taking the coefficient of $t^{Dk}$, since the exponential factor is one. The other poles are the simple poles at nontrivial $p$-th roots $\zeta$. Partial fractions give
+
+\equbox{L_C(k)\equiv \frac1p\sum_{\zeta^p=1,\ \zeta\ne1} \zeta^k A(\zeta)\prod_j F_j(\zeta;k). \qquad (6)}
+
+We used $\zeta^{-Dk}=\zeta^k$. At every such root, writing $A=A(\zeta)$, we have $B=3A-2$ and $H_D=1-2A$. Thus
+
+\equbox{L_{C^{(3)}}+2L_{C^{(\pm)}}\equiv -L_{C(u)} \qquad (7)}
+
+whenever a zero-width coordinate is available. This identity also holds for $p=2$.
+
+\section*{\color{deep}4. Isolating one coefficient}
+
+Fix $0\le i<n$ and $p\ge2$. Use the signed sum over $S\subseteq\{1,\ldots,i\}$ of the caps with $u=\mathbf1_S$, with signs $(-1)^{i-|S|}$. Each negative summand has a zero-width coordinate, so replace it by the three positive copies in (7). The finite difference in (6) replaces each of the first $i$ factors by $(k+A)-A=k$. The remaining factors are $A$. The actual list of caps therefore contributes, modulo a polynomial,
+
+\equbox{k^i\,g_{n-i,p}(k),\qquad g_{\ell,p}(k)=\frac1p\sum_{\zeta^p=1,\ \zeta\ne1} \frac{\zeta^k}{(1-\zeta)^\ell}. \qquad (8)}
+
+Every primitive $p$-th root has nonzero coefficient. Translating the argument by any period must fix each Fourier term by uniqueness of the finite Fourier expansion. Therefore the least period is $p$. The case $i=0$ needs just one ordinary cap. For $i=n-1$ the fully active term has positive sign, so it needs no replacement.
+
+Apply this construction separately to each $p_i>1$ with $i<n$. Equation (2) multiplies all contributions by the same positive integer. The terms in (8) occur at distinct powers of $k$, hence none can cancel another coefficient's frequency. This proves the assertion about arbitrary period vectors.
+
+\section*{\color{deep}5. Keeping track of every face index}
+
+For each $0\le j\le n-2$ with $m_j>1$, add an ordinary cap with $p=m_j$ and $j$ active axes, together with its three counterparts from (7). This group contributes an ordinary polynomial. Its top faces have dimension $j$ and index $m_j$. If $m_{n-1}>1$, the construction for $p_{n-1}=m_{n-1}$ already includes a top of dimension $n-1$ with that index. Perform the assembly once with the enlarged list. With an empty list one can simply use $S$.
+
+Each top is exposed in the entire convex hull by its local height. A face meeting $K$ meets it in a nonempty face of a lattice polytope, so it contains a lattice point. A face disjoint from $K$ belongs to just one cap by connectedness. It is a face of that cap, disjoint from the base, so (4) puts it entirely in the top. Consequently $m_h(P)$ equals the least common multiple of the top indices for tops of dimension at least $h$, with empty least common multiple one. Every cap for the term of degree $i$ has top dimension at most $i$ and index $p_i\mid m_i$. Together with the extra groups, condition (1) implies the required equality at every $h$. This proves the theorem. $\square$
+
+\textbf{Scope.} The construction controls the least periods and the indices. It leaves freedom in the ordinary polynomial part of $L_P$.

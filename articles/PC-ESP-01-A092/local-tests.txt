@@ -1,0 +1,21 @@
+Dispositions 105351 6404 12974
+Least left slack, s, b 53/4 8 3
+Least right slack, s, b 1/9 9 2
+Lower coloring checked 2 8
+Lower coloring checked 3 23
+Lower coloring checked 4 51
+Lower coloring checked 5 100
+Lower coloring checked 6 165
+Lower coloring checked 7 252
+Lower coloring checked 8 364
+Lower coloring checked 9 504
+Lower coloring checked 10 675
+Lower coloring checked 11 880
+Lower coloring checked 12 1122
+Exhausted 2 9 9
+Exhausted 3 24 55
+Exhausted 4 52 211
+Exhausted 5 101 521
+Exhausted 6 166 1599
+Exhausted 7 253 6071
+Exhausted 8 365 23037

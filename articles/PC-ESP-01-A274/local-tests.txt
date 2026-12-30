@@ -1,0 +1,8 @@
+Sphere dimension 5 strength 4 mean 1/27 all harmonic coefficients positive
+Sphere dimension 21 strength 4 mean 1/275 all harmonic coefficients positive
+Sphere dimension 2 strength 5 mean 1/12 all harmonic coefficients positive
+Sphere dimension 6 strength 5 mean 1/56 all harmonic coefficients positive
+Sphere dimension 22 strength 5 mean 1/552 all harmonic coefficients positive
+Sphere dimension 7 strength 7 mean 1/240 all harmonic coefficients positive
+Sphere dimension 22 strength 7 mean 1/4600 all harmonic coefficients positive
+Sphere dimension 23 strength 11 mean 1/196560 all harmonic coefficients positive

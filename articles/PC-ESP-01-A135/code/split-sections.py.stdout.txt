@@ -1,0 +1,6 @@
+balanced minima 250
+n 3 m 2 section bound 64/343 split bound 9/32
+n 4 m 2 section bound 625/6561 split bound 81/625
+n 5 m 2 section bound 7776/161051 split bound 2/27
+n 5 m 3 section bound 243/32768 split bound 1/48
+n 6 m 3 section bound 117649/47045881 split bound 729/117649

@@ -1,0 +1,74 @@
+[
+  {
+    "task": "174-desc",
+    "name": "174-desc.ps1",
+    "command": "& ./174-desc.ps1",
+    "inputs": {
+      "174-desc.ps1": "51dea71a872350484768e73e98f9a91c3826572b9f8f980a69d73ad0e230e602",
+      "174-desc.cs": "ca121b5b0fbe9ef61cf946322d20a56dce4128ef5eba72876209ae5fc0ea5be0"
+    },
+    "file": "174-desc.jsonl",
+    "seconds": 94.52,
+    "count": 4090,
+    "exit": 0,
+    "reference_sha256": "2c91dd636fdeb193a3f1b13eae698279265414a4f797d4446ec0b0c961371393",
+    "generated_sha256": "2c91dd636fdeb193a3f1b13eae698279265414a4f797d4446ec0b0c961371393",
+    "canonical": "12631c6b182393b7d161161e77e47ff0166541823c06a09494f525a85be9d54e",
+    "equal": true,
+    "runtime": "7.7.0"
+  },
+  {
+    "task": "180-four",
+    "name": "180-four.ps1",
+    "command": "& ./180-four.ps1 -Workers 3",
+    "inputs": {
+      "180-four.ps1": "97485e47dd49487f3ffbd6dfaf4b29672bf42ad3d7019c32a152fe3c9c7e7cc4",
+      "180-four.cs": "dcb2583af359fb466f3742031b992e6d1844c50b2614ca24829a8bcdfec87150"
+    },
+    "file": "180-four.jsonl",
+    "seconds": 214.45,
+    "count": 2729,
+    "exit": 0,
+    "reference_sha256": "be31eccf550a29542c6b30e5ca1675536302ba22509364d0280bca179f4c9038",
+    "generated_sha256": "be31eccf550a29542c6b30e5ca1675536302ba22509364d0280bca179f4c9038",
+    "canonical": "4c579358e5db4df9ec2a70db0861ca6f76f8c7c513163b2d87bbadeeb8405da0",
+    "equal": true,
+    "runtime": "7.7.0"
+  },
+  {
+    "task": "180-one",
+    "name": "180-one.ps1",
+    "command": "& ./180-one.ps1 -Workers 3",
+    "inputs": {
+      "180-one.ps1": "2e2a8aeceb4f3c2337cc75ae91eebfeb187457b7fba857e5198cf2f0b53e2c96",
+      "180-one.cs": "46a15fbbd8234b065c3e0fbbdc33941d1156f7630c3d27c35def674c498e92e2"
+    },
+    "file": "180-one.jsonl",
+    "seconds": 189.12,
+    "count": 2729,
+    "exit": 0,
+    "reference_sha256": "04cdd2c44ee355b5652c3359895c1610e4fd6d541b67240eda7121618861ef96",
+    "generated_sha256": "04cdd2c44ee355b5652c3359895c1610e4fd6d541b67240eda7121618861ef96",
+    "canonical": "83ca8616ec0b2fc1991566d2b19b116025ab8584c15597f69221e15ab8e28096",
+    "equal": true,
+    "runtime": "7.7.0"
+  },
+  {
+    "task": "180-rest",
+    "name": "180-rest.ps1",
+    "command": "& ./180-rest.ps1 -Workers 2",
+    "inputs": {
+      "180-rest.ps1": "49820b2a75a5b17625fff2791cd1dc4e2625514868209d5cf10b4a2e95cde4fa",
+      "180-one.cs": "46a15fbbd8234b065c3e0fbbdc33941d1156f7630c3d27c35def674c498e92e2"
+    },
+    "file": "180-rest.jsonl",
+    "seconds": 72.06,
+    "count": 5457,
+    "exit": 0,
+    "reference_sha256": "bdb0eb68d60d3e19cbb17d49eb51f8ba751d2541653ee92c4c5d726bdfdb3334",
+    "generated_sha256": "bdb0eb68d60d3e19cbb17d49eb51f8ba751d2541653ee92c4c5d726bdfdb3334",
+    "canonical": "a4bdd9d68859c4379d2b5b1eddf80393259ed53048c55cbd30ceeb18532785fb",
+    "equal": true,
+    "runtime": "7.7.0"
+  }
+]

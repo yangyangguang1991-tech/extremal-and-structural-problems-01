@@ -1,0 +1,42 @@
+{
+  "id": "PC-ESP-01-A207",
+  "title": "Row bounds for twelve-column quaternary Armstrong codes with cell size at most two",
+  "type": "Research note",
+  "summary": "Twelve columns on four symbols with at most two rows per cell of each two-column table require between 24 and 26 rows at order four.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Y. M. Chee, H. Zhang and X. Zhang. Complexity of Dependences in Bounded Domains, Armstrong Codes, and Generalizations, Theorem 3 and Proposition 6",
+      "url": "https://ymchee66.github.io/home/PDF/armstrongjournal.pdf"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A207/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-038",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "Twelve columns on four symbols with at most two rows per cell of each two-column table require between 24 and 26 rows at order four."
+    }
+  ],
+  "subjects": [
+    "Combinatorial designs and attribute dependence"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Computer Science"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O020"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F020"
+  ],
+  "proof": "articles/PC-ESP-01-A207/paper.md",
+  "pdf": "articles/PC-ESP-01-A207/article.pdf",
+  "tex": "articles/PC-ESP-01-A207/article.tex",
+  "code": "articles/PC-ESP-01-A207/code/README.md",
+  "references_path": "articles/PC-ESP-01-A207/references.bib"
+}

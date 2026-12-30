@@ -1,0 +1,5 @@
+157R interval PASS {
+  brackets: 13,
+  averageBounds: 26,
+  minGap: '6027817833001292396222519462141231'
+}

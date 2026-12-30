@@ -1,0 +1,14 @@
+Quartic coefficients A D B floored after multiplication by 10^7
+W 91005969 -1076379 11038988
+interval 0 4/25 W -1 slack and endpoint gaps times 10^7 floored 7470809 278838 58197
+X 90666460 774742 11427094
+interval 4/25 47/250 X -1 slack and endpoint gaps times 10^7 floored 7526913 14867 6431
+Y 90521805 1542222 11582859
+interval 47/250 21/100 Y -1 slack and endpoint gaps times 10^7 floored 7418257 6062 9063
+Z 89630917 6006626 12450619
+interval 21/100 13/50 Z -1 slack and endpoint gaps times 10^7 floored 7671392 55699 257735
+R 86127738 19609557 16122727
+interval 13/50 19/25 R -1 slack and endpoint gaps times 10^7 floored 3946110 291319 5114549
+S 83807399 26320341 15975372
+interval 19/25 1 S -2 slack and endpoint gaps times 10^7 floored 15975372 1262303 7579185
+Certified for scale 1053549/1000000 and area ratio below 649/500

@@ -1,0 +1,12 @@
+{
+  "program": "175-even.cjs",
+  "args": [],
+  "runtime": "v24.12.0",
+  "exit": 0,
+  "script_sha256": "f650626cca48cdb3a288f4f79312d6fcfb58ab4eb1f9257f8253b10918b3329c",
+  "stdout_sha256": "aaf0ea1d97f7730cb2268f289ac8e713a9e77404893e51e9872f743a6a443f4e",
+  "stderr_sha256": "b5500fe88b6b11c8fa50c9f7768a8c3061be659a1f17190917d3eed39e500fb1",
+  "comparison": "pre-existing JSON",
+  "observation": "one run",
+  "seconds": 19.86
+}

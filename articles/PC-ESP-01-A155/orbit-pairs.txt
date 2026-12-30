@@ -1,0 +1,3 @@
+Main 202 18808365 949259 887203
+Boundary 22 34385891 1649795 1266307
+No odd divisor of the required form.

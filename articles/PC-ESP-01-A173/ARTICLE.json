@@ -1,0 +1,60 @@
+{
+  "id": "PC-ESP-01-A173",
+  "title": "A quadratic size bound for resistant qubit states with a fixed number of survivors",
+  "type": "Research note",
+  "summary": "For r at least two and N at least eight times r squared, a symmetric pure qubit state can remain genuinely entangled with r plus one survivors while becoming fully separable with r.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Wanchen Zhang, Zicheng Han, Fei Shi, Xiande Zhang. New constructions of multipartite entanglement resistant to particle loss (arXiv 2505.06567)",
+      "url": "https://arxiv.org/pdf/2505.06567#page=3",
+      "identifier": "arXiv 2505.06567"
+    },
+    {
+      "name": "Gonçalo M. Quinta, Rui André. Genuinely multipartite entangled qudits: one rule to link them all (arXiv 2610.33160)",
+      "url": "https://arxiv.org/pdf/2610.33160#page=7",
+      "identifier": "arXiv 2610.33160"
+    },
+    {
+      "name": "Herve Queffelec and Rachid Zarouf. On Bernstein's inequality for polynomials",
+      "url": "https://arxiv.org/abs/1903.10801"
+    },
+    {
+      "name": "Nengkun Yu. Separability of a mixture of Dicke states",
+      "url": "https://doi.org/10.1103/PhysRevA.94.060101"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A178 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A178/paper.md"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A173/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-036",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "For r at least two and N at least eight times r squared, a symmetric pure qubit state can remain genuinely entangled with r plus one survivors while becoming fully separable with r."
+    }
+  ],
+  "subjects": [
+    "Robustness of multipartite entanglement"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O019"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F019"
+  ],
+  "references_path": "articles/PC-ESP-01-A173/references.bib",
+  "proof": "articles/PC-ESP-01-A173/paper.md",
+  "pdf": "articles/PC-ESP-01-A173/article.pdf",
+  "tex": "articles/PC-ESP-01-A173/article.tex",
+  "code": "articles/PC-ESP-01-A173/code/README.md"
+}

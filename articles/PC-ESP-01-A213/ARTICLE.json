@@ -1,0 +1,80 @@
+{
+  "id": "PC-ESP-01-A213",
+  "title": "Positive Gaussian quadrature on a lattice and exact binomial support for growing moduli",
+  "type": "Research note",
+  "summary": "A binomial external field gives a logarithmic order error for large moduli and a coefficient within order one over the squared modulus of the Gaussian constant on the rescaled grid.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Karl Liechty and Dong Wang. Nonintersecting Brownian motions on the unit circle",
+      "url": "https://math.depaul.edu/kliechty/Karl_Papers/BM_onCircle.pdf#page=31",
+      "identifier": "kliechty/Karl_Papers/BM_onCircle.pdf"
+    },
+    {
+      "name": "Ravi Boppana, Johan Hastad, Chin Ho Lee and Emanuele Viola. Bounded independence versus symmetric tests",
+      "url": "https://people.kth.se/~johanh/bhlv.pdf#page=2"
+    },
+    {
+      "name": "Karl Liechty and Dong Wang. Nonintersecting Brownian motions on the unit circle",
+      "url": "https://math.depaul.edu/kliechty/Karl_Papers/BM_onCircle.pdf#page=30"
+    },
+    {
+      "name": "Thierry Levy and Mylene Maida. On the Douglas-Kazakov phase transition. Weighted potential theory under constraint for probabilists",
+      "url": "https://arxiv.org/pdf/1503.00502#page=18"
+    },
+    {
+      "name": "Joris Pinkse. Positive weight Hermite and Legendre quadrature rules",
+      "url": "https://arxiv.org/pdf/2609.26840"
+    },
+    {
+      "name": "Maria Infusino and Luca Onnis. The truncated Z-moment problem",
+      "url": "https://arxiv.org/pdf/2611.34748#page=7"
+    },
+    {
+      "name": "Maria Infusino, Tobias Kuna, Joel L. Lebowitz and Eugene R. Speer. The truncated moment problem on N0",
+      "url": "https://arxiv.org/pdf/1504.02989"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A214 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A214/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A211 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A211/paper.md"
+    },
+    {
+      "name": "Ravi Boppana, Johan Hastad, Chin Ho Lee and Emanuele Viola. Bounded Independence versus Symmetric Tests. ECCC TR16-102, revision 1",
+      "url": "https://eccc.weizmann.ac.il/report/2016/102/revision/1/download/#page=2",
+      "identifier": "report/2016/102/revision/1/download"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A213/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-040",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "A binomial external field gives a logarithmic order error for large moduli and a coefficient within order one over the squared modulus of the Gaussian constant on the rescaled grid."
+    }
+  ],
+  "subjects": [
+    "Moment problems for limited independence"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Computer Science"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O022"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F022"
+  ],
+  "references_path": "articles/PC-ESP-01-A213/references.bib",
+  "proof": "articles/PC-ESP-01-A213/paper.md",
+  "pdf": "articles/PC-ESP-01-A213/article.pdf",
+  "tex": "articles/PC-ESP-01-A213/article.tex",
+  "code": "articles/PC-ESP-01-A213/code/README.md"
+}

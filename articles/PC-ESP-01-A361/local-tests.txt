@@ -1,0 +1,2 @@
+Uniform constants verified
+Path and cycle constants verified

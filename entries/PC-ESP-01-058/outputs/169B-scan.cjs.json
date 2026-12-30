@@ -1,0 +1,12 @@
+{
+  "program": "169B-scan.cjs",
+  "args": [],
+  "runtime": "v24.12.0",
+  "exit": 0,
+  "script_sha256": "1fc50c171d993d3f52f647e0cfc4376dda82e76458bbf92d81ad564ec0cb9696",
+  "stdout_sha256": "e50a1de062c4e7262fc21eb2ad4b2380cdc0e75949dcd31ecd8f09cad6d5d420",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "comparison": "pre-existing JSON",
+  "observation": "one run",
+  "seconds": 686.27
+}

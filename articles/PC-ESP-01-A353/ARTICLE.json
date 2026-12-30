@@ -1,0 +1,49 @@
+{
+  "id": "PC-ESP-01-A353",
+  "title": "Grouping congruence ratios and a uniform tail estimate",
+  "type": "Research note",
+  "summary": "Reduced fractions give uniform tails for the rows indexed by denominator exponents.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Hu Tan and Ying Zhang. A proof of Fraenkel's conjecture",
+      "url": "https://arxiv.org/pdf/2609.01570v2#page=10"
+    },
+    {
+      "name": "Ron Graham and Kevin O'Bryant. A discrete Fourier kernel and Fraenkel's tiling conjecture",
+      "url": "https://arxiv.org/pdf/math/0407306#page=19"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A352 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A352/paper.md"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A353/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-060",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "Reduced fractions give uniform tails for the rows indexed by denominator exponents."
+    }
+  ],
+  "subjects": [
+    "Vanishing sums at roots of unity"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O032"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F032"
+  ],
+  "proof": "articles/PC-ESP-01-A353/paper.md",
+  "pdf": "articles/PC-ESP-01-A353/article.pdf",
+  "tex": "articles/PC-ESP-01-A353/article.tex",
+  "code": "articles/PC-ESP-01-A353/code/README.md",
+  "references_path": "articles/PC-ESP-01-A353/references.bib"
+}

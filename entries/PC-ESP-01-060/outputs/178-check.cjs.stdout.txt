@@ -1,0 +1,92 @@
+{
+  "scale": "1000000000000000000",
+  "D": 960000000,
+  "tiny": "965608040201005026",
+  "tables": [
+    {
+      "mode": "sink",
+      "K": 3,
+      "count": 1265,
+      "highest": "984995500610379631",
+      "worst": [
+        202500000,
+        202600000,
+        700,
+        512
+      ],
+      "largestCutoff": 8192,
+      "centreColumns": 60585
+    },
+    {
+      "mode": "sink",
+      "K": 2,
+      "count": 1327,
+      "highest": "984926167537554196",
+      "worst": [
+        256200000,
+        256400000,
+        650,
+        512
+      ],
+      "largestCutoff": 1024,
+      "centreColumns": 40396
+    },
+    {
+      "mode": "sink",
+      "K": 1,
+      "count": 1322,
+      "highest": "984876155961284296",
+      "worst": [
+        202200000,
+        202300000,
+        360,
+        512
+      ],
+      "largestCutoff": 512,
+      "centreColumns": 20192
+    },
+    {
+      "mode": "other",
+      "K": 3,
+      "count": 698,
+      "highest": "984965877178685865",
+      "worst": [
+        239990625,
+        239991406,
+        140,
+        8192
+      ],
+      "largestCutoff": 32768,
+      "centreColumns": 33123
+    },
+    {
+      "mode": "other",
+      "K": 2,
+      "count": 816,
+      "highest": "984324931864759929",
+      "worst": [
+        238800000,
+        239200000,
+        360,
+        512
+      ],
+      "largestCutoff": 512,
+      "centreColumns": 40352
+    },
+    {
+      "mode": "small",
+      "K": 2,
+      "count": 5448,
+      "highest": "984997662986651995",
+      "worst": [
+        7142875,
+        7146000,
+        180,
+        1024
+      ],
+      "largestCutoff": 8192,
+      "centreColumns": 53914
+    }
+  ],
+  "total": 10876
+}

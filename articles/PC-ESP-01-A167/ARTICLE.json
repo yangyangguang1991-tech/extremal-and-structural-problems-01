@@ -1,0 +1,161 @@
+{
+  "id": "PC-ESP-01-A167",
+  "title": "Hilbert functions and uniform counts for weighted systems of power sums",
+  "type": "Research note",
+  "summary": "A Hilbert function argument gives a saving of one twentieth for weighted power sums through the stated linear range of extra summands.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Aurelien Galateau and Cesar Martinez. A bound for the torsion on subvarieties of abelian varieties",
+      "url": "https://arxiv.org/pdf/1710.04577",
+      "identifier": "arXiv 1710.04577"
+    },
+    {
+      "name": "Wouter Castryck, Raf Cluckers, Philip Dittmann and Kien Huu Nguyen. The dimension growth conjecture, polynomial in the degree and without logarithmic factors",
+      "url": "https://arxiv.org/pdf/1904.13109",
+      "identifier": "arXiv 1904.13109"
+    },
+    {
+      "name": "Gal Binyamini, Raf Cluckers and Fumiharu Kato. Sharp bounds for the number of rational points on algebraic curves and dimension growth, over all global fields",
+      "url": "https://arxiv.org/pdf/2401.03982",
+      "identifier": "arXiv 2401.03982"
+    },
+    {
+      "name": "Luca Dehennin. Improved, sublinear projective Schwartz-Zippel and (sub)quadratic dimension growth bounds in arbitrary codimension",
+      "url": "https://arxiv.org/pdf/2602.23942",
+      "identifier": "arXiv 2602.23942"
+    },
+    {
+      "name": "Julia Brandes and Trevor D. Wooley. Structure and paucity in affine diagonal systems, I",
+      "url": "https://arxiv.org/pdf/2602.02911",
+      "identifier": "arXiv 2602.02911"
+    },
+    {
+      "name": "Jacob Glidewell. lp-improving for discrete fractional integrals and averages on the moment curve",
+      "url": "https://arxiv.org/pdf/2611.23137",
+      "identifier": "arXiv 2611.23137"
+    },
+    {
+      "name": "Trevor D. Wooley. Paucity problems and some relatives of Vinogradov's mean value theorem",
+      "url": "https://arxiv.org/pdf/2107.12238#page=1"
+    },
+    {
+      "name": "Morley Davidson and Trevor D. Wooley. Bombieri-Lang and the main conjecture for systems of diagonal equations",
+      "url": "https://hexagonmath.org/pdf/2612.01303v1#page=2"
+    },
+    {
+      "name": "Per Salberger and Trevor D. Wooley. Rational points on complete intersections of higher degree, and mean values of Weyl sums",
+      "url": "https://www.math.purdue.edu/~twooley/publ/hyperqdb.pdf#page=3"
+    },
+    {
+      "name": "Andrew V. Sutherland. Verification report for Vojta's conjecture and strong Bombieri-Lang",
+      "url": "https://math.mit.edu/~drew/vojta/"
+    },
+    {
+      "name": "Julia Brandes and Trevor D. Wooley. Structure and paucity in affine diagonal systems, I",
+      "url": "https://arxiv.org/pdf/2602.02911#page=1"
+    },
+    {
+      "name": "Spyridon Dendrinos, Kevin Hughes and Marco Vitturi. Some subcritical estimates for the lp-improving problem for discrete curves",
+      "url": "https://arxiv.org/pdf/2012.06247#page=2"
+    },
+    {
+      "name": "Jacob Glidewell. lp-improving for discrete fractional integrals and averages on the moment curve",
+      "url": "https://arxiv.org/pdf/2611.23137#page=2"
+    },
+    {
+      "name": "Wouter Castryck, Raf Cluckers, Philip Dittmann and Kien Huu Nguyen. The dimension growth conjecture, polynomial in the degree and without logarithmic factors",
+      "url": "https://arxiv.org/pdf/1904.13109#page=17"
+    },
+    {
+      "name": "Aurelien Galateau and Cesar Martinez. A bound for the torsion on subvarieties of abelian varieties",
+      "url": "https://arxiv.org/pdf/1710.04577#page=6"
+    },
+    {
+      "name": "Marc Chardin and Patrice Philippon. Regularity and interpolation. Section 4",
+      "url": "https://webusers.imj-prg.fr/~marc.chardin/publications/textes/11.RI.pdf#page=6"
+    },
+    {
+      "name": "Luca Dehennin. Improved, sublinear projective Schwartz-Zippel and (sub)quadratic dimension growth bounds in arbitrary codimension",
+      "url": "https://arxiv.org/pdf/2602.23942#page=6"
+    },
+    {
+      "name": "Gal Binyamini, Raf Cluckers and Fumiharu Kato. Sharp bounds for the number of rational points on algebraic curves and dimension growth, over all global fields",
+      "url": "https://arxiv.org/pdf/2401.03982#page=5"
+    },
+    {
+      "name": "Per Salberger and Trevor D. Wooley. Rational points on complete intersections of higher degree, and mean values of Weyl sums",
+      "url": "https://www.math.purdue.edu/~twooley/publ/hyperqdb.pdf#page=9"
+    },
+    {
+      "name": "Wouter Castryck, Raf Cluckers, Philip Dittmann and Kien Huu Nguyen. The dimension growth conjecture, polynomial in the degree and without logarithmic factors",
+      "url": "https://arxiv.org/pdf/1904.13109#page=10"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A168 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A168/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A011 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A011/paper.md"
+    },
+    {
+      "name": "The Stacks Project Authors. Formally catenary rings. Tag 0AW1",
+      "url": "https://stacks.math.columbia.edu/tag/0AW1",
+      "identifier": "tag/0AW1"
+    },
+    {
+      "name": "Linquan Ma, Pham Hung Quy, Ilya Smirnov. Colength, multiplicity, and ideal closure operations (arXiv 1907.00951)",
+      "url": "https://arxiv.org/pdf/1907.00951",
+      "identifier": "arXiv 1907.00951"
+    },
+    {
+      "name": "Trevor D. Wooley. Paucity problems and some relatives of Vinogradov's mean value theorem",
+      "url": "https://www.cambridge.org/core/journals/mathematical-proceedings-of-the-cambridge-philosophical-society/article/paucity-problems-and-some-relatives-of-vinogradovs-mean-value-theorem/31E0991250C222CC9264729F43C29906",
+      "identifier": "article/paucity-problems-and-some-relatives-of-vinogradovs-mean-value-theorem/31E0991250C222CC9264729F43C29906"
+    },
+    {
+      "name": "Trevor D. Wooley. The main conjecture for a Vinogradov subsystem",
+      "url": "https://arxiv.org/abs/2610.05515",
+      "identifier": "arXiv 2610.05515"
+    },
+    {
+      "name": "Trevor D. Wooley. Strong paucity in the Brudern-Robert Diophantine system",
+      "url": "https://www.math.purdue.edu/~twooley/publ/20260107brudrob.pdf",
+      "identifier": "~twooley/publ/20260107brudrob.pdf"
+    },
+    {
+      "name": "Spyridon Dendrinos, Kevin Hughes and Marco Vitturi. Some subcritical estimates for the lp-improving problem for discrete curves",
+      "url": "https://arxiv.org/abs/2012.06247",
+      "identifier": "arXiv 2012.06247"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A167/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-034",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "A Hilbert function argument gives a saving of one twentieth for weighted power sums through the stated linear range of extra summands."
+    }
+  ],
+  "subjects": [
+    "Diagonal asymptotics in systems of powers"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O004"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F004"
+  ],
+  "references_path": "articles/PC-ESP-01-A167/references.bib",
+  "proof": "articles/PC-ESP-01-A167/paper.md",
+  "pdf": "articles/PC-ESP-01-A167/article.pdf",
+  "tex": "articles/PC-ESP-01-A167/article.tex",
+  "code": "articles/PC-ESP-01-A167/code/README.md"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "PC-ESP-01-A193",
+  "title": "Distance-three supports of eight-qubit states and resistance to three losses",
+  "type": "Research note",
+  "summary": "Distance-three supports under the four-site partial transpose tests on eight qubits are affine. Four-site full separability forces at least three fully separable five-site marginals when no single site is pure.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Wanchen Zhang, Zicheng Han, Fei Shi, Xiande Zhang. New constructions of multipartite entanglement resistant to particle loss (arXiv 2505.06567)",
+      "url": "https://arxiv.org/pdf/2505.06567#page=3",
+      "identifier": "arXiv 2505.06567"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A192 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A192/paper.md"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A193/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-036",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "Distance-three supports under the four-site partial transpose tests on eight qubits are affine. Four-site full separability forces at least three fully separable five-site marginals when no single site is pure."
+    }
+  ],
+  "subjects": [
+    "Robustness of multipartite entanglement"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O019"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F019"
+  ],
+  "references_path": "articles/PC-ESP-01-A193/references.bib",
+  "proof": "articles/PC-ESP-01-A193/paper.md",
+  "pdf": "articles/PC-ESP-01-A193/article.pdf",
+  "tex": "articles/PC-ESP-01-A193/article.tex",
+  "code": "articles/PC-ESP-01-A193/code/README.md"
+}

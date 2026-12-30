@@ -1,0 +1,12 @@
+{
+  "program": "149A-sinc.cjs",
+  "args": [],
+  "runtime": "v24.12.0",
+  "exit": 0,
+  "script_sha256": "b3bba219396aca0e21148c23802092993b14382ced4661b2c9a38aabdbc5a7ab",
+  "stdout_sha256": "45439ca44e3dbb2bbadf6b028eb55e2c8815d361220688227c4e2fcfb901aebf",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "comparison": "saved output",
+  "observation": "one run",
+  "seconds": 22.06
+}

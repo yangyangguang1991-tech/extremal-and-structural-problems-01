@@ -1,0 +1,5 @@
+All 491520 weight-pattern and displacement combinations checked.
+Maximizing displacement frequencies: [32768, 2048, 648, 32, 32, 32, 18, 4, 4, 4, 4, 4, 4, 4, 3]
+Patterns distinguished by the intrinsic sum: 64
+Exact purity: 320166152309275163/347534329548848642
+Affine-basis enumerations of 60 weighted arrangements agree.

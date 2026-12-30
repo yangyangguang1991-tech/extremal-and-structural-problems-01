@@ -1,0 +1,58 @@
+{
+  "id": "PC-ESP-01-A362",
+  "title": "Vanishing sums and reciprocal sine classifications for multiples of fifteen",
+  "type": "Research note",
+  "summary": "For odd multiples of fifteen the unit-budget row test alone forces the ordinary minus orbit. The positive exponent sum and its equality cases hold for all multiples of fifteen.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Ron Graham and Kevin O'Bryant. A discrete Fourier kernel and Fraenkel's tiling conjecture",
+      "url": "https://arxiv.org/pdf/math/0407306#page=22",
+      "identifier": "arXiv math/0407306"
+    },
+    {
+      "name": "Hu Tan and Ying Zhang. A proof of Fraenkel's conjecture",
+      "url": "https://arxiv.org/pdf/2609.01570v2#page=10"
+    },
+    {
+      "name": "Ron Graham and Kevin O'Bryant. A discrete Fourier kernel and Fraenkel's tiling conjecture",
+      "url": "https://arxiv.org/pdf/math/0407306#page=19"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A363 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A363/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A358 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A358/paper.md"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A362/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-060",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "For odd multiples of fifteen the unit-budget row test alone forces the ordinary minus orbit. The positive exponent sum and its equality cases hold for all multiples of fifteen."
+    }
+  ],
+  "subjects": [
+    "Vanishing sums at roots of unity"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O032"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F032"
+  ],
+  "code": "articles/PC-ESP-01-A362/code/README.md",
+  "references_path": "articles/PC-ESP-01-A362/references.bib",
+  "proof": "articles/PC-ESP-01-A362/paper.md",
+  "pdf": "articles/PC-ESP-01-A362/article.pdf",
+  "tex": "articles/PC-ESP-01-A362/article.tex"
+}

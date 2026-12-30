@@ -1,0 +1,11 @@
+Prime count, ordinary columns, augmented columns, last square 10 74 84 961
+Prime count, ordinary columns, augmented columns, last square 167 37979 38146 994009
+Prime count, ordinary columns, augmented columns, last square 668 773733 774401 24990001
+Prime count, ordinary columns, augmented columns, last square 1116 2336336 2337452 80982001
+Cycles, short return flags, eligible-set checks 89907 39407 3241808
+Good triples, folds, larger good sets 353 78 75
+Doubling prime, orbit length, signed cosets 7 3 2
+Doubling prime, orbit length, signed cosets 31 5 6
+Doubling prime, orbit length, signed cosets 127 7 18
+Doubling prime, orbit length, signed cosets 8191 13 630
+Graphs by cover number 0, 1, 2, at least 3 6 265 5581 28015

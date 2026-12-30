@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "Please cite the paper using the preferred citation below."
+title: "A direct variance bound through exponent four fifths"
+type: dataset
+authors:
+  - family-names: Yang
+    given-names: Yang-Guang
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+version: "1.0.0"
+license:
+  - CC-BY-4.0
+  - MIT
+url: "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/tree/main/entries/PC-ESP-01-016/fifths"
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Yang
+      given-names: Yang-Guang
+      orcid: "https://orcid.org/0000-0001-9236-7544"
+  title: "A direct variance bound through exponent four fifths"
+  url: "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/tree/main/entries/PC-ESP-01-016/fifths"

@@ -1,0 +1,72 @@
+{
+  "id": "PC-ESP-01-A144",
+  "title": "Symmetric ideal Prouhet-Tarry-Escott pairs over the dyadic integers",
+  "type": "Research note",
+  "summary": "The centered dyadic spectrum is explicit for both parities, including a missing valuation in size two. A separate formula covers half-integral centers.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "David Niedbala Giraudin. The 2-adic valuation of the constant for symmetric ideal Prouhet-Tarry-Escott solutions",
+      "url": "https://hexagonmath.org/pdf/2611.00057v1",
+      "identifier": "pdf/2611.00057v1"
+    },
+    {
+      "name": "David Niedbala Giraudin. Two improved lower bounds for the 2-adic valuation of the constant of the Prouhet-Tarry-Escott problem",
+      "url": "https://hexagonmath.org/pdf/2611.00058v1",
+      "identifier": "pdf/2611.00058v1"
+    },
+    {
+      "name": "David Niedbala Giraudin. The 2-adic valuation of the symmetric Prouhet-Tarry-Escott constant at sizes 13 and 15",
+      "url": "https://hexagonmath.org/pdf/2611.00571v1",
+      "identifier": "pdf/2611.00571v1"
+    },
+    {
+      "name": "Michael Filaseta and Maria Markovich. Newton polygons and the Prouhet-Tarry-Escott problem",
+      "url": "https://people.math.sc.edu/filaseta/papers/PTEProblemPaper2016Submitted.pdf#page=4"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A143 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A143/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A145 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A145/paper.md"
+    },
+    {
+      "name": "Tae Coshida. Exact local minima for the size-eleven ideal Prouhet-Tarry-Escott constant (Hexagon 2612.03780v3)",
+      "url": "https://hexagonmath.org/pdf/2612.03780v3#page=1"
+    },
+    {
+      "name": "Ranjan Bera and Saranya G. Nair. Newton polygons and the constant associated with the Prouhet-Tarry-Escott problem (Acta Arithmetica 213, 75-95)",
+      "url": "https://www.impan.pl/en/publishing-house/journals-and-series/acta-arithmetica/all/213/1/115521/newton-polygons-and-the-constant-associated-with-the-prouhet-tarry-escott-problem"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A144/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-032",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "The centered dyadic spectrum is explicit for both parities, including a missing valuation in size two. A separate formula covers half-integral centers."
+    }
+  ],
+  "subjects": [
+    "Ideal solutions of equal power sums"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O002"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F002"
+  ],
+  "references_path": "articles/PC-ESP-01-A144/references.bib",
+  "proof": "articles/PC-ESP-01-A144/paper.md",
+  "pdf": "articles/PC-ESP-01-A144/article.pdf",
+  "tex": "articles/PC-ESP-01-A144/article.tex",
+  "code": "articles/PC-ESP-01-A144/code/README.md"
+}

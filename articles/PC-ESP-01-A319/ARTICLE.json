@@ -1,0 +1,74 @@
+{
+  "id": "PC-ESP-01-A319",
+  "title": "Dimension-free stability on radial Gaussian trees with unequal edge strengths",
+  "type": "Research note",
+  "summary": "A two-sided weighted tree deficit formula separates single-site losses, changes of orientation and component penalties.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Steven Heilman. Low correlation noise stability of symmetric sets",
+      "url": "https://arxiv.org/pdf/1511.00382#page=4"
+    },
+    {
+      "name": "Joe Neeman. A multidimensional version of noise stability",
+      "url": "https://arxiv.org/pdf/1307.8082#page=2"
+    },
+    {
+      "name": "Elchanan Mossel and Joe Neeman. Robust optimality of Gaussian noise stability",
+      "url": "https://arxiv.org/pdf/1210.4126#page=4"
+    },
+    {
+      "name": "Aziz LMoudden and Eric Marchand. Bayesian estimation and prediction for certain type of mixtures, Example 1.1",
+      "url": "https://www.usherbrooke.ca/mathematiques/fileadmin/sites/mathematiques/documents/Recherche/Publications/Rapports_de_recherche/rr171.pdf#page=2"
+    },
+    {
+      "name": "Allan Pinkus. Totally positive matrices, chapter 5. Eigenvalues and eigenvectors",
+      "url": "https://www.cambridge.org/core/books/abs/totally-positive-matrices/eigenvalues-and-eigenvectors/934B1F09D83484611D468626096798B9"
+    },
+    {
+      "name": "Javier Segura. Monotonicity properties for ratios and products of modified Bessel functions and sharp trigonometric bounds",
+      "url": "https://arxiv.org/abs/2105.02524"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A317 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A317/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A318 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A318/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A311 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A311/paper.md"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A319/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-056",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "A two-sided weighted tree deficit formula separates single-site losses, changes of orientation and component penalties."
+    }
+  ],
+  "subjects": [
+    "Symmetric Gaussian noise stability"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O029"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F029"
+  ],
+  "proof": "articles/PC-ESP-01-A319/paper.md",
+  "pdf": "articles/PC-ESP-01-A319/article.pdf",
+  "tex": "articles/PC-ESP-01-A319/article.tex",
+  "code": "articles/PC-ESP-01-A319/code/README.md",
+  "references_path": "articles/PC-ESP-01-A319/references.bib"
+}

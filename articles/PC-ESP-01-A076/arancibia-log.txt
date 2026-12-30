@@ -1,0 +1,20 @@
+Input SHA-256 540fcf74ee7fcc882f76901277f5e1a69221cb2b67b2a13cad0f141073f36a1e
+Orders 5 through 42. All 38 graphs, penalty rows and numerical columns agree.
+Sum of the 38 Wiener indices 28512
+Order 17 uses the asserted special bound 248. It is not proved by a graph witness.
+73 Theorem 5 excess 28 A076 excess 34 binding A1
+74 Theorem 5 excess 28 A076 excess 34 binding A1
+75 Theorem 5 excess 28 A076 excess 34 binding A1
+76 Theorem 5 excess 28 A076 excess 34 binding A1
+77 Theorem 5 excess 28 A076 excess 34 binding A1
+78 Theorem 5 excess 28 A076 excess 34 binding A1
+79 Theorem 5 excess 28 A076 excess 34 binding A1
+80 Theorem 5 excess 28 A076 excess 34 binding A1
+81 Theorem 5 excess 28 A076 excess 34 binding A1
+82 Theorem 5 excess 29 A076 excess 35 binding A1
+83 Theorem 5 excess 29 A076 excess 36 binding A1
+84 Theorem 5 excess 30 A076 excess 37 binding A1
+85 Theorem 5 excess 30 A076 excess 38 binding A1
+86 Theorem 5 excess 31 A076 excess 39 binding A1
+87 Theorem 5 excess 31 A076 excess 40 binding A1
+88 Theorem 5 excess 32 A076 excess 41 binding A1

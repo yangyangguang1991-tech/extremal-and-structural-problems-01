@@ -1,0 +1,9 @@
+Maximum height 2048
+Root -2 product 2 quadratic discriminant 5 residual discriminant 5
+Root -2 product 7 quadratic discriminant -5 residual discriminant 15
+Root -1 product 1 quadratic discriminant 1 residual discriminant 4
+Root 1/2 product 1/3 quadratic discriminant 0 residual discriminant -5/12
+Root 1/2 product 13/4 quadratic discriminant -35 residual discriminant -95/4
+Root 1 product 1 quadratic discriminant 1 residual discriminant 0
+Root 1 product 7/2 quadratic discriminant -19 residual discriminant -10
+No admissible normalized root through height 2048

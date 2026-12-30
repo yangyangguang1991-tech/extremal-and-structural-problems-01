@@ -1,0 +1,69 @@
+{
+  "main": {
+    "periods": 1915,
+    "active": 1885,
+    "visits": 49742000,
+    "weightedCuts": 6436225,
+    "hits": 0
+  },
+  "wide": {
+    "periods": 3461,
+    "active": 3427,
+    "visits": 198561265,
+    "weightedCuts": 32538021,
+    "hits": 0
+  },
+  "rerun": {
+    "periods": 1915,
+    "active": 1885,
+    "visits": 177510646,
+    "weightedCuts": 14638898,
+    "hits": 0
+  },
+  "gapNodes": 4724158,
+  "wordCheck": {
+    "groups": 1162,
+    "checked": 260725,
+    "necklaces": 111300,
+    "chordFree": 759363,
+    "tried": 1048117,
+    "periods": 902
+  },
+  "usedSeeds": 63973,
+  "cycles": {
+    "periods": 540,
+    "active": 540,
+    "visits": 2218612,
+    "weightedCuts": 664367,
+    "hits": 4886
+  },
+  "bySize": {
+    "19": 4003,
+    "20": 883
+  },
+  "periodsWithLeaves": 17,
+  "final": {
+    "sets": 4886,
+    "directPass": 0,
+    "inversePass": 0
+  },
+  "self": {
+    "states": 31968,
+    "residues": 17201616,
+    "cuts": 11944
+  },
+  "classes": [
+    7710,
+    7776,
+    27594,
+    24000
+  ],
+  "lower": {
+    "firstN": 9,
+    "lastN": 152,
+    "tests": 144,
+    "rows": 11592,
+    "entries": 1170384,
+    "precisionBits": 192
+  }
+}

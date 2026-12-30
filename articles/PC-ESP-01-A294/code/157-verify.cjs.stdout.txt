@@ -1,0 +1,14 @@
+OK compressed Hessian trace
+OK two distinct exponentials
+OK splitting the smaller group
+OK mixed derivative identity
+OK tilted Beta derivative
+OK implicit denominator
+OK mode derivative
+OK derivative at a crossing
+OK derivative at unit ratio
+OK fixed quantile first correction
+OK joint quadratic correction
+OK rank coefficient before division by pi
+OK profile correction
+157 PASS 13 polynomial identities

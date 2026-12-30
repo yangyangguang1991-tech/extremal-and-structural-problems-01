@@ -1,0 +1,1 @@
+{"ordered":0,"roots":20,"splits":3746,"rank":683,"hybrid":3083,"maxDepth":28,"maxSteps":50,"cliques":5948,"purity":1028,"updates":18393}

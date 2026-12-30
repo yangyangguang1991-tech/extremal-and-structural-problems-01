@@ -1,0 +1,3 @@
+OK: Pauli formula, involution, minors 32 and -4, tangent, quadratics and cubic 13/4.
+OK: all 12 signed observables on both planes equal cos(a).
+OK: all 12 endpoint purity polynomials from direct circuit amplitudes.

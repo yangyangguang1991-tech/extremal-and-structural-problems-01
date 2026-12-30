@@ -1,0 +1,3 @@
+Degree two. Strict comparison through p=1/640.
+Entire functions. Constants for the disk at p <= 1/(500 r^2).
+Third derivative. Four rational brackets and the uniform tail bound.

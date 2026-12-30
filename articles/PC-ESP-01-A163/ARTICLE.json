@@ -1,0 +1,114 @@
+{
+  "id": "PC-ESP-01-A163",
+  "title": "Surface sections and paucity for arbitrary sets of positive powers",
+  "type": "Research note",
+  "summary": "For k terms per side and any k minus one positive powers of product D above four, the proposed off-diagonal exponent is k minus one half plus the inverse square root of D, up to an arbitrarily small loss.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Trevor D. Wooley. Paucity problems and some relatives of Vinogradov's mean value theorem",
+      "url": "https://arxiv.org/pdf/2107.12238#page=2",
+      "identifier": "arXiv 2107.12238"
+    },
+    {
+      "name": "R. C. Vaughan and T. D. Wooley. On a certain nonary cubic form and related equations",
+      "url": "https://www.math.purdue.edu/~twooley/publ/non.pdf#page=4",
+      "identifier": "~twooley/publ/non.pdf"
+    },
+    {
+      "name": "R. C. Vaughan and T. D. Wooley. On a certain nonary cubic form and related equations",
+      "url": "https://www.math.purdue.edu/~twooley/publ/non.pdf#page=5",
+      "identifier": "~twooley/publ/non.pdf"
+    },
+    {
+      "name": "R. C. Vaughan and T. D. Wooley. On a certain nonary cubic form and related equations",
+      "url": "https://www.math.purdue.edu/~twooley/publ/non.pdf#page=3",
+      "identifier": "~twooley/publ/non.pdf"
+    },
+    {
+      "name": "W. Y. Tsui and T. D. Wooley. The paucity problem for simultaneous quadratic and biquadratic equations",
+      "url": "https://www.math.purdue.edu/~twooley/publ/1999%20t42p.pdf#page=2",
+      "identifier": "~twooley/publ/1999%20t42p.pdf"
+    },
+    {
+      "name": "W. Y. Tsui and T. D. Wooley. The paucity problem for simultaneous quadratic and biquadratic equations",
+      "url": "https://www.math.purdue.edu/~twooley/publ/1999%20t42p.pdf#page=1",
+      "identifier": "~twooley/publ/1999%20t42p.pdf"
+    },
+    {
+      "name": "Trevor D. Wooley. Paucity problems and some relatives of Vinogradov's mean value theorem",
+      "url": "https://arxiv.org/pdf/2107.12238#page=1"
+    },
+    {
+      "name": "Morley Davidson and Trevor D. Wooley. Bombieri-Lang and the main conjecture for systems of diagonal equations",
+      "url": "https://hexagonmath.org/pdf/2612.01303v1#page=2"
+    },
+    {
+      "name": "Per Salberger and Trevor D. Wooley. Rational points on complete intersections of higher degree, and mean values of Weyl sums",
+      "url": "https://www.math.purdue.edu/~twooley/publ/hyperqdb.pdf#page=3"
+    },
+    {
+      "name": "Wouter Castryck, Raf Cluckers, Philip Dittmann and Kien Huu Nguyen. The dimension growth conjecture, polynomial in the degree and without logarithmic factors",
+      "url": "https://arxiv.org/pdf/1904.13109#page=17"
+    },
+    {
+      "name": "Gal Binyamini, Raf Cluckers and Fumiharu Kato. Sharp bounds for the number of rational points on algebraic curves and dimension growth, over all global fields",
+      "url": "https://arxiv.org/pdf/2401.03982#page=2"
+    },
+    {
+      "name": "Trevor D. Wooley. An affine slicing approach to certain paucity problems",
+      "url": "https://www.math.purdue.edu/~twooley/publ/1996%20t32p.pdf#page=1"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A162 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A162/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A164 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A164/paper.md"
+    },
+    {
+      "name": "Trevor D. Wooley. The paucity problem for certain symmetric Diophantine equations",
+      "url": "https://www.cambridge.org/core/journals/bulletin-of-the-australian-mathematical-society/article/paucity-problem-for-certain-symmetric-diophantine-equations/4BEF9F26069F2FDB193F3AA3DC84111F",
+      "identifier": "l-society/article/paucity-problem-for-certain-symmetric-diophantine-equations/4BEF9F26069F2FDB193F3AA3DC84111F"
+    },
+    {
+      "name": "Enrico Bombieri and Jonathan Pila. The number of integral points on arcs and ovals",
+      "url": "https://people.maths.ox.ac.uk/pila/Ovals.pdf#page=17",
+      "identifier": "pila/Ovals.pdf"
+    },
+    {
+      "name": "Hana Melanova, Bernd Sturmfels and Rosa Winter. Recovery from Power Sums. Proposition 24",
+      "url": "https://arxiv.org/pdf/2106.13981#page=12",
+      "identifier": "arXiv 2106.13981"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A163/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-034",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "For k terms per side and any k minus one positive powers of product D above four, the proposed off-diagonal exponent is k minus one half plus the inverse square root of D, up to an arbitrarily small loss."
+    }
+  ],
+  "subjects": [
+    "Diagonal asymptotics in systems of powers"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O004"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F004"
+  ],
+  "references_path": "articles/PC-ESP-01-A163/references.bib",
+  "proof": "articles/PC-ESP-01-A163/paper.md",
+  "pdf": "articles/PC-ESP-01-A163/article.pdf",
+  "tex": "articles/PC-ESP-01-A163/article.tex",
+  "code": "articles/PC-ESP-01-A163/code/README.md"
+}

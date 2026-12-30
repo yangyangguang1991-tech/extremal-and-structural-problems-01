@@ -1,0 +1,15 @@
+{
+  "program": "171-end.cjs",
+  "args": [
+    "171-cycles.jsonl",
+    "171-rerun.jsonl"
+  ],
+  "runtime": "v24.12.0",
+  "exit": 0,
+  "script_sha256": "5981e655286d4f33b1eb44d4300076145bc5a4e61e6bd1fb0be4f42dd6e793aa",
+  "stdout_sha256": "d2280f7a2a3bbd4e181468e971091de486087311092142a7a8c689c7a091c424",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "comparison": "pre-existing JSON",
+  "observation": "one run",
+  "seconds": 2.58
+}

@@ -1,0 +1,67 @@
+{
+  "id": "PC-ESP-01-A100",
+  "title": "Complementary correlations for a qubit and a classical qutrit register",
+  "type": "Research note",
+  "summary": "A curvature bound gives a gap of at least 5W/84 in nats for a classical qutrit register. The estimate includes a perturbation in the two qutrit bases.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "James Schneeloch, Curtis J. Broadbent and John C. Howell. Uncertainty Relation for Mutual Information",
+      "url": "https://arxiv.org/abs/1404.6496",
+      "identifier": "arXiv 1404.6496"
+    },
+    {
+      "name": "Jinbo Wang, Qihang Wang and Kun Chen. When Complementary Measurements Count the Same Classical Bit Twice. Counterexamples to CQC, ECQC, and Complementarity-Based Certification",
+      "url": "https://arxiv.org/abs/2608.03828",
+      "identifier": "arXiv 2608.03828"
+    },
+    {
+      "name": "Teng Zhang and Lilong Qian. The complementary quantum correlations conjecture. Counterexamples and sufficient conditions",
+      "url": "https://arxiv.org/pdf/2608.14806",
+      "identifier": "arXiv 2608.14806"
+    },
+    {
+      "name": "Open Quantum Problems. Complementary quantum correlations for qubit-qutrit states",
+      "url": "https://open-quantum-problems.vercel.app/np/PN5",
+      "identifier": "np/PN5"
+    },
+    {
+      "name": "Evidence Press. Sharp qutrit discrimination and unavoidable correlation overcounting for complementary measurements",
+      "url": "https://evidencepress.org/releases/qutrit-complementary-discrimination/",
+      "identifier": "releases/qutrit-complementary-discrimination"
+    },
+    {
+      "name": "Teng Zhang and Lilong Qian. The complementary quantum correlations conjecture. Counterexamples and sufficient conditions",
+      "url": "https://arxiv.org/pdf/2608.14806#page=13"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A100/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-022",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "A curvature bound gives a gap of at least 5W/84 in nats for a classical qutrit register. The estimate includes a perturbation in the two qutrit bases."
+    }
+  ],
+  "subjects": [
+    "Majorization and correlations of quantum states"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O012"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F012"
+  ],
+  "references_path": "articles/PC-ESP-01-A100/references.bib",
+  "proof": "articles/PC-ESP-01-A100/paper.md",
+  "pdf": "articles/PC-ESP-01-A100/article.pdf",
+  "tex": "articles/PC-ESP-01-A100/article.tex",
+  "code": "articles/PC-ESP-01-A100/code/README.md"
+}

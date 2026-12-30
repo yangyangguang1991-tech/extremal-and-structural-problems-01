@@ -1,0 +1,60 @@
+{
+  "id": "PC-ESP-01-A259",
+  "title": "Several simultaneous omissions in stationary polytopes and the optimal rate for separated binary blocks",
+  "type": "Research note",
+  "summary": "Several simultaneous omissions yield a vertex bound of exponential base 224^(1/8). Blocks of four sites with four words are optimal among the defined separated blocks, with mixed improvements in four residue classes.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Guillermo Pineda-Villavicencio. Indecomposable polytopes with decomposable faces",
+      "url": "https://arxiv.org/pdf/2612.14887#page=4",
+      "identifier": "arXiv 2612.14887"
+    },
+    {
+      "name": "Guillermo Pineda-Villavicencio. Indecomposable polytopes with decomposable faces",
+      "url": "https://arxiv.org/html/2612.14887v1#S5",
+      "identifier": "2612.14887"
+    },
+    {
+      "name": "Guillermo Pineda-Villavicencio. Indecomposable polytopes with decomposable faces",
+      "url": "https://arxiv.org/pdf/2612.14887#page=6",
+      "identifier": "arXiv 2612.14887"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A258 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A258/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A257 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A257/paper.md"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A259/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-048",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "Several simultaneous omissions yield a vertex bound of exponential base 224^(1/8). Blocks of four sites with four words are optimal among the defined separated blocks, with mixed improvements in four residue classes."
+    }
+  ],
+  "subjects": [
+    "Minkowski decompositions and face structure"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O026"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F026"
+  ],
+  "code": "articles/PC-ESP-01-A259/code/README.md",
+  "references_path": "articles/PC-ESP-01-A259/references.bib",
+  "proof": "articles/PC-ESP-01-A259/paper.md",
+  "pdf": "articles/PC-ESP-01-A259/article.pdf",
+  "tex": "articles/PC-ESP-01-A259/article.tex"
+}

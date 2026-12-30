@@ -1,0 +1,8 @@
+local 100 115 230 229 838335
+local 115 120 230 229 636015
+local 120 123 230 229 263385
+local 123 124 230 229 193843
+local 124 125 230 229 39472
+local cells 1150
+boxes by row count [(1, 90), (2, 448), (3, 583), (4, 309)]
+upper tail starts at 9/5

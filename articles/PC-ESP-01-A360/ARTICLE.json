@@ -1,0 +1,53 @@
+{
+  "id": "PC-ESP-01-A360",
+  "title": "Removing prime factors successively and tracking the 3-adic valuation",
+  "type": "Research note",
+  "summary": "The number of residual factors and the exponents at three have explicit bounds under a linear budget.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Hu Tan and Ying Zhang. A proof of Fraenkel's conjecture",
+      "url": "https://arxiv.org/pdf/2609.01570v2#page=10"
+    },
+    {
+      "name": "Ron Graham and Kevin O'Bryant. A discrete Fourier kernel and Fraenkel's tiling conjecture",
+      "url": "https://arxiv.org/pdf/math/0407306#page=19"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A361 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A361/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A370 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A370/paper.md"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A360/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-060",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "The number of residual factors and the exponents at three have explicit bounds under a linear budget."
+    }
+  ],
+  "subjects": [
+    "Vanishing sums at roots of unity"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O032"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F032"
+  ],
+  "proof": "articles/PC-ESP-01-A360/paper.md",
+  "pdf": "articles/PC-ESP-01-A360/article.pdf",
+  "tex": "articles/PC-ESP-01-A360/article.tex",
+  "code": "articles/PC-ESP-01-A360/code/README.md",
+  "references_path": "articles/PC-ESP-01-A360/references.bib"
+}

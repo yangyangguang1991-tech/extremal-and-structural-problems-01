@@ -1,0 +1,4 @@
+Shape intervals 2080 minimum lower bound in billionths 123214
+Four-way split. Excluded 174 accepted 3925 maximum depth 12
+Tail diagnostics 9552 minimum in billionths 2053058
+Ten switch brackets, both endpoints, checked by decimal bisection.

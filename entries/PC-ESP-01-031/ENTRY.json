@@ -1,0 +1,96 @@
+{
+  "id": "PC-ESP-01-031",
+  "title": "Real-rooted recurrences and the number of zeros",
+  "type": "Question",
+  "summary": "How many integer zeros and which second coefficients are possible for simple recurrences with real characteristic roots of a given order?",
+  "origin": "Reformulation",
+  "status": "Partially Resolved",
+  "verification": [
+    "Proof Proposed"
+  ],
+  "sources": [
+    {
+      "name": "Juan Jose Alba Gonzalez, Florian Luca, Carl Pomerance and Igor E. Shparlinski. On numbers n dividing the nth term of a linear recurrence. DOI 10.1017/S0013091510001355",
+      "url": "https://math.dartmouth.edu/~carlp/nthterm.pdf",
+      "identifier": "~carlp/nthterm.pdf"
+    },
+    {
+      "name": "Jan-Hendrik Evertse, Hans Peter Schlickewei and Wolfgang M. Schmidt. Linear equations in variables which lie in a multiplicative group",
+      "url": "https://arxiv.org/pdf/math/0409604#page=6",
+      "identifier": "arXiv math/0409604"
+    },
+    {
+      "name": "Juan Jose Alba Gonzalez, Florian Luca, Carl Pomerance and Igor E. Shparlinski. On numbers n dividing the nth term of a linear recurrence. DOI 10.1017/S0013091510001355",
+      "url": "https://math.dartmouth.edu/~carlp/nthterm.pdf#page=5"
+    },
+    {
+      "name": "Jesse Thorner and Asif Zaman. A unified and improved Chebotarev density theorem",
+      "url": "https://arxiv.org/pdf/1803.02823#page=1"
+    },
+    {
+      "name": "Frits Beukers. The zero-multiplicity of ternary recurrences. Compositio Mathematica 77, 165-177",
+      "url": "https://numdam.org/item/CM_1991__77_2_165_0.pdf#page=2"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A136 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A136/paper.md"
+    },
+    {
+      "name": "Frits Beukers. The zero-multiplicity of ternary recurrences. Compositio Mathematica 77, 165-177",
+      "url": "https://www.numdam.org/item/CM_1991__77_2_165_0.pdf#page=2",
+      "identifier": "item/CM_1991__77_2_165_0.pdf"
+    },
+    {
+      "name": "Encyclopedia of Mathematics. Chebotarev density theorem",
+      "url": "https://encyclopediaofmath.org/wiki/Chebotarev_density_theorem",
+      "identifier": "wiki/Chebotarev_density_theorem"
+    },
+    {
+      "name": "Thomas R. Hagedorn. Zeros of a real linear recurrence of degree n at least four. Publisher abstract",
+      "url": "https://mathreports.ca/article/zeros-of-a-real-linear-recurrence-of-degree-ngeq-4/",
+      "identifier": "article/zeros-of-a-real-linear-recurrence-of-degree-ngeq-4"
+    },
+    {
+      "name": "Monalisa Mohapatra, Pritam Kumar Bhoi and Gopal Krishna Panda. Solving Skolem problem for negative indexed k-generalized Pell numbers",
+      "url": "https://arxiv.org/pdf/2509.04503#page=2",
+      "identifier": "arXiv 2509.04503"
+    },
+    {
+      "name": "Daniel Plaumann. Real algebraic geometry. IHP lecture notes, Corollary 4.5",
+      "url": "https://rtca2023.github.io/pages_Paris/files_m5/rag-ihp.pdf#page=11",
+      "identifier": "pages_Paris/files_m5/rag-ihp.pdf"
+    },
+    {
+      "name": "Tom Fisher. Elliptic curves. Notes by Leonard Tomczak. Sections 10 and 16.1",
+      "url": "https://math.berkeley.edu/~ltomczak/notes/Lent2023/EC_Notes.pdf#page=49",
+      "identifier": "~ltomczak/notes/Lent2023/EC_Notes.pdf"
+    },
+    {
+      "name": "Tom Fisher. Elliptic curves. Notes by Leonard Tomczak. Sections 10 and 16.1",
+      "url": "https://math.berkeley.edu/~ltomczak/notes/Lent2023/EC_Notes.pdf#page=30",
+      "identifier": "~ltomczak/notes/Lent2023/EC_Notes.pdf"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A138 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A138/paper.md"
+    },
+    {
+      "name": "Reza Rajaei. Phase Retrieval from Power-Generated Samples: Characterizations and Sharp Bounds for Real Spectra. Theorem 10",
+      "url": "https://arxiv.org/pdf/2612.23443#page=10",
+      "identifier": "arXiv 2612.23443"
+    }
+  ],
+  "path": "entries/PC-ESP-01-031/README.md",
+  "subjects": [
+    "Divisibility and zeros in linear recurrences"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O018"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F018"
+  ]
+}

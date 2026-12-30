@@ -1,0 +1,10 @@
+PASS source and data digests 34
+PASS unrestricted constructions and deletion identity
+PASS printed endpoint couplings and all ten deletion models
+PASS deterministic inequalities and integer flows
+PASS printed centers, rows, prices, indices and endpoints
+PASS supporting prices and local transitions
+PASS algebraic root, support, equality and stability
+PASS independent reconstruction and strict margins
+PASS source and data digests 34
+All computations passed under the arithmetic assumptions in Appendices A to D.

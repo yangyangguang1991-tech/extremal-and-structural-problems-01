@@ -1,0 +1,3 @@
+Phase vector (1, 0) chi before scaling 2584512
+Phase vector (0, 1) chi before scaling 2584512
+Phase vector (3, 4) chi before scaling 55263168

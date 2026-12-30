@@ -1,0 +1,17 @@
+auxiliary derivative below 7/2500 with positive margin in millionths 111
+time change below 11/1000 with positive margin in millionths 301
+axis forcing below 7/500 with positive margin in millionths 612
+raw velocity below 17/50 with positive margin in millionths 866
+normalized velocity below 681/1000 with positive margin in millionths 2281
+gradient below 7/5000 with positive margin in millionths 58
+axis derivative below 17/1000 with positive margin in millionths 923
+weighted mixed derivative below 503/1000 with positive margin in millionths 325
+radius below 1/1000 with positive margin in millionths 69
+solution divided by amplitude below 44 with positive margin in millionths 4870978
+time divided by amplitude below 59 with positive margin in millionths 333333
+position divided by amplitude below 118 with positive margin in millionths 615040
+primitive divided by squared amplitude below 2700 with positive margin in millionths 108310274
+physical error constant below 4600 with positive margin in millionths 45714285
+mode loss below 1/2 with positive margin in millionths 408000
+momentum displacement below 1/200 with positive margin in millionths 910
+Difference harmonics in the potential and kinetic terms 2 -2

@@ -1,0 +1,3 @@
+Case -1 positive coefficients 780
+Case 0 positive coefficients 780
+Case 1 positive coefficients 780

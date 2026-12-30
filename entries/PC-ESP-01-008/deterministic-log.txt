@@ -1,0 +1,21 @@
+Evaluation 5 0 1 4 0
+Evaluation 5 1 6 40 4
+Evaluation 5 2 56 492 60
+Evaluation 5 3 1056 11216 1420
+Evaluation 31 6 14 2807 19
+Evaluation 31 10 22 6930 30
+Evaluation 31 13 28 11186 41
+Small labels 2 3 572
+Small labels 3 2 1040
+Small labels 7 1 84
+Large labels 65537 1024 257 100
+Polynomial separation 7 2 2 9 11
+Polynomial separation 13 4 3 125 251
+Polynomial separation 17 6 3 343 653
+Coefficient recovery 2 3 2 155 738 448
+Coefficient recovery 2 2 3 155 738 448
+Coefficient recovery 3 2 2 130 444 258
+Coefficient recovery 5 2 2 806 2980 1980
+Short digital transitions 11383
+Angular transitions 1178
+Compressed color checks 556

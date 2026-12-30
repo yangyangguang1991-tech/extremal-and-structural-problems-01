@@ -1,0 +1,12 @@
+{
+  "program": "173-sharp-review.cjs",
+  "args": [],
+  "runtime": "v24.12.0",
+  "exit": 0,
+  "script_sha256": "16454e74153c7f5ac06a757d7147289e8c98fdb08b8029d6706cd64d86e1eb0e",
+  "stdout_sha256": "3670c7688ad23701701a0c13b206f740b87a68ab0ee8f3abfc6e840abfb1e7b5",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "comparison": "pre-existing JSON",
+  "observation": "one run",
+  "seconds": 1.67
+}

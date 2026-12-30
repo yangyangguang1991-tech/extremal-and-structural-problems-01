@@ -1,0 +1,1 @@
+All 28 three-color tests and the two quadratic families passed.

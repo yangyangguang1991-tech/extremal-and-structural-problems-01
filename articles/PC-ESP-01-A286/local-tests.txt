@@ -1,0 +1,3 @@
+Shape intervals 2080 minimum lower bound in billionths 123214
+Exact upper estimate at rank 320 gives a cutoff below 1100.
+Ten switch brackets, both endpoints, checked by decimal bisection.

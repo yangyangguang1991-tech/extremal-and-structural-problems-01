@@ -1,0 +1,12 @@
+{
+  "program": "194-check.cjs",
+  "args": [],
+  "runtime": "v24.12.0",
+  "exit": 0,
+  "script_sha256": "8ed25263a9d388d7e4e56d08de677ae362cecf63425f5c43cd2eed8d6f50f607",
+  "stdout_sha256": "4bea27cccf5ac517dfa2fd80bd4843358f2e7583ce3f7e3364dafa645b5c49c7",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "comparison": "pre-existing JSON",
+  "observation": "one run",
+  "seconds": 0.23
+}

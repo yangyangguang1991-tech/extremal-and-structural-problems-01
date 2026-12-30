@@ -1,0 +1,4 @@
+All forward signs positive at radius 47/20
+All forward signs positive at radius 2
+Sixth degree, price histogram [260, 2, 3, 3, 4, 6, 11, 19, 45, 97]
+Local identities verified by exact polynomial interpolation

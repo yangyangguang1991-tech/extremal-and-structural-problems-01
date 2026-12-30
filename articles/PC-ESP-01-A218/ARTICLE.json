@@ -1,0 +1,69 @@
+{
+  "id": "PC-ESP-01-A218",
+  "title": "Biased binomial moments and covering radii over larger alphabets",
+  "type": "Research note",
+  "summary": "A piecewise function gives the limiting radius for fixed biased marginals with cube-root error for a linear order of independence. The same result covers uniform laws on any fixed alphabet.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Louay Bazzi. On the tightness of Tietavainen's bound for distributions with limited independence",
+      "url": "https://arxiv.org/pdf/1707.00552#page=19",
+      "identifier": "arXiv 1707.00552"
+    },
+    {
+      "name": "X.-S. Wang and R. Wong. Global asymptotics of the Meixner polynomials",
+      "url": "https://arxiv.org/abs/1101.4370",
+      "identifier": "arXiv 1101.4370"
+    },
+    {
+      "name": "Peter Boyvalenkov, Ferruh Ozbudak and Maya Stoyanova. New bounds on the covering radius of orthogonal arrays of even strength",
+      "url": "https://arxiv.org/pdf/2605.03589"
+    },
+    {
+      "name": "Ron Peled, Ariel Yadin and Amir Yehudayoff. The maximal probability that k-wise independent bits are all 1",
+      "url": "https://arxiv.org/abs/0801.0059"
+    },
+    {
+      "name": "Daniel Berend, Philip A. Ernst, Aryeh Kontorovich and Rishi Kumar. Exact expressions for the maximal probability that all k-wise independent bits are 1",
+      "url": "https://doi.org/10.1007/s10959-026-01487-4"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A219 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A219/paper.md"
+    },
+    {
+      "name": "Peter Boyvalenkov, Ferruh Ozbudak and Maya Stoyanova. New bounds on the covering radius of orthogonal arrays of even strength",
+      "url": "https://arxiv.org/abs/2605.03589",
+      "identifier": "arXiv 2605.03589"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A218/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-041",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "A piecewise function gives the limiting radius for fixed biased marginals with cube-root error for a linear order of independence. The same result covers uniform laws on any fixed alphabet."
+    }
+  ],
+  "subjects": [
+    "Moment problems for limited independence"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Computer Science"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O022"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F022"
+  ],
+  "references_path": "articles/PC-ESP-01-A218/references.bib",
+  "proof": "articles/PC-ESP-01-A218/paper.md",
+  "pdf": "articles/PC-ESP-01-A218/article.pdf",
+  "tex": "articles/PC-ESP-01-A218/article.tex",
+  "code": "articles/PC-ESP-01-A218/code/README.md"
+}

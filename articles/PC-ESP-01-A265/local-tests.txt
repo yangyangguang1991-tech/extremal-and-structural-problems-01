@@ -1,0 +1,2 @@
+Dimension 4 energy margin in billionths 103370 area below 1.318
+Dimension 5 energy margin in billionths 269048 area below 1.966

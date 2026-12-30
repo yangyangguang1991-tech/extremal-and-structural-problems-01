@@ -1,0 +1,76 @@
+{
+  "id": "PC-ESP-01-A262",
+  "title": "Local rigidity in Wang's boundary area conjecture near the Euclidean ball",
+  "type": "Research note",
+  "summary": "A signed curvature expansion and a gauge-dependent energy bound yield local area and volume rigidity for smooth metrics close in a fixed positive Hölder exponent, in ambient dimensions at least three.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Xiaodong Wang. On compact Riemannian manifolds with convex boundary and Ricci curvature bounded from below",
+      "url": "https://arxiv.org/pdf/1908.03069#page=5",
+      "identifier": "arXiv 1908.03069"
+    },
+    {
+      "name": "Xiaodong Wang. On compact Riemannian manifolds with convex boundary and Ricci curvature bounded from below",
+      "url": "https://arxiv.org/pdf/1908.03069#page=11",
+      "identifier": "arXiv 1908.03069"
+    },
+    {
+      "name": "Fagui Li and Yuhang Zhao. Conformal boundary deformations under Ricci lower bounds, version 1 with area obstructions",
+      "url": "https://arxiv.org/pdf/2608.25391v1#page=11",
+      "identifier": "arXiv 2608.25391v1"
+    },
+    {
+      "name": "Fagui Li and Yuhang Zhao. Conformal boundary deformations under Ricci lower bounds, version 2 on eigenvalue counterexamples",
+      "url": "https://arxiv.org/abs/2608.25391v2",
+      "identifier": "arXiv 2608.25391v2"
+    },
+    {
+      "name": "Dennis M. DeTurck and Jerry L. Kazdan. Some regularity theorems in Riemannian geometry",
+      "url": "https://www.numdam.org/item/10.24033/asens.1405.pdf",
+      "identifier": "item/10.24033/asens.1405.pdf"
+    },
+    {
+      "name": "Hui-Hsien Wang. Boundary convexity on manifolds with nonnegative Ricci curvature. Pacific Journal of Mathematics 191",
+      "url": "https://msp.org/pjm/1999/191-2/pjm-v191-n2-p10-s.pdf#page=2",
+      "identifier": "pjm/1999/191-2/pjm-v191-n2-p10-s.pdf"
+    },
+    {
+      "name": "Chao Xia and Jincong Zheng. Isoperimetric comparison for 3-manifolds with nonnegative Ricci curvature and uniformly convex boundary",
+      "url": "https://arxiv.org/abs/2612.15076"
+    },
+    {
+      "name": "Chao Xia and Jincong Zheng. Isoperimetric comparison for 3-manifolds with nonnegative Ricci curvature and uniformly convex boundary",
+      "url": "https://arxiv.org/pdf/2612.15076#page=1",
+      "identifier": "arXiv 2612.15076"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A262/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-050",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "A signed curvature expansion and a gauge-dependent energy bound yield local area and volume rigidity for smooth metrics close in a fixed positive Hölder exponent, in ambient dimensions at least three."
+    }
+  ],
+  "subjects": [
+    "Boundary comparison and geometric rigidity"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O027"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F027"
+  ],
+  "references_path": "articles/PC-ESP-01-A262/references.bib",
+  "proof": "articles/PC-ESP-01-A262/paper.md",
+  "pdf": "articles/PC-ESP-01-A262/article.pdf",
+  "tex": "articles/PC-ESP-01-A262/article.tex",
+  "code": "articles/PC-ESP-01-A262/code/README.md"
+}

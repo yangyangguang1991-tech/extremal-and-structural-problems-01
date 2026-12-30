@@ -1,0 +1,46 @@
+{
+  "id": "PC-ESP-01-A315",
+  "title": "Interval checks of joint tail probabilities at complementary volumes",
+  "type": "Research note",
+  "summary": "Thirty interval computations give strictly positive gaps relative to the normal limit. At rank 2048 the six normalized ratios are between 1.00032 and 1.00063.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Aziz LMoudden and Eric Marchand. Bayesian estimation and prediction for certain type of mixtures, Example 1.1",
+      "url": "https://www.usherbrooke.ca/mathematiques/fileadmin/sites/mathematiques/documents/Recherche/Publications/Rapports_de_recherche/rr171.pdf#page=2"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A314 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A314/paper.md"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A315/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-055",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "Thirty interval computations give strictly positive gaps relative to the normal limit. At rank 2048 the six normalized ratios are between 1.00032 and 1.00063."
+    }
+  ],
+  "subjects": [
+    "Symmetric Gaussian noise stability"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O029"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F029"
+  ],
+  "code": "articles/PC-ESP-01-A315/code/README.md",
+  "proof": "articles/PC-ESP-01-A315/paper.md",
+  "pdf": "articles/PC-ESP-01-A315/article.pdf",
+  "tex": "articles/PC-ESP-01-A315/article.tex",
+  "references_path": "articles/PC-ESP-01-A315/references.bib"
+}

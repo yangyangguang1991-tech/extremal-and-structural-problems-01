@@ -1,0 +1,79 @@
+{
+  "id": "PC-ESP-01-A162",
+  "title": "A uniform saving for sums of powers with one lower degree omitted",
+  "type": "Research note",
+  "summary": "With k at least four and one lower power omitted, the proposed off-diagonal saving is one minus twice k divided by the product of the two integers closest to (k+2)/2 with sum k+2. It is at least one ninth before an arbitrarily small loss.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Trevor D. Wooley. Paucity problems and some relatives of Vinogradov's mean value theorem",
+      "url": "https://arxiv.org/pdf/2107.12238#page=2",
+      "identifier": "arXiv 2107.12238"
+    },
+    {
+      "name": "R. C. Vaughan and T. D. Wooley. A special case of Vinogradov's mean value theorem",
+      "url": "https://www.math.purdue.edu/~twooley/publ/1997%20svmt.pdf",
+      "identifier": "~twooley/publ/1997%20svmt.pdf"
+    },
+    {
+      "name": "R. C. Vaughan and T. D. Wooley. On a certain nonary cubic form and related equations",
+      "url": "https://www.math.purdue.edu/~twooley/publ/non.pdf#page=4",
+      "identifier": "~twooley/publ/non.pdf"
+    },
+    {
+      "name": "Trevor D. Wooley. The main conjecture for a Vinogradov subsystem",
+      "url": "https://arxiv.org/pdf/2610.05515#page=1",
+      "identifier": "arXiv 2610.05515"
+    },
+    {
+      "name": "R. C. Vaughan and T. D. Wooley. A special case of Vinogradov's mean value theorem",
+      "url": "https://www.math.purdue.edu/~twooley/publ/1997%20svmt.pdf#page=1"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A161 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A161/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A163 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A163/paper.md"
+    },
+    {
+      "name": "Trevor D. Wooley. An affine slicing approach to certain paucity problems",
+      "url": "https://www.math.purdue.edu/~twooley/publ/1996%20t32p.pdf#page=1",
+      "identifier": "~twooley/publ/1996%20t32p.pdf"
+    },
+    {
+      "name": "Hana Melanova, Bernd Sturmfels and Rosa Winter. Recovery from Power Sums. Proposition 24",
+      "url": "https://arxiv.org/pdf/2106.13981#page=12",
+      "identifier": "arXiv 2106.13981"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A162/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-034",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "With k at least four and one lower power omitted, the proposed off-diagonal saving is one minus twice k divided by the product of the two integers closest to (k+2)/2 with sum k+2. It is at least one ninth before an arbitrarily small loss."
+    }
+  ],
+  "subjects": [
+    "Diagonal asymptotics in systems of powers"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O004"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F004"
+  ],
+  "references_path": "articles/PC-ESP-01-A162/references.bib",
+  "proof": "articles/PC-ESP-01-A162/paper.md",
+  "pdf": "articles/PC-ESP-01-A162/article.pdf",
+  "tex": "articles/PC-ESP-01-A162/article.tex",
+  "code": "articles/PC-ESP-01-A162/code/README.md"
+}

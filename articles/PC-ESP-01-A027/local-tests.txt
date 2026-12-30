@@ -1,0 +1,2 @@
+Integer cells checked 1942489
+Histograms checked 318

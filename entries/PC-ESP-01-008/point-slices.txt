@@ -1,0 +1,6 @@
+2 5 2 {'constant slices': 2316, 'dependent embeddings': 0, 'embedded constant tests': 240, 'pivot translations': 1476, 'points with multiplicity': 465, 'spaces': 155, 'terminal excesses': 352, 'uniform slices': 716}
+3 5 2 {'constant slices': 29421, 'dependent embeddings': 0, 'embedded constant tests': 972, 'pivot translations': 19314, 'points with multiplicity': 4840, 'spaces': 1210, 'terminal excesses': 3015, 'uniform slices': 8889}
+2 6 3 {'constant slices': 45500, 'dependent embeddings': 1392, 'embedded constant tests': 9840, 'pivot translations': 20724, 'points with multiplicity': 9765, 'spaces': 1395, 'terminal excesses': 9132, 'uniform slices': 25860}
+3 5 3 {'constant slices': 29421, 'dependent embeddings': 72, 'embedded constant tests': 2016, 'pivot translations': 19314, 'points with multiplicity': 15730, 'spaces': 1210, 'terminal excesses': 2187, 'uniform slices': 20853}
+2 6 4 {'constant slices': 15708, 'dependent embeddings': 720, 'embedded constant tests': 4560, 'pivot translations': 8580, 'points with multiplicity': 9765, 'spaces': 651, 'terminal excesses': 1952, 'uniform slices': 16534}
+All direct slice checks passed.

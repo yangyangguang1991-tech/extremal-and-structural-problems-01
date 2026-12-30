@@ -1,0 +1,1 @@
+critical threshold: 2080 intervals, minimum lower margin in units of 1e-50 11950179037532044172986064552927724510734684750

@@ -1,0 +1,5 @@
+direct ranks 24 scope values 1487389 98069196193
+original (39283, 39277, 29) (611, 605, 17)
+overlap intervals 33 mass intervals 1687616
+rank leaves 195 depth 15
+purity ratio at most 83/50

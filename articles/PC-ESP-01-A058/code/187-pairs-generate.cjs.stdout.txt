@@ -1,0 +1,1 @@
+{"combinations":164,"maxPivots":160,"bytes":22555}

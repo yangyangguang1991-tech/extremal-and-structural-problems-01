@@ -1,0 +1,6 @@
+vertices 6 positive 3 classes 10
+vertices 7 positive 4 classes 0
+vertices 7 positive 3 classes 5
+vertices 8 positive 5 classes 0
+vertices 8 positive 4 classes 0
+vertices 8 positive 3 classes 1

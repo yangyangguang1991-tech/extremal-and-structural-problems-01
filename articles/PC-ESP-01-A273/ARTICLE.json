@@ -1,0 +1,73 @@
+{
+  "id": "PC-ESP-01-A273",
+  "title": "Fractional powers of local second moments and sharp logarithmic factors on small spherical caps",
+  "type": "Research note",
+  "summary": "A localized stability estimate gives fractional moment bounds with distinct logarithmic factors at n equal to p squared and n equal to twice p minus two. Truncated optimizers show local necessity in the stated range.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Yuxuan Zhou and Wenming Zou. Sharp Sobolev inequalities on the sphere, optimal powers and remainder estimates",
+      "url": "https://arxiv.org/pdf/2611.41329#page=5",
+      "identifier": "arXiv 2611.41329"
+    },
+    {
+      "name": "Rupert L. Frank, Tianling Jin, Hua-Yang Wang and Jingang Xiong. Sharp Sobolev inequalities under first moment constraints",
+      "url": "https://arxiv.org/pdf/2610.20001#page=7",
+      "identifier": "arXiv 2610.20001"
+    },
+    {
+      "name": "Alessio Figalli and Yi Ru-Ya Zhang. Sharp gradient stability for the Sobolev inequality",
+      "url": "https://arxiv.org/pdf/2003.04037#page=2",
+      "identifier": "arXiv 2003.04037"
+    },
+    {
+      "name": "Rupert L. Frank, Tianling Jin, Hua-Yang Wang and Jingang Xiong. Sharp Sobolev inequalities under first moment constraints",
+      "url": "https://arxiv.org/pdf/2610.20001#page=8",
+      "identifier": "arXiv 2610.20001"
+    },
+    {
+      "name": "Rupert L. Frank, Tianling Jin, Hua-Yang Wang and Jingang Xiong. Sharp Sobolev inequalities under first moment constraints",
+      "url": "https://arxiv.org/pdf/2610.20001#page=4"
+    },
+    {
+      "name": "Alessio Figalli and Yi Ru-Ya Zhang. Sharp gradient stability for the Sobolev inequality",
+      "url": "https://arxiv.org/pdf/2003.04037#page=3"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A272 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A272/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A271 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A271/paper.md"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A273/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-051",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "A localized stability estimate gives fractional moment bounds with distinct logarithmic factors at n equal to p squared and n equal to twice p minus two. Truncated optimizers show local necessity in the stated range."
+    }
+  ],
+  "subjects": [
+    "Sharp inequalities on spheres"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O028"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F028"
+  ],
+  "references_path": "articles/PC-ESP-01-A273/references.bib",
+  "proof": "articles/PC-ESP-01-A273/paper.md",
+  "pdf": "articles/PC-ESP-01-A273/article.pdf",
+  "tex": "articles/PC-ESP-01-A273/article.tex",
+  "code": "articles/PC-ESP-01-A273/code/README.md"
+}

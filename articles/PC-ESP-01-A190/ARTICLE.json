@@ -1,0 +1,51 @@
+{
+  "id": "PC-ESP-01-A190",
+  "title": "The partial transpose across general cuts and the Kneser spectrum",
+  "type": "Research note",
+  "summary": "An orbit restriction of the Kneser disjointness matrix factors a symmetric marginal after partial transpose and bounds the negative spectrum.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Wanchen Zhang, Zicheng Han, Fei Shi, Xiande Zhang. New constructions of multipartite entanglement resistant to particle loss (arXiv 2505.06567)",
+      "url": "https://arxiv.org/abs/2505.06567"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A187 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A187/paper.md"
+    },
+    {
+      "name": "Wanchen Zhang, Zicheng Han, Fei Shi, Xiande Zhang. New constructions of multipartite entanglement resistant to particle loss (arXiv 2505.06567)",
+      "url": "https://arxiv.org/html/2505.06567v1",
+      "identifier": "2505.06567"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A190/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-036",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "An orbit restriction of the Kneser disjointness matrix factors a symmetric marginal after partial transpose and bounds the negative spectrum."
+    }
+  ],
+  "subjects": [
+    "Robustness of multipartite entanglement"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O019"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F019"
+  ],
+  "code": "articles/PC-ESP-01-A190/code/README.md",
+  "references_path": "articles/PC-ESP-01-A190/references.bib",
+  "proof": "articles/PC-ESP-01-A190/paper.md",
+  "pdf": "articles/PC-ESP-01-A190/article.pdf",
+  "tex": "articles/PC-ESP-01-A190/article.tex"
+}

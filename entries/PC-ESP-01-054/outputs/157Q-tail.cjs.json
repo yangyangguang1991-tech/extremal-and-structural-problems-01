@@ -1,0 +1,12 @@
+{
+  "program": "157Q-tail.cjs",
+  "args": [],
+  "runtime": "v24.12.0",
+  "exit": 0,
+  "script_sha256": "3017464d808d069b58e8a2228c2d54fa3531636242af3ea3d78b5dfcb54c87a1",
+  "stdout_sha256": "154cc12e25bcb2fc8d3ea79e438c75c107b49ef494ab2f3d81fdc9e668395064",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "comparison": "saved output",
+  "observation": "one run",
+  "seconds": 118.95
+}

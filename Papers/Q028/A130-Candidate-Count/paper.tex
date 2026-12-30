@@ -1,0 +1,302 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,amsmath,amssymb,booktabs,geometry,xcolor,fancyhdr,hyperref}
+\geometry{left=24mm,right=24mm,top=26mm,bottom=24mm,headheight=15pt}
+\definecolor{ink}{HTML}{152F47}
+\definecolor{teal}{HTML}{006A60}
+\hypersetup{pdfauthor={Yang-Guang Yang},pdftitle={An explicit bound on the number of candidates for Lee's constant in order three},colorlinks=true,urlcolor=teal,linkcolor=teal}
+\ifdefined\pdfinfoomitdate\pdfinfoomitdate=1\fi
+\ifdefined\pdftrailerid\pdftrailerid{}\fi
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\small\color{ink}Extremal and Structural Problems}
+\fancyhead[R]{\sffamily\small\color{teal}ESP-01\enspace / \enspace A130}
+\fancyfoot[L]{\sffamily\footnotesize Yang-Guang Yang\quad$\cdot$\quad CC BY 4.0}
+\fancyfoot[R]{\sffamily\small\thepage}
+\linespread{1.09}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+\setlength{\abovedisplayskip}{7pt}\setlength{\belowdisplayskip}{7pt}
+\newcommand{\heading}[1]{\par\medskip{\sffamily\large\bfseries\color{teal}#1}\par}
+\newcommand{\tr}{\operatorname{Tr}}
+\newcommand{\Res}{\operatorname{Res}}
+\newcommand{\diag}{\operatorname{diag}}
+\newcommand{\tagline}[1]{\par{\sffamily\bfseries\color{ink}#1}\par}
+\begin{document}
+{\sffamily\bfseries\LARGE\color{ink}An explicit bound on the number of\\[3pt]candidates for Lee's constant in order three\par}
+\href{https://orcid.org/0000-0001-9236-7544}{Yang-Guang Yang}
+\hfill{\small\textsf{First edition}}
+
+\heading{1\quad A uniform count for a scalar extremal problem}
+Fix $1<p<2$, let $\nu=p-1$, $r=p/2$ and write
+$|A|=(A^*A)^{1/2}$, $\|A\|_p^p=\tr |A|^p$.
+For complex matrices of order three we seek the sharp constant $C$ in
+\[
+ \|A+B\|_p\le C\,\big\|\,|A|+|B|\,\big\|_p.
+\]
+\tagline{Theorem}
+The following test accepts between one and
+$22\,886\,705\,699\,300\,044\,800$ triples $(u,v,X)$ for each $p$.
+Every accepted value is attained over the reals, and the largest value is
+$C$. This is an upper bound on the number of triples, including singular
+solutions. It gives no assertion of uniqueness or practical search cost.
+
+\tagline{The test}
+Take $0<u,v<1$, $X>0$, and define
+\[
+ H(q)=\frac{q^\nu-q}{1-q^p},\qquad h=H(u),\qquad
+ s=\frac{u}{(u+h)(1+uh)},\qquad \tau=\frac{v}{s(1+v)^2}.
+\]
+Require $\tau<1$. Put
+\[
+ t=\frac1{1-\tau},\quad w=t^2\tau s,\quad y=(1-h^2)w,\qquad
+ L=\left(\frac t{1+v}\right)^\nu\frac{1-v^p}{1-v}.
+\]
+Require $(t-y)y>w$ and all three equalities
+\begin{align*}
+ (1+\tau)(1-H(v))&=1-h^2,\\
+ s^{\nu/2}h^{r-1}t^\nu\tau^{r-1}&=X^r(X+1)^{r-1}=:g,\\
+ (2X+1)L&=(1+\tau)X^p.
+\end{align*}
+Return $d^{1/p}$ where $d=(2X+1)g/(2X^p)$.
+
+\tagline{Scope and attribution}
+The dimension question appears in
+\href{https://arxiv.org/pdf/2610.30538\#page=17}{Bourin and Zhang, Problem 5.9}.
+See also \href{https://arxiv.org/pdf/2608.17565\#page=11}{Qiu} and the
+\href{https://doi.org/10.5281/zenodo.24732498}{Evidence Press proof of strict growth}.
+This paper supplies an explicit count for the
+\href{https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A130/paper.md}{finite test of A130}.
+We give the reduction here so the count can be used independently.
+
+\newpage
+\heading{2\quad Attainment and the form of a maximizing pair}
+First work in any size $n$. Normalize $\tr S^p=1$ with $S=|A|+|B|$.
+This defines a compact set since $|A|,|B|\le S$. On $\operatorname{ran} S$,
+write the first modulus as $S^{1/2}PS^{1/2}$ using a positive contraction
+$P$, with the other given by $I-P$. Integrating the spectral projections
+$\mathbf 1_{[t,1]}(P)$ for $0<t<1$ recovers $P$. For fixed left polar
+unitaries, the sum is affine in $P$. The triangle inequality therefore
+allows a maximizing projection. Extend it by zero on $\ker S$.
+
+Write $P_1=P$, $P_2=I-P$, and let $U_i$ be the two left unitaries.
+Set $Z=\sum U_i S^{1/2}P_i$, $R=Z^*Z$, $D=R-S$. Then $P_iDP_i=0$
+and the sum is $ZS^{1/2}$. Conversely any such pair is realized using
+$R^{1/2}P_iS^{1/2}$, whose moduli are $S^{1/2}P_i S^{1/2}$ by squaring.
+Thus maximize
+\[
+ \Phi(S,R)=\frac{\tr M^r}{\tr S^p},\qquad M=S^{1/2}RS^{1/2}.
+\]
+The compression condition for some $P$ says exactly that the nonzero
+spectrum of $D$ is symmetric about zero, with multiplicities. One direction
+uses conjugation by $2P-I$, the other the normalized sums and differences
+of opposite unit eigenvectors, splitting the nullspace arbitrarily.
+
+\tagline{Rank and strict growth}
+A common left rotation makes the sum positive, say $T$. If $\ker T$ properly
+contains $\ker S$, take a unit $b\in\ker T\cap\operatorname{ran}S$ and
+a summand $A_j$ with $A_j b\ne0$. Take a unit $c$ with
+$b^*cc^* A_j b\ne0$, avoiding two proper subspaces. Apply the left
+unitaries $\exp(\pm i\theta cc^*)$ to that summand. Pinching to $b$ and
+$b^\perp$ contracts the norm by averaging with a reflection. In the line
+block the mean norm power gains a positive multiple of $|\theta|^p$ to
+leading order. In the other block the mean matrix changes by $O(\theta^2)$,
+so convexity and local Lipschitz continuity bound the mean loss by
+$O(\theta^2)$. This contradicts maximality.
+
+One projected summand has rank less than $\operatorname{rank}S$. Take a
+unit $b\in\operatorname{ran}T$ orthogonal to its range. Solve $T^{p-1}a=b$.
+Adjoin a null coordinate $e$ and extend the polar isometry of that summand
+to a unitary $U$ with $Ue=b$. Increase its modulus by $\epsilon vv^*$,
+$v=a+Ne$. If the old quotient power is $d$, the difference of numerator
+power and $d$ times denominator power now has right derivative
+$p(N-d\,a^*S^{p-1}a)$, since $b^*Ua=0$. The derivative follows by
+applying the $C^1$ trace rule to $|x|^p$ on the Hermitian dilation.
+Taking $N$ large proves strict growth. The chosen Gram pair restricts
+to the support of $S$, so $S$ is invertible. Then $T$ and $R$ are invertible
+since $\ker T=\ker S$ and $T^2=M$. In order three $d>1$.
+
+\newpage
+\heading{3\quad Equations in size three}
+Put $G=S^{1/2}M^{r-1}S^{1/2}$. The numerator gradients in $R,S$ are
+$rG,rS^{-1/2}M^rS^{-1/2}$, respectively. For the second, differentiate
+the trace power of $R^{1/2}SR^{1/2}$ and conjugate by the polar unitary of
+$S^{1/2}R^{1/2}$. Varying $D$ by conjugation and scaling gives $[D,G]=0$
+and $\tr DG=0$. Varying $S$ at fixed $D$ and multiplying the resulting
+gradient equation on the left by $S$ yields
+\[
+ 2dS^p=SG+GS+DG,\qquad [S^2,G]+[S,DG]=0.                       \tag{1}
+\]
+The second follows by commutation. All variations are interior by
+Section 2. Since $D=0$ would give $d=1$, scale and conjugate to obtain
+$D=\diag(1,-1,0)$ and $G=\diag(g,g,g_0)$.
+
+In indices $+,-,0$ the second identity gives $S_{+-}=0$, then
+$(S_{ii}+S_{00})(g_0-g)=gD_{ii}$ whenever $S_{i0}\ne0$. The signs
+exclude simultaneous coupling. If both entries vanish, deleting the common
+one-dimensional summand increases the quotient. If only the positive
+endpoint couples, on that block $M\ge S^2$ and $G\le S^\nu$ by order
+reversal of the power $r-1\in(-1,0)$. Equation (1) at the zero coordinate
+$e$ would imply $d\,e^*S^pe=g_0e^*Se\le(e^*Se)^p\le e^*S^pe$ by
+scalar Jensen. Thus only the negative endpoint couples. Removing a phase gives
+\[
+ S=[X]\oplus S_2,\qquad S_2=\begin{pmatrix}t-y&z\\z&y\end{pmatrix},
+ \quad z>0,\qquad R_2=S_2-\diag(1,0).
+\]
+
+Let $w=\det S_2$, $h^2=\det R_2/w$ with $h>0$. The eigenvalues of
+$M_2$ are $\ell^2,\ell^2u^2$, $0<u<1$, since equality would make $G_2$
+proportional to $S_2$. Interpolating $M_2^{r-1}=\alpha I+\beta M_2^{-1}$
+gives
+\[
+ \alpha=\ell^{p-2}\frac{1-u^p}{1-u^2},\qquad
+ \frac\beta\alpha=\ell^2u^2\frac{u^{p-2}-1}{1-u^p}.
+\]
+The off-diagonal of $\alpha S_2+\beta R_2^{-1}$ vanishes, so
+$\beta/\alpha=\det R_2$. Since $\ell^2u=hw$, we have $h=H(u)$,
+$y=(1-h^2)w$ and $G_2=\alpha\diag(t,t-1)$. In particular
+$\tau=g_0/g=(t-1)/t$. Equating $\tr M_2=t(t-1)-(1+h^2)w$ to
+$hw(u+1/u)$ gives $w=t^2\tau s$. Thus $g=\alpha t$ equals the left
+side of the second test identity, using
+$s=u^{2-p}(1-u^p)^2/(1-u^2)^2$.
+
+\newpage
+\heading{4\quad Sufficiency and exclusion of solution curves}
+For the ratio $v$ of the smaller eigenvalue of $S_2$ to the larger one,
+$v/(1+v)^2=w/t^2$. Interpolation at these eigenvalues gives
+\[
+ S_2^p=L\left(S_2-\frac wt(1-H(v))I\right).
+\]
+In (1), the off-diagonal yields $2dL=g(1+\tau)$ and the last diagonal
+gives $(1+\tau)(1-H(v))=1-h^2$ after cancelling $w/t$. The isolated
+coordinate gives $g=X^r(X+1)^{r-1}$ and $2d X^p=(2X+1)g$. This proves
+necessity of all three tests.
+
+Conversely take any accepted triple and $z=\sqrt{(t-y)y-w}$. We have
+$0<h<1$, so the lower diagonal $y$ and determinants $w,h^2w$ are
+positive. The traces and determinants recover the spectra just used, hence
+$G=\diag(g,g,\tau g)$. The first equation in (1) holds except possibly
+at the negative diagonal. Its discrepancy commutes with $S$ by the second
+equation, which follows from $t(\tau-1)=-1$. As $z>0$, that last possible
+entry also vanishes. Tracing gives $d\tr S^p=\tr SG=\tr RG=\tr M^r$.
+The projections onto $(1,1,0)/\sqrt2$ and its complement give real witnesses.
+
+\tagline{Each accepted triple is isolated}
+The test is definable in the o-minimal real exponential field
+(\href{https://smf.emath.fr/system/files/2017-08/smf_ast_326_131-142.pdf\#page=11}{Wilkie, Theorem 5.2}).
+If the set is infinite, differentiable cell decomposition gives a nonconstant
+$C^1$ arc. Equation (1) is stationarity for $S$ at fixed $D$, so $d$
+is constant along the arc by the chain rule. It fixes $X$, since
+$(1+q/2)(1+q)^{r-1}$ is strictly increasing in $q=1/X>0$ with derivative
+$(1+q)^{r-2}(\nu+rq)/2$. Thus $g$ is fixed as well.
+
+Write $g=A(u)F(\tau)$ where
+\[
+ A(u)=s^{\nu/2}h^{r-1},\qquad F(\tau)=\tau^{r-1}(1-\tau)^{-\nu}.
+\]
+$F$ decreases then increases, with sole minimum at $(2-p)/p$ and infinite
+endpoint limits. Also $A(0+)=1$ and $A'(u)>0$. Indeed for
+$b=-\log u$ and $f(x)=x/(e^{bx}-1)$, substitution gives
+\[
+ \frac{d\log A}{db}=\frac p2 f(p)-\nu f(2)-\frac{2-p}{2}f(2-p)<0 .
+\]
+The last two weights sum to $p/2$ and have weighted mean argument $p$.
+Strict convexity follows since $(z-2)e^z+z+2$ has positive second
+derivative $ze^z$ and vanishes along with its derivative at zero. This
+expression at $z=bx$ controls the sign of $f''(x)$.
+
+\newpage
+\heading{5\quad Analytic continuation and the five variables}
+If $u$ were constant on the arc, $F(\tau)$ would fix $\tau$ up to two
+choices and $v/(1+v)^2=s\tau$ would then fix $v$. Hence a subarc has
+$u$ ranging over an interval and $\tau$ confined to a single open monotone
+branch of $F$. On this branch $\tau(u)$ extends analytically down to
+every smaller positive $u$ since $g/A(u)$ increases as $u$ decreases.
+Its limiting value solves $F(\tau)=g$ and lies in $(0,1)$.
+
+Define $B(v/(1+v)^2)=1/(1-H(v))$. Putting $v=e^{-2b}$ gives
+\[
+ B(1/(4\cosh^2 b))=\tfrac12(1+\tanh b\coth(\nu b)).
+\]
+The two expressions are analytic in $b^2$ at zero, and the argument has
+derivative $-1/4$ there in that variable. For arguments above $1/4$
+put $b=i\theta$, $0<\theta<\pi/2$, replacing $\cosh b$ by $\cos\theta$
+and the product by $\tan\theta\cot(\nu\theta)$. This extends $B$
+analytically to all positive arguments. Also $B(0+)=1$. The identity
+\[
+ 1+\tau(u)=(1-H(u)^2)B(s(u)\tau(u))
+\]
+must persist to arbitrarily small positive $u$ by analytic continuation.
+Its right side tends to one whereas the left side has limit greater than
+one. This contradiction proves finiteness.
+
+\tagline{Equations on the positive orthant}
+Use the five variables $x=(u,h,v,a,X)$ with $a=\tau/(1-\tau)$, and put
+\[
+ U=u^\nu,\quad V=v^\nu,\quad K=\left(\frac{1+a}{1+v}\right)^\nu X^{-p},
+ \qquad M_0=v^{\nu/2}h^{r-1}\sqrt{\frac{1+a}{a}}\,
+       \left(\frac{1+a}{1+v}\right)^\nu X^{-r}(1+X)^{1-r}.
+\]
+The five residuals below must vanish.
+\begin{align*}
+ f_1&=h(1-uU)-U+u,\\
+ f_2&=(1+a)v(u+h)(1+uh)-au(1+v)^2,\\
+ f_3&=M_0-1,\\
+ f_4&=(1+2a)(1+v)(1-V)-(1+a)(1-h^2)(1-vV),\\
+ f_5&=(2X+1)(1+a)K(1-vV)-(1+2a)(1-v).
+\end{align*}
+Here $s=v/(\tau(1+v)^2)$ in $f_3$. The first two residuals recover $h$
+and $\tau$ uniquely in the test domain, and the rest are the three test
+identities after multiplication by nonzero factors. The inequalities are
+open. Every accepted triple therefore gives a distinct isolated common
+zero in the positive orthant, even if other zeros lie outside the test domain.
+
+\newpage
+\heading{6\quad Counting isolated solutions including singular ones}
+Put $\Psi=\sum_{j=1}^5 f_j^2$. Take disjoint closed balls around the
+accepted points, each contained in the positive orthant with no other
+zero inside or on its boundary. On the boundaries $\Psi$ has a strictly
+positive minimum. For all sufficiently small $b\in\mathbb R^5$,
+$\Psi-b\cdot x$ therefore attains a minimum inside each ball. By Sard's
+theorem we may take $b$ a regular value of $\nabla\Psi$. Consequently
+\[
+ B_i(x)(\partial_i\Psi-b_i)=0,\qquad
+ B_i(x)=\begin{cases} x_i&i=1,2,\\ x_i(1+x_i)&i=3,4,5,\end{cases}
+\]
+has at least one nonsingular solution per ball. The positive multipliers
+preserve nonsingularity. This step avoids a simplicity assumption on the
+original test.
+
+\tagline{A global Pfaffian chain}
+Choose $\epsilon>0$ less than every coordinate on the balls. Substitute
+$x_i=\epsilon+t_i^2$ on $\mathbb R^5$. Each of the above solutions in the
+balls gives $32$ distinct nonsingular lifts. Put
+\[
+ D=uhvaX(1+v)(1+a)(1+X).
+\]
+Use the ordered chain $D^{-1},U,V,M_0,K$. It is analytic on all of
+$\mathbb R^5$. The derivative of its first member is $-D^{-2}\partial D$
+of degree at most $17$ in the coordinates $t_i$ and that member.
+Each later derivative multiplies its own member by a linear combination
+of logarithmic derivatives of the eight factors of $D$. Each logarithmic
+derivative has form $D^{-1}$ times a polynomial of degree at most $15$.
+Thus the chain has order $5$ and differential degree at most $17$.
+
+Give $x_i$ weight two and each of $U,V,M_0,K$ weight one. The residual
+weights are at most $5,10,1,9,8$. Applying $B_i\partial_i$ adds at most
+zero for $i=1,2$ and two for $i=3,4,5$, by the log derivatives above
+in the original variables. Only $f_3,f_5$ depend on $X$. Hence after
+the substitution the five equation degrees are bounded by
+$\beta=(20,20,22,22,18)$ in $t$ and the chain members.
+
+\tagline{Zero bound}
+Khovanskii's bound for nondegenerate Pfaffian zeros, as stated in
+\href{https://arxiv.org/pdf/2310.01484\#page=12}{Grimm, Schlechter and van Vliet,
+equation (18)}, gives at most
+\[
+ 2^{5\cdot4/2}\left(\prod_i\beta_i\right)
+ \left(5\cdot17+\sum_i\beta_i-5+1\right)^5
+ =732\,374\,582\,377\,601\,433\,600
+\]
+lifts. Division by $32$ proves the theorem. The file \texttt{verify.py}
+checks the five equations, degree bookkeeping and arithmetic in SymPy.
+\end{document}

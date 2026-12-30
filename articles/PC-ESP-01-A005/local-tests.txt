@@ -1,0 +1,4 @@
+Residue 0 coefficients in ascending order 1 11/6 23/6 17/9
+Residue 1 coefficients in ascending order 10/9 3/2 7/2 17/9
+Residue 2 coefficients in ascending order 2/9 2 11/3 17/9
+Verified all 37 dilations, including zero.

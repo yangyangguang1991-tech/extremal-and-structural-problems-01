@@ -1,0 +1,3 @@
+dimension 3 average cap 9/2 lower margins 19/24500 8/1125
+dimension 4 average cap 11/2 lower margins 317/405000 5/297
+PASS

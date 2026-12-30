@@ -1,0 +1,1 @@
+Verified constants for the endpoint, curvature and mass estimates.

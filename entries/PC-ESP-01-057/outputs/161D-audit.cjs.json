@@ -1,0 +1,12 @@
+{
+  "program": "161D-audit.cjs",
+  "args": [],
+  "runtime": "v24.12.0",
+  "exit": 0,
+  "script_sha256": "90f0a189daad3a7a65130767939cb7fe8598c3c7d9b94393a65ca7a1d112e855",
+  "stdout_sha256": "49366a4afcd06ced7e2cadc8059c0f145fa7c7e1b24690f85641efd012132bef",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "comparison": "saved output",
+  "observation": "one run",
+  "seconds": 6.47
+}

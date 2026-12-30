@@ -1,0 +1,67 @@
+{
+  "id": "PC-ESP-01-A141",
+  "title": "Five divisors of symmetric ideal Prouhet-Tarry-Escott constants",
+  "type": "Research note",
+  "summary": "Complete finite-field enumerations exclude unit differences in the five symmetric cases proposed in Table 1 of Coppersmith and coauthors. Simple lifting gives the matching local valuation one.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Don Coppersmith, Michael J. Mossinghoff, Danny Scheinerman and Jeffrey M. VanderKam. Ideal solutions in the Prouhet-Tarry-Escott problem",
+      "url": "https://arxiv.org/pdf/2304.11254#page=7",
+      "identifier": "arXiv 2304.11254"
+    },
+    {
+      "name": "Michael J. Mossinghoff. Ideal solutions in the Prouhet-Tarry-Escott problem over the Eisenstein integers",
+      "url": "https://arxiv.org/pdf/2612.08505#page=4",
+      "identifier": "arXiv 2612.08505"
+    },
+    {
+      "name": "David Niedbala Giraudin. The 2-adic valuation of the constant for symmetric ideal Prouhet-Tarry-Escott solutions",
+      "url": "https://hexagonmath.org/pdf/2611.00057v1",
+      "identifier": "pdf/2611.00057v1"
+    },
+    {
+      "name": "David Niedbala Giraudin. The 2-adic valuation of the symmetric Prouhet-Tarry-Escott constant at sizes 13 and 15",
+      "url": "https://hexagonmath.org/pdf/2611.00571v1",
+      "identifier": "pdf/2611.00571v1"
+    },
+    {
+      "name": "Michael J. Mossinghoff. Ideal solutions in the Prouhet-Tarry-Escott problem over the Eisenstein integers",
+      "url": "https://arxiv.org/pdf/2612.08505#page=5",
+      "identifier": "arXiv 2612.08505"
+    },
+    {
+      "name": "Don Coppersmith, Michael J. Mossinghoff, Danny Scheinerman and Jeffrey M. VanderKam. Ideal solutions in the Prouhet-Tarry-Escott problem",
+      "url": "https://arxiv.org/pdf/2304.11254#page=10",
+      "identifier": "arXiv 2304.11254"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A141/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-032",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "Complete finite-field enumerations exclude unit differences in the five symmetric cases proposed in Table 1 of Coppersmith and coauthors. Simple lifting gives the matching local valuation one."
+    }
+  ],
+  "subjects": [
+    "Ideal solutions of equal power sums"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O002"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F002"
+  ],
+  "references_path": "articles/PC-ESP-01-A141/references.bib",
+  "proof": "articles/PC-ESP-01-A141/paper.md",
+  "pdf": "articles/PC-ESP-01-A141/article.pdf",
+  "tex": "articles/PC-ESP-01-A141/article.tex",
+  "code": "articles/PC-ESP-01-A141/code/README.md"
+}

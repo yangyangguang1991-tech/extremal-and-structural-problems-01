@@ -1,0 +1,58 @@
+{
+  "id": "PC-ESP-01-A373",
+  "title": "The exact quantum value of the five-setting Bell grid under deletion constraints",
+  "type": "Research article",
+  "summary": "The deletion-local quantum maximum is an explicitly isolated real algebraic number beginning 0.16466076499634155387. One behavior attains it in all three quantum models. The least pure-state Schmidt rank with fixed measurements and no external randomness is 24. The minimum mixed-state Schmidt number is 4.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "path": "articles/PC-ESP-01-A373/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-061",
+      "result": "Exact value and optimal strategies",
+      "location": "Theorem 1 and Sections 2 through 5",
+      "note": "The deletion-local quantum maximum is an explicitly isolated real algebraic number beginning 0.16466076499634155387. One behavior attains it in all three quantum models. The least pure-state Schmidt rank with fixed measurements and no external randomness is 24. The minimum mixed-state Schmidt number is 4."
+    }
+  ],
+  "code": "articles/PC-ESP-01-A373/code/README.md",
+  "references_path": "articles/PC-ESP-01-A373/references.bib",
+  "proof": "articles/PC-ESP-01-A373/paper.tex",
+  "pdf": "articles/PC-ESP-01-A373/article.pdf",
+  "tex": "articles/PC-ESP-01-A373/article.tex",
+  "subjects": [
+    "Nonlocality under measurement deletion"
+  ],
+  "disciplines": [
+    "Physics",
+    "Mathematics"
+  ],
+  "sources": [
+    {
+      "name": "Emmanuel Zambrini Cruzeiro and Nicolas Gisin. How many settings can a tight Bell inequality require?",
+      "url": "https://arxiv.org/abs/2611.37893v1",
+      "identifier": "arXiv 2611.37893"
+    },
+    {
+      "name": "Yang-Guang Yang and Chen Qian. Schmidt rank and the attainment of maximal Bell violations",
+      "url": "https://arxiv.org/html/2612.25533v1#S3",
+      "identifier": "arXiv 2612.25533"
+    },
+    {
+      "name": "S. Petkov. How Many Measurement Settings Can Quantum Nonlocality Require?",
+      "identifier": "Hexagon 2612.03323v1",
+      "url": "https://hexagonmath.org/pdf/2612.03323v1#page=17"
+    },
+    {
+      "name": "Miguel Navascues, Stefano Pironio and Antonio Acin. A convergent hierarchy of semidefinite programs characterizing the set of quantum correlations",
+      "url": "https://arxiv.org/abs/0803.4290",
+      "identifier": "arXiv 0803.4290"
+    }
+  ],
+  "object_ids": [
+    "PC-ESP-01-O033"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F033"
+  ]
+}

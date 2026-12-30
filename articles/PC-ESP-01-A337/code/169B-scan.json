@@ -1,0 +1,5748 @@
+{
+  "totals": {
+    "no23": 51879546,
+    "withCycle": 110674,
+    "cycles": 12770,
+    "leaves": 635,
+    "deadPrefixes": 19609376
+  },
+  "potentials": [],
+  "res": [
+    {
+      "q": 29,
+      "no23": 1,
+      "withCycle": 4,
+      "cycles": 4,
+      "leaves": 0,
+      "deadPrefixes": 4
+    },
+    {
+      "q": 31,
+      "no23": 1,
+      "withCycle": 5,
+      "cycles": 5,
+      "leaves": 0,
+      "deadPrefixes": 5
+    },
+    {
+      "q": 37,
+      "no23": 74,
+      "withCycle": 83,
+      "cycles": 3,
+      "leaves": 0,
+      "deadPrefixes": 77
+    },
+    {
+      "q": 41,
+      "no23": 479,
+      "withCycle": 130,
+      "cycles": 8,
+      "leaves": 0,
+      "deadPrefixes": 298
+    },
+    {
+      "q": 43,
+      "no23": 952,
+      "withCycle": 56,
+      "cycles": 5,
+      "leaves": 0,
+      "deadPrefixes": 499
+    },
+    {
+      "q": 47,
+      "no23": 3876,
+      "withCycle": 57,
+      "cycles": 10,
+      "leaves": 0,
+      "deadPrefixes": 2167
+    },
+    {
+      "q": 49,
+      "no23": 1273,
+      "withCycle": 64,
+      "cycles": 9,
+      "leaves": 1,
+      "deadPrefixes": 645
+    },
+    {
+      "q": 51,
+      "no23": 27,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 7
+    },
+    {
+      "q": 53,
+      "no23": 20571,
+      "withCycle": 1264,
+      "cycles": 5,
+      "leaves": 3,
+      "deadPrefixes": 13684
+    },
+    {
+      "q": 55,
+      "no23": 631,
+      "withCycle": 230,
+      "cycles": 3,
+      "leaves": 0,
+      "deadPrefixes": 418
+    },
+    {
+      "q": 57,
+      "no23": 247,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 94
+    },
+    {
+      "q": 58,
+      "no23": 1,
+      "withCycle": 1,
+      "cycles": 1,
+      "leaves": 1,
+      "deadPrefixes": 1
+    },
+    {
+      "q": 59,
+      "no23": 61611,
+      "withCycle": 39,
+      "cycles": 7,
+      "leaves": 0,
+      "deadPrefixes": 42096
+    },
+    {
+      "q": 61,
+      "no23": 73794,
+      "withCycle": 778,
+      "cycles": 58,
+      "leaves": 36,
+      "deadPrefixes": 51571
+    },
+    {
+      "q": 62,
+      "no23": 8,
+      "withCycle": 1,
+      "cycles": 1,
+      "leaves": 1,
+      "deadPrefixes": 1
+    },
+    {
+      "q": 63,
+      "no23": 234,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 93
+    },
+    {
+      "q": 64,
+      "no23": 28,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 7
+    },
+    {
+      "q": 65,
+      "no23": 5598,
+      "withCycle": 144,
+      "cycles": 14,
+      "leaves": 0,
+      "deadPrefixes": 3239
+    },
+    {
+      "q": 67,
+      "no23": 88027,
+      "withCycle": 63,
+      "cycles": 43,
+      "leaves": 0,
+      "deadPrefixes": 61786
+    },
+    {
+      "q": 68,
+      "no23": 25,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 6
+    },
+    {
+      "q": 69,
+      "no23": 2278,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 1263
+    },
+    {
+      "q": 71,
+      "no23": 137891,
+      "withCycle": 1956,
+      "cycles": 6,
+      "leaves": 4,
+      "deadPrefixes": 102124
+    },
+    {
+      "q": 73,
+      "no23": 118235,
+      "withCycle": 2699,
+      "cycles": 3,
+      "leaves": 0,
+      "deadPrefixes": 86812
+    },
+    {
+      "q": 74,
+      "no23": 74,
+      "withCycle": 1,
+      "cycles": 1,
+      "leaves": 0,
+      "deadPrefixes": 26
+    },
+    {
+      "q": 75,
+      "no23": 183,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 80
+    },
+    {
+      "q": 76,
+      "no23": 58,
+      "withCycle": 1,
+      "cycles": 1,
+      "leaves": 0,
+      "deadPrefixes": 22
+    },
+    {
+      "q": 77,
+      "no23": 16871,
+      "withCycle": 47,
+      "cycles": 47,
+      "leaves": 1,
+      "deadPrefixes": 10720
+    },
+    {
+      "q": 79,
+      "no23": 143137,
+      "withCycle": 328,
+      "cycles": 328,
+      "leaves": 309,
+      "deadPrefixes": 100755
+    },
+    {
+      "q": 80,
+      "no23": 1,
+      "withCycle": 13,
+      "cycles": 1,
+      "leaves": 0,
+      "deadPrefixes": 3
+    },
+    {
+      "q": 81,
+      "no23": 3994,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 2256
+    },
+    {
+      "q": 82,
+      "no23": 84,
+      "withCycle": 67,
+      "cycles": 1,
+      "leaves": 0,
+      "deadPrefixes": 62
+    },
+    {
+      "q": 83,
+      "no23": 145433,
+      "withCycle": 135,
+      "cycles": 135,
+      "leaves": 110,
+      "deadPrefixes": 101480
+    },
+    {
+      "q": 85,
+      "no23": 16022,
+      "withCycle": 72,
+      "cycles": 72,
+      "leaves": 7,
+      "deadPrefixes": 9976
+    },
+    {
+      "q": 86,
+      "no23": 87,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 37
+    },
+    {
+      "q": 87,
+      "no23": 3698,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 2043
+    },
+    {
+      "q": 88,
+      "no23": 47,
+      "withCycle": 1,
+      "cycles": 1,
+      "leaves": 0,
+      "deadPrefixes": 14
+    },
+    {
+      "q": 89,
+      "no23": 205418,
+      "withCycle": 149,
+      "cycles": 149,
+      "leaves": 7,
+      "deadPrefixes": 143770
+    },
+    {
+      "q": 91,
+      "no23": 34668,
+      "withCycle": 526,
+      "cycles": 142,
+      "leaves": 120,
+      "deadPrefixes": 22770
+    },
+    {
+      "q": 92,
+      "no23": 88,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 26
+    },
+    {
+      "q": 93,
+      "no23": 3400,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 1865
+    },
+    {
+      "q": 94,
+      "no23": 75,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 24
+    },
+    {
+      "q": 95,
+      "no23": 19826,
+      "withCycle": 255,
+      "cycles": 40,
+      "leaves": 0,
+      "deadPrefixes": 12467
+    },
+    {
+      "q": 96,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 97,
+      "no23": 244311,
+      "withCycle": 794,
+      "cycles": 20,
+      "leaves": 0,
+      "deadPrefixes": 172860
+    },
+    {
+      "q": 98,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 99,
+      "no23": 1640,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 880
+    },
+    {
+      "q": 100,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 101,
+      "no23": 259688,
+      "withCycle": 33,
+      "cycles": 33,
+      "leaves": 5,
+      "deadPrefixes": 180566
+    },
+    {
+      "q": 102,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 103,
+      "no23": 255043,
+      "withCycle": 68,
+      "cycles": 68,
+      "leaves": 0,
+      "deadPrefixes": 173216
+    },
+    {
+      "q": 104,
+      "no23": 37,
+      "withCycle": 19,
+      "cycles": 1,
+      "leaves": 0,
+      "deadPrefixes": 18
+    },
+    {
+      "q": 105,
+      "no23": 16,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 4
+    },
+    {
+      "q": 106,
+      "no23": 68,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 19
+    },
+    {
+      "q": 107,
+      "no23": 249102,
+      "withCycle": 4713,
+      "cycles": 2,
+      "leaves": 0,
+      "deadPrefixes": 174169
+    },
+    {
+      "q": 108,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 109,
+      "no23": 297993,
+      "withCycle": 5938,
+      "cycles": 2,
+      "leaves": 0,
+      "deadPrefixes": 208102
+    },
+    {
+      "q": 110,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 111,
+      "no23": 3775,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 2063
+    },
+    {
+      "q": 112,
+      "no23": 1,
+      "withCycle": 1,
+      "cycles": 1,
+      "leaves": 0,
+      "deadPrefixes": 1
+    },
+    {
+      "q": 113,
+      "no23": 362650,
+      "withCycle": 98,
+      "cycles": 98,
+      "leaves": 0,
+      "deadPrefixes": 247376
+    },
+    {
+      "q": 114,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 115,
+      "no23": 28569,
+      "withCycle": 132,
+      "cycles": 132,
+      "leaves": 0,
+      "deadPrefixes": 17049
+    },
+    {
+      "q": 116,
+      "no23": 114,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 40
+    },
+    {
+      "q": 117,
+      "no23": 3834,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 2120
+    },
+    {
+      "q": 118,
+      "no23": 67,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 18
+    },
+    {
+      "q": 119,
+      "no23": 78775,
+      "withCycle": 95,
+      "cycles": 83,
+      "leaves": 9,
+      "deadPrefixes": 51442
+    },
+    {
+      "q": 120,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 121,
+      "no23": 212805,
+      "withCycle": 3367,
+      "cycles": 27,
+      "leaves": 1,
+      "deadPrefixes": 144640
+    },
+    {
+      "q": 122,
+      "no23": 58,
+      "withCycle": 42,
+      "cycles": 1,
+      "leaves": 0,
+      "deadPrefixes": 28
+    },
+    {
+      "q": 123,
+      "no23": 3501,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 1911
+    },
+    {
+      "q": 124,
+      "no23": 53,
+      "withCycle": 1,
+      "cycles": 1,
+      "leaves": 1,
+      "deadPrefixes": 14
+    },
+    {
+      "q": 125,
+      "no23": 40900,
+      "withCycle": 222,
+      "cycles": 212,
+      "leaves": 0,
+      "deadPrefixes": 25607
+    },
+    {
+      "q": 126,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 127,
+      "no23": 418870,
+      "withCycle": 334,
+      "cycles": 334,
+      "leaves": 17,
+      "deadPrefixes": 278504
+    },
+    {
+      "q": 128,
+      "no23": 70,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 15
+    },
+    {
+      "q": 129,
+      "no23": 4235,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 2265
+    },
+    {
+      "q": 130,
+      "no23": 1,
+      "withCycle": 1,
+      "cycles": 1,
+      "leaves": 0,
+      "deadPrefixes": 1
+    },
+    {
+      "q": 131,
+      "no23": 413778,
+      "withCycle": 5,
+      "cycles": 5,
+      "leaves": 0,
+      "deadPrefixes": 272219
+    },
+    {
+      "q": 132,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 133,
+      "no23": 87904,
+      "withCycle": 11,
+      "cycles": 11,
+      "leaves": 0,
+      "deadPrefixes": 54659
+    },
+    {
+      "q": 134,
+      "no23": 73,
+      "withCycle": 1,
+      "cycles": 1,
+      "leaves": 0,
+      "deadPrefixes": 13
+    },
+    {
+      "q": 135,
+      "no23": 171,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 62
+    },
+    {
+      "q": 136,
+      "no23": 17,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 2
+    },
+    {
+      "q": 137,
+      "no23": 428671,
+      "withCycle": 217,
+      "cycles": 217,
+      "leaves": 0,
+      "deadPrefixes": 275243
+    },
+    {
+      "q": 138,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 139,
+      "no23": 460461,
+      "withCycle": 483,
+      "cycles": 3,
+      "leaves": 0,
+      "deadPrefixes": 305710
+    },
+    {
+      "q": 140,
+      "no23": 1,
+      "withCycle": 1,
+      "cycles": 1,
+      "leaves": 0,
+      "deadPrefixes": 1
+    },
+    {
+      "q": 141,
+      "no23": 4993,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 2731
+    },
+    {
+      "q": 142,
+      "no23": 52,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 5
+    },
+    {
+      "q": 143,
+      "no23": 168133,
+      "withCycle": 2522,
+      "cycles": 4,
+      "leaves": 0,
+      "deadPrefixes": 106439
+    },
+    {
+      "q": 144,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 145,
+      "no23": 30773,
+      "withCycle": 1299,
+      "cycles": 9,
+      "leaves": 1,
+      "deadPrefixes": 17688
+    },
+    {
+      "q": 146,
+      "no23": 37,
+      "withCycle": 22,
+      "cycles": 1,
+      "leaves": 0,
+      "deadPrefixes": 9
+    },
+    {
+      "q": 147,
+      "no23": 452,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 162
+    },
+    {
+      "q": 148,
+      "no23": 34,
+      "withCycle": 1,
+      "cycles": 1,
+      "leaves": 0,
+      "deadPrefixes": 5
+    },
+    {
+      "q": 149,
+      "no23": 402060,
+      "withCycle": 143,
+      "cycles": 143,
+      "leaves": 0,
+      "deadPrefixes": 251705
+    },
+    {
+      "q": 150,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 151,
+      "no23": 491836,
+      "withCycle": 42,
+      "cycles": 42,
+      "leaves": 0,
+      "deadPrefixes": 306719
+    },
+    {
+      "q": 152,
+      "no23": 18,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 1
+    },
+    {
+      "q": 153,
+      "no23": 4109,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 1898
+    },
+    {
+      "q": 154,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 155,
+      "no23": 51195,
+      "withCycle": 80,
+      "cycles": 80,
+      "leaves": 0,
+      "deadPrefixes": 29216
+    },
+    {
+      "q": 156,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 157,
+      "no23": 468614,
+      "withCycle": 56,
+      "cycles": 10,
+      "leaves": 0,
+      "deadPrefixes": 290304
+    },
+    {
+      "q": 158,
+      "no23": 41,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 1
+    },
+    {
+      "q": 159,
+      "no23": 4076,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 2046
+    },
+    {
+      "q": 160,
+      "no23": 1,
+      "withCycle": 2,
+      "cycles": 1,
+      "leaves": 0,
+      "deadPrefixes": 1
+    },
+    {
+      "q": 161,
+      "no23": 117700,
+      "withCycle": 2368,
+      "cycles": 1,
+      "leaves": 0,
+      "deadPrefixes": 69301
+    },
+    {
+      "q": 162,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 163,
+      "no23": 418909,
+      "withCycle": 4422,
+      "cycles": 1,
+      "leaves": 0,
+      "deadPrefixes": 251217
+    },
+    {
+      "q": 164,
+      "no23": 27,
+      "withCycle": 4,
+      "cycles": 1,
+      "leaves": 0,
+      "deadPrefixes": 4
+    },
+    {
+      "q": 165,
+      "no23": 45,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 8
+    },
+    {
+      "q": 166,
+      "no23": 33,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 2
+    },
+    {
+      "q": 167,
+      "no23": 519809,
+      "withCycle": 143,
+      "cycles": 143,
+      "leaves": 0,
+      "deadPrefixes": 312852
+    },
+    {
+      "q": 168,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 169,
+      "no23": 461663,
+      "withCycle": 32,
+      "cycles": 14,
+      "leaves": 0,
+      "deadPrefixes": 280872
+    },
+    {
+      "q": 170,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 171,
+      "no23": 4489,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 1943
+    },
+    {
+      "q": 172,
+      "no23": 31,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 173,
+      "no23": 453179,
+      "withCycle": 162,
+      "cycles": 7,
+      "leaves": 0,
+      "deadPrefixes": 265715
+    },
+    {
+      "q": 174,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 175,
+      "no23": 6101,
+      "withCycle": 41,
+      "cycles": 20,
+      "leaves": 0,
+      "deadPrefixes": 3045
+    },
+    {
+      "q": 176,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 177,
+      "no23": 5026,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 2350
+    },
+    {
+      "q": 178,
+      "no23": 17,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 179,
+      "no23": 476369,
+      "withCycle": 1,
+      "cycles": 1,
+      "leaves": 0,
+      "deadPrefixes": 277478
+    },
+    {
+      "q": 180,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 181,
+      "no23": 571619,
+      "withCycle": 59,
+      "cycles": 36,
+      "leaves": 0,
+      "deadPrefixes": 335147
+    },
+    {
+      "q": 182,
+      "no23": 1,
+      "withCycle": 5,
+      "cycles": 1,
+      "leaves": 0,
+      "deadPrefixes": 1
+    },
+    {
+      "q": 183,
+      "no23": 4190,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 1703
+    },
+    {
+      "q": 184,
+      "no23": 16,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 185,
+      "no23": 37635,
+      "withCycle": 225,
+      "cycles": 10,
+      "leaves": 0,
+      "deadPrefixes": 19096
+    },
+    {
+      "q": 186,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 187,
+      "no23": 313937,
+      "withCycle": 132,
+      "cycles": 132,
+      "leaves": 0,
+      "deadPrefixes": 178482
+    },
+    {
+      "q": 188,
+      "no23": 21,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 189,
+      "no23": 476,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 182
+    },
+    {
+      "q": 190,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 191,
+      "no23": 609389,
+      "withCycle": 322,
+      "cycles": 1,
+      "leaves": 0,
+      "deadPrefixes": 356258
+    },
+    {
+      "q": 192,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 193,
+      "no23": 513417,
+      "withCycle": 672,
+      "cycles": 292,
+      "leaves": 0,
+      "deadPrefixes": 282213
+    },
+    {
+      "q": 194,
+      "no23": 19,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 195,
+      "no23": 46,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 5
+    },
+    {
+      "q": 196,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 197,
+      "no23": 547148,
+      "withCycle": 246,
+      "cycles": 246,
+      "leaves": 0,
+      "deadPrefixes": 300895
+    },
+    {
+      "q": 198,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 199,
+      "no23": 520033,
+      "withCycle": 1,
+      "cycles": 1,
+      "leaves": 1,
+      "deadPrefixes": 279724
+    },
+    {
+      "q": 200,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 201,
+      "no23": 3157,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 1152
+    },
+    {
+      "q": 202,
+      "no23": 24,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 203,
+      "no23": 131763,
+      "withCycle": 246,
+      "cycles": 246,
+      "leaves": 0,
+      "deadPrefixes": 70555
+    },
+    {
+      "q": 204,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 205,
+      "no23": 40713,
+      "withCycle": 29,
+      "cycles": 1,
+      "leaves": 0,
+      "deadPrefixes": 18085
+    },
+    {
+      "q": 206,
+      "no23": 20,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 207,
+      "no23": 4647,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 1805
+    },
+    {
+      "q": 208,
+      "no23": 1,
+      "withCycle": 1,
+      "cycles": 1,
+      "leaves": 0,
+      "deadPrefixes": 1
+    },
+    {
+      "q": 209,
+      "no23": 375442,
+      "withCycle": 201,
+      "cycles": 201,
+      "leaves": 0,
+      "deadPrefixes": 203037
+    },
+    {
+      "q": 210,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 211,
+      "no23": 544414,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 292578
+    },
+    {
+      "q": 212,
+      "no23": 16,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 213,
+      "no23": 3266,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 1019
+    },
+    {
+      "q": 214,
+      "no23": 17,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 215,
+      "no23": 29359,
+      "withCycle": 2541,
+      "cycles": 4,
+      "leaves": 0,
+      "deadPrefixes": 15165
+    },
+    {
+      "q": 216,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 217,
+      "no23": 150596,
+      "withCycle": 4319,
+      "cycles": 5,
+      "leaves": 0,
+      "deadPrefixes": 84162
+    },
+    {
+      "q": 218,
+      "no23": 17,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 219,
+      "no23": 3389,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 862
+    },
+    {
+      "q": 220,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 221,
+      "no23": 442356,
+      "withCycle": 43,
+      "cycles": 43,
+      "leaves": 0,
+      "deadPrefixes": 239248
+    },
+    {
+      "q": 222,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 223,
+      "no23": 504032,
+      "withCycle": 15,
+      "cycles": 15,
+      "leaves": 0,
+      "deadPrefixes": 259642
+    },
+    {
+      "q": 224,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 225,
+      "no23": 84,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 18
+    },
+    {
+      "q": 226,
+      "no23": 12,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 227,
+      "no23": 537469,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 267081
+    },
+    {
+      "q": 228,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 229,
+      "no23": 579800,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 293155
+    },
+    {
+      "q": 230,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 231,
+      "no23": 220,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 38
+    },
+    {
+      "q": 232,
+      "no23": 13,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 233,
+      "no23": 568742,
+      "withCycle": 43,
+      "cycles": 43,
+      "leaves": 0,
+      "deadPrefixes": 276411
+    },
+    {
+      "q": 234,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 235,
+      "no23": 36099,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 14302
+    },
+    {
+      "q": 236,
+      "no23": 15,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 237,
+      "no23": 2601,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 537
+    },
+    {
+      "q": 238,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 239,
+      "no23": 528331,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 255441
+    },
+    {
+      "q": 240,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 241,
+      "no23": 464518,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 222675
+    },
+    {
+      "q": 242,
+      "no23": 1,
+      "withCycle": 11,
+      "cycles": 1,
+      "leaves": 0,
+      "deadPrefixes": 2
+    },
+    {
+      "q": 243,
+      "no23": 2858,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 679
+    },
+    {
+      "q": 244,
+      "no23": 17,
+      "withCycle": 16,
+      "cycles": 1,
+      "leaves": 0,
+      "deadPrefixes": 2
+    },
+    {
+      "q": 245,
+      "no23": 6074,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 2494
+    },
+    {
+      "q": 246,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 247,
+      "no23": 394574,
+      "withCycle": 109,
+      "cycles": 61,
+      "leaves": 0,
+      "deadPrefixes": 199953
+    },
+    {
+      "q": 248,
+      "no23": 17,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 249,
+      "no23": 2560,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 559
+    },
+    {
+      "q": 250,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 251,
+      "no23": 554128,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 255934
+    },
+    {
+      "q": 252,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 253,
+      "no23": 366353,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 175769
+    },
+    {
+      "q": 254,
+      "no23": 14,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 255,
+      "no23": 37,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 4
+    },
+    {
+      "q": 256,
+      "no23": 13,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 257,
+      "no23": 426358,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 194737
+    },
+    {
+      "q": 258,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 259,
+      "no23": 135197,
+      "withCycle": 566,
+      "cycles": 27,
+      "leaves": 0,
+      "deadPrefixes": 60596
+    },
+    {
+      "q": 260,
+      "no23": 1,
+      "withCycle": 1,
+      "cycles": 1,
+      "leaves": 0,
+      "deadPrefixes": 1
+    },
+    {
+      "q": 261,
+      "no23": 2740,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 485
+    },
+    {
+      "q": 262,
+      "no23": 13,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 263,
+      "no23": 565645,
+      "withCycle": 91,
+      "cycles": 91,
+      "leaves": 0,
+      "deadPrefixes": 253843
+    },
+    {
+      "q": 264,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 265,
+      "no23": 37749,
+      "withCycle": 264,
+      "cycles": 77,
+      "leaves": 0,
+      "deadPrefixes": 13682
+    },
+    {
+      "q": 266,
+      "no23": 1,
+      "withCycle": 2,
+      "cycles": 1,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 267,
+      "no23": 2281,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 568
+    },
+    {
+      "q": 268,
+      "no23": 9,
+      "withCycle": 1,
+      "cycles": 1,
+      "leaves": 0,
+      "deadPrefixes": 1
+    },
+    {
+      "q": 269,
+      "no23": 495972,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 220768
+    },
+    {
+      "q": 270,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 271,
+      "no23": 481319,
+      "withCycle": 6,
+      "cycles": 6,
+      "leaves": 0,
+      "deadPrefixes": 217193
+    },
+    {
+      "q": 272,
+      "no23": 5,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 273,
+      "no23": 257,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 54
+    },
+    {
+      "q": 274,
+      "no23": 12,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 275,
+      "no23": 19151,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 8138
+    },
+    {
+      "q": 276,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 277,
+      "no23": 445863,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 196210
+    },
+    {
+      "q": 278,
+      "no23": 11,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 279,
+      "no23": 2282,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 443
+    },
+    {
+      "q": 280,
+      "no23": 1,
+      "withCycle": 1,
+      "cycles": 1,
+      "leaves": 0,
+      "deadPrefixes": 1
+    },
+    {
+      "q": 281,
+      "no23": 477367,
+      "withCycle": 7,
+      "cycles": 7,
+      "leaves": 0,
+      "deadPrefixes": 201733
+    },
+    {
+      "q": 282,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 283,
+      "no23": 463572,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 200775
+    },
+    {
+      "q": 284,
+      "no23": 13,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 285,
+      "no23": 46,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 4
+    },
+    {
+      "q": 286,
+      "no23": 1,
+      "withCycle": 1,
+      "cycles": 1,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 287,
+      "no23": 133122,
+      "withCycle": 1385,
+      "cycles": 3,
+      "leaves": 0,
+      "deadPrefixes": 54455
+    },
+    {
+      "q": 288,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 289,
+      "no23": 520428,
+      "withCycle": 1874,
+      "cycles": 3,
+      "leaves": 0,
+      "deadPrefixes": 237758
+    },
+    {
+      "q": 290,
+      "no23": 1,
+      "withCycle": 1,
+      "cycles": 1,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 291,
+      "no23": 2144,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 401
+    },
+    {
+      "q": 292,
+      "no23": 14,
+      "withCycle": 1,
+      "cycles": 1,
+      "leaves": 0,
+      "deadPrefixes": 1
+    },
+    {
+      "q": 293,
+      "no23": 462156,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 188312
+    },
+    {
+      "q": 294,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 295,
+      "no23": 28570,
+      "withCycle": 1,
+      "cycles": 1,
+      "leaves": 0,
+      "deadPrefixes": 10411
+    },
+    {
+      "q": 296,
+      "no23": 9,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 297,
+      "no23": 1100,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 266
+    },
+    {
+      "q": 298,
+      "no23": 8,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 299,
+      "no23": 362180,
+      "withCycle": 246,
+      "cycles": 14,
+      "leaves": 0,
+      "deadPrefixes": 155351
+    },
+    {
+      "q": 300,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 301,
+      "no23": 99964,
+      "withCycle": 80,
+      "cycles": 80,
+      "leaves": 0,
+      "deadPrefixes": 39553
+    },
+    {
+      "q": 302,
+      "no23": 8,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 303,
+      "no23": 2766,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 656
+    },
+    {
+      "q": 304,
+      "no23": 6,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 305,
+      "no23": 31786,
+      "withCycle": 29,
+      "cycles": 22,
+      "leaves": 0,
+      "deadPrefixes": 10927
+    },
+    {
+      "q": 306,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 307,
+      "no23": 489518,
+      "withCycle": 320,
+      "cycles": 11,
+      "leaves": 0,
+      "deadPrefixes": 190826
+    },
+    {
+      "q": 308,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 309,
+      "no23": 2473,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 487
+    },
+    {
+      "q": 310,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 311,
+      "no23": 569641,
+      "withCycle": 80,
+      "cycles": 26,
+      "leaves": 0,
+      "deadPrefixes": 225455
+    },
+    {
+      "q": 312,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 313,
+      "no23": 450857,
+      "withCycle": 73,
+      "cycles": 73,
+      "leaves": 0,
+      "deadPrefixes": 175841
+    },
+    {
+      "q": 314,
+      "no23": 11,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 315,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 316,
+      "no23": 11,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 317,
+      "no23": 373168,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 129182
+    },
+    {
+      "q": 318,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 319,
+      "no23": 293545,
+      "withCycle": 43,
+      "cycles": 43,
+      "leaves": 0,
+      "deadPrefixes": 111374
+    },
+    {
+      "q": 320,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 321,
+      "no23": 2350,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 538
+    },
+    {
+      "q": 322,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 323,
+      "no23": 374241,
+      "withCycle": 5394,
+      "cycles": 3,
+      "leaves": 0,
+      "deadPrefixes": 140134
+    },
+    {
+      "q": 324,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 325,
+      "no23": 21121,
+      "withCycle": 1434,
+      "cycles": 3,
+      "leaves": 0,
+      "deadPrefixes": 8880
+    },
+    {
+      "q": 326,
+      "no23": 9,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 327,
+      "no23": 2299,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 534
+    },
+    {
+      "q": 328,
+      "no23": 8,
+      "withCycle": 7,
+      "cycles": 1,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 329,
+      "no23": 121852,
+      "withCycle": 5,
+      "cycles": 5,
+      "leaves": 0,
+      "deadPrefixes": 38942
+    },
+    {
+      "q": 330,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 331,
+      "no23": 425122,
+      "withCycle": 91,
+      "cycles": 91,
+      "leaves": 0,
+      "deadPrefixes": 147552
+    },
+    {
+      "q": 332,
+      "no23": 8,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 333,
+      "no23": 2283,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 494
+    },
+    {
+      "q": 334,
+      "no23": 8,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 335,
+      "no23": 30956,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 10458
+    },
+    {
+      "q": 336,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 337,
+      "no23": 467169,
+      "withCycle": 99,
+      "cycles": 99,
+      "leaves": 0,
+      "deadPrefixes": 168300
+    },
+    {
+      "q": 338,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 339,
+      "no23": 2041,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 318
+    },
+    {
+      "q": 340,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 341,
+      "no23": 333047,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 117745
+    },
+    {
+      "q": 342,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 343,
+      "no23": 96117,
+      "withCycle": 250,
+      "cycles": 10,
+      "leaves": 0,
+      "deadPrefixes": 31992
+    },
+    {
+      "q": 344,
+      "no23": 11,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 345,
+      "no23": 46,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 3
+    },
+    {
+      "q": 346,
+      "no23": 10,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 347,
+      "no23": 413841,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 136888
+    },
+    {
+      "q": 348,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 349,
+      "no23": 414797,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 129083
+    },
+    {
+      "q": 350,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 351,
+      "no23": 1672,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 411
+    },
+    {
+      "q": 352,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 353,
+      "no23": 377429,
+      "withCycle": 1,
+      "cycles": 1,
+      "leaves": 0,
+      "deadPrefixes": 120681
+    },
+    {
+      "q": 354,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 355,
+      "no23": 22524,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 6623
+    },
+    {
+      "q": 356,
+      "no23": 9,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 357,
+      "no23": 208,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 15
+    },
+    {
+      "q": 358,
+      "no23": 9,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 359,
+      "no23": 391479,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 135279
+    },
+    {
+      "q": 360,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 361,
+      "no23": 410210,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 141818
+    },
+    {
+      "q": 362,
+      "no23": 9,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 363,
+      "no23": 1037,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 209
+    },
+    {
+      "q": 364,
+      "no23": 1,
+      "withCycle": 3,
+      "cycles": 1,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 365,
+      "no23": 22840,
+      "withCycle": 508,
+      "cycles": 8,
+      "leaves": 0,
+      "deadPrefixes": 6898
+    },
+    {
+      "q": 366,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 367,
+      "no23": 420102,
+      "withCycle": 55,
+      "cycles": 55,
+      "leaves": 0,
+      "deadPrefixes": 124308
+    },
+    {
+      "q": 368,
+      "no23": 6,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 369,
+      "no23": 2086,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 346
+    },
+    {
+      "q": 370,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 371,
+      "no23": 105646,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 29920
+    },
+    {
+      "q": 372,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 373,
+      "no23": 390852,
+      "withCycle": 429,
+      "cycles": 429,
+      "leaves": 0,
+      "deadPrefixes": 118380
+    },
+    {
+      "q": 374,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 375,
+      "no23": 47,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 2
+    },
+    {
+      "q": 376,
+      "no23": 12,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 377,
+      "no23": 347510,
+      "withCycle": 43,
+      "cycles": 43,
+      "leaves": 0,
+      "deadPrefixes": 111552
+    },
+    {
+      "q": 378,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 379,
+      "no23": 370134,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 103344
+    },
+    {
+      "q": 380,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 381,
+      "no23": 1669,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 177
+    },
+    {
+      "q": 382,
+      "no23": 11,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 383,
+      "no23": 385373,
+      "withCycle": 261,
+      "cycles": 1,
+      "leaves": 0,
+      "deadPrefixes": 114901
+    },
+    {
+      "q": 384,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 385,
+      "no23": 1183,
+      "withCycle": 103,
+      "cycles": 20,
+      "leaves": 0,
+      "deadPrefixes": 297
+    },
+    {
+      "q": 386,
+      "no23": 9,
+      "withCycle": 5,
+      "cycles": 1,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 387,
+      "no23": 1424,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 75
+    },
+    {
+      "q": 388,
+      "no23": 10,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 389,
+      "no23": 382974,
+      "withCycle": 755,
+      "cycles": 7,
+      "leaves": 0,
+      "deadPrefixes": 99945
+    },
+    {
+      "q": 390,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 391,
+      "no23": 423971,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 120002
+    },
+    {
+      "q": 392,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 393,
+      "no23": 1682,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 223
+    },
+    {
+      "q": 394,
+      "no23": 10,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 395,
+      "no23": 24531,
+      "withCycle": 19,
+      "cycles": 19,
+      "leaves": 0,
+      "deadPrefixes": 6440
+    },
+    {
+      "q": 396,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 397,
+      "no23": 332108,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 93048
+    },
+    {
+      "q": 398,
+      "no23": 10,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 399,
+      "no23": 246,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 18
+    },
+    {
+      "q": 400,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 401,
+      "no23": 316782,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 82222
+    },
+    {
+      "q": 402,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 403,
+      "no23": 259053,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 74388
+    },
+    {
+      "q": 404,
+      "no23": 12,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 405,
+      "no23": 51,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 3
+    },
+    {
+      "q": 406,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 407,
+      "no23": 281881,
+      "withCycle": 6,
+      "cycles": 6,
+      "leaves": 0,
+      "deadPrefixes": 77500
+    },
+    {
+      "q": 408,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 409,
+      "no23": 366658,
+      "withCycle": 19,
+      "cycles": 19,
+      "leaves": 0,
+      "deadPrefixes": 95874
+    },
+    {
+      "q": 410,
+      "no23": 1,
+      "withCycle": 2,
+      "cycles": 1,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 411,
+      "no23": 1508,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 160
+    },
+    {
+      "q": 412,
+      "no23": 11,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 413,
+      "no23": 92525,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 23899
+    },
+    {
+      "q": 414,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 415,
+      "no23": 24661,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 6240
+    },
+    {
+      "q": 416,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 417,
+      "no23": 2246,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 372
+    },
+    {
+      "q": 418,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 419,
+      "no23": 399167,
+      "withCycle": 5,
+      "cycles": 5,
+      "leaves": 0,
+      "deadPrefixes": 96531
+    },
+    {
+      "q": 420,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 421,
+      "no23": 367405,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 83541
+    },
+    {
+      "q": 422,
+      "no23": 9,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 423,
+      "no23": 1780,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 240
+    },
+    {
+      "q": 424,
+      "no23": 10,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 425,
+      "no23": 19697,
+      "withCycle": 43,
+      "cycles": 43,
+      "leaves": 0,
+      "deadPrefixes": 4765
+    },
+    {
+      "q": 426,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 427,
+      "no23": 80148,
+      "withCycle": 32,
+      "cycles": 32,
+      "leaves": 0,
+      "deadPrefixes": 17299
+    },
+    {
+      "q": 428,
+      "no23": 9,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 429,
+      "no23": 453,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 39
+    },
+    {
+      "q": 430,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 431,
+      "no23": 388147,
+      "withCycle": 3730,
+      "cycles": 5,
+      "leaves": 0,
+      "deadPrefixes": 104994
+    },
+    {
+      "q": 432,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 433,
+      "no23": 387303,
+      "withCycle": 3614,
+      "cycles": 5,
+      "leaves": 0,
+      "deadPrefixes": 101777
+    },
+    {
+      "q": 434,
+      "no23": 1,
+      "withCycle": 1,
+      "cycles": 1,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 435,
+      "no23": 47,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 1
+    },
+    {
+      "q": 436,
+      "no23": 10,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 437,
+      "no23": 309016,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 63735
+    },
+    {
+      "q": 438,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 439,
+      "no23": 334768,
+      "withCycle": 430,
+      "cycles": 430,
+      "leaves": 0,
+      "deadPrefixes": 71624
+    },
+    {
+      "q": 440,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 441,
+      "no23": 233,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 12
+    },
+    {
+      "q": 442,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 443,
+      "no23": 345448,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 83259
+    },
+    {
+      "q": 444,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 445,
+      "no23": 21306,
+      "withCycle": 7,
+      "cycles": 7,
+      "leaves": 0,
+      "deadPrefixes": 4173
+    },
+    {
+      "q": 446,
+      "no23": 8,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 447,
+      "no23": 2136,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 299
+    },
+    {
+      "q": 448,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 449,
+      "no23": 315755,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 71777
+    },
+    {
+      "q": 450,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 451,
+      "no23": 202294,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 44801
+    },
+    {
+      "q": 452,
+      "no23": 8,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 453,
+      "no23": 1543,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 163
+    },
+    {
+      "q": 454,
+      "no23": 8,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 455,
+      "no23": 2309,
+      "withCycle": 1,
+      "cycles": 1,
+      "leaves": 0,
+      "deadPrefixes": 357
+    },
+    {
+      "q": 456,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 457,
+      "no23": 330886,
+      "withCycle": 26,
+      "cycles": 26,
+      "leaves": 0,
+      "deadPrefixes": 71511
+    },
+    {
+      "q": 458,
+      "no23": 8,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 459,
+      "no23": 1501,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 246
+    },
+    {
+      "q": 460,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 461,
+      "no23": 355359,
+      "withCycle": 5,
+      "cycles": 5,
+      "leaves": 0,
+      "deadPrefixes": 73002
+    },
+    {
+      "q": 462,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 463,
+      "no23": 337219,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 77382
+    },
+    {
+      "q": 464,
+      "no23": 9,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 465,
+      "no23": 50,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 2
+    },
+    {
+      "q": 466,
+      "no23": 10,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 467,
+      "no23": 368637,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 85093
+    },
+    {
+      "q": 468,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 469,
+      "no23": 106549,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 25365
+    },
+    {
+      "q": 470,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 471,
+      "no23": 1542,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 221
+    },
+    {
+      "q": 472,
+      "no23": 8,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 473,
+      "no23": 240776,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 51450
+    },
+    {
+      "q": 474,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 475,
+      "no23": 17759,
+      "withCycle": 43,
+      "cycles": 43,
+      "leaves": 0,
+      "deadPrefixes": 3418
+    },
+    {
+      "q": 476,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 477,
+      "no23": 1293,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 112
+    },
+    {
+      "q": 478,
+      "no23": 8,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 479,
+      "no23": 352300,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 86247
+    },
+    {
+      "q": 480,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 481,
+      "no23": 321468,
+      "withCycle": 80,
+      "cycles": 80,
+      "leaves": 0,
+      "deadPrefixes": 85404
+    },
+    {
+      "q": 482,
+      "no23": 8,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 483,
+      "no23": 214,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 8
+    },
+    {
+      "q": 484,
+      "no23": 1,
+      "withCycle": 2,
+      "cycles": 1,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 485,
+      "no23": 15381,
+      "withCycle": 508,
+      "cycles": 7,
+      "leaves": 0,
+      "deadPrefixes": 2778
+    },
+    {
+      "q": 486,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 487,
+      "no23": 310543,
+      "withCycle": 1518,
+      "cycles": 1,
+      "leaves": 0,
+      "deadPrefixes": 61038
+    },
+    {
+      "q": 488,
+      "no23": 9,
+      "withCycle": 2,
+      "cycles": 1,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 489,
+      "no23": 1272,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 77
+    },
+    {
+      "q": 490,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 491,
+      "no23": 309040,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 61188
+    },
+    {
+      "q": 492,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 493,
+      "no23": 295451,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 50201
+    },
+    {
+      "q": 494,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 495,
+      "no23": 15,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 496,
+      "no23": 9,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 497,
+      "no23": 88976,
+      "withCycle": 335,
+      "cycles": 335,
+      "leaves": 0,
+      "deadPrefixes": 18173
+    },
+    {
+      "q": 498,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 499,
+      "no23": 295194,
+      "withCycle": 132,
+      "cycles": 132,
+      "leaves": 0,
+      "deadPrefixes": 58407
+    },
+    {
+      "q": 500,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 501,
+      "no23": 1219,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 102
+    },
+    {
+      "q": 502,
+      "no23": 8,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 503,
+      "no23": 330644,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 65661
+    },
+    {
+      "q": 504,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 505,
+      "no23": 21397,
+      "withCycle": 7,
+      "cycles": 7,
+      "leaves": 0,
+      "deadPrefixes": 3995
+    },
+    {
+      "q": 506,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 507,
+      "no23": 789,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 51
+    },
+    {
+      "q": 508,
+      "no23": 8,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 509,
+      "no23": 288212,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 42415
+    },
+    {
+      "q": 510,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 511,
+      "no23": 82299,
+      "withCycle": 1,
+      "cycles": 1,
+      "leaves": 0,
+      "deadPrefixes": 11970
+    },
+    {
+      "q": 512,
+      "no23": 9,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 513,
+      "no23": 1332,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 79
+    },
+    {
+      "q": 514,
+      "no23": 8,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 515,
+      "no23": 15651,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 2323
+    },
+    {
+      "q": 516,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 517,
+      "no23": 230034,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 38907
+    },
+    {
+      "q": 518,
+      "no23": 1,
+      "withCycle": 2,
+      "cycles": 1,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 519,
+      "no23": 1435,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 93
+    },
+    {
+      "q": 520,
+      "no23": 1,
+      "withCycle": 1,
+      "cycles": 1,
+      "leaves": 0,
+      "deadPrefixes": 1
+    },
+    {
+      "q": 521,
+      "no23": 335018,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 56095
+    },
+    {
+      "q": 522,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 523,
+      "no23": 279980,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 44940
+    },
+    {
+      "q": 524,
+      "no23": 11,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 525,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 526,
+      "no23": 11,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 527,
+      "no23": 334359,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 60999
+    },
+    {
+      "q": 528,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 529,
+      "no23": 356436,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 67358
+    },
+    {
+      "q": 530,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 531,
+      "no23": 1508,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 198
+    },
+    {
+      "q": 532,
+      "no23": 1,
+      "withCycle": 2,
+      "cycles": 1,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 533,
+      "no23": 232186,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 42783
+    },
+    {
+      "q": 534,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 535,
+      "no23": 17514,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 2434
+    },
+    {
+      "q": 536,
+      "no23": 7,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 537,
+      "no23": 1204,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 72
+    },
+    {
+      "q": 538,
+      "no23": 6,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 539,
+      "no23": 55818,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 12927
+    },
+    {
+      "q": 540,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 541,
+      "no23": 297894,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 52428
+    },
+    {
+      "q": 542,
+      "no23": 6,
+      "withCycle": 1,
+      "cycles": 1,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 543,
+      "no23": 1912,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 141
+    },
+    {
+      "q": 544,
+      "no23": 4,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 545,
+      "no23": 18818,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 2388
+    },
+    {
+      "q": 546,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 547,
+      "no23": 288294,
+      "withCycle": 522,
+      "cycles": 1,
+      "leaves": 0,
+      "deadPrefixes": 50278
+    },
+    {
+      "q": 548,
+      "no23": 6,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 549,
+      "no23": 1115,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 67
+    },
+    {
+      "q": 550,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 551,
+      "no23": 320526,
+      "withCycle": 1,
+      "cycles": 1,
+      "leaves": 0,
+      "deadPrefixes": 52604
+    },
+    {
+      "q": 552,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 553,
+      "no23": 86318,
+      "withCycle": 19,
+      "cycles": 19,
+      "leaves": 0,
+      "deadPrefixes": 13647
+    },
+    {
+      "q": 554,
+      "no23": 8,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 555,
+      "no23": 55,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 1
+    },
+    {
+      "q": 556,
+      "no23": 8,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 557,
+      "no23": 275151,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 39671
+    },
+    {
+      "q": 558,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 559,
+      "no23": 276875,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 40901
+    },
+    {
+      "q": 560,
+      "no23": 1,
+      "withCycle": 1,
+      "cycles": 1,
+      "leaves": 0,
+      "deadPrefixes": 1
+    },
+    {
+      "q": 561,
+      "no23": 541,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 35
+    },
+    {
+      "q": 562,
+      "no23": 6,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 563,
+      "no23": 256844,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 37209
+    },
+    {
+      "q": 564,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 565,
+      "no23": 18066,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 2253
+    },
+    {
+      "q": 566,
+      "no23": 6,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 567,
+      "no23": 198,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 8
+    },
+    {
+      "q": 568,
+      "no23": 6,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 569,
+      "no23": 279039,
+      "withCycle": 119,
+      "cycles": 42,
+      "leaves": 0,
+      "deadPrefixes": 34858
+    },
+    {
+      "q": 570,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 571,
+      "no23": 260813,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 29958
+    },
+    {
+      "q": 572,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 573,
+      "no23": 1104,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 49
+    },
+    {
+      "q": 574,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 575,
+      "no23": 18428,
+      "withCycle": 1069,
+      "cycles": 4,
+      "leaves": 0,
+      "deadPrefixes": 3128
+    },
+    {
+      "q": 576,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 577,
+      "no23": 309491,
+      "withCycle": 1781,
+      "cycles": 4,
+      "leaves": 0,
+      "deadPrefixes": 50946
+    },
+    {
+      "q": 578,
+      "no23": 4,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 579,
+      "no23": 1187,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 51
+    },
+    {
+      "q": 580,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 581,
+      "no23": 73479,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 8960
+    },
+    {
+      "q": 582,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 583,
+      "no23": 208251,
+      "withCycle": 477,
+      "cycles": 4,
+      "leaves": 0,
+      "deadPrefixes": 31138
+    },
+    {
+      "q": 584,
+      "no23": 8,
+      "withCycle": 1,
+      "cycles": 1,
+      "leaves": 0,
+      "deadPrefixes": 1
+    },
+    {
+      "q": 585,
+      "no23": 15,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 586,
+      "no23": 8,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 587,
+      "no23": 285912,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 38981
+    },
+    {
+      "q": 588,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 589,
+      "no23": 298842,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 46616
+    },
+    {
+      "q": 590,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 591,
+      "no23": 1188,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 65
+    },
+    {
+      "q": 592,
+      "no23": 6,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 593,
+      "no23": 290030,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 36292
+    },
+    {
+      "q": 594,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 595,
+      "no23": 2709,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 285
+    },
+    {
+      "q": 596,
+      "no23": 6,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 597,
+      "no23": 1520,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 124
+    },
+    {
+      "q": 598,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 599,
+      "no23": 270080,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 38859
+    },
+    {
+      "q": 600,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 601,
+      "no23": 280732,
+      "withCycle": 55,
+      "cycles": 24,
+      "leaves": 0,
+      "deadPrefixes": 42683
+    },
+    {
+      "q": 602,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 603,
+      "no23": 1109,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 36
+    },
+    {
+      "q": 604,
+      "no23": 6,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 605,
+      "no23": 10612,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 1084
+    },
+    {
+      "q": 606,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 607,
+      "no23": 267199,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 35015
+    },
+    {
+      "q": 608,
+      "no23": 5,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 609,
+      "no23": 239,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 9
+    },
+    {
+      "q": 610,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 611,
+      "no23": 285004,
+      "withCycle": 31,
+      "cycles": 31,
+      "leaves": 0,
+      "deadPrefixes": 38937
+    },
+    {
+      "q": 612,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 613,
+      "no23": 286779,
+      "withCycle": 217,
+      "cycles": 217,
+      "leaves": 0,
+      "deadPrefixes": 32923
+    },
+    {
+      "q": 614,
+      "no23": 6,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 615,
+      "no23": 40,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 1
+    },
+    {
+      "q": 616,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 617,
+      "no23": 305784,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 53428
+    },
+    {
+      "q": 618,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 619,
+      "no23": 283196,
+      "withCycle": 55,
+      "cycles": 55,
+      "leaves": 0,
+      "deadPrefixes": 33825
+    },
+    {
+      "q": 620,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 621,
+      "no23": 1204,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 29
+    },
+    {
+      "q": 622,
+      "no23": 6,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 623,
+      "no23": 86864,
+      "withCycle": 99,
+      "cycles": 99,
+      "leaves": 0,
+      "deadPrefixes": 11100
+    },
+    {
+      "q": 624,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 625,
+      "no23": 19855,
+      "withCycle": 64,
+      "cycles": 1,
+      "leaves": 0,
+      "deadPrefixes": 1718
+    },
+    {
+      "q": 626,
+      "no23": 6,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 627,
+      "no23": 559,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 18
+    },
+    {
+      "q": 628,
+      "no23": 6,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 629,
+      "no23": 255731,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 28407
+    },
+    {
+      "q": 630,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 631,
+      "no23": 267825,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 31307
+    },
+    {
+      "q": 632,
+      "no23": 6,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 633,
+      "no23": 1394,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 71
+    },
+    {
+      "q": 634,
+      "no23": 6,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 635,
+      "no23": 14855,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 1068
+    },
+    {
+      "q": 636,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 637,
+      "no23": 50674,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 7085
+    },
+    {
+      "q": 638,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 639,
+      "no23": 1649,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 88
+    },
+    {
+      "q": 640,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 641,
+      "no23": 243036,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 31499
+    },
+    {
+      "q": 642,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 643,
+      "no23": 205080,
+      "withCycle": 23,
+      "cycles": 23,
+      "leaves": 0,
+      "deadPrefixes": 24680
+    },
+    {
+      "q": 644,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 645,
+      "no23": 35,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 1
+    },
+    {
+      "q": 646,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 647,
+      "no23": 273064,
+      "withCycle": 2906,
+      "cycles": 5,
+      "leaves": 0,
+      "deadPrefixes": 34503
+    },
+    {
+      "q": 648,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 649,
+      "no23": 228570,
+      "withCycle": 2893,
+      "cycles": 5,
+      "leaves": 0,
+      "deadPrefixes": 38932
+    },
+    {
+      "q": 650,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 651,
+      "no23": 183,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 4
+    },
+    {
+      "q": 652,
+      "no23": 6,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 653,
+      "no23": 251972,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 27496
+    },
+    {
+      "q": 654,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 655,
+      "no23": 15461,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 1121
+    },
+    {
+      "q": 656,
+      "no23": 6,
+      "withCycle": 5,
+      "cycles": 1,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 657,
+      "no23": 1344,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 45
+    },
+    {
+      "q": 658,
+      "no23": 1,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 659,
+      "no23": 273951,
+      "withCycle": 0,
+      "cycles": 0,
+      "leaves": 0,
+      "deadPrefixes": 26584
+    },
+    {
+      "q": 661,
+      "no23": 0,
+      "withCycle": 1,
+      "cycles": 1,
+      "leaves": 0,
+      "deadPrefixes": 1
+    },
+    {
+      "q": 671,
+      "no23": 0,
+      "withCycle": 22,
+      "cycles": 1,
+      "leaves": 0,
+      "deadPrefixes": 6
+    },
+    {
+      "q": 673,
+      "no23": 0,
+      "withCycle": 194,
+      "cycles": 4,
+      "leaves": 0,
+      "deadPrefixes": 96
+    },
+    {
+      "q": 685,
+      "no23": 0,
+      "withCycle": 220,
+      "cycles": 217,
+      "leaves": 0,
+      "deadPrefixes": 214
+    },
+    {
+      "q": 691,
+      "no23": 0,
+      "withCycle": 121,
+      "cycles": 12,
+      "leaves": 0,
+      "deadPrefixes": 92
+    },
+    {
+      "q": 697,
+      "no23": 0,
+      "withCycle": 274,
+      "cycles": 274,
+      "leaves": 0,
+      "deadPrefixes": 73
+    },
+    {
+      "q": 703,
+      "no23": 0,
+      "withCycle": 74,
+      "cycles": 1,
+      "leaves": 0,
+      "deadPrefixes": 17
+    },
+    {
+      "q": 707,
+      "no23": 0,
+      "withCycle": 350,
+      "cycles": 26,
+      "leaves": 0,
+      "deadPrefixes": 217
+    },
+    {
+      "q": 709,
+      "no23": 0,
+      "withCycle": 6,
+      "cycles": 6,
+      "leaves": 0,
+      "deadPrefixes": 6
+    },
+    {
+      "q": 715,
+      "no23": 0,
+      "withCycle": 43,
+      "cycles": 43,
+      "leaves": 0,
+      "deadPrefixes": 43
+    },
+    {
+      "q": 719,
+      "no23": 0,
+      "withCycle": 89,
+      "cycles": 15,
+      "leaves": 0,
+      "deadPrefixes": 67
+    },
+    {
+      "q": 728,
+      "no23": 0,
+      "withCycle": 2,
+      "cycles": 1,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 730,
+      "no23": 0,
+      "withCycle": 2,
+      "cycles": 1,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 745,
+      "no23": 0,
+      "withCycle": 143,
+      "cycles": 143,
+      "leaves": 0,
+      "deadPrefixes": 143
+    },
+    {
+      "q": 751,
+      "no23": 0,
+      "withCycle": 335,
+      "cycles": 335,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 757,
+      "no23": 0,
+      "withCycle": 106,
+      "cycles": 1,
+      "leaves": 0,
+      "deadPrefixes": 26
+    },
+    {
+      "q": 763,
+      "no23": 0,
+      "withCycle": 335,
+      "cycles": 335,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 767,
+      "no23": 0,
+      "withCycle": 167,
+      "cycles": 1,
+      "leaves": 0,
+      "deadPrefixes": 65
+    },
+    {
+      "q": 769,
+      "no23": 0,
+      "withCycle": 188,
+      "cycles": 1,
+      "leaves": 0,
+      "deadPrefixes": 76
+    },
+    {
+      "q": 820,
+      "no23": 0,
+      "withCycle": 2,
+      "cycles": 1,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 829,
+      "no23": 0,
+      "withCycle": 91,
+      "cycles": 91,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 833,
+      "no23": 0,
+      "withCycle": 416,
+      "cycles": 10,
+      "leaves": 0,
+      "deadPrefixes": 169
+    },
+    {
+      "q": 835,
+      "no23": 0,
+      "withCycle": 143,
+      "cycles": 143,
+      "leaves": 0,
+      "deadPrefixes": 143
+    },
+    {
+      "q": 854,
+      "no23": 0,
+      "withCycle": 1,
+      "cycles": 1,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 863,
+      "no23": 0,
+      "withCycle": 2904,
+      "cycles": 7,
+      "leaves": 0,
+      "deadPrefixes": 793
+    },
+    {
+      "q": 865,
+      "no23": 0,
+      "withCycle": 1481,
+      "cycles": 7,
+      "leaves": 0,
+      "deadPrefixes": 327
+    },
+    {
+      "q": 868,
+      "no23": 0,
+      "withCycle": 1,
+      "cycles": 1,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 875,
+      "no23": 0,
+      "withCycle": 50,
+      "cycles": 1,
+      "leaves": 0,
+      "deadPrefixes": 9
+    },
+    {
+      "q": 889,
+      "no23": 0,
+      "withCycle": 335,
+      "cycles": 335,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 905,
+      "no23": 0,
+      "withCycle": 50,
+      "cycles": 5,
+      "leaves": 0,
+      "deadPrefixes": 15
+    },
+    {
+      "q": 910,
+      "no23": 0,
+      "withCycle": 1,
+      "cycles": 1,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 929,
+      "no23": 0,
+      "withCycle": 79,
+      "cycles": 43,
+      "leaves": 0,
+      "deadPrefixes": 31
+    },
+    {
+      "q": 949,
+      "no23": 0,
+      "withCycle": 4,
+      "cycles": 1,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 968,
+      "no23": 0,
+      "withCycle": 2,
+      "cycles": 1,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 971,
+      "no23": 0,
+      "withCycle": 1525,
+      "cycles": 3,
+      "leaves": 0,
+      "deadPrefixes": 350
+    },
+    {
+      "q": 973,
+      "no23": 0,
+      "withCycle": 1013,
+      "cycles": 3,
+      "leaves": 0,
+      "deadPrefixes": 196
+    },
+    {
+      "q": 983,
+      "no23": 0,
+      "withCycle": 1,
+      "cycles": 1,
+      "leaves": 0,
+      "deadPrefixes": 1
+    },
+    {
+      "q": 1022,
+      "no23": 0,
+      "withCycle": 1,
+      "cycles": 1,
+      "leaves": 0,
+      "deadPrefixes": 1
+    },
+    {
+      "q": 1036,
+      "no23": 0,
+      "withCycle": 2,
+      "cycles": 1,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 1037,
+      "no23": 0,
+      "withCycle": 566,
+      "cycles": 22,
+      "leaves": 0,
+      "deadPrefixes": 228
+    },
+    {
+      "q": 1040,
+      "no23": 0,
+      "withCycle": 1,
+      "cycles": 1,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 1063,
+      "no23": 0,
+      "withCycle": 1,
+      "cycles": 1,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 1084,
+      "no23": 0,
+      "withCycle": 1,
+      "cycles": 1,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 1085,
+      "no23": 0,
+      "withCycle": 127,
+      "cycles": 80,
+      "leaves": 0,
+      "deadPrefixes": 73
+    },
+    {
+      "q": 1093,
+      "no23": 0,
+      "withCycle": 498,
+      "cycles": 1,
+      "leaves": 0,
+      "deadPrefixes": 28
+    },
+    {
+      "q": 1094,
+      "no23": 0,
+      "withCycle": 5,
+      "cycles": 1,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 1105,
+      "no23": 0,
+      "withCycle": 105,
+      "cycles": 43,
+      "leaves": 0,
+      "deadPrefixes": 13
+    },
+    {
+      "q": 1111,
+      "no23": 0,
+      "withCycle": 557,
+      "cycles": 26,
+      "leaves": 0,
+      "deadPrefixes": 134
+    },
+    {
+      "q": 1117,
+      "no23": 0,
+      "withCycle": 1,
+      "cycles": 1,
+      "leaves": 0,
+      "deadPrefixes": 1
+    },
+    {
+      "q": 1141,
+      "no23": 0,
+      "withCycle": 78,
+      "cycles": 5,
+      "leaves": 0,
+      "deadPrefixes": 3
+    },
+    {
+      "q": 1151,
+      "no23": 0,
+      "withCycle": 863,
+      "cycles": 4,
+      "leaves": 0,
+      "deadPrefixes": 176
+    },
+    {
+      "q": 1153,
+      "no23": 0,
+      "withCycle": 852,
+      "cycles": 4,
+      "leaves": 0,
+      "deadPrefixes": 173
+    },
+    {
+      "q": 1168,
+      "no23": 0,
+      "withCycle": 1,
+      "cycles": 1,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 1181,
+      "no23": 0,
+      "withCycle": 20,
+      "cycles": 1,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 1193,
+      "no23": 0,
+      "withCycle": 49,
+      "cycles": 1,
+      "leaves": 0,
+      "deadPrefixes": 2
+    },
+    {
+      "q": 1201,
+      "no23": 0,
+      "withCycle": 4,
+      "cycles": 1,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 1229,
+      "no23": 0,
+      "withCycle": 1,
+      "cycles": 1,
+      "leaves": 0,
+      "deadPrefixes": 1
+    },
+    {
+      "q": 1235,
+      "no23": 0,
+      "withCycle": 114,
+      "cycles": 43,
+      "leaves": 0,
+      "deadPrefixes": 8
+    },
+    {
+      "q": 1261,
+      "no23": 0,
+      "withCycle": 299,
+      "cycles": 80,
+      "leaves": 0,
+      "deadPrefixes": 41
+    },
+    {
+      "q": 1295,
+      "no23": 0,
+      "withCycle": 877,
+      "cycles": 10,
+      "leaves": 0,
+      "deadPrefixes": 63
+    },
+    {
+      "q": 1297,
+      "no23": 0,
+      "withCycle": 2662,
+      "cycles": 10,
+      "leaves": 0,
+      "deadPrefixes": 197
+    },
+    {
+      "q": 1312,
+      "no23": 0,
+      "withCycle": 3,
+      "cycles": 1,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 1322,
+      "no23": 0,
+      "withCycle": 2,
+      "cycles": 1,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 1333,
+      "no23": 0,
+      "withCycle": 298,
+      "cycles": 80,
+      "leaves": 0,
+      "deadPrefixes": 35
+    },
+    {
+      "q": 1342,
+      "no23": 0,
+      "withCycle": 2,
+      "cycles": 1,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 1379,
+      "no23": 0,
+      "withCycle": 246,
+      "cycles": 246,
+      "leaves": 0,
+      "deadPrefixes": 246
+    },
+    {
+      "q": 1405,
+      "no23": 0,
+      "withCycle": 12,
+      "cycles": 7,
+      "leaves": 0,
+      "deadPrefixes": 2
+    },
+    {
+      "q": 1406,
+      "no23": 0,
+      "withCycle": 2,
+      "cycles": 1,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 1417,
+      "no23": 0,
+      "withCycle": 335,
+      "cycles": 335,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 1421,
+      "no23": 0,
+      "withCycle": 246,
+      "cycles": 246,
+      "leaves": 0,
+      "deadPrefixes": 246
+    },
+    {
+      "q": 1456,
+      "no23": 0,
+      "withCycle": 1,
+      "cycles": 1,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 1457,
+      "no23": 0,
+      "withCycle": 433,
+      "cycles": 1,
+      "leaves": 0,
+      "deadPrefixes": 2
+    },
+    {
+      "q": 1459,
+      "no23": 0,
+      "withCycle": 453,
+      "cycles": 1,
+      "leaves": 0,
+      "deadPrefixes": 1
+    },
+    {
+      "q": 1460,
+      "no23": 0,
+      "withCycle": 1,
+      "cycles": 1,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 1481,
+      "no23": 0,
+      "withCycle": 342,
+      "cycles": 30,
+      "leaves": 0,
+      "deadPrefixes": 76
+    },
+    {
+      "q": 1489,
+      "no23": 0,
+      "withCycle": 267,
+      "cycles": 66,
+      "leaves": 0,
+      "deadPrefixes": 2
+    },
+    {
+      "q": 1493,
+      "no23": 0,
+      "withCycle": 217,
+      "cycles": 217,
+      "leaves": 0,
+      "deadPrefixes": 217
+    },
+    {
+      "q": 1499,
+      "no23": 0,
+      "withCycle": 143,
+      "cycles": 143,
+      "leaves": 0,
+      "deadPrefixes": 143
+    },
+    {
+      "q": 1501,
+      "no23": 0,
+      "withCycle": 429,
+      "cycles": 429,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 1505,
+      "no23": 0,
+      "withCycle": 248,
+      "cycles": 80,
+      "leaves": 0,
+      "deadPrefixes": 17
+    },
+    {
+      "q": 1513,
+      "no23": 0,
+      "withCycle": 12,
+      "cycles": 7,
+      "leaves": 0,
+      "deadPrefixes": 2
+    },
+    {
+      "q": 1514,
+      "no23": 0,
+      "withCycle": 2,
+      "cycles": 1,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 1535,
+      "no23": 0,
+      "withCycle": 58,
+      "cycles": 1,
+      "leaves": 0,
+      "deadPrefixes": 11
+    },
+    {
+      "q": 1537,
+      "no23": 0,
+      "withCycle": 95,
+      "cycles": 1,
+      "leaves": 0,
+      "deadPrefixes": 16
+    },
+    {
+      "q": 1555,
+      "no23": 0,
+      "withCycle": 449,
+      "cycles": 26,
+      "leaves": 0,
+      "deadPrefixes": 17
+    },
+    {
+      "q": 1565,
+      "no23": 0,
+      "withCycle": 73,
+      "cycles": 73,
+      "leaves": 0,
+      "deadPrefixes": 73
+    },
+    {
+      "q": 1573,
+      "no23": 0,
+      "withCycle": 1,
+      "cycles": 1,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 1595,
+      "no23": 0,
+      "withCycle": 126,
+      "cycles": 43,
+      "leaves": 0,
+      "deadPrefixes": 53
+    },
+    {
+      "q": 1615,
+      "no23": 0,
+      "withCycle": 130,
+      "cycles": 43,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 1637,
+      "no23": 0,
+      "withCycle": 246,
+      "cycles": 66,
+      "leaves": 0,
+      "deadPrefixes": 38
+    },
+    {
+      "q": 1640,
+      "no23": 0,
+      "withCycle": 2,
+      "cycles": 1,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 1651,
+      "no23": 0,
+      "withCycle": 335,
+      "cycles": 335,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 1708,
+      "no23": 0,
+      "withCycle": 1,
+      "cycles": 1,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 1727,
+      "no23": 0,
+      "withCycle": 1420,
+      "cycles": 10,
+      "leaves": 0,
+      "deadPrefixes": 76
+    },
+    {
+      "q": 1729,
+      "no23": 0,
+      "withCycle": 1201,
+      "cycles": 10,
+      "leaves": 0,
+      "deadPrefixes": 64
+    },
+    {
+      "q": 1741,
+      "no23": 0,
+      "withCycle": 12,
+      "cycles": 6,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 1813,
+      "no23": 0,
+      "withCycle": 31,
+      "cycles": 31,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 1820,
+      "no23": 0,
+      "withCycle": 1,
+      "cycles": 1,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 1831,
+      "no23": 0,
+      "withCycle": 45,
+      "cycles": 5,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 1843,
+      "no23": 0,
+      "withCycle": 6,
+      "cycles": 6,
+      "leaves": 0,
+      "deadPrefixes": 6
+    },
+    {
+      "q": 1885,
+      "no23": 0,
+      "withCycle": 147,
+      "cycles": 43,
+      "leaves": 0,
+      "deadPrefixes": 33
+    },
+    {
+      "q": 1891,
+      "no23": 0,
+      "withCycle": 1,
+      "cycles": 1,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 1897,
+      "no23": 0,
+      "withCycle": 1,
+      "cycles": 1,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 1898,
+      "no23": 0,
+      "withCycle": 1,
+      "cycles": 1,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 1913,
+      "no23": 0,
+      "withCycle": 429,
+      "cycles": 429,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 1943,
+      "no23": 0,
+      "withCycle": 1147,
+      "cycles": 7,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 1945,
+      "no23": 0,
+      "withCycle": 620,
+      "cycles": 7,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 1975,
+      "no23": 0,
+      "withCycle": 65,
+      "cycles": 19,
+      "leaves": 0,
+      "deadPrefixes": 20
+    },
+    {
+      "q": 2023,
+      "no23": 0,
+      "withCycle": 74,
+      "cycles": 73,
+      "leaves": 0,
+      "deadPrefixes": 72
+    },
+    {
+      "q": 2044,
+      "no23": 0,
+      "withCycle": 1,
+      "cycles": 1,
+      "leaves": 0,
+      "deadPrefixes": 0
+    },
+    {
+      "q": 2045,
+      "no23": 0,
+      "withCycle": 57,
+      "cycles": 19,
+      "leaves": 0,
+      "deadPrefixes": 0
+    }
+  ]
+}

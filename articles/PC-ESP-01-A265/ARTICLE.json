@@ -1,0 +1,68 @@
+{
+  "id": "PC-ESP-01-A265",
+  "title": "Boundary fluxes and higher-order Sobolev area bounds for conformal balls",
+  "type": "Research note",
+  "summary": "Every boundary pole gives weighted curvature constraints. The fourth-order identity controls the norm of the boundary factor at exponent n(n-1)/(2(n-2)) by one for n greater than three.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Xiaodong Wang. On compact Riemannian manifolds with convex boundary and Ricci curvature bounded from below",
+      "url": "https://arxiv.org/pdf/1908.03069#page=5",
+      "identifier": "arXiv 1908.03069"
+    },
+    {
+      "name": "Zetian Yan and Xingyu Zhu. Nonnegative Ricci curvature and uniformly convex boundary forces compactness",
+      "url": "https://arxiv.org/pdf/2605.31477#page=2",
+      "identifier": "arXiv 2605.31477"
+    },
+    {
+      "name": "Giorgio Talenti. Best constant in Sobolev inequality",
+      "url": "https://math.jhu.edu/~js/Math646/talenti.sobolev.pdf#page=1",
+      "identifier": "~js/Math646/talenti.sobolev.pdf"
+    },
+    {
+      "name": "Shiguang Ma and Jie Qing. On n-superharmonic functions and some geometric applications",
+      "url": "https://arxiv.org/abs/1810.10561"
+    },
+    {
+      "name": "Tadashi Nagano. On conformal transformations of Riemannian spaces. Journal of the Mathematical Society of Japan 10",
+      "url": "https://www.jstage.jst.go.jp/article/jmath1948/10/1/10_1_79/_pdf#page=7"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A264 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A264/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A266 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A266/paper.md"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A265/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-050",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "Every boundary pole gives weighted curvature constraints. The fourth-order identity controls the norm of the boundary factor at exponent n(n-1)/(2(n-2)) by one for n greater than three."
+    }
+  ],
+  "subjects": [
+    "Boundary comparison and geometric rigidity"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O027"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F027"
+  ],
+  "code": "articles/PC-ESP-01-A265/code/README.md",
+  "references_path": "articles/PC-ESP-01-A265/references.bib",
+  "proof": "articles/PC-ESP-01-A265/paper.md",
+  "pdf": "articles/PC-ESP-01-A265/article.pdf",
+  "tex": "articles/PC-ESP-01-A265/article.tex"
+}

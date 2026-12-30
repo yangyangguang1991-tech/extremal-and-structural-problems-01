@@ -1,0 +1,10 @@
+LO8 40320 16 136
+BQP 13 8
+BQP 25 32
+BQP 37 72
+BQP 61 200
+BQP 133 968
+cylinder 1 23 22 72
+cylinder 2 44 43 204
+cylinder 3 65 64 468
+cylinder 6 128 127 4164

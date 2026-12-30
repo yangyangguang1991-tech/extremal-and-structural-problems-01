@@ -1,0 +1,57 @@
+{
+  "id": "PC-ESP-01-A178",
+  "title": "An asymptotic construction for a fixed number of surviving qubits",
+  "type": "Research note",
+  "summary": "At fixed survivor count an equal superposition of spaced Dicke vectors works for all sufficiently large sizes. An exact difference test supplies sufficient cutoffs for two through twelve survivors.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Wanchen Zhang, Zicheng Han, Fei Shi, Xiande Zhang. New constructions of multipartite entanglement resistant to particle loss (arXiv 2505.06567)",
+      "url": "https://arxiv.org/pdf/2505.06567#page=3",
+      "identifier": "arXiv 2505.06567"
+    },
+    {
+      "name": "Gonçalo M. Quinta, Rui André. Genuinely multipartite entangled qudits: one rule to link them all (arXiv 2610.33160)",
+      "url": "https://arxiv.org/pdf/2610.33160#page=7",
+      "identifier": "arXiv 2610.33160"
+    },
+    {
+      "name": "Nengkun Yu. Separability of a mixture of Dicke states",
+      "url": "https://doi.org/10.1103/PhysRevA.94.060101"
+    },
+    {
+      "name": "Wanchen Zhang, Zicheng Han, Fei Shi, Xiande Zhang. New constructions of multipartite entanglement resistant to particle loss (arXiv 2505.06567)",
+      "url": "https://arxiv.org/html/2505.06567v1",
+      "identifier": "2505.06567"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A178/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-036",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "At fixed survivor count an equal superposition of spaced Dicke vectors works for all sufficiently large sizes. An exact difference test supplies sufficient cutoffs for two through twelve survivors."
+    }
+  ],
+  "subjects": [
+    "Robustness of multipartite entanglement"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O019"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F019"
+  ],
+  "references_path": "articles/PC-ESP-01-A178/references.bib",
+  "proof": "articles/PC-ESP-01-A178/paper.md",
+  "pdf": "articles/PC-ESP-01-A178/article.pdf",
+  "tex": "articles/PC-ESP-01-A178/article.tex",
+  "code": "articles/PC-ESP-01-A178/code/README.md"
+}

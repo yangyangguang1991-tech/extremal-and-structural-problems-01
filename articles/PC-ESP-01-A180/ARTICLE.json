@@ -1,0 +1,120 @@
+{
+  "id": "PC-ESP-01-A180",
+  "title": "Minimum local dimensions for the loss of one or two parties",
+  "type": "Research note",
+  "summary": "For one or two losses, the ordinary and strong minima coincide for pure states. With two losses and at least eight sites, the minimum exceeds floor(N/3) + 1 only at N = 8 and N = 11.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "trureturing. The five-cycle graph state is strongly 1-resistant",
+      "url": "https://www.trureturing.org/research/han-zhang-zhang-2026-cycle-five-strong-one-resistance/",
+      "identifier": "research/han-zhang-zhang-2026-cycle-five-strong-one-resistance"
+    },
+    {
+      "name": "Wanchen Zhang, Zicheng Han, Fei Shi, Xiande Zhang. New constructions of multipartite entanglement resistant to particle loss (arXiv 2505.06567)",
+      "url": "https://arxiv.org/pdf/2505.06567#page=3"
+    },
+    {
+      "name": "Y. M. Chee, H. Zhang and X. Zhang. Complexity of Dependences in Bounded Domains, Armstrong Codes, and Generalizations, Theorem 3 and Proposition 6",
+      "url": "https://ymchee66.github.io/home/PDF/armstrongjournal.pdf#page=4"
+    },
+    {
+      "name": "Abel and coauthors. Group divisible designs with block size 4 and group sizes 2 and 5, Lemma 3.3",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/jcd.21830"
+    },
+    {
+      "name": "Flavio Baccari, Remigiusz Augusiak, Ivan Šupić, Antonio Acín. Device-Independent Certification of Genuinely Entangled Subspaces (arXiv 2003.02285)",
+      "url": "https://arxiv.org/pdf/2003.02285#page=6"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A174 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A174/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A196 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A196/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A179 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A179/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A176 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A176/paper.md"
+    },
+    {
+      "name": "Zicheng Han, Wanchen Zhang, Xiande Zhang. A five-qubit 1-resistant graph state and stabilizer marginal certificates (arXiv 2606.08561)",
+      "url": "https://arxiv.org/abs/2606.08561",
+      "identifier": "arXiv 2606.08561"
+    },
+    {
+      "name": "Gonçalo M. Quinta, Rui André, Adam Burchardt, Karol Życzkowski. Cut-resistant links and multipartite entanglement resistant to particle loss (arXiv 1908.10390)",
+      "url": "https://arxiv.org/abs/1908.10390",
+      "identifier": "arXiv 1908.10390"
+    },
+    {
+      "name": "Wanchen Zhang, Zicheng Han, Fei Shi, Xiande Zhang. New constructions of multipartite entanglement resistant to particle loss (arXiv 2505.06567)",
+      "url": "https://arxiv.org/html/2505.06567v1",
+      "identifier": "2505.06567"
+    },
+    {
+      "name": "Zicheng Han, Wanchen Zhang, Xiande Zhang. A five-qubit 1-resistant graph state and stabilizer marginal certificates (arXiv 2606.08561)",
+      "url": "https://arxiv.org/pdf/2606.08561#page=8",
+      "identifier": "arXiv 2606.08561"
+    },
+    {
+      "name": "Gonçalo M. Quinta, Rui André. Genuinely multipartite entangled qudits: one rule to link them all (arXiv 2610.33160)",
+      "url": "https://arxiv.org/pdf/2610.33160#page=7",
+      "identifier": "arXiv 2610.33160"
+    },
+    {
+      "name": "Zicheng Han, Wanchen Zhang, Xiande Zhang. A five-qubit 1-resistant graph state and stabilizer marginal certificates (arXiv 2606.08561)",
+      "url": "https://arxiv.org/pdf/2606.08561#page=5",
+      "identifier": "arXiv 2606.08561"
+    },
+    {
+      "name": "Gonçalo M. Quinta, Rui André, Adam Burchardt, Karol Życzkowski. Cut-resistant links and multipartite entanglement resistant to particle loss (arXiv 1908.10390)",
+      "url": "https://arxiv.org/pdf/1908.10390#page=8",
+      "identifier": "arXiv 1908.10390"
+    },
+    {
+      "name": "Y. M. Chee, H. Zhang and X. Zhang. Complexity of Dependences in Bounded Domains, Armstrong Codes, and Generalizations, Propositions 2 and 5",
+      "url": "https://ymchee66.github.io/home/PDF/armstrongjournal.pdf#page=3",
+      "identifier": "home/PDF/armstrongjournal.pdf"
+    },
+    {
+      "name": "Abel and coauthors. Group divisible designs with block size 4 and group sizes 2 and 5, Lemma 3.3",
+      "url": "https://arxiv.org/pdf/2109.11221#page=4",
+      "identifier": "arXiv 2109.11221"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A180/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-036",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "For one or two losses, the ordinary and strong minima coincide for pure states. With two losses and at least eight sites, the minimum exceeds floor(N/3) + 1 only at N = 8 and N = 11."
+    }
+  ],
+  "subjects": [
+    "Robustness of multipartite entanglement"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O019"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F019"
+  ],
+  "code": "articles/PC-ESP-01-A180/code/README.md",
+  "references_path": "articles/PC-ESP-01-A180/references.bib",
+  "proof": "articles/PC-ESP-01-A180/paper.md",
+  "pdf": "articles/PC-ESP-01-A180/article.pdf",
+  "tex": "articles/PC-ESP-01-A180/article.tex"
+}

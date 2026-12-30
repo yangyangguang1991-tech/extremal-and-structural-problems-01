@@ -1,0 +1,56 @@
+{
+  "counts": {
+    "prefixes": 25,
+    "smallSubsets": 256,
+    "oneMorePoint": 256,
+    "denseSets": 17,
+    "fibres": 992,
+    "orders": 3012534,
+    "distinctUnequalSets": 1395
+  },
+  "tailNormSquared": "834",
+  "unequal": [
+    0,
+    4,
+    8,
+    13,
+    16,
+    17
+  ],
+  "test": {
+    "size": 6,
+    "affine": 5,
+    "test": 0,
+    "extra": 1
+  },
+  "spectra": 64,
+  "split": [
+    32,
+    32
+  ],
+  "anchors": [
+    [
+      0,
+      4,
+      8,
+      15,
+      16,
+      17
+    ],
+    [
+      0,
+      4,
+      8,
+      15,
+      18,
+      17
+    ]
+  ],
+  "xorOfAnchors": [
+    2,
+    0
+  ],
+  "purity": "320166152309275163/347534329548848642",
+  "rawNumerator": "2561329218474201304",
+  "rawDenominator": "2780274636390789136"
+}

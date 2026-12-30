@@ -1,0 +1,58 @@
+{
+  "id": "PC-ESP-01-A267",
+  "title": "Improving the optimal one-pole bound by using all boundary poles",
+  "type": "Research note",
+  "summary": "A centered average flux bound forces a dimension-dependent strict gap below the one-pole variational supremum.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Xiaodong Wang. On compact Riemannian manifolds with convex boundary and Ricci curvature bounded from below",
+      "url": "https://arxiv.org/pdf/1908.03069#page=5",
+      "identifier": "arXiv 1908.03069"
+    },
+    {
+      "name": "Shiguang Ma and Jie Qing. On n-superharmonic functions and some geometric applications",
+      "url": "https://arxiv.org/abs/1810.10561"
+    },
+    {
+      "name": "Francois Bolley, Dario Cordero-Erausquin, Yasuhiro Fujita, Ivan Gentil and Arnaud Guillin. New sharp Gagliardo-Nirenberg-Sobolev inequalities and an improved Borell-Brascamp-Lieb inequality",
+      "url": "https://webusers.imj-prg.fr/~dario.cordero/Docs/articles/CBFGG-3.pdf#page=2"
+    },
+    {
+      "name": "Dario Cordero-Erausquin, Bruno Nazaret and Cedric Villani. A mass-transportation approach to sharp Sobolev and Gagliardo-Nirenberg inequalities",
+      "url": "https://www.math.toronto.edu/mccann/assignments/477/CorderoNazaretVillani04.pdf#page=1"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A266 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A266/paper.md"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A267/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-050",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "A centered average flux bound forces a dimension-dependent strict gap below the one-pole variational supremum."
+    }
+  ],
+  "subjects": [
+    "Boundary comparison and geometric rigidity"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O027"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F027"
+  ],
+  "references_path": "articles/PC-ESP-01-A267/references.bib",
+  "proof": "articles/PC-ESP-01-A267/paper.md",
+  "pdf": "articles/PC-ESP-01-A267/article.pdf",
+  "tex": "articles/PC-ESP-01-A267/article.tex",
+  "code": "articles/PC-ESP-01-A267/code/README.md"
+}

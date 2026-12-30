@@ -1,0 +1,47 @@
+{
+  "id": "PC-ESP-01-A007",
+  "title": "A quantitative imaginary-axis bound near exponent two",
+  "type": "Research note",
+  "summary": "For 1.99 <= p < 2 the normalized evaluation deficit is at least (2-p) min((pi y)^2, 1)/50 on the logarithmic scale.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Ole Fredrik Brevig, Andres Chirre, Joaquim Ortega-Cerda and Kristian Seip. Point evaluation in Paley-Wiener spaces",
+      "url": "https://arxiv.org/pdf/2210.13922#page=57",
+      "identifier": "arXiv 2210.13922"
+    },
+    {
+      "name": "Joaquim Ortega-Cerda, Danylo Radchenko and Kristian Seip. Paley-Wiener extremals via conformal maps",
+      "url": "https://arxiv.org/pdf/2612.21879#page=4",
+      "identifier": "arXiv 2612.21879"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A007/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-007",
+      "result": "Proposed partial result",
+      "location": "Sections 2 onward and Appendix A",
+      "note": "For 1.99 <= p < 2 the normalized evaluation deficit is at least (2-p) min((pi y)^2, 1)/50 on the logarithmic scale."
+    }
+  ],
+  "subjects": [
+    "Point evaluation off the real axis"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O005"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F005"
+  ],
+  "proof": "articles/PC-ESP-01-A007/paper.md",
+  "tex": "articles/PC-ESP-01-A007/article.tex",
+  "pdf": "articles/PC-ESP-01-A007/article.pdf",
+  "code": "articles/PC-ESP-01-A007/code/README.md",
+  "references_path": "articles/PC-ESP-01-A007/references.bib"
+}

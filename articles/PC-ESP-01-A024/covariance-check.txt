@@ -1,0 +1,3 @@
+Variance upper bound in millionths 1066842
+Derivative lower bound in millionths 158224
+All covariance and correction comparisons passed.

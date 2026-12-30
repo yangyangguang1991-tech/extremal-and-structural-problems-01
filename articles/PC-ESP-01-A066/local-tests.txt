@@ -1,0 +1,3 @@
+All sixteen fourth moments passed.
+Endpoint 1/8 strict lower bound on A-Dq 19832116481/960000000000
+Endpoint 7/50 strict lower bound on A-Dq 183225233/400000000000

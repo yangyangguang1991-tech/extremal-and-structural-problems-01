@@ -1,0 +1,76 @@
+{
+  "id": "PC-ESP-01-A119",
+  "title": "First Lee-Yang zeros under graph suppression and the obstructions at cycle rank five",
+  "type": "Research note",
+  "summary": "Suppression yields strict first-zero comparison in every nonnegative nonzero direction through rank four. Enumeration gives sixteen possible marked bases at rank five and extra exclusions on the lifts.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Yusuke Watanabe. A Covering Conjecture for the First Lee-Yang Zero of the Ferromagnetic Ising Model",
+      "url": "https://arxiv.org/pdf/2612.02542",
+      "identifier": "arXiv 2612.02542"
+    },
+    {
+      "name": "Yusuke Watanabe. A Covering Conjecture for the First Lee-Yang Zero of the Ferromagnetic Ising Model",
+      "url": "https://arxiv.org/pdf/2612.02542#page=79"
+    },
+    {
+      "name": "Scott Schubr. First Lee-Yang zeros of three-sheeted covers of K3,4 with five coupling parameters. Luminary Research Archive, edition 2",
+      "url": "https://research.luminaryoddities.org/LO-2026-0437/v/2"
+    },
+    {
+      "name": "Yusuke Watanabe. A Covering Conjecture for the First Lee-Yang Zero of the Ferromagnetic Ising Model",
+      "url": "https://arxiv.org/pdf/2612.02542#page=70"
+    },
+    {
+      "name": "Federico Camia, Jianping Jiang and Charles M. Newman. Monotonicity of Ursell functions in the Ising model",
+      "url": "https://arxiv.org/pdf/2207.12247"
+    },
+    {
+      "name": "Federico Camia, Jianping Jiang and Charles M. Newman. Erratum to Monotonicity of Ursell functions in the Ising model",
+      "url": "https://arxiv.org/pdf/2611.09151"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A117 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A117/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A118 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A118/paper.md"
+    },
+    {
+      "name": "Yusuke Watanabe. A Covering Conjecture for the First Lee-Yang Zero of the Ferromagnetic Ising Model",
+      "url": "https://arxiv.org/abs/2612.02542",
+      "identifier": "arXiv 2612.02542"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A119/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-027",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "Suppression yields strict first-zero comparison in every nonnegative nonzero direction through rank four. Enumeration gives sixteen possible marked bases at rank five and extra exclusions on the lifts."
+    }
+  ],
+  "subjects": [
+    "Ferromagnetic graph covers"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O015"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F015"
+  ],
+  "references_path": "articles/PC-ESP-01-A119/references.bib",
+  "proof": "articles/PC-ESP-01-A119/paper.md",
+  "pdf": "articles/PC-ESP-01-A119/article.pdf",
+  "tex": "articles/PC-ESP-01-A119/article.tex",
+  "code": "articles/PC-ESP-01-A119/code/README.md"
+}

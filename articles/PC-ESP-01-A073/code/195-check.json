@@ -1,0 +1,46 @@
+{
+  "total": {
+    "systems": 10075,
+    "reused": 9978,
+    "rotated": 97,
+    "columns": 6506500,
+    "budgets": 92950,
+    "rotationSymmetries": 17280,
+    "excess": 0
+  },
+  "L": {
+    "dim": [
+      10,
+      15,
+      26
+    ],
+    "intervals": 8,
+    "systems": 3900,
+    "reused": 3847,
+    "rotated": 53,
+    "columns": 2184000,
+    "budgets": 31200,
+    "rotationSymmetries": 8480,
+    "excess": 0
+  },
+  "R": {
+    "dim": [
+      19,
+      13,
+      25
+    ],
+    "intervals": 10,
+    "systems": 6175,
+    "reused": 6131,
+    "rotated": 44,
+    "columns": 4322500,
+    "budgets": 61750,
+    "rotationSymmetries": 8800,
+    "excess": 0
+  },
+  "hashes": {
+    "195-dual.json": "8fe0078874d19b9590009ac40c19869777d3081c578c086b166333daf3d18d35",
+    "193-L.json": "75965a56b1a4b5562dcd15a9554a1e5831c3142b6a8c9cf7eec35c5f8848f8b6",
+    "193-R.json": "96928ecdc480236504bc739a3fba354146c27845793156257b8165781a64e62c"
+  }
+}

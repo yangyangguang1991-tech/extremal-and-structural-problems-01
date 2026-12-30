@@ -1,0 +1,3 @@
+20011 67 40021 columns 20011 labels 8418 digits 3865308381725481 9287934180921451
+40009 83 80017 columns 40009 labels 16835 digits 2375821095679525 9984713563116971
+Both incidence sums vanish at every label. Both primitive relations and strict bounds verified.

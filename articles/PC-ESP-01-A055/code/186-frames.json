@@ -1,0 +1,20 @@
+{
+  "spectra": 10,
+  "paired": 40,
+  "rectangular": 20,
+  "pauliTerms": 4177920,
+  "minors": 407680,
+  "exactCB": 20,
+  "strict": 39,
+  "sample": [
+    12,
+    12,
+    12,
+    12,
+    12,
+    6,
+    6,
+    1
+  ],
+  "optimalPurity": "233217289153/395451064801"
+}

@@ -1,0 +1,14 @@
+{
+  "program": "163-verify.cjs",
+  "args": [],
+  "runtime": "v24.12.0",
+  "exit": 0,
+  "script_sha256": "c13d66900c26286522f0169a487c164c540dfa8f2ae0f087877d9455247da170",
+  "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stderr_sha256": "f4b9737954c7289ef0bdf3bd669c39eee3c298f663f3d2f9ffbcd0ed0a69fa41",
+  "comparison": "verified rank summary on stderr",
+  "observation": "isolated repeat matched",
+  "seconds": 199.72,
+  "repeat_seconds": 351.12,
+  "repeat_stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

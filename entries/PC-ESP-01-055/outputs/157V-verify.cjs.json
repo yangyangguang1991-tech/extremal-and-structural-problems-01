@@ -1,0 +1,14 @@
+{
+  "program": "157V-verify.cjs",
+  "args": [],
+  "runtime": "v24.12.0",
+  "exit": 0,
+  "script_sha256": "2f870fd0fe0b132b2d802eeecc317bd4de9410b4fe50fdabc4de85cc48f21c9b",
+  "stdout_sha256": "5ce5592420086f12fe6da8b80297e30d9795cfafed2f4b3519ea6c530a526ed3",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "comparison": "saved output",
+  "observation": "isolated repeat matched",
+  "seconds": 9.19,
+  "repeat_seconds": 21.72,
+  "repeat_stdout_sha256": "5ce5592420086f12fe6da8b80297e30d9795cfafed2f4b3519ea6c530a526ed3"
+}

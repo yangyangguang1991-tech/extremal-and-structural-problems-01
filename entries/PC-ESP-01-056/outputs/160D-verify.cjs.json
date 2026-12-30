@@ -1,0 +1,14 @@
+{
+  "program": "160D-verify.cjs",
+  "args": [],
+  "runtime": "v24.12.0",
+  "exit": 0,
+  "script_sha256": "ade9af82e2abab005d11999f4faffd7c36223cda592b6be4356cdcc6c5058f86",
+  "stdout_sha256": "6bc924d0ef8c461b6f741bddc105bba856efc127c933d091e611a907ae645fe3",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "comparison": "saved output",
+  "observation": "isolated repeat matched",
+  "seconds": 80.92,
+  "repeat_seconds": 269.56,
+  "repeat_stdout_sha256": "6bc924d0ef8c461b6f741bddc105bba856efc127c933d091e611a907ae645fe3"
+}

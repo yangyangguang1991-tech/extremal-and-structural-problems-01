@@ -1,0 +1,67 @@
+{
+  "id": "PC-ESP-01-A188",
+  "title": "An alternative marginal obstruction for eight qubits",
+  "type": "Research note",
+  "summary": "For symmetric eight-qubit pure states a separable four-site marginal forces a superposition of at most two mutually orthogonal tensor powers.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Wanchen Zhang, Zicheng Han, Fei Shi, Xiande Zhang. New constructions of multipartite entanglement resistant to particle loss (arXiv 2505.06567)",
+      "url": "https://arxiv.org/pdf/2505.06567#page=3",
+      "identifier": "arXiv 2505.06567"
+    },
+    {
+      "name": "O. Giraud, D. Braun, D. Baguette, T. Bastin, J. Martin. Tensor Representation of Spin States (arXiv 1409.1106)",
+      "url": "https://arxiv.org/abs/1409.1106",
+      "identifier": "arXiv 1409.1106"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A187 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A187/paper.md"
+    },
+    {
+      "name": "Wanchen Zhang, Zicheng Han, Fei Shi and Xiande Zhang. Constructions of multipartite entanglement resistant to particle loss. Physical Review A",
+      "url": "https://doi.org/10.1103/g4bk-gfhs",
+      "identifier": "DOI 10.1103/g4bk-gfhs"
+    },
+    {
+      "name": "John Martin. Library of spin anticoherent states",
+      "url": "https://www.oq.ulg.ac.be/libspinACstates.html",
+      "identifier": "libspinACstates.html"
+    },
+    {
+      "name": "Gonçalo M. Quinta, Rui André. Genuinely multipartite entangled qudits: one rule to link them all (arXiv 2610.33160)",
+      "url": "https://arxiv.org/pdf/2610.33160#page=7",
+      "identifier": "arXiv 2610.33160"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A188/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-036",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "For symmetric eight-qubit pure states a separable four-site marginal forces a superposition of at most two mutually orthogonal tensor powers."
+    }
+  ],
+  "subjects": [
+    "Robustness of multipartite entanglement"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O019"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F019"
+  ],
+  "references_path": "articles/PC-ESP-01-A188/references.bib",
+  "proof": "articles/PC-ESP-01-A188/paper.md",
+  "pdf": "articles/PC-ESP-01-A188/article.pdf",
+  "tex": "articles/PC-ESP-01-A188/article.tex",
+  "code": "articles/PC-ESP-01-A188/code/README.md"
+}

@@ -1,0 +1,9 @@
+Dimension 2 bracket in millionths 1314550 1314551
+Dimension 3 bracket in millionths 1454154 1454155
+Dimension 4 bracket in millionths 1531486 1531487
+Dimension 5 bracket in millionths 1580330 1580331
+Dimension 6 bracket in millionths 1613900 1613901
+Dimension 10 bracket in millionths 1683409 1683410
+Dimension 25 bracket in millionths 1748561 1748562
+Dimension 100 bracket in millionths 1782009 1782010
+Dimension 1000 bracket in millionths 1792152 1792153

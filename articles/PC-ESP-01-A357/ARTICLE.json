@@ -1,0 +1,57 @@
+{
+  "id": "PC-ESP-01-A357",
+  "title": "Finite exclusions for original exponents and enumeration of complete cycles",
+  "type": "Research note",
+  "summary": "The original exponent sum bound holds through 4096. Isolated cycles with the stated budget are classified at all moduli.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Ron Graham and Kevin O'Bryant. A discrete Fourier kernel and Fraenkel's tiling conjecture",
+      "url": "https://mathweb.ucsd.edu/~ronspubs/05_02_fraenkel_tiling.pdf#page=20"
+    },
+    {
+      "name": "Ron Graham and Kevin O'Bryant. A discrete Fourier kernel and Fraenkel's tiling conjecture",
+      "url": "https://mathweb.ucsd.edu/~ronspubs/05_02_fraenkel_tiling.pdf#page=21"
+    },
+    {
+      "name": "Hu Tan and Ying Zhang. A proof of Fraenkel's conjecture",
+      "url": "https://arxiv.org/pdf/2609.01570v2#page=10"
+    },
+    {
+      "name": "Ron Graham and Kevin O'Bryant. A discrete Fourier kernel and Fraenkel's tiling conjecture",
+      "url": "https://arxiv.org/pdf/math/0407306#page=19"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A372 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A372/paper.md"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A357/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-060",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "The original exponent sum bound holds through 4096. Isolated cycles with the stated budget are classified at all moduli."
+    }
+  ],
+  "subjects": [
+    "Vanishing sums at roots of unity"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O032"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F032"
+  ],
+  "code": "articles/PC-ESP-01-A357/code/README.md",
+  "proof": "articles/PC-ESP-01-A357/paper.md",
+  "pdf": "articles/PC-ESP-01-A357/article.pdf",
+  "tex": "articles/PC-ESP-01-A357/article.tex",
+  "references_path": "articles/PC-ESP-01-A357/references.bib"
+}

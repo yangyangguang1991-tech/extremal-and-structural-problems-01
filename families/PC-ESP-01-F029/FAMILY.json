@@ -1,0 +1,296 @@
+{
+  "id": "PC-ESP-01-F029",
+  "title": "Symmetric Gaussian noise stability",
+  "summary": "This family groups questions concerning the joint Gaussian event functional. Radial symmetry implies central symmetry. The converse holds on the line but fails in higher dimensions. Keep the quadratic coefficient at zero correlation separate from a finite-correlation comparison.",
+  "type": "Problem family",
+  "sources": [
+    {
+      "name": "Maciej Bartczak, Piotr Nayar and Szymon Zwara. Sharp variance-entropy comparison for nonnegative Gaussian quadratic forms",
+      "url": "https://arxiv.org/pdf/2005.11705#page=13",
+      "identifier": "arXiv 2005.11705"
+    },
+    {
+      "name": "Giorgos Chasapis, Salil Singh and Tomasz Tkocz. Entropies of sums of independent gamma random variables",
+      "url": "https://arxiv.org/pdf/2201.08284#page=4",
+      "identifier": "arXiv 2201.08284"
+    },
+    {
+      "name": "Zhekai Pang. A Gamma envelope and sharp moment inequalities for Gaussian quadratic forms",
+      "url": "https://arxiv.org/abs/2609.05914",
+      "identifier": "arXiv 2609.05914"
+    },
+    {
+      "name": "Lluis Eriksson. Sharp Lp-L2 Khintchine inequalities for degree-2 Gaussian chaos and centered gamma sums across Dyson's three-fold way. AIRR manuscript, version 1",
+      "url": "https://airr.science/papers/ARR-2026-3YM4JP3EP89N6A78/versions/v1/",
+      "identifier": "papers/ARR-2026-3YM4JP3EP89N6A78/versions/v1"
+    },
+    {
+      "name": "Lluis Eriksson. Complete resolution of Bartczak-Nayar-Zwara Question 6. AIRR manuscript, version 1",
+      "url": "https://airr.science/papers/ARR-2026-19R9ENGD2X81HR2E/versions/v1/",
+      "identifier": "papers/ARR-2026-19R9ENGD2X81HR2E/versions/v1"
+    },
+    {
+      "name": "Lluis Eriksson. Sharp Lp-L2 Khintchine inequalities for degree-2 Gaussian chaos and centered gamma sums across Dyson's three-fold way. AIRR manuscript, version 1",
+      "url": "https://airr.science/papers/ARR-2026-3YM4JP3EP89N6A78/versions/v1/ARR-2026-3YM4JP3EP89N6A78-v1.pdf#page=5"
+    },
+    {
+      "name": "Steven Heilman. Low correlation noise stability of symmetric sets",
+      "url": "https://arxiv.org/pdf/1511.00382#page=7",
+      "identifier": "arXiv 1511.00382"
+    },
+    {
+      "name": "Steven Heilman. Low correlation noise stability of symmetric sets. Journal of Theoretical Probability",
+      "url": "https://doi.org/10.1007/s10959-020-01031-y",
+      "identifier": "DOI 10.1007/s10959-020-01031-y"
+    },
+    {
+      "name": "Steven Heilman. Low correlation noise stability of symmetric sets",
+      "url": "https://arxiv.org/pdf/1511.00382#page=5",
+      "identifier": "arXiv 1511.00382"
+    },
+    {
+      "name": "Sihan Chen. The dimension-free symmetric Gaussian isoperimetric profile, finite attainment and critical rank",
+      "url": "https://hexagonmath.org/2611.00518v1",
+      "identifier": "2611.00518v1"
+    },
+    {
+      "name": "Steven Heilman. Low correlation noise stability of symmetric sets",
+      "url": "https://arxiv.org/pdf/1511.00382#page=8"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A290 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A290/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A285 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A285/paper.md"
+    },
+    {
+      "name": "Steven Heilman. Research statement, Conjecture 4",
+      "url": "https://stevenheilman.org/~heilman/recentv13.pdf#page=12",
+      "identifier": "~heilman/recentv13.pdf"
+    },
+    {
+      "name": "Alessandra Lunardi, Giorgio Metafune and Diego Pallara. The Ornstein-Uhlenbeck semigroup in finite dimension, Theorem 5.1",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7658741/"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A289 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A289/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A293 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A293/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A291 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A291/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A284 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A284/paper.md"
+    },
+    {
+      "name": "Gábor J. Székely and Nail K. Bakirov. Extremal probabilities for Gaussian quadratic forms, p. 192",
+      "url": "https://link.springer.com/content/pdf/10.1007/s00440-003-0262-6.pdf#page=9",
+      "identifier": "content/pdf/10.1007/s00440-003-0262-6.pdf"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A286 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A286/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A288 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A288/paper.md"
+    },
+    {
+      "name": "Steven Heilman. Low correlation noise stability of symmetric sets",
+      "url": "https://arxiv.org/pdf/1511.00382#page=4",
+      "identifier": "arXiv 1511.00382"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A287 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A287/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A292 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A292/paper.md"
+    },
+    {
+      "name": "Steven Heilman. Low correlation noise stability of symmetric sets",
+      "url": "https://arxiv.org/abs/1511.00382",
+      "identifier": "arXiv 1511.00382"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A296 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A296/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A294 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A294/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A295 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A295/paper.md"
+    },
+    {
+      "name": "Aziz LMoudden and Eric Marchand. Bayesian estimation and prediction for certain type of mixtures, Example 1.1",
+      "url": "https://www.usherbrooke.ca/mathematiques/fileadmin/sites/mathematiques/documents/Recherche/Publications/Rapports_de_recherche/rr171.pdf#page=2"
+    },
+    {
+      "name": "Christian Berg and Henrik L. Pedersen. The Chen-Rubin conjecture in a continuous setting",
+      "url": "https://arxiv.org/pdf/math/0411282#page=2",
+      "identifier": "arXiv math/0411282"
+    },
+    {
+      "name": "Christian Berg and Henrik L. Pedersen. Convexity of the median in the gamma distribution",
+      "url": "https://arxiv.org/pdf/math/0609442#page=1"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A297 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A297/paper.md"
+    },
+    {
+      "name": "Christian Berg and Henrik L. Pedersen. Convexity of the median in the gamma distribution",
+      "url": "https://arxiv.org/abs/math/0609442",
+      "identifier": "arXiv math/0609442"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A298 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A298/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A299 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A299/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A302 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A302/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A300 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A300/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A301 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A301/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A306 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A306/paper.md"
+    },
+    {
+      "name": "Christian Berg and Henrik L. Pedersen. The Chen-Rubin conjecture in a continuous setting",
+      "url": "https://arxiv.org/abs/math/0411282",
+      "identifier": "arXiv math/0411282"
+    },
+    {
+      "name": "Allan Pinkus. Totally positive matrices, chapter 5. Eigenvalues and eigenvectors",
+      "url": "https://www.cambridge.org/core/books/abs/totally-positive-matrices/eigenvalues-and-eigenvectors/934B1F09D83484611D468626096798B9"
+    },
+    {
+      "name": "Javier Segura. Monotonicity properties for ratios and products of modified Bessel functions and sharp trigonometric bounds",
+      "url": "https://arxiv.org/abs/2105.02524"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A305 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A305/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A308 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A308/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A307 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A307/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A303 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A303/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A316 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A316/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A309 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A309/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A311 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A311/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A314 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A314/paper.md"
+    },
+    {
+      "name": "Elchanan Mossel and Joe Neeman. Robust optimality of Gaussian noise stability",
+      "url": "https://arxiv.org/pdf/1210.4126#page=4"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A310 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A310/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A313 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A313/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A312 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A312/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A315 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A315/paper.md"
+    },
+    {
+      "name": "Joe Neeman. A multidimensional version of noise stability",
+      "url": "https://arxiv.org/pdf/1307.8082#page=2",
+      "identifier": "arXiv 1307.8082"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A317 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A317/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A318 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A318/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A320 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A320/paper.md"
+    },
+    {
+      "name": "Yaming Yu. On the unique crossing conjecture of Diaconis and Perlman on convolutions of gamma random variables, Lemma 6",
+      "url": "https://arxiv.org/pdf/1607.02689#page=13",
+      "identifier": "arXiv 1607.02689"
+    },
+    {
+      "name": "Vladimir I. Bogachev, Egor D. Kosov, Ivan Nourdin and Guillaume Poly. Two properties of vectors of quadratic forms in Gaussian random variables, Theorem 1.2 and the scalar history",
+      "url": "https://arxiv.org/pdf/1305.5990#page=2",
+      "identifier": "arXiv 1305.5990"
+    },
+    {
+      "name": "Ivan Nourdin and Guillaume Poly. Convergence in law in the second Wiener/Wigner chaos, Theorem 3.1",
+      "url": "https://arxiv.org/pdf/1205.2684#page=5",
+      "identifier": "arXiv 1205.2684"
+    },
+    {
+      "name": "Ivan Nourdin and Guillaume Poly. Erratum to Convergence in law in the second Wiener/Wigner chaos",
+      "url": "https://doi.org/10.1214/ECP.v17-2383",
+      "identifier": "10.1214/ECP.v17-2383"
+    }
+  ],
+  "path": "families/PC-ESP-01-F029/README.md",
+  "subjects": [
+    "Symmetric Gaussian noise stability"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O029"
+  ]
+}

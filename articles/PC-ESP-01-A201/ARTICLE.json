@@ -1,0 +1,73 @@
+{
+  "id": "PC-ESP-01-A201",
+  "title": "A projective square construction and logarithmic gains for higher-order Armstrong codes",
+  "type": "Research note",
+  "summary": "For each fixed agreement count at least four, random deletion from square-evaluation codes gives a logarithmic gain along a sequence of alphabets and a strong resistance construction.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Alexandrova, Boyvalenkov and Sali. New lower and upper bounds on Armstrong codes, text rendering",
+      "url": "https://www.researchgate.net/publication/350091029_New_lower_and_upper_bounds_on_Armstrong_codes",
+      "identifier": "publication/350091029_New_lower_and_upper_bounds_on_Armstrong_codes"
+    },
+    {
+      "name": "Y. M. Chee, H. Zhang and X. Zhang. Complexity of Dependences in Bounded Domains, Armstrong Codes, and Generalizations, Theorem 3 and Proposition 6",
+      "url": "https://ymchee66.github.io/home/PDF/armstrongjournal.pdf"
+    },
+    {
+      "name": "Alexandrova, Boyvalenkov and Sali. New lower and upper bounds on Armstrong codes",
+      "url": "https://doi.org/10.1109/ACCT51235.2020.9383381"
+    },
+    {
+      "name": "Wanchen Zhang, Zicheng Han, Fei Shi, Xiande Zhang. New constructions of multipartite entanglement resistant to particle loss (arXiv 2505.06567)",
+      "url": "https://arxiv.org/pdf/2505.06567#page=3"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A202 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A202/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A199 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A199/paper.md"
+    },
+    {
+      "name": "Yeow Meng Chee, Hui Zhang, Xiande Zhang. Complexity of Dependencies in Bounded Domains, Armstrong Codes, and Generalizations (arXiv 1906.06070)",
+      "url": "https://arxiv.org/abs/1906.06070",
+      "identifier": "arXiv 1906.06070"
+    },
+    {
+      "name": "Wanchen Zhang, Zicheng Han, Fei Shi, Xiande Zhang. New constructions of multipartite entanglement resistant to particle loss (arXiv 2505.06567)",
+      "url": "https://arxiv.org/html/2505.06567v1",
+      "identifier": "2505.06567"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A201/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-038",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "For each fixed agreement count at least four, random deletion from square-evaluation codes gives a logarithmic gain along a sequence of alphabets and a strong resistance construction."
+    }
+  ],
+  "subjects": [
+    "Combinatorial designs and attribute dependence"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Computer Science"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O020"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F020"
+  ],
+  "references_path": "articles/PC-ESP-01-A201/references.bib",
+  "proof": "articles/PC-ESP-01-A201/paper.md",
+  "pdf": "articles/PC-ESP-01-A201/article.pdf",
+  "tex": "articles/PC-ESP-01-A201/article.tex",
+  "code": "articles/PC-ESP-01-A201/code/README.md"
+}

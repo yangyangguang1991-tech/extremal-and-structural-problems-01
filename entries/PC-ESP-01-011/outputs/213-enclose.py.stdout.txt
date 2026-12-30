@@ -1,0 +1,12 @@
+{
+  "variable": "v",
+  "leaves": 102,
+  "empty": 3,
+  "maxDepth": 11,
+  "covered": "1",
+  "roundedUpMillionths": [
+    5999069,
+    13303534,
+    12755711
+  ]
+}

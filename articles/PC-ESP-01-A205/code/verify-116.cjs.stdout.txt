@@ -1,0 +1,31 @@
+checked through 19
+checked through 39
+checked through 59
+checked through 79
+checked through 99
+checked through 119
+checked through 139
+checked through 159
+checked through 179
+checked through 199
+checked through 219
+checked through 239
+checked through 259
+checked through 279
+checked through 299
+checked through 319
+checked through 339
+checked through 359
+checked through 379
+{
+  begin: 0,
+  end: 396,
+  totals: {
+    '5': [ 2, 2035, 10682084, 941011, 4916, 3 ],
+    '6': [ 298, 130332, 301185720, 15122553, 247362, 4 ],
+    '7': [ 65, 16716, 6472002, 551833, 24995, 4 ],
+    '8': [ 22, 2692, 599221, 67267, 442, 3 ],
+    '9': [ 9, 482, 274433, 33454, 288, 1 ]
+  }
+}
+All cases excluded. f(3,4) = 8.

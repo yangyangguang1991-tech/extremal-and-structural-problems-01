@@ -1,0 +1,12 @@
+{
+  "program": "171-wordcheck.cjs",
+  "args": [],
+  "runtime": "v24.12.0",
+  "exit": 0,
+  "script_sha256": "a34dc8878247dc4c5c6221a8fe843525b4bd4c230df5f6e25870e51b2758e764",
+  "stdout_sha256": "883d080130356b8e1f59312e2405b07e1890f17d87c1e0c6377bf58e60ddbfff",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "comparison": "pre-existing JSON",
+  "observation": "one run",
+  "seconds": 73.17
+}

@@ -1,0 +1,52 @@
+{
+  "id": "PC-ESP-01-A099",
+  "title": "Two sufficient conditions for majorization of compatible tripartite marginals",
+  "type": "Research note",
+  "summary": "Equal-weight two-body alignment holds when the largest local eigenvalues are at most the inverse square root of two, or the squared product overlap is at least 41/50.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Zhiwei Song and Lin Chen. A counterexample to the strong spin alignment conjecture",
+      "url": "https://arxiv.org/pdf/2603.25410#page=3",
+      "identifier": "arXiv 2603.25410"
+    },
+    {
+      "name": "Zhiwei Song, Xin Wang, Marco Tomamichel and Kun Fang. Approximate majorization and high-order capacity of quantum depolarizing channels",
+      "url": "https://arxiv.org/pdf/2609.37240#page=2",
+      "identifier": "arXiv 2609.37240"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A098 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A098/paper.md"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A099/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-021",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "Equal-weight two-body alignment holds when the largest local eigenvalues are at most the inverse square root of two, or the squared product overlap is at least 41/50."
+    }
+  ],
+  "subjects": [
+    "Majorization and correlations of quantum states"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O012"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F012"
+  ],
+  "references_path": "articles/PC-ESP-01-A099/references.bib",
+  "proof": "articles/PC-ESP-01-A099/paper.md",
+  "pdf": "articles/PC-ESP-01-A099/article.pdf",
+  "tex": "articles/PC-ESP-01-A099/article.tex",
+  "code": "articles/PC-ESP-01-A099/code/README.md"
+}

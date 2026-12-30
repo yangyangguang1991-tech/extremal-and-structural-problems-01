@@ -1,0 +1,116 @@
+{
+  "id": "PC-ESP-01-F011",
+  "title": "Restricted monochromatic sums",
+  "summary": "This family groups questions concerning a sum equation with prescribed repetitions. Fix whether repetitions are allowed and whether N is the last avoidable size or first unavoidable size. The all-distinct diagonal needs a separate check.",
+  "type": "Problem family",
+  "sources": [
+    {
+      "name": "Collier Gaiser. Restricted generalized Schur numbers (arXiv 2608.08789)",
+      "url": "https://arxiv.org/pdf/2608.08789#page=12",
+      "identifier": "arXiv 2608.08789"
+    },
+    {
+      "name": "Collier Gaiser. Restricted generalized Schur numbers (arXiv 2608.08789)",
+      "url": "https://arxiv.org/pdf/2608.08789",
+      "identifier": "arXiv 2608.08789"
+    },
+    {
+      "name": "Collier Gaiser. Restricted generalized Schur numbers (arXiv 2608.08789)",
+      "url": "https://arxiv.org/pdf/2608.08789#page=3"
+    },
+    {
+      "name": "T. Ahmed, L. Boza, M. P. Revuelta, M. I. Sanz. Exact values and lower bounds on the n-color weak Schur numbers for n=2,3",
+      "url": "https://doi.org/10.1007/s11139-023-00760-y"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A090 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A090/paper.md"
+    },
+    {
+      "name": "Collier Gaiser. Restricted generalized Schur numbers (arXiv 2608.08789)",
+      "url": "https://arxiv.org/pdf/2608.08789#page=2",
+      "identifier": "arXiv 2608.08789"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A089 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A089/paper.md"
+    },
+    {
+      "name": "trureturing. Library record for the restricted Schur conjecture of Gaiser",
+      "url": "https://the-omega-institute.github.io/trureturing-mdbook/Library/ArithSums/gaiser2026restrictedschur.html",
+      "identifier": "trureturing-mdbook/Library/ArithSums/gaiser2026restrictedschur.html"
+    },
+    {
+      "name": "OEIS A365190. The weak Schur numbers for 2-coloring",
+      "url": "https://oeis.org/A365190",
+      "identifier": "A365190"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A092 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A092/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A091 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A091/paper.md"
+    },
+    {
+      "name": "T. Ahmed, L. Boza, M. P. Revuelta, M. I. Sanz. Lower bounds and exact values of the 2-color off-diagonal generalized weak Schur numbers",
+      "url": "https://doi.org/10.1016/j.procs.2023.08.261",
+      "identifier": "DOI 10.1016/j.procs.2023.08.261"
+    },
+    {
+      "name": "T. Ahmed, Luis Boza, Maria Pastora Revuelta and Maria Isabel Sanz. Lower bounds and exact values of the 2-color off-diagonal generalized weak Schur numbers. Brief announcement, Procedia Computer Science 223, 403-405",
+      "url": "https://idus.us.es/server/api/core/bitstreams/e7dae811-6f41-4e29-9717-fb95995e2a45/content",
+      "identifier": "server/api/core/bitstreams/e7dae811-6f41-4e29-9717-fb95995e2a45/content"
+    },
+    {
+      "name": "M. P. Revuelta. Off-diagonal generalized weak Schur numbers, slide 49",
+      "url": "https://us.ticmeet.com/assets/archivos/094a99f2-2acc-435d-8458-7a375432b449/Revuelta.pdf#page=49"
+    },
+    {
+      "name": "trureturing. A seven-block colouring refutes the proposed eventual equality. Restricted Schur numbers, proof blueprint",
+      "url": "https://the-omega-institute.github.io/trureturing-mdbook/Blueprint/D5/S3/Combinatorics/RestrictedSchur/RestrictedSchur.html",
+      "identifier": "trureturing-mdbook/Blueprint/D5/S3/Combinatorics/RestrictedSchur/RestrictedSchur.html"
+    },
+    {
+      "name": "trureturing. The three-colour restricted Schur number exceeds the proposed cubic value. Seven-block construction",
+      "url": "https://www.trureturing.org/research/gaiser-restricted-schur-three-colours/",
+      "identifier": "research/gaiser-restricted-schur-three-colours"
+    },
+    {
+      "name": "Amir Khamseh and Mohammad Hassan Safareh. A 33-polynomial proof of a three-color Rado number formula",
+      "url": "https://arxiv.org/abs/2611.01714",
+      "identifier": "arXiv 2611.01714"
+    },
+    {
+      "name": "Folkman's theorem. Western Washington University, finite sums lecture note",
+      "url": "https://faculty.sarkara.wwu.edu/Folkman.pdf",
+      "identifier": "Folkman.pdf"
+    },
+    {
+      "name": "Collier Gaiser. Restricted generalized Schur numbers (arXiv 2608.08789)",
+      "url": "https://arxiv.org/abs/2608.08789",
+      "identifier": "arXiv 2608.08789"
+    },
+    {
+      "name": "Yanyan Song, Yaping Mao. On two conjectures for generalized off-diagonal Schur numbers (arXiv 2604.11030)",
+      "url": "https://arxiv.org/abs/2604.11030",
+      "identifier": "arXiv 2604.11030"
+    },
+    {
+      "name": "Yuan Chang, Jesus A. De Loera and William J. Wesley. Rado Numbers and SAT Computations",
+      "url": "https://arxiv.org/pdf/2210.03262#page=12",
+      "identifier": "10.1145/3476446.3535494"
+    }
+  ],
+  "path": "families/PC-ESP-01-F011/README.md",
+  "subjects": [
+    "Restricted monochromatic sums"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O011"
+  ]
+}

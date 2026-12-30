@@ -1,0 +1,4 @@
+Pair frequencies [(1, 8), (2, 56)]
+5 labeled 180 orbits 2
+6 labeled 1035 orbits 11
+All boundary checks passed.

@@ -1,0 +1,1 @@
+PASS: moduli 3..220; finite field CRT tests { perm: 14724, lifts: 15150, dual: 37908, vanish: 47151, overlap: 20 }

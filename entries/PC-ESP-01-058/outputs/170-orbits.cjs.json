@@ -1,0 +1,12 @@
+{
+  "program": "170-orbits.cjs",
+  "args": [],
+  "runtime": "v24.12.0",
+  "exit": 0,
+  "script_sha256": "576d4a6560bb1521b5972e977e3629c424084e92684526ea07ec5f3946f12052",
+  "stdout_sha256": "2dcb60cfdaf9e17999171a9977f08764c7ba6c2bbd80ab2f159cca362a170294",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "comparison": "pre-existing JSON",
+  "observation": "one run",
+  "seconds": 12.91
+}

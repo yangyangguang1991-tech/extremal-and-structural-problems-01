@@ -1,0 +1,62 @@
+{
+  "id": "PC-ESP-01-A151",
+  "title": "Six-term ideal pairs and the first failure of integral realization",
+  "type": "Research note",
+  "summary": "In size six the all-prime density is one in 31200. With repeated entries allowed the least integral value is 14400 and the first local failure is 50400. The simple integral minimum is 100800.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Timothy Caley. The Prouhet-Tarry-Escott problem. University of Waterloo doctoral thesis",
+      "url": "https://dspacemainprd01.lib.uwaterloo.ca/server/api/core/bitstreams/15979d95-3eb1-42e3-8101-ef89e4e9bbbe/content#page=57",
+      "identifier": "server/api/core/bitstreams/15979d95-3eb1-42e3-8101-ef89e4e9bbbe/content"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A150 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A150/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A143 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A143/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A152 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A152/paper.md"
+    },
+    {
+      "name": "G. H. Hardy and E. M. Wright. An Introduction to the Theory of Numbers, Section 21.10",
+      "url": "https://doi.org/10.1093/oso/9780199219858.001.0001"
+    },
+    {
+      "name": "M. Rigo. The Prouhet problem (translated title), Example 4",
+      "url": "https://orbi.uliege.be/bitstream/2268/149672/1/prouhet-losange.pdf#page=2"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A151/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-032",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "In size six the all-prime density is one in 31200. With repeated entries allowed the least integral value is 14400 and the first local failure is 50400. The simple integral minimum is 100800."
+    }
+  ],
+  "subjects": [
+    "Ideal solutions of equal power sums"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O002"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F002"
+  ],
+  "references_path": "articles/PC-ESP-01-A151/references.bib",
+  "proof": "articles/PC-ESP-01-A151/paper.md",
+  "pdf": "articles/PC-ESP-01-A151/article.pdf",
+  "tex": "articles/PC-ESP-01-A151/article.tex",
+  "code": "articles/PC-ESP-01-A151/code/README.md"
+}

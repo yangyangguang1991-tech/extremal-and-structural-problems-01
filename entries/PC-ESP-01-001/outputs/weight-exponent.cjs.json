@@ -1,0 +1,14 @@
+{
+  "program": "weight-exponent.cjs",
+  "args": [],
+  "runtime": "v24.12.0",
+  "exit": 0,
+  "script_sha256": "6bbabdbdcaabf44bcc0186d3070c22c142755ec9cca82c24b347a2e318027fd4",
+  "stdout_sha256": "c9f68af2f5f3668b5c80b50fac4104cb061aa35af0d06494448014ed106eb8e3",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "comparison": "saved output",
+  "observation": "isolated repeat matched",
+  "seconds": 2.48,
+  "repeat_seconds": 14.61,
+  "repeat_stdout_sha256": "c9f68af2f5f3668b5c80b50fac4104cb061aa35af0d06494448014ed106eb8e3"
+}

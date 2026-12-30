@@ -1,0 +1,52 @@
+{
+  "id": "PC-ESP-01-A205",
+  "title": "A finite argument for length eight in ternary Armstrong codes of order four",
+  "type": "Research note",
+  "summary": "A search over two additional symbol classes tests whether any ternary array with nine columns can realize all agreement triples.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Yeow Meng Chee, Hui Zhang, Xiande Zhang. Complexity of Dependencies in Bounded Domains, Armstrong Codes, and Generalizations (arXiv 1906.06070)",
+      "url": "https://arxiv.org/abs/1906.06070",
+      "identifier": "arXiv 1906.06070"
+    },
+    {
+      "name": "Wanchen Zhang, Zicheng Han, Fei Shi, Xiande Zhang. New constructions of multipartite entanglement resistant to particle loss (arXiv 2505.06567)",
+      "url": "https://arxiv.org/abs/2505.06567"
+    },
+    {
+      "name": "Wanchen Zhang, Zicheng Han, Fei Shi, Xiande Zhang. New constructions of multipartite entanglement resistant to particle loss (arXiv 2505.06567)",
+      "url": "https://arxiv.org/html/2505.06567v1#S4",
+      "identifier": "2505.06567"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A205/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-038",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "A search over two additional symbol classes tests whether any ternary array with nine columns can realize all agreement triples."
+    }
+  ],
+  "subjects": [
+    "Combinatorial designs and attribute dependence"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Computer Science"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O020"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F020"
+  ],
+  "code": "articles/PC-ESP-01-A205/code/README.md",
+  "references_path": "articles/PC-ESP-01-A205/references.bib",
+  "proof": "articles/PC-ESP-01-A205/paper.md",
+  "pdf": "articles/PC-ESP-01-A205/article.pdf",
+  "tex": "articles/PC-ESP-01-A205/article.tex"
+}

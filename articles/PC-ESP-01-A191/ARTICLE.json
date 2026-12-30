@@ -1,0 +1,47 @@
+{
+  "id": "PC-ESP-01-A191",
+  "title": "Five-site permutation symmetries and strong resistance on eight qubits",
+  "type": "Research note",
+  "summary": "A symmetric subset of five sites precludes strong resistance to three losses for a pure state on eight qubits.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Wanchen Zhang, Zicheng Han, Fei Shi, Xiande Zhang. New constructions of multipartite entanglement resistant to particle loss (arXiv 2505.06567)",
+      "url": "https://arxiv.org/pdf/2505.06567#page=3",
+      "identifier": "arXiv 2505.06567"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A187 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A187/paper.md"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A191/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-036",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "A symmetric subset of five sites precludes strong resistance to three losses for a pure state on eight qubits."
+    }
+  ],
+  "subjects": [
+    "Robustness of multipartite entanglement"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O019"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F019"
+  ],
+  "references_path": "articles/PC-ESP-01-A191/references.bib",
+  "proof": "articles/PC-ESP-01-A191/paper.md",
+  "pdf": "articles/PC-ESP-01-A191/article.pdf",
+  "tex": "articles/PC-ESP-01-A191/article.tex",
+  "code": "articles/PC-ESP-01-A191/code/README.md"
+}

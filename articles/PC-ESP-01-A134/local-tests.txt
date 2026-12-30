@@ -1,0 +1,11 @@
+moment tests 29 prefixes 74596
+dimension 3 original 57 also sufficient 51
+dimension 4 original 84 also sufficient 72
+dimension 5 original 125 also sufficient 100
+dimension 6 original 174 also sufficient 132
+dimension 7 original 238 also sufficient 182
+dimension 8 original 304 also sufficient 232
+dimension 9 original 378 also sufficient 288
+dimension 10 original 470 also sufficient 360
+dimension 11 original 561 also sufficient 429
+dimension 12 original 672 also sufficient 516

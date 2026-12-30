@@ -1,0 +1,3 @@
+Normalized example: 320166152309275163/347534329548848642
+Split by the six simple eigenvalues: [32, 32]
+Exceptional patterns with exterior ties: 256

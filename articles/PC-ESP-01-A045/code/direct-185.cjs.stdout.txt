@@ -1,0 +1,27 @@
+{
+  "factor": "1839999985515407/1000000000000000",
+  "scale": 1024,
+  "order": 0,
+  "roots": 20,
+  "splits": 3746,
+  "rank": 683,
+  "hybrid": 3083,
+  "maxDepth": 28,
+  "clamp": 1409,
+  "steps": 25369,
+  "maxSteps": 50,
+  "plane": 18393,
+  "raised": 30854,
+  "purity": 1028,
+  "clique": 5948,
+  "sixUses": 9746,
+  "planePairUses": 3456,
+  "histogram": {
+    "2": 2732,
+    "3": 2942,
+    "4": 274
+  },
+  "brute": 330,
+  "calls": 41989,
+  "certificateSHA256": "0d555fba6adae1a9113efce5b463597745e16da5eda6f29672dc1e3544ecf818"
+}

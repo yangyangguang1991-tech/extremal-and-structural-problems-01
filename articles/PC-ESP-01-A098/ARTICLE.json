@@ -1,0 +1,64 @@
+{
+  "id": "PC-ESP-01-A098",
+  "title": "Three more parameter regions for majorization in tripartite systems",
+  "type": "Research note",
+  "summary": "A weighted comparison of Gram matrix blocks bounds the excess trace by two plus four thirds of the sum of the local linear entropies. This gives the full channel comparison for p at least 4d divided by 4d plus 7.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Zhiwei Song, Xin Wang, Marco Tomamichel and Kun Fang. Approximate majorization and high-order capacity of quantum depolarizing channels",
+      "url": "https://arxiv.org/pdf/2609.37240#page=2",
+      "identifier": "arXiv 2609.37240"
+    },
+    {
+      "name": "Zhiwei Song and Lin Chen. A counterexample to the strong spin alignment conjecture",
+      "url": "https://arxiv.org/pdf/2603.25410#page=3",
+      "identifier": "arXiv 2603.25410"
+    },
+    {
+      "name": "Lluis Eriksson. Exact Depolarizing Channel Output Majorization and Three-Qubit Spin Alignment, preprint",
+      "url": "https://airr.science/papers/ARR-2026-154SP63TGV9F7VES/"
+    },
+    {
+      "name": "Zhiwei Song, Xin Wang, Marco Tomamichel and Kun Fang. Approximate majorization and high-order capacity of quantum depolarizing channels",
+      "url": "https://arxiv.org/pdf/2609.37240#page=18"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A097 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A097/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A099 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A099/paper.md"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A098/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-021",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "A weighted comparison of Gram matrix blocks bounds the excess trace by two plus four thirds of the sum of the local linear entropies. This gives the full channel comparison for p at least 4d divided by 4d plus 7."
+    }
+  ],
+  "subjects": [
+    "Majorization and correlations of quantum states"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O012"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F012"
+  ],
+  "references_path": "articles/PC-ESP-01-A098/references.bib",
+  "proof": "articles/PC-ESP-01-A098/paper.md",
+  "pdf": "articles/PC-ESP-01-A098/article.pdf",
+  "tex": "articles/PC-ESP-01-A098/article.tex",
+  "code": "articles/PC-ESP-01-A098/code/README.md"
+}

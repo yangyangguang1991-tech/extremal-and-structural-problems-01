@@ -1,0 +1,66 @@
+{
+  "id": "PC-ESP-01-004",
+  "title": "Simple realization with symmetry",
+  "type": "Question",
+  "summary": "Can the coefficient periods and admissible face indices be realized by a simple rational polytope invariant under a prescribed finite integral linear group?",
+  "origin": "Reformulation",
+  "status": "Proof proposed",
+  "verification": [
+    "Proof Proposed"
+  ],
+  "sources": [
+    {
+      "name": "Tyrrell B. McAllister, Hélène O. Rochais. Periods of Ehrhart coefficients of rational polytopes (arXiv 2601.22992)",
+      "url": "https://arxiv.org/pdf/2601.22992",
+      "identifier": "arXiv 2601.22992"
+    },
+    {
+      "name": "Tyrrell B. McAllister and Helene O. Rochais. Periods of Ehrhart coefficients of rational polytopes. Electronic Journal of Combinatorics 25, P1.64",
+      "url": "https://doi.org/10.37236/6059",
+      "identifier": "DOI 10.37236/6059"
+    },
+    {
+      "name": "Tyrrell B. McAllister, Kevin M. Woods. The Minimum Period of the Ehrhart Quasi-polynomial of a Rational Polytope (arXiv math/0310255)",
+      "url": "https://arxiv.org/pdf/math/0310255",
+      "identifier": "arXiv math/0310255"
+    },
+    {
+      "name": "Matthias Beck, Steven Sam, Kevin Woods. Maximal Periods of (Ehrhart) Quasi-Polynomials (arXiv math/0702242)",
+      "url": "https://arxiv.org/pdf/math/0702242",
+      "identifier": "arXiv math/0702242"
+    },
+    {
+      "name": "Tyrrell B. McAllister. Rational polytopes with Ehrhart coefficients of arbitrary period (arXiv 2002.03257)",
+      "url": "https://arxiv.org/pdf/2002.03257",
+      "identifier": "arXiv 2002.03257"
+    },
+    {
+      "name": "Yangbiao Zhou. Ehrhart Series and Transfer Matrices for Period-Two Polytopes with Consecutive Inequalities (arXiv 2611.15122)",
+      "url": "https://arxiv.org/abs/2611.15122",
+      "identifier": "arXiv 2611.15122"
+    },
+    {
+      "name": "Feihu Liu, Jinlong Tang, Sihao Tao. A polynomial time algorithm for the minimum period of an Ehrhart quasi-polynomial (arXiv 2612.08810)",
+      "url": "https://arxiv.org/abs/2612.08810",
+      "identifier": "arXiv 2612.08810"
+    },
+    {
+      "name": "Oliver Clarke. The equivariant Ehrhart theory of polytopes with order-two symmetries: Part II (arXiv 2610.17988)",
+      "url": "https://arxiv.org/abs/2610.17988",
+      "identifier": "arXiv 2610.17988"
+    }
+  ],
+  "path": "entries/PC-ESP-01-004/README.md",
+  "subjects": [
+    "Prescribed periods in lattice counting"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O003"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F003"
+  ]
+}

@@ -1,0 +1,9 @@
+OK frequency trace
+OK general threshold derivative
+OK derivative of primitive
+OK normalization
+OK Bessel identity
+OK initial sign
+OK zero coefficient
+OK one coefficient
+157N PASS 8 identities

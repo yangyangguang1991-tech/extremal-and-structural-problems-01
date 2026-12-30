@@ -1,0 +1,11 @@
+survivors 2 sufficient N 6 starts 3 3
+survivors 3 sufficient N 8 starts 4 4
+survivors 4 sufficient N 15 starts 5 5 5
+survivors 5 sufficient N 18 starts 6 6 6
+survivors 6 sufficient N 38 starts 10 10 9 8
+survivors 7 sufficient N 50 starts 12 13 12 12
+survivors 8 sufficient N 112 starts 22 23 21 22 21
+survivors 9 sufficient N 149 starts 29 30 28 30 28
+survivors 10 sufficient N 296 starts 49 50 48 49 49 48
+survivors 11 sufficient N 401 starts 66 67 65 65 67 65
+survivors 12 sufficient N 790 starts 112 113 111 111 113 113 111

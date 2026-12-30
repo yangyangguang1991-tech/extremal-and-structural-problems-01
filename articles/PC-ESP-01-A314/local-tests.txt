@@ -1,0 +1,6 @@
+Band 1 positive 1 excluded 0 depth 0
+Band 2 positive 16 excluded 3 depth 8
+Band 3 positive 8 excluded 6 depth 6
+Transformed Bessel identities at 117 rational triples
+Exact grid 13 by 25
+Threshold, marginal derivatives and mixed coefficient verified

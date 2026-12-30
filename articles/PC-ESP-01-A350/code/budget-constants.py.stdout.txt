@@ -1,0 +1,7 @@
+small minimum upper in millionths 956518
+large minimum upper in millionths 903869
+large divisor upper in millionths 926332
+nondyadic upper in millionths 954878
+odd quotient upper in millionths 952375
+outside upper in millionths 928328
+all exact comparisons verified

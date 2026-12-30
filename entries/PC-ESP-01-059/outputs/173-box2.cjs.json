@@ -1,0 +1,12 @@
+{
+  "program": "173-box2.cjs",
+  "args": [],
+  "runtime": "v24.12.0",
+  "exit": 0,
+  "script_sha256": "8ad66ba430a7d06f6c076b1849004a052ae14d3376e87ac3cc32533aa52f29bc",
+  "stdout_sha256": "011cd11a54c12d6517c619d1be34eccd5c2aa5f1eb47827341500350a70e13e3",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "comparison": "pre-existing JSON",
+  "observation": "one run",
+  "seconds": 2.86
+}

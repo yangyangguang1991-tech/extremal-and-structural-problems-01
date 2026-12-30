@@ -1,0 +1,54 @@
+{
+  "id": "PC-ESP-01-A307",
+  "title": "Second singular values of rectangular kernels with positive minors of order two",
+  "type": "Research note",
+  "summary": "The second singular value grows by at least the smallest multiplier, strictly for a nonconstant multiplier under the stated conditions.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Allan Pinkus. Totally positive matrices, chapter 5. Eigenvalues and eigenvectors",
+      "url": "https://www.cambridge.org/core/books/abs/totally-positive-matrices/eigenvalues-and-eigenvectors/934B1F09D83484611D468626096798B9"
+    },
+    {
+      "name": "Javier Segura. Monotonicity properties for ratios and products of modified Bessel functions and sharp trigonometric bounds",
+      "url": "https://arxiv.org/abs/2105.02524"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A305 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A305/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A316 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A316/paper.md"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A307/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-055",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "The second singular value grows by at least the smallest multiplier, strictly for a nonconstant multiplier under the stated conditions."
+    }
+  ],
+  "subjects": [
+    "Symmetric Gaussian noise stability"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O029"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F029"
+  ],
+  "code": "articles/PC-ESP-01-A307/code/README.md",
+  "proof": "articles/PC-ESP-01-A307/paper.md",
+  "pdf": "articles/PC-ESP-01-A307/article.pdf",
+  "tex": "articles/PC-ESP-01-A307/article.tex",
+  "references_path": "articles/PC-ESP-01-A307/references.bib"
+}

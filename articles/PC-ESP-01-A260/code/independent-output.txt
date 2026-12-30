@@ -1,0 +1,6 @@
+2 {'exceptions': 2, 'faces': 1611, 'incidences': 3004, 'cubes': 1511, 'flag': 30, 'examples': 115}
+3 {'exceptions': 16, 'faces': 5823, 'incidences': 13324, 'cubes': 5187, 'flag': 60, 'examples': 229}
+4 {'exceptions': 206, 'faces': 17931, 'incidences': 52636, 'cubes': 14913, 'flag': 90, 'examples': 343}
+5 {'exceptions': 1613, 'faces': 52251, 'incidences': 200924, 'cubes': 41070, 'flag': 120, 'examples': 457}
+6 {'exceptions': 5715, 'faces': 132155, 'incidences': 645084, 'cubes': 95648, 'flag': 150, 'examples': 571}
+7 {'exceptions': 19175, 'faces': 342887, 'incidences': 2192860, 'cubes': 230181, 'flag': 180, 'examples': 685}

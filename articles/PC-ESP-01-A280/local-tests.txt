@@ -1,0 +1,4 @@
+3 False A >= 479/500 upper numerators over 1000000 -452911 441909 -11003 gain floor 170606
+3 True A >= 598/625 upper numerators over 1000000 -453254 447314 -5941 gain floor 224327
+4 False A >= 987/1000 upper numerators over 1000000 -201889 193709 -8180 gain floor 672000
+4 True A >= 1233/1250 upper numerators over 1000000 -203726 197531 -6196 gain floor 898108

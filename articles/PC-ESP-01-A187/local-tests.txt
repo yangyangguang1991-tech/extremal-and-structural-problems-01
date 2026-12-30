@@ -1,0 +1,3 @@
+N 6 retained 4 site and weight [(0, 0), (1, 1)] determinant (constant, radical) (-1, 0)
+N 9 retained 5 site and weight [(0, 1), (1, 2)] determinant (constant, radical) (-20, 0)
+N 12 retained 6 site and weight [(0, 1), (1, 2)] determinant (constant, radical) (-16, 0)

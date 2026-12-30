@@ -1,0 +1,3 @@
+Verified 330 84 164 rational witnesses
+Two degree-five expansions passed.
+Sample purity 1975422437/2197265625 and logarithmic constants passed.

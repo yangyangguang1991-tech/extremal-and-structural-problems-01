@@ -1,0 +1,10 @@
+{
+  "quartic": 330,
+  "cubic": 84,
+  "rows": 1239,
+  "expandedRows": 7078,
+  "inequalities": 28980,
+  "tightPlanes": 5796,
+  "objectives": 414,
+  "sha256": "17474f8239093efa5d19bba994a650776e69eee708a295612a5730f133076979"
+}

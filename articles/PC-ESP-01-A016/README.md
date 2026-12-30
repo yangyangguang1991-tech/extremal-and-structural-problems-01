@@ -1,0 +1,28 @@
+# All heights in a left neighborhood of exponent two
+
+[Yang-Guang Yang](https://orcid.org/0000-0001-9236-7544) · [PC-ESP-01-A016](https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A016/README.md) · [Catalog](../../CATALOG.md)
+
+[Text](paper.md) · [PDF](article.pdf) · [TeX](article.tex) · [Body](paper.tex) · [References](references.bib) · [Computations](code/README.md)
+
+A dual correction and a derivative gap give a strict all-height bound below two for dual excess at most 1.6 times ten to the power minus eight.
+
+## Questions
+
+- [PC-ESP-01-007 · The revised Korevaar conjecture](../../entries/PC-ESP-01-007/README.md) · Main text
+
+## Supplementary material
+
+- [local-tests.py](local-tests.py)
+- [local-tests.txt](local-tests.txt)
+
+## Sources
+
+- [Ole Fredrik Brevig, Andres Chirre, Joaquim Ortega-Cerda and Kristian Seip. Point evaluation in Paley-Wiener spaces](https://arxiv.org/pdf/2210.13922#page=57)
+- [Yang-Guang Yang. PC-ESP-01-A007 (companion article)](https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A007/paper.md)
+- [Yang-Guang Yang. PC-ESP-01-A024 (companion article)](https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A024/paper.md)
+- [Ole Fredrik Brevig, Andres Chirre, Joaquim Ortega-Cerda and Kristian Seip. Point evaluation in Paley-Wiener spaces](https://arxiv.org/abs/2210.13922)
+- [Ole Fredrik Brevig, Andres Chirre, Joaquim Ortega-Cerda and Kristian Seip. Point evaluation in Paley-Wiener spaces. Journal d'Analyse Mathematique](https://link.springer.com/article/10.1007/s11854-024-0338-z)
+- [Joaquim Ortega-Cerda. Some Fourier Extremal Problems, ICM lecture](https://epubs.siam.org/doi/full/10.1137/25M1804261)
+- [Sarah May Instanes. An Optimization Problem and Point-Evaluation in Paley-Wiener Spaces](https://link.springer.com/article/10.1007/s00365-026-09777-0)
+- [Andriy Bondarenko, Joaquim Ortega-Cerda and Kristian Seip. The zeros of point evaluation extremals in Paley-Wiener spaces](https://arxiv.org/abs/2610.19132)
+- [Joaquim Ortega-Cerda, Danylo Radchenko and Kristian Seip. Paley-Wiener extremals via conformal maps](https://arxiv.org/pdf/2612.21879#page=4)

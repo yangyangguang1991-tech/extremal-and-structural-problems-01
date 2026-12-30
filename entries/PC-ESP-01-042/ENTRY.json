@@ -1,0 +1,41 @@
+{
+  "id": "PC-ESP-01-042",
+  "title": "Uniqueness for the ball spectrum",
+  "type": "Question",
+  "summary": "With Fourier support in the unit ball and value one at the origin, is the L1 integral minimized by a unique function in arbitrary dimension?",
+  "origin": "Reformulation",
+  "status": "Proof proposed",
+  "verification": [
+    "Proof Proposed"
+  ],
+  "sources": [
+    {
+      "name": "Dmitry Gorbachev. Sharp Bernstein-Nikolskii inequalities for polynomials and entire functions of exponential type",
+      "url": "https://arxiv.org/pdf/2609.32072#page=37",
+      "identifier": "arXiv 2609.32072"
+    },
+    {
+      "name": "Dmitry Gorbachev. The Nikolskii Constant in Arbitrary Dimension",
+      "url": "https://arxiv.org/pdf/2608.22578#page=1",
+      "identifier": "arXiv 2608.22578"
+    },
+    {
+      "name": "Feng Dai, Dmitry Gorbachev and Sergey Tikhonov. Estimates of the asymptotic Nikolskii constants for spherical polynomials",
+      "url": "https://arxiv.org/pdf/1907.03832#page=11",
+      "identifier": "arXiv 1907.03832"
+    }
+  ],
+  "path": "entries/PC-ESP-01-042/README.md",
+  "subjects": [
+    "Extremal inequalities for entire functions"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O023"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F023"
+  ]
+}

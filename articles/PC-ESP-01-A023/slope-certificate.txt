@@ -1,0 +1,4 @@
+Phase, bridge, polynomial and slope bounds passed.
+Height intervals 11 rectangles 33
+Zero exclusion minimum margin rounded down in millionths 3569
+Stationarity minimum margin rounded down in millionths 463

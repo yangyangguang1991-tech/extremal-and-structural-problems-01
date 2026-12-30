@@ -1,0 +1,62 @@
+{
+  "id": "PC-ESP-01-A215",
+  "title": "Covering radius under limited independence and the rounded Krawtchouk bound",
+  "type": "Research note",
+  "summary": "A shifted binomial form confines the largest covering radius of a distribution of given strength to two adjacent integers and gives a sign test for the remaining choice.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Louay Bazzi. On the tightness of Tietavainen's bound for distributions with limited independence",
+      "url": "https://arxiv.org/pdf/1707.00552#page=19",
+      "identifier": "arXiv 1707.00552"
+    },
+    {
+      "name": "Peter Boyvalenkov, Ferruh Ozbudak and Maya Stoyanova. New bounds on the covering radius of orthogonal arrays of even strength",
+      "url": "https://arxiv.org/abs/2605.03589",
+      "identifier": "arXiv 2605.03589"
+    },
+    {
+      "name": "Ravi Boppana, Johan Hastad, Chin Ho Lee and Emanuele Viola. Bounded Independence versus Symmetric Tests. ECCC TR16-102",
+      "url": "https://eccc.weizmann.ac.il/report/2016/102/"
+    },
+    {
+      "name": "Ravi Boppana, Johan Hastad, Chin Ho Lee and Emanuele Viola. Bounded Independence versus Symmetric Tests. ECCC TR16-102, revision 1",
+      "url": "https://eccc.weizmann.ac.il/report/2016/102/revision/1/download/#page=4",
+      "identifier": "report/2016/102/revision/1/download"
+    },
+    {
+      "name": "Louay Bazzi. On the tightness of Tietavainen's bound for distributions with limited independence",
+      "url": "https://arxiv.org/abs/1707.00552",
+      "identifier": "arXiv 1707.00552"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A215/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-041",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "A shifted binomial form confines the largest covering radius of a distribution of given strength to two adjacent integers and gives a sign test for the remaining choice."
+    }
+  ],
+  "subjects": [
+    "Moment problems for limited independence"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Computer Science"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O022"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F022"
+  ],
+  "code": "articles/PC-ESP-01-A215/code/README.md",
+  "references_path": "articles/PC-ESP-01-A215/references.bib",
+  "proof": "articles/PC-ESP-01-A215/paper.md",
+  "pdf": "articles/PC-ESP-01-A215/article.pdf",
+  "tex": "articles/PC-ESP-01-A215/article.tex"
+}

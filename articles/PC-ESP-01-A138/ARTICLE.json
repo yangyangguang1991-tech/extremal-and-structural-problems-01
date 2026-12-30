@@ -1,0 +1,57 @@
+{
+  "id": "PC-ESP-01-A138",
+  "title": "Sharp integer zero counts for real exponential sums with prescribed signs",
+  "type": "Research note",
+  "summary": "For fixed signs and mixed real roots the possible numbers of even and odd zeros fill the entire rectangle given by two sign variations. At constant root sign one can prescribe integer locations with integer bases.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Thomas R. Hagedorn. Zeros of a real linear recurrence of degree n at least four. Publisher abstract",
+      "url": "https://mathreports.ca/article/zeros-of-a-real-linear-recurrence-of-degree-ngeq-4/",
+      "identifier": "article/zeros-of-a-real-linear-recurrence-of-degree-ngeq-4"
+    },
+    {
+      "name": "Monalisa Mohapatra, Pritam Kumar Bhoi and Gopal Krishna Panda. Solving Skolem problem for negative indexed k-generalized Pell numbers",
+      "url": "https://arxiv.org/pdf/2509.04503#page=2",
+      "identifier": "arXiv 2509.04503"
+    },
+    {
+      "name": "Daniel Plaumann. Real algebraic geometry. IHP lecture notes, Corollary 4.5",
+      "url": "https://rtca2023.github.io/pages_Paris/files_m5/rag-ihp.pdf#page=11",
+      "identifier": "pages_Paris/files_m5/rag-ihp.pdf"
+    },
+    {
+      "name": "Reza Rajaei. Phase Retrieval from Power-Generated Samples: Characterizations and Sharp Bounds for Real Spectra. Theorem 10",
+      "url": "https://arxiv.org/pdf/2612.23443#page=10",
+      "identifier": "arXiv 2612.23443"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A138/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-031",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "For fixed signs and mixed real roots the possible numbers of even and odd zeros fill the entire rectangle given by two sign variations. At constant root sign one can prescribe integer locations with integer bases."
+    }
+  ],
+  "subjects": [
+    "Divisibility and zeros in linear recurrences"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O018"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F018"
+  ],
+  "references_path": "articles/PC-ESP-01-A138/references.bib",
+  "proof": "articles/PC-ESP-01-A138/paper.md",
+  "pdf": "articles/PC-ESP-01-A138/article.pdf",
+  "tex": "articles/PC-ESP-01-A138/article.tex",
+  "code": "articles/PC-ESP-01-A138/code/README.md"
+}

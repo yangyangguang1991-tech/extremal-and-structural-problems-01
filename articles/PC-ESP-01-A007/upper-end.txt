@@ -1,0 +1,8 @@
+Clipped estimate at 199/100 norm coefficient below 97/100
+Clipped estimate at 397/200 norm coefficient below 22/25
+Clipped estimate at 99/50 norm coefficient below 37/40
+Clipped estimate at 987/500 norm coefficient below 1
+Height threshold 2/5 surplus, billionths 1212817
+Height threshold 1/2 surplus, billionths 4692970
+Height threshold 7/10 surplus, billionths 3782812
+Both height regimes passed.

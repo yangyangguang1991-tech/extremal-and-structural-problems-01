@@ -1,0 +1,1 @@
+{"checked": 132, "distinct_floors": 19, "negative": 8, "polynomials": 582}

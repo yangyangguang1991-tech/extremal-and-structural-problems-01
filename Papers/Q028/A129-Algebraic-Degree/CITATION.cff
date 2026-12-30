@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Please cite the paper by author, title and version."
+title: "The algebraic degree of Lee's constant for two matrices of order three at exponent 3/2"
+type: software
+authors:
+  - family-names: Yang
+    given-names: Yang-Guang
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+version: "1.0.0"
+license:
+  - CC-BY-4.0
+  - MIT

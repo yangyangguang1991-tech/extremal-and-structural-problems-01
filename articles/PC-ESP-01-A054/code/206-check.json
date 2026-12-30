@@ -1,0 +1,41 @@
+{
+  "cubeMultiplicities": [
+    1,
+    14,
+    168,
+    1344
+  ],
+  "geometries": [
+    {
+      "n": 2,
+      "planes": 0,
+      "cubes": 0
+    },
+    {
+      "n": 4,
+      "planes": 1,
+      "cubes": 0
+    },
+    {
+      "n": 8,
+      "planes": 14,
+      "cubes": 1
+    },
+    {
+      "n": 16,
+      "planes": 140,
+      "cubes": 30
+    },
+    {
+      "n": 32,
+      "planes": 1240,
+      "cubes": 620
+    }
+  ],
+  "partitions": 651,
+  "planeIncidences": 72912,
+  "energyTests": 140,
+  "compressions": 1596,
+  "strict": 1335,
+  "gradientTests": 1596
+}

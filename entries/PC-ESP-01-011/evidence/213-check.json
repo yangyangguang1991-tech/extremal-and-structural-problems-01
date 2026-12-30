@@ -1,0 +1,17 @@
+{
+  "variable": "u",
+  "pieces": 1024,
+  "scale": "10000000000",
+  "maxima": [
+    "59922441289",
+    "131931729316",
+    "126168059363"
+  ],
+  "intervalStarts": [
+    718,
+    658,
+    568
+  ],
+  "sharpCoefficientSquared": "243/16",
+  "roundedCoefficient": "39/10"
+}

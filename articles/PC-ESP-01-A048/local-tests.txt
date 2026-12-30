@@ -1,0 +1,9 @@
+Derivative bounds 2442255039/200000000 42932186246079/6250000000000
+Square term 14 bracket 1091/90 margins 248279/56250 7/90
+Square term 6 bracket 7434/625 margins 3940043/781250 66/625
+Rank nine 7035375557317/8187138146304
+Direction A 2 labels [0, 4, 8, 13, 16, 17] nontrivial normalized mask [17]
+Direction B 1 labels [0, 4, 8, 14, 16, 18] nontrivial normalized mask [18]
+Direction B 2 labels [0, 4, 8, 13, 16, 17] nontrivial normalized mask [17]
+Reduced directions 62 single coset 59
+Rank eighteen 320166152309275163/347534329548848642 by zero and nonzero sum [32, 32]

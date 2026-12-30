@@ -1,0 +1,12 @@
+{
+  "program": "169B-gap.cjs",
+  "args": [],
+  "runtime": "v24.12.0",
+  "exit": 0,
+  "script_sha256": "775e4740081a4049141512eba25d8aa6c6fdf8005655a4858c0e99e33f997dc7",
+  "stdout_sha256": "149523566809ff90ff050b490a752536e879471e485b3b5f717527761d2459e6",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "comparison": "pre-existing JSON",
+  "observation": "one run",
+  "seconds": 13.98
+}

@@ -1,0 +1,57 @@
+{
+  "id": "PC-ESP-01-A354",
+  "title": "The two smallest thresholds for sums on doubling cycles",
+  "type": "Research note",
+  "summary": "Four families of isolated cycles meet the row and size constraints for all lengths. Large moduli admit no extra vertices.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Hu Tan and Ying Zhang. A proof of Fraenkel's conjecture",
+      "url": "https://arxiv.org/pdf/2609.01570v2#page=10"
+    },
+    {
+      "name": "Ron Graham and Kevin O'Bryant. A discrete Fourier kernel and Fraenkel's tiling conjecture",
+      "url": "https://arxiv.org/pdf/math/0407306#page=19"
+    },
+    {
+      "name": "Pietro Corvaja and Umberto Zannier. A lower bound for the height of a rational function at S-unit points",
+      "url": "https://arxiv.org/pdf/math/0311030#page=7"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A352 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A352/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A357 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A357/paper.md"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A354/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-060",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "Four families of isolated cycles meet the row and size constraints for all lengths. Large moduli admit no extra vertices."
+    }
+  ],
+  "subjects": [
+    "Vanishing sums at roots of unity"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O032"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F032"
+  ],
+  "proof": "articles/PC-ESP-01-A354/paper.md",
+  "pdf": "articles/PC-ESP-01-A354/article.pdf",
+  "tex": "articles/PC-ESP-01-A354/article.tex",
+  "code": "articles/PC-ESP-01-A354/code/README.md",
+  "references_path": "articles/PC-ESP-01-A354/references.bib"
+}

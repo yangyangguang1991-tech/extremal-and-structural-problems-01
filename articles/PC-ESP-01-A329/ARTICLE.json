@@ -1,0 +1,45 @@
+{
+  "id": "PC-ESP-01-A329",
+  "title": "Independence of eleven columns in the auxiliary matrix for prime squares",
+  "type": "Research note",
+  "summary": "Any eleven auxiliary cyclotomic columns are rationally independent. Distinct cycles on the same support admit a decomposition into at least three cycles.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Neelam Kandhil and Purusottam Rath. Around a question of Baker",
+      "url": "https://arxiv.org/pdf/2212.00358#page=6"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A328 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A328/paper.md"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A329/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-057",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "Any eleven auxiliary cyclotomic columns are rationally independent. Distinct cycles on the same support admit a decomposition into at least three cycles."
+    }
+  ],
+  "subjects": [
+    "Independence of special values"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O030"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F030"
+  ],
+  "code": "articles/PC-ESP-01-A329/code/README.md",
+  "proof": "articles/PC-ESP-01-A329/paper.md",
+  "pdf": "articles/PC-ESP-01-A329/article.pdf",
+  "tex": "articles/PC-ESP-01-A329/article.tex",
+  "references_path": "articles/PC-ESP-01-A329/references.bib"
+}

@@ -1,0 +1,4 @@
+Checked all 20 distances and their two starts.
+Positions 39 agreements of size two 778 multiplicities [(1, 704), (2, 37)]
+Positions 40 agreements of size two 819 multiplicities [(1, 741), (2, 39)]
+Positions 41 agreements of size two 861 multiplicities [(1, 779), (2, 41)]

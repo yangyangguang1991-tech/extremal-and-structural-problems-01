@@ -1,0 +1,47 @@
+{
+  "id": "PC-ESP-01-A006",
+  "title": "When component ordering fails in a recursive slice",
+  "type": "Research note",
+  "summary": "The local component-ordering rule fails. A condition on all maximal-dimensional parents suffices for a single cut.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Stacks Project, Dimension",
+      "url": "https://stacks.math.columbia.edu/tag/0054",
+      "identifier": "tag/0054"
+    },
+    {
+      "name": "Thomas Brazelton, Stephen McKean and Sabrina Pauli. Bezoutians and the A^1-degree",
+      "identifier": "arXiv 2103.16614",
+      "url": "https://arxiv.org/abs/2103.16614"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A006/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-006",
+      "result": "Counterexample to a proof step",
+      "location": "Counterexample and proposition",
+      "note": "The local component-ordering rule fails. A condition on all maximal-dimensional parents suffices for a single cut."
+    }
+  ],
+  "subjects": [
+    "Diagonal asymptotics in systems of powers"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O004"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F004"
+  ],
+  "proof": "articles/PC-ESP-01-A006/paper.md",
+  "tex": "articles/PC-ESP-01-A006/article.tex",
+  "pdf": "articles/PC-ESP-01-A006/article.pdf",
+  "code": "articles/PC-ESP-01-A006/code/README.md",
+  "references_path": "articles/PC-ESP-01-A006/references.bib"
+}

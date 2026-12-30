@@ -1,0 +1,12 @@
+Capacities [0, 0, 1, 3, 6, 10, 15, 16, 20]
+22 [(8, 8, 6, 0)]
+23 [(8, 8, 7, 0), (8, 8, 6, 1), (6, 6, 6, 5)]
+Singleton patterns 9
+27 class minima [(1, 79), (3, 78)]
+Remaining parity patterns (number with three odd cells, slack) [(0, 15), (1, 6)]
+28 class minima [(0, 86), (2, 85), (4, 84)]
+29 class minima [(1, 92), (3, 91)]
+30 class minima [(0, 99), (2, 98)]
+31 class minima [(1, 105)]
+32 class minima [(0, 112)]
+Necessary interval 24 26

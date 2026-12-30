@@ -1,0 +1,52 @@
+{
+  "id": "PC-ESP-01-A068",
+  "title": "Occupation and squared traces at two fixed positions in dimension five",
+  "type": "Research note",
+  "summary": "For two fixed vectors and a five-plane, the weighted sum of the trace and the trace of the square is bounded by 14. A common direction also controls the cross terms.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Piotr Sierant. Spectral geometry of nonlocal stabilizer entropy",
+      "url": "https://arxiv.org/pdf/2609.13106",
+      "identifier": "arXiv 2609.13106"
+    },
+    {
+      "name": "Piotr Sierant. Spectral geometry of nonlocal stabilizer entropy",
+      "url": "https://arxiv.org/pdf/2609.13106#page=30",
+      "identifier": "arXiv 2609.13106"
+    },
+    {
+      "name": "Piotr Sierant. Spectral geometry of nonlocal stabilizer entropy",
+      "url": "https://arxiv.org/pdf/2609.13106#page=29"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A068/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-012",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "For two fixed vectors and a five-plane, the weighted sum of the trace and the trace of the square is bounded by 14. A common direction also controls the cross terms."
+    }
+  ],
+  "subjects": [
+    "Optimization of nonlocal stabilizer entropy"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O007"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F007"
+  ],
+  "code": "articles/PC-ESP-01-A068/code/README.md",
+  "references_path": "articles/PC-ESP-01-A068/references.bib",
+  "proof": "articles/PC-ESP-01-A068/paper.md",
+  "pdf": "articles/PC-ESP-01-A068/article.pdf",
+  "tex": "articles/PC-ESP-01-A068/article.tex"
+}

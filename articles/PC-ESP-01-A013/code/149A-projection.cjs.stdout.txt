@@ -1,0 +1,2 @@
+10 small-x endpoints, 334 large-x subintervals passed.
+Further 1240 large-x subintervals passed.

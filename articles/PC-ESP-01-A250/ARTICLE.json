@@ -1,0 +1,65 @@
+{
+  "id": "PC-ESP-01-A250",
+  "title": "Straight deformations, phase tables and endpoint entanglement for four qubits",
+  "type": "Research note",
+  "summary": "At the basic four-site point the straight lines form two planes. Fourth-order derivatives recover the entire nine-dimensional linear span of the local chart. Both signs of the cosine zero have exact purity tables.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Jef Pauwels and Nicolas Gisin. Tunable families of multiqubit elegant joint measurements",
+      "url": "https://arxiv.org/pdf/2607.16020v2#page=5",
+      "identifier": "arXiv 2607.16020v2"
+    },
+    {
+      "name": "Jef Pauwels and Nicolas Gisin. Tunable families of multiqubit elegant joint measurements",
+      "url": "https://arxiv.org/pdf/2607.16020v2#page=10",
+      "identifier": "arXiv 2607.16020v2"
+    },
+    {
+      "name": "Jef Pauwels and Nicolas Gisin. Tunable families of multiqubit elegant joint measurements",
+      "url": "https://arxiv.org/pdf/2607.16020v2#page=2"
+    },
+    {
+      "name": "Maarten Van den Nest, Jeroen Dehaene and Bart De Moor. Graphical description of the action of local Clifford transformations on graph states",
+      "url": "https://arxiv.org/abs/quant-ph/0308151"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A246 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A246/paper.md"
+    },
+    {
+      "name": "Zhi-Hao Ma, Zhi-Hua Chen, Jing-Ling Chen, Christoph Spengler, Andreas Gabriel and Marcus Huber. Measure of genuine multipartite entanglement with computable lower bounds",
+      "url": "https://arxiv.org/pdf/1101.2001#page=2",
+      "identifier": "arXiv 1101.2001"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A250/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-047",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "At the basic four-site point the straight lines form two planes. Fourth-order derivatives recover the entire nine-dimensional linear span of the local chart. Both signs of the cosine zero have exact purity tables."
+    }
+  ],
+  "subjects": [
+    "Elegant joint measurements"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O025"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F025"
+  ],
+  "code": "articles/PC-ESP-01-A250/code/README.md",
+  "references_path": "articles/PC-ESP-01-A250/references.bib",
+  "proof": "articles/PC-ESP-01-A250/paper.md",
+  "pdf": "articles/PC-ESP-01-A250/article.pdf",
+  "tex": "articles/PC-ESP-01-A250/article.tex"
+}

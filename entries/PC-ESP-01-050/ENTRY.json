@@ -1,0 +1,149 @@
+{
+  "id": "PC-ESP-01-050",
+  "title": "Wang's boundary area comparison",
+  "type": "Question",
+  "summary": "Does the boundary area under the stated Ricci and outward curvature bounds exceed the area of the unit sphere? If equality holds, must the metric be Euclidean?",
+  "origin": "Reformulation",
+  "status": "Partially Resolved",
+  "verification": [
+    "Proof Proposed"
+  ],
+  "sources": [
+    {
+      "name": "Xiaodong Wang. On compact Riemannian manifolds with convex boundary and Ricci curvature bounded from below",
+      "url": "https://arxiv.org/pdf/1908.03069#page=5",
+      "identifier": "arXiv 1908.03069"
+    },
+    {
+      "name": "Xiaodong Wang. On compact Riemannian manifolds with convex boundary and Ricci curvature bounded from below",
+      "url": "https://arxiv.org/pdf/1908.03069#page=11",
+      "identifier": "arXiv 1908.03069"
+    },
+    {
+      "name": "Fagui Li and Yuhang Zhao. Conformal boundary deformations under Ricci lower bounds, version 1 with area obstructions",
+      "url": "https://arxiv.org/pdf/2608.25391v1#page=11",
+      "identifier": "arXiv 2608.25391v1"
+    },
+    {
+      "name": "Fagui Li and Yuhang Zhao. Conformal boundary deformations under Ricci lower bounds, version 2 on eigenvalue counterexamples",
+      "url": "https://arxiv.org/abs/2608.25391v2",
+      "identifier": "arXiv 2608.25391v2"
+    },
+    {
+      "name": "Dennis M. DeTurck and Jerry L. Kazdan. Some regularity theorems in Riemannian geometry",
+      "url": "https://www.numdam.org/item/10.24033/asens.1405.pdf",
+      "identifier": "item/10.24033/asens.1405.pdf"
+    },
+    {
+      "name": "Hui-Hsien Wang. Boundary convexity on manifolds with nonnegative Ricci curvature. Pacific Journal of Mathematics 191",
+      "url": "https://msp.org/pjm/1999/191-2/pjm-v191-n2-p10-s.pdf#page=2",
+      "identifier": "pjm/1999/191-2/pjm-v191-n2-p10-s.pdf"
+    },
+    {
+      "name": "Chao Xia and Jincong Zheng. Isoperimetric comparison for 3-manifolds with nonnegative Ricci curvature and uniformly convex boundary",
+      "url": "https://arxiv.org/abs/2612.15076"
+    },
+    {
+      "name": "Chao Xia and Jincong Zheng. Isoperimetric comparison for 3-manifolds with nonnegative Ricci curvature and uniformly convex boundary",
+      "url": "https://arxiv.org/pdf/2612.15076#page=1",
+      "identifier": "arXiv 2612.15076"
+    },
+    {
+      "name": "Yimei Li. A sharp Sobolev trace inequality in the unit ball",
+      "url": "https://arxiv.org/pdf/2612.10882#page=2",
+      "identifier": "arXiv 2612.10882"
+    },
+    {
+      "name": "Yimei Li. A sharp Sobolev trace inequality in the unit ball",
+      "url": "https://arxiv.org/abs/2612.10882",
+      "identifier": "arXiv 2612.10882"
+    },
+    {
+      "name": "Shiguang Ma and Jie Qing. On n-superharmonic functions and some geometric applications",
+      "url": "https://arxiv.org/abs/1810.10561",
+      "identifier": "arXiv 1810.10561"
+    },
+    {
+      "name": "Giorgio Talenti. Best constant in Sobolev inequality",
+      "url": "https://math.jhu.edu/~js/Math646/talenti.sobolev.pdf#page=1",
+      "identifier": "~js/Math646/talenti.sobolev.pdf"
+    },
+    {
+      "name": "Zetian Yan and Xingyu Zhu. Nonnegative Ricci curvature and uniformly convex boundary forces compactness",
+      "url": "https://arxiv.org/pdf/2605.31477#page=2",
+      "identifier": "arXiv 2605.31477"
+    },
+    {
+      "name": "Tadashi Nagano. On conformal transformations of Riemannian spaces. Journal of the Mathematical Society of Japan 10",
+      "url": "https://www.jstage.jst.go.jp/article/jmath1948/10/1/10_1_79/_pdf#page=7",
+      "identifier": "article/jmath1948/10/1/10_1_79/_pdf"
+    },
+    {
+      "name": "Juncheng Wei, Zetian Yan and Zikai Ye. Sharp Aubin inequalities on the sphere, version 2",
+      "url": "https://arxiv.org/pdf/2610.23069v2#page=2"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A264 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A264/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A266 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A266/paper.md"
+    },
+    {
+      "name": "Francois Bolley, Dario Cordero-Erausquin, Yasuhiro Fujita, Ivan Gentil and Arnaud Guillin. New sharp Gagliardo-Nirenberg-Sobolev inequalities and an improved Borell-Brascamp-Lieb inequality",
+      "url": "https://webusers.imj-prg.fr/~dario.cordero/Docs/articles/CBFGG-3.pdf#page=2",
+      "identifier": "~dario.cordero/Docs/articles/CBFGG-3.pdf"
+    },
+    {
+      "name": "Dario Cordero-Erausquin, Bruno Nazaret and Cedric Villani. A mass-transportation approach to sharp Sobolev and Gagliardo-Nirenberg inequalities",
+      "url": "https://www.math.toronto.edu/mccann/assignments/477/CorderoNazaretVillani04.pdf#page=1",
+      "identifier": "mccann/assignments/477/CorderoNazaretVillani04.pdf"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A267 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A267/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A269 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A269/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A268 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A268/paper.md"
+    },
+    {
+      "name": "Juncheng Wei, Zetian Yan and Zikai Ye. Sharp Aubin inequalities on the sphere, version 2",
+      "url": "https://arxiv.org/abs/2610.23069v2",
+      "identifier": "arXiv 2610.23069v2"
+    },
+    {
+      "name": "Shiguang Ma and Jie Qing. On n-superharmonic functions and some geometric applications",
+      "url": "https://arxiv.org/pdf/1810.10561v2#page=4",
+      "identifier": "arXiv 1810.10561v2"
+    },
+    {
+      "name": "R. S. Laugesen. Well-posedness of Hersch-Szego's center of mass by hyperbolic energy minimization",
+      "url": "https://arxiv.org/pdf/2006.12531#page=11",
+      "identifier": "arXiv 2006.12531"
+    },
+    {
+      "name": "Rupert L. Frank and Tianling Jin and Hua-Yang Wang and Jingang Xiong. Sharp Sobolev inequalities under first moment constraints",
+      "url": "https://arxiv.org/pdf/2610.20001#page=4",
+      "identifier": "arXiv 2610.20001"
+    }
+  ],
+  "path": "entries/PC-ESP-01-050/README.md",
+  "subjects": [
+    "Boundary comparison and geometric rigidity"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O027"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F027"
+  ]
+}

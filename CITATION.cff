@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "Cite the individual article and the works credited in its references."
+type: dataset
+title: "Extremal and Structural Problems, Volume I"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+version: "1.0.0"
+repository-code: "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01"
+url: "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01"
+license:
+  - CC-BY-4.0
+  - MIT
+preferred-citation:
+  type: book
+  title: "Extremal and Structural Problems, Volume I"
+  authors:
+    - family-names: "Yang"
+      given-names: "Yang-Guang"
+      orcid: "https://orcid.org/0000-0001-9236-7544"

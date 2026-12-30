@@ -1,0 +1,12 @@
+{
+  "program": "174-dense.cjs",
+  "args": [],
+  "runtime": "v24.12.0",
+  "exit": 0,
+  "script_sha256": "668ad54bc01443a1652af99c1372a5d8034a236b5bcd1ca455bb5c78d4c2cb75",
+  "stdout_sha256": "77e3234748a490c89eb328bdbc123dee6a97985f3f0ef5477394b61bdf3072ba",
+  "stderr_sha256": "41f7aa6aa4db409ca59d755ba4d1fc2bf71db262b3e4767f0a577d4e7549f319",
+  "comparison": "pre-existing JSON",
+  "observation": "one run",
+  "seconds": 19.7
+}

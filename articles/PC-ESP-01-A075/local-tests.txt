@@ -1,0 +1,2 @@
+All 280 scalar and 128 diagonal tests passed
+Excess over the reference at two 393216

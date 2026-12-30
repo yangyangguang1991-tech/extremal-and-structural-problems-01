@@ -1,0 +1,2 @@
+Active groups 270 neutral groups 210
+Maximum cap multiplicity sum in this grid 1008836203

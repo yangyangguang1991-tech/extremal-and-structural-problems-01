@@ -1,0 +1,328 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,amsmath,amssymb,booktabs,geometry,xcolor,fancyhdr,hyperref}
+\geometry{left=24mm,right=24mm,top=26mm,bottom=24mm,headheight=15pt}
+\definecolor{ink}{HTML}{152F47}
+\definecolor{teal}{HTML}{006A60}
+\hypersetup{pdfauthor={Yang-Guang Yang},pdftitle={Periodic extensions of prescribed words in Steinhaus triangles over abelian groups of odd order},colorlinks=true,urlcolor=teal,linkcolor=teal}
+\ifdefined\pdfinfoomitdate\pdfinfoomitdate=1\fi
+\ifdefined\pdftrailerid\pdftrailerid{}\fi
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\small\color{ink}Extremal and Structural Problems}
+\fancyhead[R]{\sffamily\small\color{teal}ESP-01\enspace / \enspace 009}
+\fancyfoot[L]{\sffamily\footnotesize Yang-Guang Yang\quad$\cdot$\quad CC BY 4.0}
+\fancyfoot[R]{\sffamily\small\thepage}
+\linespread{1.09}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+\setlength{\abovedisplayskip}{7pt}\setlength{\belowdisplayskip}{7pt}
+\newcommand{\heading}[1]{\par\medskip{\sffamily\large\bfseries\color{teal}#1}\par}
+\newcommand{\lcm}{\operatorname{lcm}}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\one}{\mathbf 1}
+\newcommand{\tagline}[1]{\par{\sffamily\bfseries\color{ink}#1}\par}
+\begin{document}
+{\sffamily\bfseries\LARGE\color{ink}Periodic extensions of prescribed words in\\[3pt]Steinhaus triangles over abelian groups\\[3pt]of odd order\par}
+\href{https://orcid.org/0000-0001-9236-7544}{Yang-Guang Yang}
+\hfill{\small\textsf{First edition}}
+
+\heading{1\quad A single extension for all translates}
+Given a word of length $r$, can we continue it periodically so that its triangles
+have bounded counting error at every scale? We construct such a continuation.
+The error vector itself repeats exactly. When the group has prime-power order,
+a period linear in $r$ suffices even for the least favorable prefix.
+Section 7 determines the exact worst-case period for infinitely many lengths.
+
+Let $G$ be a finite abelian group of odd order $m>1$, written additively. For
+a two-sided word $x$ in $G$ define
+\[
+ A_{0,j}=x_j,\qquad A_{i+1,j}=A_{i,j}+A_{i,j+1}
+ \quad (i\ge0,\ j\in\Z).
+\]
+Let $C_{i,j}(n)$ count each group element among $A_{i+s,j+t}$ for
+$s,t\ge0$, $s+t<n$. Put $T_n=n(n+1)/2$ and
+\[
+ E_{i,j}(n)=C_{i,j}(n)-(T_n/m)\one .
+\]
+Here $\one$ has one entry equal to $1$ per group element. A triangle is balanced
+when $E_{i,j}(n)=0$. An empty triangle is allowed. A segment is uniform if the
+multiplicity of every group element is the same.
+
+\tagline{Theorem 1}
+For each $r\ge1$ there is an explicit positive integer $P=P(G,r)$ such that
+every $w\in G^r$ has an extension $x$ with $x_j=w_j$ for $0\le j<r$
+and the following properties.
+\begin{enumerate}
+\setlength{\itemsep}{2pt}
+\item $A$ has period $P$ in each coordinate. Every segment of $P$ consecutive
+cells in direction $(0,1)$, $(1,0)$ or $(1,-1)$ is uniform.
+\item For all $i\ge0$, $j\in\Z$ and $n\ge0$,
+$E_{i,j}(n+P)=E_{i,j}(n)$. Every translated triangle of side $0$ or $-1$
+modulo $P$ is balanced.
+\item If $t$ is the number of distinct prime divisors of $m$, then
+$P=O_G((r+1)^t)$. For $m$ a power of $p$ one may take $P<mp(r+1)$.
+\end{enumerate}
+Each prefix of length $r+qP$, $q\ge0$, has the same discrepancy as the
+original prefix. Thus these prefixes are balanced exactly when the original is. Even a completely unbalanced prefix extends to a balanced
+word of length $P$. The theorem selects particular lengths. It does not
+classify every side satisfying the necessary condition $m\mid T_n$.
+
+\tagline{Why use more than a linear term?}
+When a prime divides several cyclic factors, a change in the column number
+can move them together. We use a binomial polynomial in each factor. Its
+degree is the product of the orders already treated at that prime. This
+allows one more coordinate to vary while all the preceding ones stay fixed.
+
+\newpage
+\heading{2\quad Choosing the periods and fitting the prefix}
+Decompose $G$ as a product of cyclic groups of orders $p^e$. List the
+factors by increasing prime, with a fixed order for factors at the same prime.
+Write $p^{f_p}$ for the order of the whole $p$-primary part.
+
+\tagline{One auxiliary length for each prime}
+For $p\mid m$ take the least $a_p\ge1$ for which
+\[
+ R_p=p^{a_p}-1>r,\qquad q\nmid R_p\quad
+    \text{for all primes }q\mid m,\ q>p.
+\]
+Such a choice exists. Write $B_p=\lcm_{q\mid m,\,q>p}(q-1)$, over primes
+$q$, with empty least common multiple $1$. Every positive $a\equiv1\bmod B_p$
+satisfies $p^a\equiv p\bmod q$ for all these larger primes by Fermat's theorem.
+The first such $a$ with $p^a>r+1$ has $p^a\le p^{B_p}(r+1)$, by considering
+$a-B_p$ if positive. Thus we may use
+\[
+ P=\lcm_{p\mid m}(p^{f_p}R_p)
+ \ \le\ m\prod_{p\mid m}R_p
+ \ <\ m(r+1)^t\prod_{p\mid m}p^{B_p}.
+\]
+For one prime this gives the stated strict bound. The order in $r$ is best
+possible for fixed prime-power $m$. Indeed, if the prescribed prefix is all
+zero, every balanced completion of length $N\ge r$ has $T_N/m\ge T_r$,
+since the original $T_r$ cells remain zero. In particular
+$N\ge(\sqrt{1+4mr(r+1)}-1)/2$.
+
+\tagline{A coordinate for a factor of order $p^e$}
+Fix $R=R_p$. Let $p^d$ be the product of the orders of the preceding factors
+at this same prime, so $d=0$ for the first one. Set $K=p^d$ and
+\[
+ b_K(j)=\binom{j}{K},\qquad (Su)_j=u_{j+1},\qquad D=I+S.
+\]
+The binomial polynomial takes integer values also at negative integers, by
+$\binom{-a}{K}=(-1)^K\binom{a+K-1}{K}$ for $a>0$. In this coordinate use
+the projection $w'_j$ of the prescribed prefix and work modulo $p^e$.
+Form an $R$-periodic word $v$ by setting
+\[
+ v_0=0,\qquad v_{j+1}=w'_j-b_K(j)-v_j\quad(0\le j<r).
+\]
+Set unused positions in a period to zero. Because $r<R$, there is no
+wraparound constraint. Take $U=Dv$ and set $x'_j=U_j+b_K(j)$.
+This gives $x'_j=w'_j$ on the prescribed interval. Assemble these coordinates
+to obtain $x$. The choice $U\in\operatorname{im}D$ makes the vertical period
+valid starting with row zero.
+
+\newpage
+\heading{3\quad Increments at a prime power}
+Continue in one coordinate. Let $T\ge1$, $h=v_p(T)$ and $H=KRT$.
+The next three congruences are modulo $p^{\min(e,h+1)}$.
+Writing $A'$ for this component of the array, we claim
+\begin{align*}
+ A'_{i,j+H}-A'_{i,j} &\equiv 2^iRT,\\
+ A'_{i+H,j}-A'_{i,j} &\equiv 2^{i-1}RT,\\
+ A'_{i+H,j-H}-A'_{i,j} &\equiv -2^{i-1}RT .
+\end{align*}
+Powers of two with negative exponent denote modular inverses. If $h<e$
+each difference is divisible by exactly $p^h$ in the sense that its reduction
+modulo $p^{h+1}$ is nonzero. If $h\ge e$ each difference vanishes.
+
+\tagline{The periodic summand}
+On words of period $R$, $S^{p^{a_p}}=S$. The polynomial
+$(1+X)^{p^{a_p}}-1-X^{p^{a_p}}$ lies in $p\Z[X]$ by reduction modulo $p$.
+Its quotient by $p$ vanishes at $-1$. Hence the original polynomial has
+the form $p(1+X)C(X)$ with $C\in\Z[X]$. Consequently
+\[
+ D^R D=D(I+pC(S)),\qquad D^H U=(I+pC(S))^{KT}U\equiv U .
+\]
+Indeed $U=Dv$ and the operators commute. Raising any $I+p^sB$, $s\ge1$,
+to the $p$th power gives $I$ modulo $p^{s+1}$ by binomial expansion.
+Iteration proves the congruence. In the same way $2^H\equiv1$, since
+$p-1\mid R$. Also $S^HU=U$ exactly.
+
+\tagline{The binomial summand}
+Let $\Delta=S-I$. Then $\Delta b_k=b_{k-1}$ for $k\ge1$ and $\Delta b_0=0$.
+For $1\le k<K$ the identity
+$k\binom Hk=H\binom{H-1}{k-1}$ yields
+$v_p\binom Hk\ge d+h-v_p(k)\ge h+1$. At $k=K$,
+\[
+ \binom HK=RT\prod_{\ell=1}^{K-1}\frac{H-\ell}{\ell}\equiv RT .
+\]
+In this product each fraction, after cancelling the $p$-part of $\ell$,
+is $-1$ modulo $p$, since $v_p(\ell)<d$. The number of factors is even
+and $v_p(RT)=h$. The empty product gives the same result for $K=1$.
+
+Expand $S^H=(I+\Delta)^H$ and $D^H=(2I+\Delta)^H$ on $b_K$.
+Only degrees $0$ and $K$ contribute. Thus $S^Hb_K-b_K\equiv RT$ and
+$D^Hb_K-b_K\equiv RT/2$, using $2^K\equiv2\bmod p$ in the last term.
+Adding the periodic summand and applying $D^i$ multiplies the constant
+increments by $2^i$. The downward increment at $j-H$ minus the horizontal
+increment from $j-H$ to $j$ gives the third formula.
+
+\newpage
+\heading{4\quad Joining the coordinates and counting triangles}
+\tagline{Uniformity in the three directions}
+Adjoin the factors in the order of Section 2. Start with the trivial product
+and period $1$. Suppose that the earlier coordinates have common period
+$P_0$ in each direction and are jointly uniform on every segment of that
+length. For the new factor of order $p^e$ put
+\[
+ L=\lcm(P_0,R_p).
+\]
+All primes less than $p$ in the decomposition and their auxiliary lengths
+are prime to $p$, by
+the exclusion in Section 2. The preceding factors at the current prime
+contribute exactly $p^d$ to the $p$-part of $P_0$. Hence
+$L=K R_p c$ for an integer $c$ prime to $p$. In particular
+\[
+ P_1=p^e L=\lcm(P_0,p^{d+e}R_p).
+\]
+Section 3 with $T=p^e c$ proves periodicity for the new coordinate with
+period $P_1$. This is also a multiple of all preceding periods.
+
+In a segment of length $P_1$ fix an offset $0\le a<L$ and take the
+$p^e$ positions $a+bL$ for $0\le b<p^e$. All preceding coordinates remain
+fixed. For $b'>b$ use Section 3 with $T=(b'-b)c$. Its valuation is less
+than $e$, so the two new entries are distinct. All $p^e$ values therefore
+occur once above the fixed earlier tuple. As $a$ varies, the earlier tuple
+is uniform by the induction hypothesis and $P_0\mid L$. This proves the
+induction in each direction, ending at $P$. No coprimality between
+different auxiliary lengths is needed.
+
+\tagline{From lines to discrepancies}
+Translating a triangle of side $P$ one step to the right removes a vertical
+segment of length $P$ and adds a diagonal segment of the same length.
+Both histograms are uniform. Averaging over the $P$ horizontal translates
+now shows that the common histogram is $(T_P/m)\one$, because each
+relative cell runs along one full horizontal segment.
+
+Extending a triangle from side $n$ to $n+P$ appends a horizontal segment
+of length $P$ to each of its first $n$ rows, then a triangle of side $P$.
+The increment in every count is $(nP+T_P)/m$. This proves periodicity of
+$E_{i,j}$, including at $n=0$. Removing the last diagonal from a side-$P$
+triangle gives balance at $P-1$. This completes the proof of Theorem 1.
+
+\tagline{Multiplicity of the construction}
+Keeping the unused entries of $v$ free gives exactly
+$\prod_{p\mid m}(p^{f_p})^{R_p-r-1}$ different words in this family with
+the given prefix. Indeed $v_0=0$ and $Dv$ determine $v$ recursively, so
+two different choices cannot give the same word. Larger admissible
+auxiliary lengths can be used with the corresponding increase in $P$.
+
+\newpage
+\heading{5\quad A shorter period at the boundary}
+If $R_p=r$ is allowed for one or more primes, set $U_j=w'_j-b_K(j)$
+on the entire period in those coordinates, without requiring $U=Dv$.
+All of Section 3 still applies from row $1$ onward, since $DU$ lies in the
+image of $D$. Horizontal increments hold even at row zero. Thus every
+side-$P$ triangle starting below row zero is balanced, as is every
+side-$(P-1)$ triangle there. A side-$P$ triangle at row zero consists of a
+uniform top segment and a balanced triangle of side $P-1$ below it.
+Consequently discrepancy periodicity holds at every starting row, including
+row zero. Vertical periodicity and balance at side $P-1$ need not extend
+to that row.
+
+For example, take $G=\Z/3\Z$, $r=R_3=2$ and $w=(0,0)$. Then $K=1$,
+$P=6$ and the repeating block is $(0,0,2,2,1,1)$. The initial triangle of
+side $5$ has histogram $(6,4,5)$. By the binomial theorem,
+$A_{6,0}=A_{0,0}+2A_{0,3}+A_{0,6}=1$ modulo $3$, different from $A_{0,0}$.
+
+\tagline{Examples and reproducible checks}
+For $m=17,125$ take $G=\Z/m\Z$ and $r=m-1$. Use Lin's Theorem S1
+with parameter zero. At position $j$ put $k=r-1-j$ and take entry
+$j\bmod3$ of $(j-k,k,-j)$, indexed from zero. In both examples $r\equiv1$
+modulo $3$. The table gives the multiplicity of each residue, checked
+by direct generation at both sides.
+\begin{center}
+\begin{tabular}{rrrrrr}
+\toprule
+$m$ & $r$ & $P$ & $r+P$ & $T_r/m$ & $T_{r+P}/m$\\
+\midrule
+17&16&272&288&8&2,448\\
+125&124&15,500&15,624&62&976,500\\
+\bottomrule
+\end{tabular}
+\end{center}
+For $\Z/9\Z\times\Z/9\Z$ with $r=3$ the degrees are $1,9$ and $P=648$.
+Every group element occurs eight times per length-$P$ segment. The
+accompanying programs also test translated triangles, composite orders
+and the signed-index binomial identities. The proof uses no finite search.
+
+\heading{6\quad Relation to prior work}
+\small
+J. Chappelon studied
+\href{https://arxiv.org/abs/0801.0395}{arithmetic progressions} and gave a
+\href{https://arxiv.org/abs/0908.2516}{universal sequence}
+for odd cyclic moduli. H. Lin,
+\href{https://hexagonmath.org/pdf/2612.01894v1}{\emph{Molluzzo's Problem for Finite Abelian Groups}},
+Sections 6--8, treats prefixes and eventual existence. His
+\href{https://hexagonmath.org/pdf/2612.01894v1\#page=71}{Lemma S1}
+supplies the prime-field construction and line-counting argument.
+The example for $17$ is already covered there by setting $W=1/2$ and
+adjusting the periodic summand. Here binomial degrees separate repeated
+prime factors, and the ordering of the auxiliary periods permits joint
+uniformity for arbitrary prescribed words over odd-order abelian groups.
+\newpage
+\heading{7\quad An exact least period for prime-power groups}
+
+Suppose $|G|=m=p^f$ with $p$ an odd prime and $f\ge1$. For a word $w$
+of length $r$ let $b(w)$ be the least positive integer $P$ for which there
+is an extension satisfying item 1 of Theorem 1, including row zero.
+Let $B_G(r)$ be the maximum of $b(w)$ over all such words. The following
+result concerns simultaneous periodicity and uniformity along lines.
+
+\tagline{Theorem 2}
+Put $q=p^a$ for $a\ge1$. If
+\[
+        q-p<r\le q-2,\qquad r\ge m(q-r-2),
+\]
+then
+\[
+              b(0^r)=B_G(r)=m(q-1).
+\]
+In fact $m(q-1)$ is also the least common choice of $P$ that works for every
+word of length $r$. In particular the formula holds for $r=p^a-2$ at
+every $a\ge1$, and
+\[
+                 \liminf_{r\to\infty}\frac{B_G(r)}{mr}=1.
+\]
+
+\tagline{Proof}
+The auxiliary length $q-1$ is greater than $r$ and has no other primes
+of the group order to avoid. The construction of Theorem 1 gives the
+same $P=m(q-1)$ for every prescribed word. Conversely, for the all-zero
+prefix, horizontal uniformity gives $m\mid P$ and $P/m\ge r$.
+Indeed $P<r$ would already give a full zero segment of length $P$.
+
+Assume $P<m(q-1)$. Write $P=m(q-j)$, so $2\le j\le q-r<p$.
+Map $G$ onto the additive group of $\mathbb F_p$ by projecting onto
+one nontrivial cyclic factor and reducing modulo $p$. Denote the projected
+word by $y$. It starts with $r$ zeros but cannot be identically zero,
+since the top row is uniform. Periodicity gives $S^P y=D^P y=y$.
+As $mq$ and $m$ are powers of $p$, the Frobenius identity gives
+\[
+  (I+S^m)^j y=D^{mj}y=D^{mq}y=(I+S^{mq})y=(I+S^{mj})y .
+\]
+Cancel the two extreme terms and apply the inverse shift $S^{-m}$.
+The result is
+\[
+              \sum_{\ell=1}^{j-1}\binom j\ell S^{m(\ell-1)}y=0 .
+\]
+For $j=2$ this is $2y=0$, which is impossible. Otherwise the leading
+and constant coefficients both equal $j\ne0$ in $\mathbb F_p$.
+The recurrence has order $m(j-2)\le m(q-r-2)\le r$. A run of this
+many zeros forces all later and all earlier letters to vanish. This again
+contradicts uniformity. Thus the upper bound is attained by the zero word.
+
+For all $r$ the zero word gives $B_G(r)\ge mr$. Taking $r=p^a-2$ along
+the displayed equality proves the limit inferior. The obstruction uses
+vertical periodicity starting at row zero. It gives no lower bound of this
+size for an unrestricted single balanced triangle.
+\end{document}

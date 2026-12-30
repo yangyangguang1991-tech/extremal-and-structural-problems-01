@@ -1,0 +1,67 @@
+{
+  "id": "PC-ESP-01-A095",
+  "title": "Three colors and a prescribed number of distinct summands",
+  "type": "Research note",
+  "summary": "A three-color argument gives the same eventual threshold under three requirements on a fixed number of distinct summands.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Collier Gaiser. Restricted generalized Schur numbers (arXiv 2608.08789)",
+      "url": "https://arxiv.org/pdf/2608.08789#page=12",
+      "identifier": "arXiv 2608.08789"
+    },
+    {
+      "name": "trureturing. A seven-block colouring refutes the proposed eventual equality. Restricted Schur numbers, proof blueprint",
+      "url": "https://the-omega-institute.github.io/trureturing-mdbook/Blueprint/D5/S3/Combinatorics/RestrictedSchur/RestrictedSchur.html",
+      "identifier": "trureturing-mdbook/Blueprint/D5/S3/Combinatorics/RestrictedSchur/RestrictedSchur.html"
+    },
+    {
+      "name": "Amir Khamseh and Mohammad Hassan Safareh. A 33-polynomial proof of a three-color Rado number formula",
+      "url": "https://arxiv.org/abs/2611.01714",
+      "identifier": "arXiv 2611.01714"
+    },
+    {
+      "name": "Folkman's theorem. Western Washington University, finite sums lecture note",
+      "url": "https://faculty.sarkara.wwu.edu/Folkman.pdf",
+      "identifier": "Folkman.pdf"
+    },
+    {
+      "name": "trureturing. The three-colour restricted Schur number exceeds the proposed cubic value. Seven-block construction",
+      "url": "https://www.trureturing.org/research/gaiser-restricted-schur-three-colours/",
+      "identifier": "research/gaiser-restricted-schur-three-colours"
+    },
+    {
+      "name": "Yuan Chang, Jesus A. De Loera and William J. Wesley. Rado Numbers and SAT Computations",
+      "url": "https://arxiv.org/pdf/2210.03262#page=12",
+      "identifier": "10.1145/3476446.3535494"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A095/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-020",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "A three-color argument gives the same eventual threshold under three requirements on a fixed number of distinct summands."
+    }
+  ],
+  "subjects": [
+    "Restricted monochromatic sums"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O011"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F011"
+  ],
+  "references_path": "articles/PC-ESP-01-A095/references.bib",
+  "proof": "articles/PC-ESP-01-A095/paper.md",
+  "pdf": "articles/PC-ESP-01-A095/article.pdf",
+  "tex": "articles/PC-ESP-01-A095/article.tex",
+  "code": "articles/PC-ESP-01-A095/code/README.md"
+}

@@ -1,0 +1,76 @@
+{
+  "id": "PC-ESP-01-A279",
+  "title": "Relative entropy and negative Sobolev norm bounds for the logarithmic HLS deficit",
+  "type": "Research note",
+  "summary": "Centering yields sharp relative-entropy and negative-order quadratic estimates for the real logarithmic HLS deficit. A subcritical density proof is included in higher dimensions.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Rupert L. Frank and Elliott H. Lieb. A new, rearrangement-free proof of the sharp Hardy-Littlewood-Sobolev inequality",
+      "url": "https://arxiv.org/pdf/1010.5821#page=3",
+      "identifier": "arXiv 1010.5821"
+    },
+    {
+      "name": "Eric A. Carlen. Stability for the logarithmic Hardy-Littlewood-Sobolev inequality with application to the Keller-Segel equation",
+      "url": "https://arxiv.org/pdf/2312.00614#page=16",
+      "identifier": "arXiv 2312.00614"
+    },
+    {
+      "name": "Eric A. Carlen. Stability for the logarithmic Hardy-Littlewood-Sobolev inequality with application to the Keller-Segel equation",
+      "url": "https://arxiv.org/pdf/2312.00614#page=14",
+      "identifier": "arXiv 2312.00614"
+    },
+    {
+      "name": "Changfeng Gui, Tuoxin Li, Juncheng Wei and Zikai Ye. A positive answer to the generalized Chang-Yang conjecture on the sphere",
+      "url": "https://arxiv.org/pdf/2608.13497#page=4",
+      "identifier": "arXiv 2608.13497"
+    },
+    {
+      "name": "Changfeng Gui, Tuoxin Li, Juncheng Wei and Zikai Ye. A positive answer to the generalized Chang-Yang conjecture on the sphere",
+      "url": "https://arxiv.org/pdf/2608.13497#page=14",
+      "identifier": "arXiv 2608.13497"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A282 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A282/paper.md"
+    },
+    {
+      "name": "Changfeng Gui and Amir Moradifam. The Sphere Covering Inequality and Its Applications",
+      "url": "https://arxiv.org/pdf/1605.06481#page=5",
+      "identifier": "arXiv 1605.06481"
+    },
+    {
+      "name": "R. S. Laugesen. Well-posedness of Hersch-Szego's center of mass by hyperbolic energy minimization",
+      "url": "https://arxiv.org/pdf/2006.12531#page=11",
+      "identifier": "arXiv 2006.12531"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A279/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-052",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "Centering yields sharp relative-entropy and negative-order quadratic estimates for the real logarithmic HLS deficit. A subcritical density proof is included in higher dimensions."
+    }
+  ],
+  "subjects": [
+    "Sharp inequalities on spheres"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O028"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F028"
+  ],
+  "references_path": "articles/PC-ESP-01-A279/references.bib",
+  "proof": "articles/PC-ESP-01-A279/paper.md",
+  "pdf": "articles/PC-ESP-01-A279/article.pdf",
+  "tex": "articles/PC-ESP-01-A279/article.tex",
+  "code": "articles/PC-ESP-01-A279/code/README.md"
+}

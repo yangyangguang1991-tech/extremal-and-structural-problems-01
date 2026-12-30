@@ -1,0 +1,8 @@
+Lobatto degrees 175 168
+Centered Gamma sum tail below 1e-27
+Bernstein bounds checked 20 19 18
+Divided residual below -1/400
+First derivative above 0.00145
+Second derivative above 0.0012
+0.0025321985964 < beta < 0.0025321985966
+0.00236964113 < kappa < 0.00236964115

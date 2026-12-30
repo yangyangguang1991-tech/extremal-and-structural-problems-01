@@ -1,0 +1,2 @@
+Small pairs and closed tree size 28 27182
+Pairs, triples, uniform distance, explicit triples, short and dense prefixes 100749 33416790 24151 33 6464 510

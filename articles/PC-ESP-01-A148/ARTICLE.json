@@ -1,0 +1,59 @@
+{
+  "id": "PC-ESP-01-A148",
+  "title": "A digit criterion for ideal Prouhet-Tarry-Escott constants at primes at least five",
+  "type": "Research note",
+  "summary": "For any fixed prime at least five a finite-state test on the digits of the size minus one decides the minimal valuation and its units. At five and seven the frequencies of an extra digit along complete ranges tend to one third and two fifths.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Michael Filaseta and Maria Markovich. Newton polygons and the Prouhet-Tarry-Escott problem",
+      "url": "https://people.math.sc.edu/filaseta/papers/PTEProblemPaper2016Submitted.pdf#page=4",
+      "identifier": "filaseta/papers/PTEProblemPaper2016Submitted.pdf"
+    },
+    {
+      "name": "Don Coppersmith, Michael J. Mossinghoff, Danny Scheinerman and Jeffrey M. VanderKam. Ideal solutions in the Prouhet-Tarry-Escott problem",
+      "url": "https://arxiv.org/pdf/2304.11254#page=5",
+      "identifier": "arXiv 2304.11254"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A143 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A143/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A149 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A149/paper.md"
+    },
+    {
+      "name": "Tae Coshida. Exact local minima for the size-eleven ideal Prouhet-Tarry-Escott constant (Hexagon 2612.03780v3)",
+      "url": "https://hexagonmath.org/pdf/2612.03780v3#page=1"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A148/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-032",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "For any fixed prime at least five a finite-state test on the digits of the size minus one decides the minimal valuation and its units. At five and seven the frequencies of an extra digit along complete ranges tend to one third and two fifths."
+    }
+  ],
+  "subjects": [
+    "Ideal solutions of equal power sums"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O002"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F002"
+  ],
+  "references_path": "articles/PC-ESP-01-A148/references.bib",
+  "proof": "articles/PC-ESP-01-A148/paper.md",
+  "pdf": "articles/PC-ESP-01-A148/article.pdf",
+  "tex": "articles/PC-ESP-01-A148/article.tex",
+  "code": "articles/PC-ESP-01-A148/code/README.md"
+}

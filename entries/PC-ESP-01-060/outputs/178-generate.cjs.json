@@ -1,0 +1,12 @@
+{
+  "program": "178-generate.cjs",
+  "args": [],
+  "runtime": "v24.12.0",
+  "exit": 0,
+  "script_sha256": "0465828d395da4a1cbd165bde9374c743533c76c815b867a37f10cedd484aeff",
+  "stdout_sha256": "ed7c38954f3fa3bf97d0217de875904bf081f625ad77a449681c60c75aeb8af5",
+  "stderr_sha256": "7e36d06cb6e543e0c83e5f3487b778a7ca4fd5f4d18822e2fda1fb6c87797a20",
+  "comparison": "pre-existing JSON",
+  "observation": "one run",
+  "seconds": 18.76
+}

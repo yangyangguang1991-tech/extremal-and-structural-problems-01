@@ -1,0 +1,7 @@
+All nonpivot choices 6 6 12936
+All nonpivot choices 6 9 70070
+All nonpivot choices 7 7 54912
+All nonpivot choices 7 9 183040
+All nonpivot choices 8 8 231660
+Full pattern checks 552618
+Additional suffix checks 196480

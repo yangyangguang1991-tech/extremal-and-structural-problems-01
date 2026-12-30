@@ -1,0 +1,5 @@
+Exterior mass, real integral and height comparisons passed
+Exterior comparison 1/8 1/6 height 8/25 passed
+Exterior comparison 1/6 1/5 height 19/50 passed
+Exterior comparison 1/5 2/9 height 19/50 passed
+Tilted moment and 2/9 cutoff passed

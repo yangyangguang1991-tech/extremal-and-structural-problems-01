@@ -1,0 +1,43 @@
+{
+  "id": "PC-ESP-01-A025",
+  "title": "Separating projective weights in fixed dimension over growing fields",
+  "type": "Research note",
+  "summary": "For fixed vector dimension the optimal total weights have orders q^k for hyperplanes and q^(3(k-2)) for projective lines.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Shitao Li, Yang Li, Gaojun Luo. Extremal character spectra of finite projective systems (arXiv 2610.42006)",
+      "url": "https://arxiv.org/pdf/2610.42006#page=24",
+      "identifier": "arXiv 2610.42006"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A025/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-008",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "For fixed vector dimension the optimal total weights have orders q^k for hyperplanes and q^(3(k-2)) for projective lines."
+    }
+  ],
+  "subjects": [
+    "Finite projective systems"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Computer Science"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O001"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F001"
+  ],
+  "references_path": "articles/PC-ESP-01-A025/references.bib",
+  "proof": "articles/PC-ESP-01-A025/paper.md",
+  "pdf": "articles/PC-ESP-01-A025/article.pdf",
+  "tex": "articles/PC-ESP-01-A025/article.tex",
+  "code": "articles/PC-ESP-01-A025/code/README.md"
+}

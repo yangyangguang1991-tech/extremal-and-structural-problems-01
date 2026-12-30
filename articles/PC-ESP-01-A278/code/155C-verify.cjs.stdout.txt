@@ -1,0 +1,21 @@
+n=3 k=2 normalized margin > 2916e-6
+n=3 k=3 normalized margin > 977585e-6
+n=3 k=4 normalized margin > 833382e-6
+n=3 k=5 normalized margin > 962889e-6
+n=3 k=6 normalized margin > 969247e-6
+n=3 k=7 normalized margin > 972233e-6
+n=3 k=8 normalized margin > 974165e-6
+n=3 k=9 normalized margin > 975672e-6
+n=3 k=10 normalized margin > 976962e-6
+n=3 k=11 normalized margin > 978110e-6
+n=4 k=2 normalized margin > 1952e-6
+n=4 k=3 normalized margin > 763364e-6
+n=4 k=4 normalized margin > 406209e-6
+n=4 k=5 normalized margin > 816237e-6
+n=4 k=6 normalized margin > 863538e-6
+n=4 k=7 normalized margin > 889029e-6
+n=4 k=8 normalized margin > 905198e-6
+n=4 k=9 normalized margin > 916557e-6
+n=4 k=10 normalized margin > 925094e-6
+n=4 k=11 normalized margin > 931817e-6
+155C: 58 exact inequalities passed.

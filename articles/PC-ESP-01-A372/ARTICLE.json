@@ -1,0 +1,62 @@
+{
+  "id": "PC-ESP-01-A372",
+  "title": "Vanishing sums through modulus 8192 including the equality case",
+  "type": "Research note",
+  "summary": "For every modulus through 8192, the positive sum in Conjecture 5.1 is at least the modulus. The study also classifies all equality cases.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Ron Graham and Kevin O'Bryant. A discrete Fourier kernel and Fraenkel's tiling conjecture",
+      "url": "https://arxiv.org/pdf/math/0407306#page=22",
+      "identifier": "arXiv math/0407306"
+    },
+    {
+      "name": "Hu Tan and Ying Zhang. A proof of Fraenkel's conjecture",
+      "url": "https://arxiv.org/pdf/2609.01570v2#page=10"
+    },
+    {
+      "name": "Ron Graham and Kevin O'Bryant. A discrete Fourier kernel and Fraenkel's tiling conjecture",
+      "url": "https://arxiv.org/pdf/math/0407306#page=19"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A364 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A364/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A371 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A371/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A357 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A357/paper.md"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A372/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-060",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "For every modulus through 8192, the positive sum in Conjecture 5.1 is at least the modulus. The study also classifies all equality cases."
+    }
+  ],
+  "subjects": [
+    "Vanishing sums at roots of unity"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O032"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F032"
+  ],
+  "code": "articles/PC-ESP-01-A372/code/README.md",
+  "references_path": "articles/PC-ESP-01-A372/references.bib",
+  "proof": "articles/PC-ESP-01-A372/paper.md",
+  "pdf": "articles/PC-ESP-01-A372/article.pdf",
+  "tex": "articles/PC-ESP-01-A372/article.tex"
+}

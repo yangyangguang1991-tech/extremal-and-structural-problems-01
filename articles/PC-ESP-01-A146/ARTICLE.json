@@ -1,0 +1,69 @@
+{
+  "id": "PC-ESP-01-A146",
+  "title": "Minimum valuations for ideal Prouhet-Tarry-Escott constants over the 3-adic integers",
+  "type": "Research note",
+  "summary": "A digit criterion determines both the minimum exponent and all admissible unit classes for a prescribed 3-adic difference. A scaled cubic remainder and a coupled Jacobian implement the lift.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Michael Filaseta and Maria Markovich. Newton polygons and the Prouhet-Tarry-Escott problem",
+      "url": "https://people.math.sc.edu/filaseta/papers/PTEProblemPaper2016Submitted.pdf#page=4",
+      "identifier": "filaseta/papers/PTEProblemPaper2016Submitted.pdf"
+    },
+    {
+      "name": "Don Coppersmith, Michael J. Mossinghoff, Danny Scheinerman and Jeffrey M. VanderKam. Ideal solutions in the Prouhet-Tarry-Escott problem",
+      "url": "https://arxiv.org/pdf/2304.11254#page=7",
+      "identifier": "arXiv 2304.11254"
+    },
+    {
+      "name": "David Niedbala Giraudin. The 2-adic valuation of the constant for symmetric ideal Prouhet-Tarry-Escott solutions",
+      "url": "https://hexagonmath.org/pdf/2611.00057v1",
+      "identifier": "pdf/2611.00057v1"
+    },
+    {
+      "name": "Edward Crane and Gene S. Kopp. Rubel's problem. From Hayman's list to the Chabauty method. LMS Newsletter 492",
+      "url": "https://www.lms.ac.uk/sites/lms.ac.uk/files/files/NLMS_492_for_web.pdf#page=25",
+      "identifier": "sites/lms.ac.uk/files/files/NLMS_492_for_web.pdf"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A143 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A143/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A147 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A147/paper.md"
+    },
+    {
+      "name": "Tae Coshida. Exact local minima for the size-eleven ideal Prouhet-Tarry-Escott constant (Hexagon 2612.03780v3)",
+      "url": "https://hexagonmath.org/pdf/2612.03780v3#page=1"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A146/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-032",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "A digit criterion determines both the minimum exponent and all admissible unit classes for a prescribed 3-adic difference. A scaled cubic remainder and a coupled Jacobian implement the lift."
+    }
+  ],
+  "subjects": [
+    "Ideal solutions of equal power sums"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O002"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F002"
+  ],
+  "references_path": "articles/PC-ESP-01-A146/references.bib",
+  "proof": "articles/PC-ESP-01-A146/paper.md",
+  "pdf": "articles/PC-ESP-01-A146/article.pdf",
+  "tex": "articles/PC-ESP-01-A146/article.tex",
+  "code": "articles/PC-ESP-01-A146/code/README.md"
+}

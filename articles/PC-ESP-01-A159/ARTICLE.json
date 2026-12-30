@@ -1,0 +1,55 @@
+{
+  "id": "PC-ESP-01-A159",
+  "title": "Squarefree congruences and a logarithmic counting exponent for equal products",
+  "type": "Research note",
+  "summary": "A squarefree product of primes with independent incident forms forces affine dimension descent and gives a logarithmic exponent for equal products on dense simple graphs.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "R. C. Vaughan and T. D. Wooley. A special case of Vinogradov's mean value theorem",
+      "url": "https://www.math.purdue.edu/~twooley/publ/1997%20svmt.pdf#page=1",
+      "identifier": "~twooley/publ/1997%20svmt.pdf"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A160 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A160/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A161 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A161/paper.md"
+    },
+    {
+      "name": "Trevor D. Wooley. Strong paucity in the Brudern-Robert Diophantine system",
+      "url": "https://arxiv.org/pdf/2601.05121#page=3",
+      "identifier": "arXiv 2601.05121"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A159/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-034",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "A squarefree product of primes with independent incident forms forces affine dimension descent and gives a logarithmic exponent for equal products on dense simple graphs."
+    }
+  ],
+  "subjects": [
+    "Diagonal asymptotics in systems of powers"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O004"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F004"
+  ],
+  "references_path": "articles/PC-ESP-01-A159/references.bib",
+  "proof": "articles/PC-ESP-01-A159/paper.md",
+  "pdf": "articles/PC-ESP-01-A159/article.pdf",
+  "tex": "articles/PC-ESP-01-A159/article.tex",
+  "code": "articles/PC-ESP-01-A159/code/README.md"
+}

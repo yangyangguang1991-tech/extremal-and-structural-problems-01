@@ -1,0 +1,13 @@
+2 2 feasible
+3 0 infeasible
+4 6 feasible
+5 0 infeasible
+6 20 feasible
+7 0 infeasible
+8 70 feasible
+9 0 infeasible
+10 252 feasible
+11 0 infeasible
+12 924 feasible
+5/9 1/5 4/5
+4/9 1/2 1/2

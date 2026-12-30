@@ -1,0 +1,12 @@
+Groups 529 intervals 363008 cutoff 4096
+I1 upper in hundred-millionths 83488833 target .86
+I1-refined upper in hundred-millionths 86195575 target .862
+I2 upper in hundred-millionths 260032407 target 2.601
+I3 upper in hundred-millionths 560659155 target 6.5
+I3-refined upper in hundred-millionths 353615218 target 3.537
+I4 upper in hundred-millionths 77272312 target .776
+I196 upper in hundred-millionths 89021587 target .891
+I193 upper in hundred-millionths 98285073 target .983
+I200 upper in hundred-millionths 78408386 target .785
+Centered upper in hundred-millionths 227927084 target 2.27928
+V-square upper in hundred-millionths 5189054 target .052

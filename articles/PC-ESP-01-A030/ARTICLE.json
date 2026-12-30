@@ -1,0 +1,46 @@
+{
+  "id": "PC-ESP-01-A030",
+  "title": "Balanced Steinhaus triangles modulo ten",
+  "type": "Research note",
+  "summary": "Twelve progressions of step sixty and the isolated side four give certificates for every admissible side modulo ten.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Jonathan Chappelon. Balanced Steinhaus triangles",
+      "url": "https://arxiv.org/html/2508.05159v1#S1",
+      "identifier": "2508.05159"
+    },
+    {
+      "name": "Hanfeng Lin. Molluzzo's Problem for Finite Abelian Groups, Hexagon preprint and electronic supplement",
+      "url": "https://hexagonmath.org/pdf/2612.01894v1"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A030/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-009",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "Twelve progressions of step sixty and the isolated side four give certificates for every admissible side modulo ten."
+    }
+  ],
+  "subjects": [
+    "Balanced triangles over residue rings"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O006"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F006"
+  ],
+  "references_path": "articles/PC-ESP-01-A030/references.bib",
+  "proof": "articles/PC-ESP-01-A030/paper.md",
+  "pdf": "articles/PC-ESP-01-A030/article.pdf",
+  "tex": "articles/PC-ESP-01-A030/article.tex",
+  "code": "articles/PC-ESP-01-A030/code/README.md"
+}

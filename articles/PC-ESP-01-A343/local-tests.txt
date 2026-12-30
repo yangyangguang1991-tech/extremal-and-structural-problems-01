@@ -1,0 +1,3 @@
+Fibonacci anchor 2178309 modulus eleven upper 110105981680717451/111852036707713980
+Unsigned cycles 15863
+Complete shift assignments 14641 solutions 0

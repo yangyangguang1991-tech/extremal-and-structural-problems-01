@@ -1,0 +1,12 @@
+{
+  "program": "170-cycles.cjs",
+  "args": [],
+  "runtime": "v24.12.0",
+  "exit": 0,
+  "script_sha256": "d5a9cb3f87a0c2cfd62740b0ed84800c29862e185d9a2f82cfbe076cd3eba5f4",
+  "stdout_sha256": "3f4cea1b4e0e0fc5496d69a8ccef114e368b341a76398617e51c2424d2ba9618",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "comparison": "pre-existing JSON",
+  "observation": "one run",
+  "seconds": 1105.88
+}

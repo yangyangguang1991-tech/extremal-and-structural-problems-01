@@ -1,0 +1,53 @@
+{
+  "id": "PC-ESP-01-A366",
+  "title": "Grouping moduli divisible by three and verifying two-frequency intervals",
+  "type": "Research note",
+  "summary": "The rank, phase and large-vertex checks cover 68643 intervals, including a further price test on 35725 of them.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Hu Tan and Ying Zhang. A proof of Fraenkel's conjecture",
+      "url": "https://arxiv.org/pdf/2609.01570v2#page=10"
+    },
+    {
+      "name": "Ron Graham and Kevin O'Bryant. A discrete Fourier kernel and Fraenkel's tiling conjecture",
+      "url": "https://arxiv.org/pdf/math/0407306#page=19"
+    },
+    {
+      "name": "Ron Graham and Kevin O'Bryant. A discrete Fourier kernel and Fraenkel's tiling conjecture",
+      "url": "https://arxiv.org/pdf/math/0407306#page=22"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A365 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A365/paper.md"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A366/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-060",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "The rank, phase and large-vertex checks cover 68643 intervals, including a further price test on 35725 of them."
+    }
+  ],
+  "subjects": [
+    "Vanishing sums at roots of unity"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O032"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F032"
+  ],
+  "code": "articles/PC-ESP-01-A366/code/README.md",
+  "proof": "articles/PC-ESP-01-A366/paper.md",
+  "pdf": "articles/PC-ESP-01-A366/article.pdf",
+  "tex": "articles/PC-ESP-01-A366/article.tex",
+  "references_path": "articles/PC-ESP-01-A366/references.bib"
+}

@@ -1,0 +1,98 @@
+{
+  "id": "PC-ESP-01-F030",
+  "title": "Independence of special values",
+  "summary": "This family groups questions concerning dirichlet L-values at one. Separate exact dimension at a fixed modulus from asymptotically full dimension. A cutoff on moduli supplies no conclusion beyond that cutoff.",
+  "type": "Problem family",
+  "sources": [
+    {
+      "name": "Neelam Kandhil and Purusottam Rath. Around a question of Baker",
+      "url": "https://arxiv.org/pdf/2212.00358#page=7",
+      "identifier": "arXiv 2212.00358"
+    },
+    {
+      "name": "Sanoli Gun, Neelam Kandhil and Patrice Philippon. On linear independence of Dirichlet L values. Journal of Number Theory",
+      "url": "https://doi.org/10.1016/j.jnt.2022.09.016",
+      "identifier": "DOI 10.1016/j.jnt.2022.09.016"
+    },
+    {
+      "name": "Sanoli Gun, Neelam Kandhil and Patrice Philippon. On linear independence of Dirichlet L values",
+      "url": "https://arxiv.org/pdf/2212.00366#page=2",
+      "identifier": "arXiv 2212.00366"
+    },
+    {
+      "name": "Ludovic Mistiaen. Linear independence of values of Dirichlet L functions",
+      "url": "https://arxiv.org/pdf/2512.02612#page=1"
+    },
+    {
+      "name": "Neelam Kandhil and Purusottam Rath. Around a question of Baker",
+      "url": "https://arxiv.org/pdf/2212.00358#page=6"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A324 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A324/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A326 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A326/paper.md"
+    },
+    {
+      "name": "Keith Conrad. Infinite series in p-adic fields",
+      "url": "https://kconrad.math.uconn.edu/blurbs/gradnumthy/infseriespadic.pdf#page=33",
+      "identifier": "blurbs/gradnumthy/infseriespadic.pdf"
+    },
+    {
+      "name": "Salma Kuhlmann, Mickael Matusinski and Ahuva C. Shkop. A note on Schanuel's conjectures for exponential logarithmic power series fields",
+      "url": "https://arxiv.org/pdf/1204.0498#page=1",
+      "identifier": "arXiv 1204.0498"
+    },
+    {
+      "name": "Keith Conrad. Infinite series in p-adic fields",
+      "url": "https://kconrad.math.uconn.edu/blurbs/gradnumthy/infseriespadic.pdf#page=37",
+      "identifier": "blurbs/gradnumthy/infseriespadic.pdf"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A325 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A325/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A328 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A328/paper.md"
+    },
+    {
+      "name": "Ron Graham and Kevin O'Bryant. A discrete Fourier kernel and Fraenkel's tiling conjecture",
+      "url": "https://arxiv.org/pdf/math/0407306#page=3"
+    },
+    {
+      "name": "Hu Tan and Ying Zhang. A proof of Fraenkel's conjecture",
+      "url": "https://arxiv.org/pdf/2609.01570v2#page=2"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A329 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A329/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A327 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A327/paper.md"
+    },
+    {
+      "name": "Ron Graham and Kevin O'Bryant. A discrete Fourier kernel and Fraenkel's tiling conjecture",
+      "url": "https://arxiv.org/abs/math/0407306",
+      "identifier": "arXiv math/0407306"
+    },
+    {
+      "name": "Hu Tan and Ying Zhang. A proof of Fraenkel's conjecture",
+      "url": "https://arxiv.org/pdf/2609.01570#page=2",
+      "identifier": "arXiv 2609.01570"
+    }
+  ],
+  "path": "families/PC-ESP-01-F030/README.md",
+  "subjects": [
+    "Independence of special values"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O030"
+  ]
+}

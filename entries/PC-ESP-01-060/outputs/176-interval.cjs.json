@@ -1,0 +1,14 @@
+{
+  "program": "176-interval.cjs",
+  "args": [
+    "[[\"classes\",43,16,1100,470,972,15],[\"classes\",19,7,470,370,972,15],[\"classes\",2,4,370,263,972,15],[\"classes\",2,3,263,247,972,15],[\"hole\",2,3,247,0,982,15]]"
+  ],
+  "runtime": "v24.12.0",
+  "exit": 0,
+  "script_sha256": "291a1ed62dd1cfe0ae802c182be69d907bce5b4db05ddadde1de6a244437815f",
+  "stdout_sha256": "1dac955ca64f15e0e6a0ef6421df2c034d8e042ef93929d728fd8b9268448082",
+  "stderr_sha256": "16cfb719ce03faa1669827ba5f57cb42261d266f08f57d128397fb042792ae0b",
+  "comparison": "pre-existing JSON",
+  "observation": "one run",
+  "seconds": 8.36
+}

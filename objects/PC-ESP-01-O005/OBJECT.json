@@ -1,0 +1,159 @@
+{
+  "id": "PC-ESP-01-O005",
+  "title": "Korevaar's normalized evaluation ratio",
+  "summary": "For type at most pi, divide the best pth-power point evaluation constant at iy by sinh(pi p y)/(pi p y), with the continuous value at zero. Write C_p for the value on the real axis.",
+  "type": "Research object",
+  "sources": [
+    {
+      "name": "Ole Fredrik Brevig, Andres Chirre, Joaquim Ortega-Cerda and Kristian Seip. Point evaluation in Paley-Wiener spaces",
+      "url": "https://arxiv.org/pdf/2210.13922#page=57",
+      "identifier": "arXiv 2210.13922"
+    },
+    {
+      "name": "Joaquim Ortega-Cerda, Danylo Radchenko and Kristian Seip. Paley-Wiener extremals via conformal maps",
+      "url": "https://arxiv.org/pdf/2612.21879#page=4",
+      "identifier": "arXiv 2612.21879"
+    },
+    {
+      "name": "NIST Digital Library of Mathematical Functions. Section 5.15, Polygamma Functions",
+      "url": "https://dlmf.nist.gov/5.15",
+      "identifier": "5.15"
+    },
+    {
+      "name": "Joaquim Ortega-Cerda, Danylo Radchenko and Kristian Seip. Paley-Wiener extremals via conformal maps",
+      "url": "https://arxiv.org/abs/2612.21879"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A014 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A014/paper.md"
+    },
+    {
+      "name": "Ole Fredrik Brevig, Andres Chirre, Joaquim Ortega-Cerda and Kristian Seip. Point evaluation in Paley-Wiener spaces. Journal d'Analyse Mathematique",
+      "url": "https://link.springer.com/article/10.1007/s11854-024-0338-z",
+      "identifier": "article/10.1007/s11854-024-0338-z"
+    },
+    {
+      "name": "Joaquim Ortega-Cerda. Some Fourier Extremal Problems, ICM lecture",
+      "url": "https://epubs.siam.org/doi/full/10.1137/25M1804261",
+      "identifier": "doi/full/10.1137/25M1804261"
+    },
+    {
+      "name": "Sarah May Instanes. An Optimization Problem and Point-Evaluation in Paley-Wiener Spaces",
+      "url": "https://link.springer.com/article/10.1007/s00365-026-09777-0",
+      "identifier": "article/10.1007/s00365-026-09777-0"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A013 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A013/paper.md"
+    },
+    {
+      "name": "Joaquim Ortega-Cerda, Danylo Radchenko and Kristian Seip. Paley-Wiener extremals via conformal maps",
+      "url": "https://arxiv.org/pdf/2612.21879#page=2"
+    },
+    {
+      "name": "Ole Fredrik Brevig, Andres Chirre, Joaquim Ortega-Cerda and Kristian Seip. Point evaluation in Paley-Wiener spaces",
+      "url": "https://arxiv.org/pdf/2210.13922#page=4"
+    },
+    {
+      "name": "Joaquim Ortega-Cerda, Danylo Radchenko and Kristian Seip. Paley-Wiener extremals via conformal maps",
+      "url": "https://arxiv.org/pdf/2612.21879#page=11"
+    },
+    {
+      "name": "Joaquim Ortega-Cerda, Danylo Radchenko and Kristian Seip. Paley-Wiener extremals via conformal maps",
+      "url": "https://arxiv.org/pdf/2612.21879#page=16"
+    },
+    {
+      "name": "Joaquim Ortega-Cerda, Danylo Radchenko and Kristian Seip. Paley-Wiener extremals via conformal maps",
+      "url": "https://arxiv.org/pdf/2612.21879#page=7"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A245 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A245/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A233 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A233/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A007 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A007/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A024 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A024/paper.md"
+    },
+    {
+      "name": "Ole Fredrik Brevig, Andres Chirre, Joaquim Ortega-Cerda and Kristian Seip. Point evaluation in Paley-Wiener spaces",
+      "url": "https://arxiv.org/abs/2210.13922",
+      "identifier": "arXiv 2210.13922"
+    },
+    {
+      "name": "Andriy Bondarenko, Joaquim Ortega-Cerda and Kristian Seip. The zeros of point evaluation extremals in Paley-Wiener spaces",
+      "url": "https://arxiv.org/abs/2610.19132",
+      "identifier": "arXiv 2610.19132"
+    },
+    {
+      "name": "NIST Digital Library of Mathematical Functions. Spheroidal differential equation, Section 30.2",
+      "url": "https://dlmf.nist.gov/30.2#i"
+    },
+    {
+      "name": "NIST Digital Library of Mathematical Functions. Spheroidal eigenvalues, Section 30.3",
+      "url": "https://dlmf.nist.gov/30.3#i"
+    },
+    {
+      "name": "NIST Digital Library of Mathematical Functions. Spheroidal functions of the first kind, Section 30.4",
+      "url": "https://dlmf.nist.gov/30.4#ii"
+    },
+    {
+      "name": "Abderrazek Karoui and Ahmed Souabni. Weighted finite Fourier transform operator, uniform approximations of the eigenfunctions, eigenvalues decay and behaviour",
+      "url": "https://arxiv.org/abs/1512.02614"
+    },
+    {
+      "name": "EMS Press. Caratheodory sets and conformal maps, Chapter 2",
+      "url": "https://content.ems.press/assets/public/full-texts/books/291/chapters/online-pdf/978-3-98547-572-8-chapter-5792.pdf"
+    },
+    {
+      "name": "Alexandre Eremenko and Peter Yuditskii. Uniform approximation of sgn(x) by polynomials and entire functions",
+      "url": "https://arxiv.org/pdf/math/0604324#page=3"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A023 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A023/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A229 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A229/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A225 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A225/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A019 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A019/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A017 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A017/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A022 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A022/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A021 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A021/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A016 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A016/paper.md"
+    }
+  ],
+  "path": "objects/PC-ESP-01-O005/README.md",
+  "subjects": [
+    "Point evaluation off the real axis"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ]
+}

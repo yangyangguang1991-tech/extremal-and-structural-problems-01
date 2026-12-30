@@ -1,0 +1,6 @@
+L 3900 53 intervals 8
+Positive ratio coefficients 79750
+R 6175 44 intervals 10
+Positive ratio coefficients 78897
+A 6750 0 intervals 8
+B 10621 0 intervals 10

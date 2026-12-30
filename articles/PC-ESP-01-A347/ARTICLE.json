@@ -1,0 +1,112 @@
+{
+  "id": "PC-ESP-01-A347",
+  "title": "Lower bounds without a doubling cycle and denominators of constant covers",
+  "type": "Research note",
+  "summary": "Shifted-prime divisors give a superpolynomial lower construction. The common denominator of a nonbinary covering is subexponential in its size.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Leonard M. Adleman, Carl Pomerance and Robert S. Rumely. On distinguishing prime numbers from composite numbers",
+      "url": "https://math.dartmouth.edu/~carlp/PDF/paper37.pdf#page=24",
+      "identifier": "~carlp/PDF/paper37.pdf"
+    },
+    {
+      "name": "Leonard M. Adleman, Carl Pomerance and Robert S. Rumely. On distinguishing prime numbers from composite numbers",
+      "url": "https://math.dartmouth.edu/~carlp/PDF/paper37.pdf#page=22",
+      "identifier": "~carlp/PDF/paper37.pdf"
+    },
+    {
+      "name": "J. Pelikan, J. Pintz and E. Szemeredi. On the running time of the Adleman-Pomerance-Rumely primality test",
+      "url": "https://publi.math.unideb.hu/paper/603/download/10_5486_PMD_2000_2339.pdf#page=1",
+      "identifier": "paper/603/download/10_5486_PMD_2000_2339.pdf"
+    },
+    {
+      "name": "J. Pelikan, J. Pintz and E. Szemeredi. On the running time of the Adleman-Pomerance-Rumely primality test",
+      "url": "https://publi.math.unideb.hu/paper/603/download/10_5486_PMD_2000_2339.pdf#page=2",
+      "identifier": "paper/603/download/10_5486_PMD_2000_2339.pdf"
+    },
+    {
+      "name": "Ron Graham and Kevin O'Bryant. A discrete Fourier kernel and Fraenkel's tiling conjecture",
+      "url": "https://mathweb.ucsd.edu/~ronspubs/05_02_fraenkel_tiling.pdf#page=20",
+      "identifier": "~ronspubs/05_02_fraenkel_tiling.pdf"
+    },
+    {
+      "name": "Ron Graham and Kevin O'Bryant. A discrete Fourier kernel and Fraenkel's tiling conjecture",
+      "url": "https://mathweb.ucsd.edu/~ronspubs/05_02_fraenkel_tiling.pdf#page=21",
+      "identifier": "~ronspubs/05_02_fraenkel_tiling.pdf"
+    },
+    {
+      "name": "Ron Graham and Kevin O'Bryant. A discrete Fourier kernel and Fraenkel's tiling conjecture",
+      "url": "https://arxiv.org/pdf/math/0407306#page=7",
+      "identifier": "arXiv math/0407306"
+    },
+    {
+      "name": "Ron Graham and Kevin O'Bryant. A discrete Fourier kernel and Fraenkel's tiling conjecture",
+      "url": "https://arxiv.org/pdf/math/0407306#page=22"
+    },
+    {
+      "name": "Kai (Steve) Fan and Paul Pollack. The maximal order of the shifted-prime divisor function",
+      "url": "https://arxiv.org/pdf/2510.14167#page=7"
+    },
+    {
+      "name": "Kai (Steve) Fan and Paul Pollack. The maximal order of the shifted-prime divisor function",
+      "url": "https://arxiv.org/pdf/2510.14167#page=8"
+    },
+    {
+      "name": "Pietro Corvaja and Umberto Zannier. A lower bound for the height of a rational function at S-unit points",
+      "url": "https://arxiv.org/abs/math/0311030"
+    },
+    {
+      "name": "Zheng Xiao. Greatest common divisors for polynomials in almost units and applications to linear recurrence sequences",
+      "url": "https://arxiv.org/abs/2110.01751"
+    },
+    {
+      "name": "Zheng Xiao. Greatest common divisors for polynomials in almost units and applications to linear recurrence sequences",
+      "url": "https://arxiv.org/pdf/2110.01751#page=8"
+    },
+    {
+      "name": "Jan-Hendrik Evertse. The p-adic Subspace Theorem",
+      "url": "https://pub.math.leidenuniv.nl/~evertsejh/dio2011-padicsubspace.pdf#page=1"
+    },
+    {
+      "name": "Hu Tan and Ying Zhang. A proof of Fraenkel's conjecture",
+      "url": "https://arxiv.org/abs/2609.01570"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A345 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A345/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A333 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A333/paper.md"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A347/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-059",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "Shifted-prime divisors give a superpolynomial lower construction. The common denominator of a nonbinary covering is subexponential in its size."
+    }
+  ],
+  "subjects": [
+    "Vanishing sums at roots of unity"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O032"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F032"
+  ],
+  "references_path": "articles/PC-ESP-01-A347/references.bib",
+  "proof": "articles/PC-ESP-01-A347/paper.md",
+  "pdf": "articles/PC-ESP-01-A347/article.pdf",
+  "tex": "articles/PC-ESP-01-A347/article.tex",
+  "code": "articles/PC-ESP-01-A347/code/README.md"
+}

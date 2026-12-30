@@ -1,0 +1,1 @@
+Order 17. Connected and four-regular. Wiener index 247, diameter 3, girth 3.

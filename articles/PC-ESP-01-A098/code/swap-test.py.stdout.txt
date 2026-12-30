@@ -1,0 +1,3 @@
+Eight swap sectors. Polynomial identities verified.
+36 product spectra and 54 parity tests passed.
+Scalar bounds checked at 1001 rational points.

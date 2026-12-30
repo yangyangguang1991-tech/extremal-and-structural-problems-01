@@ -1,0 +1,50 @@
+{
+  "id": "PC-ESP-01-A053",
+  "title": "A fractional spectral moment bound for off-diagonal cube contributions",
+  "type": "Research note",
+  "summary": "The 4/3 spectral moment controls the off-diagonal contribution with coefficient 5.985. A related spectral inequality has sharp constant 243/16.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Piotr Sierant. Spectral geometry of nonlocal stabilizer entropy",
+      "url": "https://arxiv.org/pdf/2609.13106#page=3"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A051 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A051/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A054 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A054/paper.md"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A053/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-011",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "The 4/3 spectral moment controls the off-diagonal contribution with coefficient 5.985. A related spectral inequality has sharp constant 243/16."
+    }
+  ],
+  "subjects": [
+    "Optimization of nonlocal stabilizer entropy"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O007"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F007"
+  ],
+  "code": "articles/PC-ESP-01-A053/code/README.md",
+  "proof": "articles/PC-ESP-01-A053/paper.md",
+  "pdf": "articles/PC-ESP-01-A053/article.pdf",
+  "tex": "articles/PC-ESP-01-A053/article.tex",
+  "references_path": "articles/PC-ESP-01-A053/references.bib"
+}

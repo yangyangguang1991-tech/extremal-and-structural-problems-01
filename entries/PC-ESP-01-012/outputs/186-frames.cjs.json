@@ -1,0 +1,12 @@
+{
+  "program": "186-frames.cjs",
+  "args": [],
+  "runtime": "v24.12.0",
+  "exit": 0,
+  "script_sha256": "e6c69f9f0bd0d2b7c47723f11e9e7ecf37e1ecb6d68a4af8f224d7d1fa51e16d",
+  "stdout_sha256": "7254958d362ecae4e7fa16c091d40e8cf4f4df074f7444b5a83cec9bb216bc15",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "comparison": "pre-existing JSON",
+  "observation": "one run",
+  "seconds": 17.02
+}

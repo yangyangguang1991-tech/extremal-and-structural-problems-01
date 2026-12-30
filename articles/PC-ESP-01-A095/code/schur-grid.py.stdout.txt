@@ -1,0 +1,1 @@
+{"chain_identities": 37240, "direct_colorings": 9, "maximum_length": 819, "recursions_through": 12}

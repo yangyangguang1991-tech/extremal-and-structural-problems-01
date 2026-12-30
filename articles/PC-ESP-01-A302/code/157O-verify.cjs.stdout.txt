@@ -1,0 +1,8 @@
+OK T T''
+OK I I''
+OK quartic
+OK right end
+OK right derivative
+OK density ratio derivative
+OK series threshold
+157O PASS 7 identities, 5000 series tests

@@ -1,0 +1,56 @@
+{
+  "id": "PC-ESP-01-A051",
+  "title": "Fourth-power loss and diagonal vertices of affine cubes",
+  "type": "Research note",
+  "summary": "Four off-diagonal counts give a bound with coefficient 3.20943. The two underlying trace inequalities are sharp.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Open Quantum Problems. E27, computational-basis optimality of nonlocal stabilizer entropy",
+      "url": "https://openquantumproblems.com/p/E27",
+      "identifier": "p/E27"
+    },
+    {
+      "name": "Piotr Sierant. Spectral geometry of nonlocal stabilizer entropy",
+      "url": "https://arxiv.org/pdf/2609.13106",
+      "identifier": "arXiv 2609.13106"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A052 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A052/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A046 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A046/paper.md"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A051/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-011",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "Four off-diagonal counts give a bound with coefficient 3.20943. The two underlying trace inequalities are sharp."
+    }
+  ],
+  "subjects": [
+    "Optimization of nonlocal stabilizer entropy"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O007"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F007"
+  ],
+  "code": "articles/PC-ESP-01-A051/code/README.md",
+  "references_path": "articles/PC-ESP-01-A051/references.bib",
+  "proof": "articles/PC-ESP-01-A051/paper.md",
+  "pdf": "articles/PC-ESP-01-A051/article.pdf",
+  "tex": "articles/PC-ESP-01-A051/article.tex"
+}

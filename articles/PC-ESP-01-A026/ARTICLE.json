@@ -1,0 +1,51 @@
+{
+  "id": "PC-ESP-01-A026",
+  "title": "Admissible side lengths of balanced Steinhaus triangles modulo six",
+  "type": "Research note",
+  "summary": "A finite-difference check of three nested prefix families covers all admissible sides modulo six.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Jonathan Chappelon and Shalom Eliahou. On the problem of Molluzzo for the modulus 4",
+      "url": "https://arxiv.org/pdf/1102.2065#page=13",
+      "identifier": "arXiv 1102.2065"
+    },
+    {
+      "name": "Jonathan Chappelon. Balanced Steinhaus triangles",
+      "url": "https://arxiv.org/html/2508.05159v1#S1",
+      "identifier": "2508.05159"
+    },
+    {
+      "name": "Hanfeng Lin. Molluzzo's Problem for Finite Abelian Groups, Hexagon preprint and electronic supplement",
+      "url": "https://hexagonmath.org/pdf/2612.01894v1"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A026/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-009",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "A finite-difference check of three nested prefix families covers all admissible sides modulo six."
+    }
+  ],
+  "subjects": [
+    "Balanced triangles over residue rings"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O006"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F006"
+  ],
+  "references_path": "articles/PC-ESP-01-A026/references.bib",
+  "proof": "articles/PC-ESP-01-A026/paper.md",
+  "pdf": "articles/PC-ESP-01-A026/article.pdf",
+  "tex": "articles/PC-ESP-01-A026/article.tex",
+  "code": "articles/PC-ESP-01-A026/code/README.md"
+}

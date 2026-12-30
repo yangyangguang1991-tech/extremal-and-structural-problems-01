@@ -1,0 +1,4 @@
+Cosine lower in millionths 111543
+Moderate-height margin in billionths 162025
+Small-height margin in millionths 1416
+Signed projection comparisons passed.

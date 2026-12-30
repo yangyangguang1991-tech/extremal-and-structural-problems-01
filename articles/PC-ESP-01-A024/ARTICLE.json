@@ -1,0 +1,54 @@
+{
+  "id": "PC-ESP-01-A024",
+  "title": "Four weighted sinc integrals and an all-height bound from exponent 1.985",
+  "type": "Research note",
+  "summary": "Four weighted integral enclosures and refined weights give the all-height comparison from exponent 1.985 through 2, with deficit coefficient 0.003.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Ole Fredrik Brevig, Andres Chirre, Joaquim Ortega-Cerda and Kristian Seip. Point evaluation in Paley-Wiener spaces",
+      "url": "https://arxiv.org/pdf/2210.13922#page=57"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A016 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A016/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A007 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A007/paper.md"
+    },
+    {
+      "name": "Joaquim Ortega-Cerda, Danylo Radchenko and Kristian Seip. Paley-Wiener extremals via conformal maps",
+      "identifier": "arXiv 2612.21879",
+      "url": "https://arxiv.org/pdf/2612.21879#page=4"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A024/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-007",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "Four weighted integral enclosures and refined weights give the all-height comparison from exponent 1.985 through 2, with deficit coefficient 0.003."
+    }
+  ],
+  "subjects": [
+    "Point evaluation off the real axis"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O005"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F005"
+  ],
+  "code": "articles/PC-ESP-01-A024/code/README.md",
+  "references_path": "articles/PC-ESP-01-A024/references.bib",
+  "proof": "articles/PC-ESP-01-A024/paper.md",
+  "pdf": "articles/PC-ESP-01-A024/article.pdf",
+  "tex": "articles/PC-ESP-01-A024/article.tex"
+}

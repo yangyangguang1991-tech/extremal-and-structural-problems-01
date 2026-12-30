@@ -1,0 +1,48 @@
+{
+  "id": "PC-ESP-01-A001",
+  "title": "The minimum length of a maximum weight spectrum code over a fixed field",
+  "type": "Research note",
+  "summary": "The minimum length has order q^k for fixed field size q.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Gerard D Cohen, Ludo Tolhuizen. Maximum weight spectrum codes with reduced length (arXiv 1806.05427)",
+      "url": "https://arxiv.org/pdf/1806.05427#page=5",
+      "identifier": "arXiv 1806.05427"
+    },
+    {
+      "name": "Shitao Li, Yang Li, Gaojun Luo. Extremal character spectra of finite projective systems (arXiv 2610.42006)",
+      "url": "https://arxiv.org/pdf/2610.42006#page=24",
+      "identifier": "arXiv 2610.42006"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A001/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-001",
+      "result": "Proposed proof",
+      "location": "Sections 2-4",
+      "note": "The minimum length has order q^k for fixed field size q."
+    }
+  ],
+  "subjects": [
+    "Finite projective systems"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Computer Science"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O001"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F001"
+  ],
+  "proof": "articles/PC-ESP-01-A001/paper.md",
+  "tex": "articles/PC-ESP-01-A001/article.tex",
+  "pdf": "articles/PC-ESP-01-A001/article.pdf",
+  "code": "articles/PC-ESP-01-A001/code/README.md",
+  "references_path": "articles/PC-ESP-01-A001/references.bib"
+}

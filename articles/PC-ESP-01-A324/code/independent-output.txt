@@ -1,0 +1,2 @@
+Total, modular, columns, modular columns, blocks, largest prime, largest block
+8190 2198 10200804 2288780 642754 35313601 729

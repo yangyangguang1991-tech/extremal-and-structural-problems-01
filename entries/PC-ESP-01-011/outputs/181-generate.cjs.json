@@ -1,0 +1,12 @@
+{
+  "program": "181-generate.cjs",
+  "args": [],
+  "runtime": "v24.12.0",
+  "exit": 0,
+  "script_sha256": "a8310ff9b30bdbf623225492a4947a3dad37d1d39761748e89f6cd5efc3b7726",
+  "stdout_sha256": "c36099ded7e2cffdc1a2e1ddbc79ec7c74e2c2be49216996f858f539c7afdaad",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "comparison": "regenerated tree and transcript",
+  "observation": "regenerated proof tree matched",
+  "seconds": 6.06
+}

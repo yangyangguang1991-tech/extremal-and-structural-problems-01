@@ -1,0 +1,79 @@
+{
+  "id": "PC-ESP-01-A217",
+  "title": "Covering radii at prescribed dual distance and a restriction on quadratic centers",
+  "type": "Research note",
+  "summary": "One binary linear code meets two radius bounds at specified dual distance. A polar rank obstruction excludes quadratic centers near the target in a trace family.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Louay Bazzi. On the tightness of Tietavainen's bound for distributions with limited independence",
+      "url": "https://arxiv.org/pdf/1707.00552#page=19",
+      "identifier": "arXiv 1707.00552"
+    },
+    {
+      "name": "Louay Bazzi. On the covering radius of small codes versus dual distance",
+      "url": "https://arxiv.org/pdf/1707.06628#page=2",
+      "identifier": "arXiv 1707.06628"
+    },
+    {
+      "name": "Peter Boyvalenkov, Ferruh Ozbudak and Maya Stoyanova. New bounds on the covering radius of orthogonal arrays of even strength",
+      "url": "https://arxiv.org/pdf/2605.03589#page=16",
+      "identifier": "arXiv 2605.03589"
+    },
+    {
+      "name": "Jose Felipe Voloch. On the duals of binary BCH codes",
+      "url": "https://web.ma.utexas.edu/users/voloch/Preprints/bch.pdf#page=2",
+      "identifier": "users/voloch/Preprints/bch.pdf"
+    },
+    {
+      "name": "Louay Bazzi. On the covering radius of small codes versus dual distance",
+      "url": "https://arxiv.org/pdf/1707.06628#page=8"
+    },
+    {
+      "name": "Philippe Delsarte and Jean-Marie Goethals. Alternating bilinear forms over GF(q)",
+      "url": "https://cir.nii.ac.jp/crid/1362262943463735424"
+    },
+    {
+      "name": "Aida Abiad, Gianira N. Alfarano and Alberto Ravagnani. Eigenvalue bounds and alternating rank-metric codes",
+      "url": "https://arxiv.org/pdf/2405.09254"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A215 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A215/paper.md"
+    },
+    {
+      "name": "Aida Abiad, Gianira N. Alfarano and Alberto Ravagnani. Eigenvalue bounds and alternating rank-metric codes",
+      "url": "https://arxiv.org/abs/2405.09254",
+      "identifier": "arXiv 2405.09254"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A217/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-041",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "One binary linear code meets two radius bounds at specified dual distance. A polar rank obstruction excludes quadratic centers near the target in a trace family."
+    }
+  ],
+  "subjects": [
+    "Moment problems for limited independence"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Computer Science"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O022"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F022"
+  ],
+  "references_path": "articles/PC-ESP-01-A217/references.bib",
+  "proof": "articles/PC-ESP-01-A217/paper.md",
+  "pdf": "articles/PC-ESP-01-A217/article.pdf",
+  "tex": "articles/PC-ESP-01-A217/article.tex",
+  "code": "articles/PC-ESP-01-A217/code/README.md"
+}

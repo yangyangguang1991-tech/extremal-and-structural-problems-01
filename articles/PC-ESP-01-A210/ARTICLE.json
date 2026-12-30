@@ -1,0 +1,83 @@
+{
+  "id": "PC-ESP-01-A210",
+  "title": "Character errors under limited independence through the critical window",
+  "type": "Research note",
+  "summary": "For a fixed nontrivial angle strictly below pi the worst character error is comparable to the exponential of a one-sided relative entropy cost uniformly below full order. The transition occurs on a square-root scale.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Ravi Boppana, Johan Hastad, Chin Ho Lee and Emanuele Viola. Bounded independence versus symmetric tests",
+      "url": "https://people.kth.se/~johanh/bhlv.pdf#page=3",
+      "identifier": "~johanh/bhlv.pdf"
+    },
+    {
+      "name": "Ravi Boppana, Johan Hastad, Chin Ho Lee and Emanuele Viola. Bounded independence versus symmetric tests",
+      "url": "https://people.kth.se/~johanh/bhlv.pdf",
+      "identifier": "~johanh/bhlv.pdf"
+    },
+    {
+      "name": "Holger Dette. New bounds for Hahn and Krawtchouk polynomials",
+      "url": "https://arxiv.org/abs/math/9406223"
+    },
+    {
+      "name": "J. H. Pan and Roderick Wong. Asymptotics of discrete Chebyshev polynomials",
+      "url": "https://arxiv.org/abs/1302.7118"
+    },
+    {
+      "name": "NIST Digital Library of Mathematical Functions. Section 18.22. Hahn class, recurrence relations and differences",
+      "url": "https://dlmf.nist.gov/18.22"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A209 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A209/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A211 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A211/paper.md"
+    },
+    {
+      "name": "Ravi Boppana, Johan Hastad, Chin Ho Lee and Emanuele Viola. Bounded Independence vs. Moduli. APPROX/RANDOM, Article 24",
+      "url": "https://doi.org/10.4230/LIPIcs.APPROX-RANDOM.2016.24",
+      "identifier": "DOI 10.4230/LIPIcs.APPROX-RANDOM.2016.24"
+    },
+    {
+      "name": "Ravi Boppana, Johan Hastad, Chin Ho Lee and Emanuele Viola. Bounded independence versus symmetric tests. ACM Transactions on Computation Theory",
+      "url": "https://doi.org/10.1145/3337783",
+      "identifier": "DOI 10.1145/3337783"
+    },
+    {
+      "name": "Harm Derksen, Peter Ivanov, Chin Ho Lee and Emanuele Viola. Pseudorandomness, symmetry, smoothing II. ECCC TR25-021",
+      "url": "https://eccc.weizmann.ac.il/report/2025/021/download/#page=8",
+      "identifier": "report/2025/021/download"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A210/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-040",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "For a fixed nontrivial angle strictly below pi the worst character error is comparable to the exponential of a one-sided relative entropy cost uniformly below full order. The transition occurs on a square-root scale."
+    }
+  ],
+  "subjects": [
+    "Moment problems for limited independence"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Computer Science"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O022"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F022"
+  ],
+  "references_path": "articles/PC-ESP-01-A210/references.bib",
+  "proof": "articles/PC-ESP-01-A210/paper.md",
+  "pdf": "articles/PC-ESP-01-A210/article.pdf",
+  "tex": "articles/PC-ESP-01-A210/article.tex",
+  "code": "articles/PC-ESP-01-A210/code/README.md"
+}

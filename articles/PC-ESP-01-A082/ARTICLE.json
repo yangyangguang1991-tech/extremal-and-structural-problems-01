@@ -1,0 +1,57 @@
+{
+  "id": "PC-ESP-01-A082",
+  "title": "Polynomial first integrals of doubly periodic Newton equations in one dimension",
+  "type": "Research note",
+  "summary": "An argument with critical values and lifted inverse branches classifies polynomial first integrals of doubly periodic one-dimensional Newton systems.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Michael Bialy. On Periodic solutions for a reduction of Benney chain (arXiv 0804.2187)",
+      "url": "https://arxiv.org/abs/0804.2187",
+      "identifier": "arXiv 0804.2187"
+    },
+    {
+      "name": "Bernhard Albach, Jean-François Barraud, Misha Bialy, Johanna Bimmermann, Ana Chávez Cáliz, Mihai Damian, Lina Deschamps, Umberto Hryniewicz, Vincent Humilière, Boris Khesin, Levin Maier, Agustin Moreno, Alexandru Oancea, Olga Paris-Romaskevich, Alfonso Sorrentino, Serge Tabachnikov. Open problems in billiards and quantitative symplectic geometry (arXiv 2602.12896)",
+      "url": "https://arxiv.org/pdf/2602.12896#page=2",
+      "identifier": "arXiv 2602.12896"
+    },
+    {
+      "name": "Michael Bialy, Andrey Mironov. In search of periodic solutions for a reduction of the Benney chain (arXiv 1706.05175)",
+      "url": "https://arxiv.org/abs/1706.05175"
+    },
+    {
+      "name": "Michael Bialy, Andrey Mironov. In search of periodic solutions for a reduction of the Benney chain (arXiv 1706.05175)",
+      "url": "https://arxiv.org/pdf/1706.05175#page=2",
+      "identifier": "arXiv 1706.05175"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A082/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-017",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "An argument with critical values and lifted inverse branches classifies polynomial first integrals of doubly periodic one-dimensional Newton systems."
+    }
+  ],
+  "subjects": [
+    "Integrability on a space-time torus"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O010"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F010"
+  ],
+  "references_path": "articles/PC-ESP-01-A082/references.bib",
+  "proof": "articles/PC-ESP-01-A082/paper.md",
+  "pdf": "articles/PC-ESP-01-A082/article.pdf",
+  "tex": "articles/PC-ESP-01-A082/article.tex",
+  "code": "articles/PC-ESP-01-A082/code/README.md"
+}

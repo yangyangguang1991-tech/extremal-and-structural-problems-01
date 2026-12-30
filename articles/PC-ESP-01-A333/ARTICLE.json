@@ -1,0 +1,46 @@
+{
+  "id": "PC-ESP-01-A333",
+  "title": "Maximal periods and doubling cycles in the covering conjecture",
+  "type": "Research note",
+  "summary": "A complete doubling orbit at a maximal reduced period forces a binary covering under the stated minimality assumptions.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Ron Graham and Kevin O'Bryant. A discrete Fourier kernel and Fraenkel's tiling conjecture",
+      "url": "https://arxiv.org/pdf/math/0407306#page=7",
+      "identifier": "arXiv math/0407306"
+    },
+    {
+      "name": "Hu Tan and Ying Zhang. A proof of Fraenkel's conjecture",
+      "url": "https://arxiv.org/abs/2609.01570"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A333/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-058",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "A complete doubling orbit at a maximal reduced period forces a binary covering under the stated minimality assumptions."
+    }
+  ],
+  "subjects": [
+    "Uniform covers by rational Beatty sequences"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O031"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F031"
+  ],
+  "code": "articles/PC-ESP-01-A333/code/README.md",
+  "references_path": "articles/PC-ESP-01-A333/references.bib",
+  "proof": "articles/PC-ESP-01-A333/paper.md",
+  "pdf": "articles/PC-ESP-01-A333/article.pdf",
+  "tex": "articles/PC-ESP-01-A333/article.tex"
+}

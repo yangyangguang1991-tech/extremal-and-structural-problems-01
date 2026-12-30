@@ -1,0 +1,15 @@
+{
+  "program": "161B-verify.cjs",
+  "args": [],
+  "runtime": "v24.12.0",
+  "exit": 0,
+  "script_sha256": "c85a93f94daee6c8f218ef0376c45b2f4ffd3ce15876738cd888e4dc8298c4a5",
+  "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stderr_sha256": "68ea27f40059c1393e64a4e574d4bcd7f76267b90bc3755a6bfcb311364942c0",
+  "comparison": "summary on stderr and nine recorded aggregate counts",
+  "observation": "isolated repeat matched",
+  "seconds": 3688.92,
+  "repeat_seconds": 2829.08,
+  "repeat_stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "scope": "Aggregate output through modulus 8192. CSV mode is a separate command."
+}

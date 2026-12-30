@@ -1,0 +1,66 @@
+{
+  "id": "PC-ESP-01-A126",
+  "title": "Attainment by compact operators and normalized spectral blocks",
+  "type": "Research note",
+  "summary": "A normalized graph representation yields a spectral counting inequality at every cutoff for hypothetical compact optimizers. It excludes supergeometric decay and, for sufficiently many summands, rapid decay of all orders.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Zhekai Pang. Counterexamples to a conjectured Schatten norm inequality",
+      "url": "https://arxiv.org/abs/2608.18112",
+      "identifier": "arXiv 2608.18112"
+    },
+    {
+      "name": "Evidence Press. Lee's Schatten-norm constant grows strictly with the dimension when 1 < p < 2",
+      "url": "https://evidencepress.org/releases/schatten-strict-dimension-growth/"
+    },
+    {
+      "name": "Quanyu Tang and Shu Zhang. Generalizing Lee's conjecture on the sum of absolute values of matrices",
+      "url": "https://arxiv.org/abs/2510.16846"
+    },
+    {
+      "name": "Jean-Christophe Bourin and Teng Zhang. Matrix Triangle Inequalities. Past, Present, and Future",
+      "url": "https://arxiv.org/pdf/2610.30538#page=17"
+    },
+    {
+      "name": "Hongsen Qiu. Sharp Quasi-Reverse Minkowski Inequality for Schatten Norms",
+      "url": "https://arxiv.org/abs/2608.17565"
+    },
+    {
+      "name": "Zijian Zeng, Houde Liu and Kurunathan Ratnavelu. A counterexample to the Tang Zhang Schatten norm conjecture and sharp positive results",
+      "url": "https://arxiv.org/abs/2608.15558"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A124 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A124/paper.md"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A126/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-028",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "A normalized graph representation yields a spectral counting inequality at every cutoff for hypothetical compact optimizers. It excludes supergeometric decay and, for sufficiently many summands, rapid decay of all orders."
+    }
+  ],
+  "subjects": [
+    "Sharp Schatten norm comparisons"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O016"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F016"
+  ],
+  "references_path": "articles/PC-ESP-01-A126/references.bib",
+  "proof": "articles/PC-ESP-01-A126/paper.md",
+  "pdf": "articles/PC-ESP-01-A126/article.pdf",
+  "tex": "articles/PC-ESP-01-A126/article.tex",
+  "code": "articles/PC-ESP-01-A126/code/README.md"
+}

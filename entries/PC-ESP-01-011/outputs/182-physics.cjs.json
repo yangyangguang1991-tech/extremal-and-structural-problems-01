@@ -1,0 +1,14 @@
+{
+  "program": "182-physics.cjs",
+  "args": [],
+  "runtime": "v24.12.0",
+  "exit": 0,
+  "script_sha256": "c3d5d32b664678e7f7cc5671ab0704ff9293ae7de5c3aab6a7d39a6f5c31aded",
+  "stdout_sha256": "5ea9dd3ee5c8d4fab347148c3c42b3f49f90edda80891f03432c3e6dfa1186b0",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "comparison": "pre-existing JSON",
+  "observation": "isolated repeat matched",
+  "seconds": 16.69,
+  "repeat_seconds": 311.19,
+  "repeat_stdout_sha256": "5ea9dd3ee5c8d4fab347148c3c42b3f49f90edda80891f03432c3e6dfa1186b0"
+}

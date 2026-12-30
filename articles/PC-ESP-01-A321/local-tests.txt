@@ -1,0 +1,14 @@
+Pairs of exact moments and spectral entries checked 2835
+Degrees 0 through 8
+The endpoint tests are identities for the limiting moments.
+Band 1 positive 1 excluded 0 depth 0
+Band 2 positive 16 excluded 3 depth 8
+Band 3 positive 8 excluded 6 depth 6
+Transformed Bessel identities at 117 rational triples
+Exact grid 13 by 25
+Threshold, marginal derivatives and mixed coefficient verified
+Verified 1/4 140 87654639586 5536746346
+Verified 1/8 558 15659664308 7913200219
+Verified 1/16 2234 2238168416 9047997176
+Verified 1/32 8936 295467085 9555618180
+Verified 1/64 35744 37827389 9786919999

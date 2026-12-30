@@ -1,0 +1,59 @@
+{
+  "id": "PC-ESP-01-A316",
+  "title": "An endpoint criterion for second singular values and a boundary variation",
+  "type": "Research note",
+  "summary": "A comparison of ordered second minors bounds the second singular value, even for some multipliers with negative minors.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Steven Heilman. Low correlation noise stability of symmetric sets",
+      "url": "https://arxiv.org/pdf/1511.00382#page=4",
+      "identifier": "arXiv 1511.00382"
+    },
+    {
+      "name": "Allan Pinkus. Totally positive matrices, chapter 5. Eigenvalues and eigenvectors",
+      "url": "https://www.cambridge.org/core/books/abs/totally-positive-matrices/eigenvalues-and-eigenvectors/934B1F09D83484611D468626096798B9"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A308 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A308/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A309 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A309/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A307 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A307/paper.md"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A316/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-055",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "A comparison of ordered second minors bounds the second singular value, even for some multipliers with negative minors."
+    }
+  ],
+  "subjects": [
+    "Symmetric Gaussian noise stability"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O029"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F029"
+  ],
+  "references_path": "articles/PC-ESP-01-A316/references.bib",
+  "proof": "articles/PC-ESP-01-A316/paper.md",
+  "pdf": "articles/PC-ESP-01-A316/article.pdf",
+  "tex": "articles/PC-ESP-01-A316/article.tex",
+  "code": "articles/PC-ESP-01-A316/code/README.md"
+}

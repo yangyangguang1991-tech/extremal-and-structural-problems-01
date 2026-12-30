@@ -1,0 +1,74 @@
+{
+  "id": "PC-ESP-01-A290",
+  "title": "Second moments of Gaussian sets and tail integrals of independent gamma variables",
+  "type": "Research note",
+  "summary": "In fixed dimension all maximizers have one active scale. Equal-shape gamma variables admit a corresponding exact absolute-deviation formula at every threshold.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Steven Heilman. Low correlation noise stability of symmetric sets",
+      "url": "https://arxiv.org/pdf/1511.00382#page=7",
+      "identifier": "arXiv 1511.00382"
+    },
+    {
+      "name": "Steven Heilman. Low correlation noise stability of symmetric sets. Journal of Theoretical Probability",
+      "url": "https://doi.org/10.1007/s10959-020-01031-y",
+      "identifier": "DOI 10.1007/s10959-020-01031-y"
+    },
+    {
+      "name": "Steven Heilman. Low correlation noise stability of symmetric sets",
+      "url": "https://arxiv.org/pdf/1511.00382#page=5"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A285 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A285/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A288 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A288/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A289 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A289/paper.md"
+    },
+    {
+      "name": "Gábor J. Székely and Nail K. Bakirov. Extremal probabilities for Gaussian quadratic forms, p. 192",
+      "url": "https://link.springer.com/content/pdf/10.1007/s00440-003-0262-6.pdf#page=9",
+      "identifier": "content/pdf/10.1007/s00440-003-0262-6.pdf"
+    },
+    {
+      "name": "Yaming Yu. On the unique crossing conjecture of Diaconis and Perlman on convolutions of gamma random variables, Lemma 6",
+      "url": "https://arxiv.org/pdf/1607.02689#page=13",
+      "identifier": "arXiv 1607.02689"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A290/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-053",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "In fixed dimension all maximizers have one active scale. Equal-shape gamma variables admit a corresponding exact absolute-deviation formula at every threshold."
+    }
+  ],
+  "subjects": [
+    "Symmetric Gaussian noise stability"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O029"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F029"
+  ],
+  "code": "articles/PC-ESP-01-A290/code/README.md",
+  "references_path": "articles/PC-ESP-01-A290/references.bib",
+  "proof": "articles/PC-ESP-01-A290/paper.md",
+  "pdf": "articles/PC-ESP-01-A290/article.pdf",
+  "tex": "articles/PC-ESP-01-A290/article.tex"
+}

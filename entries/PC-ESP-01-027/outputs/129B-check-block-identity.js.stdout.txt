@@ -1,0 +1,3 @@
+disjoint_negative_triangles 1 -3085060718592
+two_exterior_branches 1 247955742720
+all_crossed_K5 16 -286668620765770199040000

@@ -1,0 +1,15 @@
+{
+  "program": "205-cross.py",
+  "args": [],
+  "runtime": "Python 3.11.9",
+  "exit": 0,
+  "script_sha256": "46badfd8ab8827a22f1fb1c125636d3d299db996f4592695c7c7f2f7f46816db",
+  "stdout_sha256": "5447bb0826ef5ba1bdf954c55d6f3b4e65023eebc7bb0a3c87c06e3025c350ee",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "comparison": "pre-existing JSON",
+  "observation": "isolated repeat matched (corrected coefficient, JSON comparison)",
+  "method": "Two isolated runs of the corrected threshold comparison",
+  "seconds": 5.219,
+  "repeat_seconds": 6.687,
+  "repeat_stdout_sha256": "5447bb0826ef5ba1bdf954c55d6f3b4e65023eebc7bb0a3c87c06e3025c350ee"
+}

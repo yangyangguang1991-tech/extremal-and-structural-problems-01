@@ -1,0 +1,15 @@
+{
+  "program": "205-check.cjs",
+  "args": [],
+  "runtime": "v24.12.0",
+  "exit": 0,
+  "script_sha256": "81266ca52d87e7347740d952fb37042ffd707f67964b85a0336c59d11ff993a6",
+  "stdout_sha256": "caaa42f8ddb6229706236d87f8391f7ee6f7824c32536f2d1ceb406ae0703628",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "comparison": "pre-existing JSON",
+  "observation": "isolated repeat matched (corrected coefficient, JSON comparison)",
+  "method": "Two isolated runs of the corrected threshold comparison",
+  "seconds": 0.828,
+  "repeat_seconds": 0.875,
+  "repeat_stdout_sha256": "caaa42f8ddb6229706236d87f8391f7ee6f7824c32536f2d1ceb406ae0703628"
+}

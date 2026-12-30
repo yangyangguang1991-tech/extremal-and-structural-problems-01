@@ -1,0 +1,12 @@
+{
+  "program": "158-identities.cjs",
+  "args": [],
+  "runtime": "v24.12.0",
+  "exit": 0,
+  "script_sha256": "aea5fb064274954da327264580b2ae6067029769b694ed8e0f97872b277bc498",
+  "stdout_sha256": "22dcbf01b42687c9c1798710a164b283bef71eed28c7e575e763493f78592974",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "comparison": "saved output",
+  "observation": "one run",
+  "seconds": 10.05
+}

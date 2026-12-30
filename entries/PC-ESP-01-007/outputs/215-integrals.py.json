@@ -1,0 +1,12 @@
+{
+  "program": "215-integrals.py",
+  "args": [],
+  "runtime": "3.11.9",
+  "exit": 0,
+  "script_sha256": "42fba0c6801f128ea200e07f3036749deb139bb1c67da0f8d994a70852941bbc",
+  "stdout_sha256": "3f0edc36a77cd02cd73c39a119ce01fe367378af1764484595c715789c2c0a0c",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "comparison": "pre-existing JSON",
+  "observation": "one run",
+  "seconds": 8.36
+}

@@ -1,0 +1,51 @@
+{
+  "id": "PC-ESP-01-A276",
+  "title": "Concentration thresholds for Onofri remainders and fourteen cases of attainment",
+  "type": "Research note",
+  "summary": "The exact level at diverging energy is a pair sum for low-order moments. Fourteen negative level bounds give compact maximizing sequences and smooth attainment.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Yuxuan Zhou and Wenming Zou. Improved Sobolev and Moser-Trudinger-Onofri inequalities under constraints, sharpness and quantitative remainders",
+      "url": "https://arxiv.org/pdf/2610.26691#page=7",
+      "identifier": "arXiv 2610.26691"
+    },
+    {
+      "name": "Rupert L. Frank and Elliott H. Lieb. A new, rearrangement-free proof of the sharp Hardy-Littlewood-Sobolev inequality",
+      "url": "https://arxiv.org/pdf/1010.5821#page=3",
+      "identifier": "arXiv 1010.5821"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A275 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A275/paper.md"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A276/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-052",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "The exact level at diverging energy is a pair sum for low-order moments. Fourteen negative level bounds give compact maximizing sequences and smooth attainment."
+    }
+  ],
+  "subjects": [
+    "Sharp inequalities on spheres"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O028"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F028"
+  ],
+  "code": "articles/PC-ESP-01-A276/code/README.md",
+  "references_path": "articles/PC-ESP-01-A276/references.bib",
+  "proof": "articles/PC-ESP-01-A276/paper.md",
+  "pdf": "articles/PC-ESP-01-A276/article.pdf",
+  "tex": "articles/PC-ESP-01-A276/article.tex"
+}

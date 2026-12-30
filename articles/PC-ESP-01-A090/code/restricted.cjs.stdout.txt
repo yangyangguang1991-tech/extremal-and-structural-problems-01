@@ -1,0 +1,10 @@
+{ small: 28, nodes: 27182 }
+{
+  rows: 124729,
+  cases: 41541659,
+  dense: 768918,
+  exceptional: 54,
+  leaves: 49169,
+  byShort: 48100,
+  byDense: 1069
+}

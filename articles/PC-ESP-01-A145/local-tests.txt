@@ -1,0 +1,2 @@
+Pairs verified from integer powers 476
+Precision range 13 56

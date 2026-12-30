@@ -1,0 +1,128 @@
+{
+  "id": "PC-ESP-01-041",
+  "title": "Covering radius and binomial moment constraints",
+  "type": "Question",
+  "summary": "How far can a point of the cube lie from the support of a k-wise uniform law? What changes with a larger alphabet or a linearity requirement?",
+  "origin": "Reformulation",
+  "status": "Partially Resolved",
+  "verification": [
+    "Proof Proposed",
+    "Exact Computational Evidence"
+  ],
+  "sources": [
+    {
+      "name": "Louay Bazzi. On the tightness of Tietavainen's bound for distributions with limited independence",
+      "url": "https://arxiv.org/pdf/1707.00552#page=19",
+      "identifier": "arXiv 1707.00552"
+    },
+    {
+      "name": "Peter Boyvalenkov, Ferruh Ozbudak and Maya Stoyanova. New bounds on the covering radius of orthogonal arrays of even strength",
+      "url": "https://arxiv.org/abs/2605.03589",
+      "identifier": "arXiv 2605.03589"
+    },
+    {
+      "name": "Ravi Boppana, Johan Hastad, Chin Ho Lee and Emanuele Viola. Bounded Independence versus Symmetric Tests. ECCC TR16-102",
+      "url": "https://eccc.weizmann.ac.il/report/2016/102/"
+    },
+    {
+      "name": "Ravi Boppana, Johan Hastad, Chin Ho Lee and Emanuele Viola. Bounded Independence versus Symmetric Tests. ECCC TR16-102, revision 1",
+      "url": "https://eccc.weizmann.ac.il/report/2016/102/revision/1/download/#page=4",
+      "identifier": "report/2016/102/revision/1/download"
+    },
+    {
+      "name": "Louay Bazzi. On the tightness of Tietavainen's bound for distributions with limited independence",
+      "url": "https://arxiv.org/abs/1707.00552",
+      "identifier": "arXiv 1707.00552"
+    },
+    {
+      "name": "Louay Bazzi. On the covering radius of small codes versus dual distance",
+      "url": "https://arxiv.org/pdf/1707.06628#page=2",
+      "identifier": "arXiv 1707.06628"
+    },
+    {
+      "name": "Peter Boyvalenkov, Ferruh Ozbudak and Maya Stoyanova. New bounds on the covering radius of orthogonal arrays of even strength",
+      "url": "https://arxiv.org/pdf/2605.03589#page=16",
+      "identifier": "arXiv 2605.03589"
+    },
+    {
+      "name": "Jose Felipe Voloch. On the duals of binary BCH codes",
+      "url": "https://web.ma.utexas.edu/users/voloch/Preprints/bch.pdf#page=2",
+      "identifier": "users/voloch/Preprints/bch.pdf"
+    },
+    {
+      "name": "Louay Bazzi. On the covering radius of small codes versus dual distance",
+      "url": "https://arxiv.org/pdf/1707.06628#page=8"
+    },
+    {
+      "name": "Philippe Delsarte and Jean-Marie Goethals. Alternating bilinear forms over GF(q)",
+      "url": "https://cir.nii.ac.jp/crid/1362262943463735424"
+    },
+    {
+      "name": "Aida Abiad, Gianira N. Alfarano and Alberto Ravagnani. Eigenvalue bounds and alternating rank-metric codes",
+      "url": "https://arxiv.org/pdf/2405.09254"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A215 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A215/paper.md"
+    },
+    {
+      "name": "Aida Abiad, Gianira N. Alfarano and Alberto Ravagnani. Eigenvalue bounds and alternating rank-metric codes",
+      "url": "https://arxiv.org/abs/2405.09254",
+      "identifier": "arXiv 2405.09254"
+    },
+    {
+      "name": "X.-S. Wang and R. Wong. Global asymptotics of the Meixner polynomials",
+      "url": "https://arxiv.org/abs/1101.4370",
+      "identifier": "arXiv 1101.4370"
+    },
+    {
+      "name": "Peter Boyvalenkov, Ferruh Ozbudak and Maya Stoyanova. New bounds on the covering radius of orthogonal arrays of even strength",
+      "url": "https://arxiv.org/pdf/2605.03589"
+    },
+    {
+      "name": "Ron Peled, Ariel Yadin and Amir Yehudayoff. The maximal probability that k-wise independent bits are all 1",
+      "url": "https://arxiv.org/abs/0801.0059"
+    },
+    {
+      "name": "Daniel Berend, Philip A. Ernst, Aryeh Kontorovich and Rishi Kumar. Exact expressions for the maximal probability that all k-wise independent bits are 1",
+      "url": "https://doi.org/10.1007/s10959-026-01487-4"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A219 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A219/paper.md"
+    },
+    {
+      "name": "Alexander Borichev, Karine Fouchet and Rachid Zarouf. On the Fourier coefficients of powers of a Blaschke factor and strongly annular functions",
+      "url": "https://arxiv.org/abs/2107.00405",
+      "identifier": "arXiv 2107.00405"
+    },
+    {
+      "name": "NIST Digital Library of Mathematical Functions. Section 9.9. Zeros of the Airy functions",
+      "url": "https://dlmf.nist.gov/9.9",
+      "identifier": "9.9"
+    },
+    {
+      "name": "NIST Digital Library of Mathematical Functions. Section 9.7. Asymptotic expansions of Airy functions",
+      "url": "https://dlmf.nist.gov/9.7",
+      "identifier": "9.7"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A218 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A218/paper.md"
+    }
+  ],
+  "path": "entries/PC-ESP-01-041/README.md",
+  "subjects": [
+    "Moment problems for limited independence"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Computer Science"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O022"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F022"
+  ]
+}

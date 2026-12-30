@@ -1,0 +1,15 @@
+{
+  "intersectionTests": 20,
+  "doubledVertices": [
+    "000",
+    "002",
+    "020",
+    "111",
+    "200"
+  ],
+  "orderedTriples": 4060,
+  "vertexTests": 20300,
+  "smallThresholds": 43305,
+  "largeWitnessTests": 628680,
+  "boundaryTests": 54444
+}

@@ -1,0 +1,4 @@
+Cyclic assignments 24
+0010201110 orbit 6 incident real counts 7 7 7 7 7 7 7 parities 2048 largest partial dimension 8
+0010211111 orbit 6 incident real counts 7 7 7 7 7 7 7 parities 3572 largest partial dimension 10
+0011102111 orbit 12 incident real counts 7 7 7 7 7 7 7 parities 0 largest partial dimension 8

@@ -1,0 +1,1 @@
+Vertices 463 edges 6837 records 24972 contradictions 12508

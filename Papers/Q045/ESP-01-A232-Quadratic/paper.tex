@@ -1,0 +1,338 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,amsmath,amssymb,booktabs,geometry,xcolor,fancyhdr,hyperref}
+\geometry{left=24mm,right=24mm,top=26mm,bottom=24mm,headheight=15pt}
+\definecolor{ink}{HTML}{152F47}
+\definecolor{teal}{HTML}{006A60}
+\hypersetup{pdfauthor={Yang-Guang Yang},pdftitle={A sharp quadratic correction for the Gamma trial in Paley-Wiener point evaluation},colorlinks=true,urlcolor=teal,linkcolor=teal}
+\ifdefined\pdfinfoomitdate\pdfinfoomitdate=1\fi
+\ifdefined\pdftrailerid\pdftrailerid{}\fi
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\small\color{ink}Extremal and Structural Problems}
+\fancyhead[R]{\sffamily\small\color{teal}ESP-01\enspace / \enspace A232}
+\fancyfoot[L]{\sffamily\footnotesize Yang-Guang Yang\quad$\cdot$\quad CC BY 4.0}
+\fancyfoot[R]{\sffamily\small\thepage}
+\linespread{1.09}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+\setlength{\abovedisplayskip}{7pt}\setlength{\belowdisplayskip}{7pt}
+\newcommand{\heading}[1]{\par\medskip{\sffamily\large\bfseries\color{teal}#1}\par}
+\newcommand{\Si}{\operatorname{Si}}
+\newcommand{\Res}{\operatorname{Res}}
+\newcommand{\diag}{\operatorname{diag}}
+\newcommand{\tagline}[1]{\par{\sffamily\bfseries\color{ink}#1}\par}
+\begin{document}
+{\sffamily\bfseries\LARGE\color{ink}A sharp quadratic correction for the\\[3pt]Gamma trial in Paley--Wiener point evaluation\par}
+\href{https://orcid.org/0000-0001-9236-7544}{Yang-Guang Yang}
+\hfill{\small\textsf{First edition}}
+
+\heading{1\quad A lower bound and its scope}
+For $p>0$, let $\mathcal C_p$ be the reciprocal of the least real-line
+integral of $|F|^p$ among entire functions of exponential type at most
+$\pi$ with $F(0)=1$. For $1\le p\le2$ put $h=2-p$ and $a=\gamma-1/2$,
+where $\gamma$ is Euler's constant. Use the trial
+\[
+ b=\tfrac12+\tfrac1p,\qquad
+ g_b(z)=\frac{\Gamma(b)^2}{\Gamma(b-z)\Gamma(b+z)},\qquad
+ A(p)=\int_{\mathbb R}|g_b(x)|^p\,dx .
+\]
+The question of a positive linear coefficient is
+\href{https://arxiv.org/pdf/2210.13922\#page=56}{Conjecture 9.2 of Brevig,
+Chirre, Ortega-Cerd\`a and Seip}. Their
+\href{https://arxiv.org/pdf/2210.13922\#page=40}{equation (7.1) and the
+discussion following it} give this family and this choice of $b$.
+
+\tagline{Theorem}
+Set $Q(p)=\tfrac p2(1+ah)A(p)-1$ and define
+\[
+ \beta=1-\frac{1+a}{2}\Si(\pi),\qquad
+ \kappa=-\beta-\frac{Q''(2)}2,\qquad
+ \Si(t)=\int_0^t\frac{\sin u}{u}\,du .
+\]
+Then
+\[
+ \boxed{\displaystyle
+ \frac{2\mathcal C_p}{p}\ \ge\
+ \frac{1+ah}{1-h^2\big[\beta+\kappa(1-h)+0.0006h(1-h)\big]}.}
+\]
+The constants satisfy
+\[
+ \begin{aligned}
+ 0.0025321985964&<\beta<0.0025321985966,\\
+ 0.00236964113&<\kappa<0.00236964115.
+ \end{aligned}
+\]
+For the trial value $2/(pA(p))$, $\beta$ is the largest possible
+constant in a denominator $1-\beta h^2$ with this numerator and
+positive denominator throughout. With $\beta$ fixed, $\kappa$ is the
+largest possible coefficient of $1-h$ inside the brackets, with or
+without the displayed last term.
+
+\tagline{What is sharp}
+The linear coefficient $a$ is optimal for the actual point-evaluation
+constant. The quadratic optimality statement concerns only the trial.
+It uses the two endpoints and a computer-assisted convexity estimate
+on the complete interval. All analytic bounds and numerical inputs
+are specified below.
+
+\newpage
+\heading{2\quad The two endpoints}
+Write $J(p)=1/\mathcal C_p$. The result of
+\href{https://arxiv.org/pdf/2612.21879\#page=2}{Ortega-Cerd\`a, Radchenko
+and Seip, Theorem 1.2} gives differentiability of $J$ and strict
+decrease of $\mathcal C_p/p$. At $p=2$ Hilbert space reproduction
+gives the normalized minimizer $\sin(\pi x)/(\pi x)$ and $J(2)=1$.
+The power integral of this fixed function dominates $J$ on both
+sides of two, with equality at two. Hence their derivatives agree.
+
+\tagline{The linear term}
+Periodization using $\sum_{k\in\mathbb Z}(t+k\pi)^{-2}=\csc^2 t$ gives
+\[
+ \frac2\pi\int_0^\infty(\sin t/t)^2\log|\sin t|\,dt
+ =\frac1\pi\int_0^\pi\log\sin t\,dt=-\log2 .
+\]
+For $-1<s<1$ use the Laplace integral for $t^{s-2}$ and integrate
+$1-\cos(2t)$ against the exponential. The beta integral gives
+\[
+ \frac2\pi\int_0^\infty(\sin t/t)^2t^s\,dt
+ =\frac1{\pi\Gamma(2-s)}\int_0^\infty\frac{4u^{-s}}{u^2+4}\,du
+ =\frac{2^{-s}}{\Gamma(2-s)\cos(\pi s/2)} .
+\]
+The derivative at zero is $-\log2+1-\gamma$. The differentiated
+integrals are dominated by nearby integrable powers. Subtraction
+gives $J'(2)=\gamma-1$ and $-(2/(pJ(p)))'|_{p=2}=a$. Taking secants
+there shows that no larger linear coefficient is possible.
+
+Reflection for Gamma and the
+\href{https://dlmf.nist.gov/5.11\#iii}{ratio asymptotic} give
+\[
+ g_b(z)=\frac{\Gamma(b)^2}{\pi}\sin(\pi(b-z))
+       \frac{\Gamma(1-b+z)}{\Gamma(b+z)} .
+\]
+The ratio is $O(|z|^{-2/p})$ at infinity in the closed right half-plane.
+The original formula is entire, even and normalized at zero, so the
+trial is admissible also near two on either side. At $p=2$ it is the
+sinc function. Section 3 proves analyticity of $A$ near two. Thus
+$A'(2)=J'(2)$ by the same two-sided contact, and $Q(2)=Q'(2)=0$.
+
+\tagline{The opposite endpoint}
+At $p=1$, $g_{3/2}(x)=\cos(\pi x)/(1-4x^2)$ with removable poles.
+By evenness and $y=2x$,
+\[
+ A(1)=\int_0^\infty\frac{|\cos(\pi y/2)|}{|1-y^2|}\,dy=\Si(\pi).
+\]
+Indeed, on $[0,1]$ partial fractions and $u=1\pm y$ give half
+$\int_0^2\sin(\pi u/2)\,du/u$. On $[1,\infty)$ use the difference of
+the fractions with denominators $y-1,y+1$, first on a bounded interval.
+The two translated absolute sines agree and the terminal interval
+vanishes in the limit. This gives the other half.
+
+\newpage
+\heading{3\quad Analytic functions on two ellipses}
+Put $r=2/p$, $D=\Gamma(b)^2$ and
+\[
+ f(t)=\left(\frac{\Gamma(t)}{\Gamma(t+r)}\right)^p,\qquad
+ R(u)=\sum_{j=0}^\infty f(j+1+u).
+\]
+On the central half-gap use $x=b(1-s)$ and $\Gamma(1+bs)=bs\Gamma(bs)$.
+On each interval $x=b+j+u$, $0<u<1$, use reflection and split at
+$u=1/2$, putting $u=s/2$ or $1-s/2$. The two factors from symmetry
+and the outer Jacobian cancel. Thus $A(p)=\int_0^1s^p L(p,s)\,ds$ with
+\[
+ \begin{aligned}
+ L(p,s)={}&2b\left(\frac{Db}{\Gamma(b(2-s))\Gamma(1+bs)}\right)^p\\
+ &+\left(D\frac{\sin(\pi s/2)}{\pi s}\right)^p
+    \big(R(s/2)+R(1-s/2)\big).
+ \end{aligned}
+\]
+The sine quotient at zero is $1/2$.
+
+\tagline{Two separate continuations}
+Use the closed Bernstein ellipse of parameter two in $2s-1$ or
+$2p-3$, keeping the other variable real in its prescribed interval.
+We claim $H=10^{20}$ bounds $L$ on the first ellipse and $Q$ on the
+second. Take analytic logarithms agreeing with real values for
+positive real inputs.
+
+In the first case $|s-1/2|\le5/8$. In the second $|p-3/2|\le5/8$,
+so $1/p$ lies in the disk of center $96/119$ and radius $40/119$.
+In either case $|p|\le17/8$, $|r|<2.3$, $\Re r>0$, $|b|<1.65$.
+The arguments $b,b(2-s),1+bs$ have real part at least $0.8$ and
+distances from one at most $0.65,2.3,1.7$ respectively. Integrating
+the digamma series
+\[
+ \psi(z)+\gamma=(z-1)\sum_{j\ge0}((j+1)(j+z))^{-1}
+\]
+from one gives $|\log\Gamma(z)|\le |z-1|+1.1|z-1|^2$ since the
+absolute sum is below $2.1$. With $|\log b|<1.2$, the first term
+of $L$ is bounded by $10^{17}$.
+
+For $z=j+1+u$, $\Re z\ge j+15/16$. The
+\href{https://dlmf.nist.gov/5.9\#ii}{digamma integral} gives
+$|\psi(z)-\log z|\le1/\Re z$ since
+$0<1/(1-e^{-t})-1/t<1$ for $t>0$. Integrating along $z+vr$ for
+$0\le v\le1$ and using $pr=2$ yields
+\[
+ |p(\log\Gamma(z+r)-\log\Gamma(z))-2\log z|
+ \le(2+|r|)/\Re z .
+\]
+Thus $|R(u)|\le\sum_{j\ge0}e^5/(j+15/16)^2<500$. For complex $s$
+the zero-free sine quotient has modulus at most $e^{\pi|\Im s|/2}/2$
+by its cosine integral. For real $s$ it lies in $[1/\pi,1/2]$.
+The second term of $L$ is below $10^9$ in modulus. The sum converges
+locally uniformly, and $\Re p\ge7/8$ gives an integrable majorant for
+the $s$ integral. These facts prove analyticity and the bounds claimed.
+
+\newpage
+\heading{4\quad A centered expansion with a finite tail bound}
+The remaining calculations use real nodes only. In each $R(u)$ take
+$M=56$ terms directly, starting with $f(1+u)$ and using the multiplier
+$(1+r/t)^{-p}$. To bound the rest, put
+\[
+ \delta=(r-1)/2,\quad z=t+\delta,\quad X=t+r/2,\quad
+ B(t)=\log(z^2 f(t)).
+\]
+Here $0\le\delta\le1/2$. The Gamma recurrence gives
+\[
+ B(t)-B(t+1)=
+ p\log\frac{1+r/(2X)}{1-r/(2X)}
+ -2\log\frac{1+1/(2X)}{1-1/(2X)}.
+\]
+This odd series in $1/X$ has no linear term. Set $\ell=13$ and
+$P(v)=\sum_{i=1}^{\ell}a_i v^{2i}$. Match the coefficients through
+order $2\ell+1$ in $P(1/z)-P(1/(z+1))$ by solving
+\[
+ \sum_{i=1}^k \binom{2k}{2i-1}4^{i-k} a_i
+ =\frac{2}{2k+1}\left[p(r/2)^{2k+1}-2(1/2)^{2k+1}\right].
+\]
+Indeed $z=X-1/2$, and the diagonal multiplier is $2k$.
+
+The certificate checks $\sum_i|a_i|(2/7)^{2i}<1$. On $|1/X|=1/4$
+the two polynomial arguments have modulus at most $2/7$ and the
+two log terms together cost less than two by their power series.
+The residual has modulus at most four and starts at degree $2\ell+3$.
+Since $X\ge t$ for real $t$, Cauchy's bound and summation of differences
+to infinity, using $B(t)\to0$, give for $t\ge M$
+\[
+ |B(t)-P(1/z)|\le C t^{-2\ell-2},\qquad
+ C=\frac{4\cdot4^{2\ell+3}}{1-4/M}
+ \left(\frac1M+\frac1{2\ell+2}\right).
+\]
+This error is below one, so exponentiating costs at most nine times
+the error. For the normalized summand $t^2 f(t)$ use the approximant
+\[
+ E(v)=(1+\delta v)^{-2}
+ \exp P\left(\frac v{1+\delta v}\right),\qquad v=1/t .
+\]
+The prefactor is at most one at the positive nodes. On $|v|=1/4$,
+$|E(v)|\le e(8/7)^2<4$. Write $e_j=[v^j]E(v)$. Truncating after
+$2\ell$, dividing by $t^2$ and applying the integral test gives
+\[
+ \left|\sum_{j=M}^\infty f(1+u+j)-
+ \sum_{j=0}^{2\ell}e_j\zeta(j+2,M+1+u)\right|
+ \le D_0\left(\frac1M+\frac1{2\ell+2}\right)M^{-2\ell-2},
+\]
+where $D_0=9C/M+4\cdot4^{2\ell+1}/(1-4/M)$ and $\zeta$ is the
+Hurwitz zeta function. This radius is below $10^{-27}$ per sum.
+For $u_i=[v^i]\log E(v)$ the program uses $e_0=1$ and
+$je_j=\sum_{i=1}^j i u_i e_{j-i}$, obtained by differentiating $E$.
+
+\newpage
+\heading{5\quad Two cosine grids including their endpoints}
+For degree $N$, put $x_j=\cos(j\pi/N)$, $0\le j\le N$. In a primed
+sum give both endpoints weight $1/2$. For either ellipse of Section 3
+the nonconstant Chebyshev coefficients have modulus at most
+$2H\,2^{-k}$ at index $k$ by Laurent expansion. On this grid $T_k$
+is obtained by reducing the index modulo $2N$ and reflecting to
+$[0,N]$. Hence replacing a function by its interpolant makes an error
+of at most twice the absolute tail sum on $[-1,1]$. We use the
+larger allowance $\varepsilon_N=8H\,2^{-N}$ for this error and for
+any individual nonconstant coefficient of index below $N$.
+
+\tagline{The integral in the first coordinate}
+Take $N=168$ with $s_j=(1+x_j)/2$. For each exponent $p$ define
+$m_k=\int_0^1s^p T_k(2s-1)\,ds$. Direct integration of the first two
+modes gives $m_0=1/(p+1)$ and $m_1=p/((p+1)(p+2))$. Integrating the
+derivative of $s^{p+1}(1-s)T_k(2s-1)$ and using
+$(1-x^2)T'_k(x)=k(T_{k-1}(x)-T_{k+1}(x))/2$ yields
+\[
+ (k+p+2)m_{k+1}=2pm_k+(k-p-2)m_{k-1},\qquad k\ge1 .
+\]
+Discrete cosine orthogonality therefore encloses the integral by
+\[
+ A(p)=\frac2N\sum_{j=0}^N{}' L(p,s_j)
+ \sum_{k=0}^N{}'m_k\cos(jk\pi/N)\ \ \pm\varepsilon_N .
+\]
+The error allowance uses $\int_0^1s^p\,ds\le1$. Arithmetic enclosures
+for the samples and the tail bounds in Section 4 are propagated
+separately. At $p=2$ use $Q(2)=0$ directly.
+
+\tagline{The second coordinate and the removable endpoint}
+Take $N=175$ with $p_j=(3+x_j)/2$. For $1\le k<N$ the true
+Chebyshev coefficient of $Q((3+x)/2)$ satisfies
+\[
+ c_k=\frac2N\sum_{j=0}^N{}' Q(p_j)\cos(jk\pi/N)
+      \ \ \pm\varepsilon_N .
+\]
+Define $q(h)=Q(2-h)/h^2$ by continuation at zero. Subtract the value
+and tangent of each mode at $x=1$. By the two exact identities of
+Section 2, exponential decay and Markov's polynomial inequality,
+\[
+ q(h)=\sum_{k\ge2}c_k U_k(h),\qquad
+ U_k(h)=\frac{T_k(1-2h)-1+2k^2 h}{h^2}.
+\]
+In particular no numerical residual is divided by a small $h^2$.
+The constant and first modes cancel identically.
+
+\newpage
+\heading{6\quad A convexity certificate and the sharp constants}
+Taylor's integral formula gives
+$U_k(h)=4\int_0^1(1-t)T_k''(1-2th)\,dt$.
+For $j=0,1,2$ differentiate under the integral and apply Markov's
+bound $j+2$ times. Since $4\cdot2^j/((j+1)(j+2))\le2$,
+\[
+ \|U_k^{(j)}\|_\infty\le2k^{4+2j}.
+\]
+Thus the error in truncating $q^{(j)}$ at $K=21$ is at most
+\[
+ E_j=2\sum_{k=K+1}^{N-1}|c_k|k^{4+2j}
+       +12H N^{4+2j}2^{-N},\qquad N=175.
+\]
+Indeed the ratio of successive terms $k^{4+2j}2^{-k}$ is below
+$2/3$ from $N$ onward. The bounds also justify termwise differentiation.
+
+\tagline{Finite comparisons}
+For $2\le l\le k$ the coefficient of $h^{l-2}$ in $U_k$ is
+$(-4)^l k\binom{k+l}{2l}/(k+l)$, by expanding the Chebyshev polynomial
+at one or substituting in its differential equation. Write the truncated
+sum as $\sum_{j=0}^d u_j h^j$ with $d=19$. Its Bernstein coefficients are
+\[
+ v_i=\sum_{j=0}^i u_j\binom ij/\binom dj\qquad(0\le i\le d)
+\]
+by the binomial factorial moments. The first two derivatives have
+coefficients $d\Delta v_i$ and $d(d-1)\Delta^2 v_i$, where
+$\Delta v_i=v_{i+1}-v_i$. The nonnegative Bernstein basis sums to one.
+The supplied \texttt{verify.py} checks the following strict inequalities
+with 216-bit Arb balls under \texttt{python-flint} 0.9.0.
+\[
+ \begin{array}{ll}
+ E_0<10^{-15},&\max_i v_i+E_0<-1/400,\\
+ E_1<10^{-11},&\min_i d\Delta v_i-E_1>0.00145,\\
+ E_2<10^{-9},&\min_i d(d-1)\Delta^2 v_i-E_2>0.0012 .
+ \end{array}
+\]
+The alternating series for $\Si(\pi)$ uses 40 terms with the first
+omitted term as error. Since $q(1)=-\beta$ and
+$|q(0)-v_0|\le E_0$, this also encloses $\kappa=q(1)-q(0)$.
+
+\tagline{Conclusion}
+The function $q(h)-0.0006h^2$ is convex. Its chord gives
+\[
+ q(h)\le-\beta-\kappa(1-h)-0.0006h(1-h).
+\]
+Insert the definition of $q$ and use $J\le A$. The denominator on
+page one is positive by the stated coefficient bounds. At $h=1$
+the trial is exact for this comparison, so $\beta$ cannot be increased.
+With $\beta$ fixed, letting $h\downarrow0$ in the divided inequality
+shows that $\kappa$ cannot be increased either. This proves the theorem.
+\end{document}

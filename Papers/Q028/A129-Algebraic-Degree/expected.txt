@@ -1,0 +1,5 @@
+Truncated at 60 places: 1036425091174407662560924871143431636183453825703873004860510
+Degrees of N, Q, Q(Y^6): 38 38 228
+157 {6: 0, 38: 0, 57: 0, 114: 228}
+5 {2: 6, 4: 6, 6: 18, 12: 18, 26: 6, 52: 6, 78: 18, 156: 174}
+A factor of degree 156 modulo 5 rules out a split into two factors of degree 114.

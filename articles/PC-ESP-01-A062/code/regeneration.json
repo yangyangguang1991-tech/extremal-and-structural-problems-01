@@ -1,0 +1,64 @@
+[
+  {
+    "file": "189-dual.json",
+    "name": "189-generate.py",
+    "arguments": [
+      "--save"
+    ],
+    "runtime": "3.12.14",
+    "highspy": "1.16.1",
+    "numpy": "2.3.5",
+    "inputs": {
+      "189-generate.py": "496a066ddb16e6e034b42aae5dba3f0fcb2c6a19dae6d2c10eb6132417740aa1"
+    },
+    "seconds": 7.91,
+    "equal": true,
+    "reference_sha256": "f17b0d5ea764f796bbef550a3d624bf987648f6a4d3bdfd3a36385b15fbb3017",
+    "generated_sha256": "f17b0d5ea764f796bbef550a3d624bf987648f6a4d3bdfd3a36385b15fbb3017",
+    "generated_canonical": "baa63c2e395c4da7589b56d80147c7cba72a2d460e70d6dab301f695d6c7faf1",
+    "reference_canonical": "baa63c2e395c4da7589b56d80147c7cba72a2d460e70d6dab301f695d6c7faf1",
+    "exit": 0
+  },
+  {
+    "file": "189-gap.json",
+    "name": "189-generate.py",
+    "arguments": [
+      "--gap",
+      "--save"
+    ],
+    "runtime": "3.12.14",
+    "highspy": "1.16.1",
+    "numpy": "2.3.5",
+    "inputs": {
+      "189-generate.py": "496a066ddb16e6e034b42aae5dba3f0fcb2c6a19dae6d2c10eb6132417740aa1"
+    },
+    "seconds": 1.81,
+    "equal": true,
+    "reference_sha256": "047c5c79b4f8670bc7deaef441b9a577d51319d911fec8ed905976d2741da58a",
+    "generated_sha256": "047c5c79b4f8670bc7deaef441b9a577d51319d911fec8ed905976d2741da58a",
+    "generated_canonical": "0a28e07240edfefebfb176f4cc18b0fb4b00361eb8b693fbb070bbb3fc9dec88",
+    "reference_canonical": "0a28e07240edfefebfb176f4cc18b0fb4b00361eb8b693fbb070bbb3fc9dec88",
+    "exit": 0
+  },
+  {
+    "file": "194-dual.json",
+    "name": "194-generate.py",
+    "arguments": [
+      "--save"
+    ],
+    "runtime": "3.12.14",
+    "highspy": "1.16.1",
+    "numpy": "2.3.5",
+    "inputs": {
+      "189-generate.py": "496a066ddb16e6e034b42aae5dba3f0fcb2c6a19dae6d2c10eb6132417740aa1",
+      "194-generate.py": "ead89378b4380b6d369a2f830ec1e4aadf5abf7042d8a726941372d447887fe9"
+    },
+    "seconds": 5.91,
+    "equal": true,
+    "reference_sha256": "78e7570dac75d54312fe4785489328d68d6cc03ea44205e9aed70430b3350311",
+    "generated_sha256": "78e7570dac75d54312fe4785489328d68d6cc03ea44205e9aed70430b3350311",
+    "generated_canonical": "f5128ca90b8143b927e08b745f587a82f01968f61114ccaae9ab949f1bfb8038",
+    "reference_canonical": "f5128ca90b8143b927e08b745f587a82f01968f61114ccaae9ab949f1bfb8038",
+    "exit": 0
+  }
+]

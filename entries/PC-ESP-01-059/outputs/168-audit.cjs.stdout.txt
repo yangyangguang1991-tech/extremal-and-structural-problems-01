@@ -1,0 +1,178 @@
+[
+  {
+    "n": 9,
+    "D": 153,
+    "sorted": 1,
+    "branch": 1621,
+    "dead": 811,
+    "largest": 72
+  },
+  {
+    "n": 10,
+    "D": 269,
+    "sorted": 1,
+    "branch": 2947,
+    "dead": 1474,
+    "largest": 126
+  },
+  {
+    "n": 11,
+    "D": 471,
+    "sorted": 1,
+    "branch": 6817,
+    "dead": 3409,
+    "largest": 225
+  },
+  {
+    "n": 12,
+    "D": 825,
+    "sorted": 1,
+    "branch": 17505,
+    "dead": 8753,
+    "largest": 400
+  },
+  {
+    "n": 13,
+    "D": 1443,
+    "sorted": 1,
+    "branch": 52357,
+    "dead": 26179,
+    "largest": 720
+  },
+  {
+    "n": 14,
+    "D": 2526,
+    "sorted": 36706,
+    "branch": 7512,
+    "dead": 3850,
+    "largest": 1080
+  },
+  {
+    "n": 15,
+    "D": 4421,
+    "sorted": 21381,
+    "branch": 13355,
+    "dead": 6768,
+    "largest": 2016
+  },
+  {
+    "n": 16,
+    "D": 7737,
+    "sorted": 11914,
+    "branch": 27894,
+    "dead": 13987,
+    "largest": 3840
+  },
+  {
+    "n": 17,
+    "D": 13540,
+    "sorted": 7821,
+    "branch": 71713,
+    "dead": 35880,
+    "largest": 6720
+  },
+  {
+    "n": 18,
+    "D": 23696,
+    "sorted": 33686,
+    "branch": 16430,
+    "dead": 8257,
+    "largest": 10368
+  },
+  {
+    "n": 19,
+    "D": 41468,
+    "sorted": 19139,
+    "branch": 24244,
+    "dead": 12139,
+    "largest": 20160
+  },
+  {
+    "n": 20,
+    "D": 72570,
+    "sorted": 10591,
+    "branch": 44120,
+    "dead": 22075,
+    "largest": 34560
+  },
+  {
+    "n": 21,
+    "D": 126998,
+    "sorted": 6000,
+    "branch": 131566,
+    "dead": 65792,
+    "largest": 62208
+  },
+  {
+    "n": 22,
+    "D": 222247,
+    "sorted": 8323,
+    "branch": 10201,
+    "dead": 5105,
+    "largest": 110592
+  },
+  {
+    "n": 23,
+    "D": 388933,
+    "sorted": 5155,
+    "branch": 24104,
+    "dead": 12055,
+    "largest": 186624
+  },
+  {
+    "n": 24,
+    "D": 680633,
+    "sorted": 2318,
+    "branch": 73673,
+    "dead": 36838,
+    "largest": 294912
+  },
+  {
+    "n": 25,
+    "D": 1191108,
+    "sorted": 3461,
+    "branch": 1081,
+    "dead": 541,
+    "largest": 552960
+  },
+  {
+    "n": 26,
+    "D": 2084439,
+    "sorted": 2676,
+    "branch": 0,
+    "dead": 0,
+    "largest": 2048
+  },
+  {
+    "n": 27,
+    "D": 3647768,
+    "sorted": 628,
+    "branch": 0,
+    "dead": 0,
+    "largest": 512
+  },
+  {
+    "n": 28,
+    "D": 6383595,
+    "sorted": 36,
+    "branch": 0,
+    "dead": 0,
+    "largest": 32
+  },
+  {
+    "n": 29,
+    "D": 11171292,
+    "sorted": 7,
+    "branch": 0,
+    "dead": 0,
+    "largest": 8
+  },
+  {
+    "n": 30,
+    "D": 19549761,
+    "sorted": 1,
+    "branch": 0,
+    "dead": 0,
+    "largest": 1
+  }
+]

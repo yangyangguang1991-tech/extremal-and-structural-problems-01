@@ -1,0 +1,12 @@
+{
+  "program": "176-frequencies.cjs",
+  "args": [],
+  "runtime": "v24.12.0",
+  "exit": 0,
+  "script_sha256": "6584e8a3ebfd5be70e503c2a5be0aee03b6d18db6ca419350c8eb436c40ba586",
+  "stdout_sha256": "518bb7bbff3332080408162f6d49d3ecd34b76f7034a0ac385cb043470ba0b4e",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "comparison": "pre-existing JSON",
+  "observation": "one run",
+  "seconds": 1.84
+}

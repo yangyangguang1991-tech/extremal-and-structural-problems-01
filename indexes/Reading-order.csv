@@ -1,0 +1,375 @@
+Part,Order,Article ID,Title,First page,Last page
+PC-ESP-01-001,1,PC-ESP-01-A001,The minimum length of a maximum weight spectrum code over a fixed field,1,3
+PC-ESP-01-001,2,PC-ESP-01-A008,Two bounds for the length exponent of maximum weight spectrum codes,4,6
+PC-ESP-01-002,3,PC-ESP-01-A002,The common divisor of the constants of ideal eight-term power sums,7,9
+PC-ESP-01-002,4,PC-ESP-01-A009,Gaussian integers and an eight-term ideal power-sum constant,10,13
+PC-ESP-01-003,5,PC-ESP-01-A003,Prescribing all coefficient periods of a convex rational polytope,14,18
+PC-ESP-01-003,6,PC-ESP-01-A010,"Coefficient periods, face indices and periodic functions of convex rational polytopes",19,25
+PC-ESP-01-004,7,PC-ESP-01-A004,Simplicity in the realization of Ehrhart coefficient periods,26,35
+PC-ESP-01-005,8,PC-ESP-01-A005,Simplicial realization of all Ehrhart coefficient periods,36,47
+PC-ESP-01-006,9,PC-ESP-01-A006,When component ordering fails in a recursive slice,48,49
+PC-ESP-01-006,10,PC-ESP-01-A011,A diagonal asymptotic for six terms and four arbitrary positive powers,50,57
+PC-ESP-01-006,11,PC-ESP-01-A012,Lines on quartic moment varieties and the six-term Vinogradov integral,58,66
+PC-ESP-01-007,12,PC-ESP-01-A007,A quantitative imaginary-axis bound near exponent two,67,75
+PC-ESP-01-007,13,PC-ESP-01-A013,Imaginary-axis point evaluation and the first correction at large height,76,86
+PC-ESP-01-007,14,PC-ESP-01-A014,The sharp all-height evaluation bound for Paley-Wiener exponents at least two,87,95
+PC-ESP-01-007,15,PC-ESP-01-A015,Second variation of imaginary-axis point evaluation and motion of the extremizers,96,101
+PC-ESP-01-007,16,PC-ESP-01-A016,All heights in a left neighborhood of exponent two,102,106
+PC-ESP-01-007,17,PC-ESP-01-A017,A conformal dual estimate for evaluation on the imaginary axis,107,122
+PC-ESP-01-007,18,PC-ESP-01-A018,A uniform strict bound for small exponents and small scaled heights,123,126
+PC-ESP-01-007,19,PC-ESP-01-A019,Small-exponent moment estimates and angles of zeros,127,132
+PC-ESP-01-007,20,PC-ESP-01-A020,Two trial estimates and the all-height comparison up to exponent 1/18,133,154
+PC-ESP-01-007,21,PC-ESP-01-A021,Convexity of the phase density and the all-height bound up to exponent 1/8,155,177
+PC-ESP-01-007,22,PC-ESP-01-A022,An exterior Holder inequality and the all-height bound up to exponent 1/6,178,202
+PC-ESP-01-007,23,PC-ESP-01-A023,Analytic moments and the all-height comparison up to exponent 2/9,203,227
+PC-ESP-01-007,24,PC-ESP-01-A024,Four weighted sinc integrals and an all-height bound from exponent 1.985,228,245
+PC-ESP-01-008,25,PC-ESP-01-A025,Separating projective weights in fixed dimension over growing fields,246,248
+PC-ESP-01-009,26,PC-ESP-01-A026,Admissible side lengths of balanced Steinhaus triangles modulo six,249,250
+PC-ESP-01-009,27,PC-ESP-01-A027,An additional family of side lengths for odd moduli,251,252
+PC-ESP-01-009,28,PC-ESP-01-A028,An infinite class of balanced triangles modulo eight,253,254
+PC-ESP-01-009,29,PC-ESP-01-A029,Admissible side lengths of balanced Steinhaus triangles modulo eight,255,256
+PC-ESP-01-009,30,PC-ESP-01-A030,Balanced Steinhaus triangles modulo ten,257,259
+PC-ESP-01-009,31,PC-ESP-01-A031,A common construction of side lengths for balanced Steinhaus triangles,260,262
+PC-ESP-01-009,32,PC-ESP-01-A032,Balanced Steinhaus triangles at three odd primes,263,267
+PC-ESP-01-009,33,PC-ESP-01-A033,Multiplicative subgroups and quadratic extensions in the construction of balanced triangles,268,270
+PC-ESP-01-010,34,PC-ESP-01-A034,Pauli majorization for two constant blocks of equal Schmidt multiplicity,271,273
+PC-ESP-01-010,35,PC-ESP-01-A035,Nonlocal stabilizer Renyi entropy when one party holds a single qubit,274,276
+PC-ESP-01-010,36,PC-ESP-01-A036,Two equal-length spectral blocks under arbitrary local embeddings,277,279
+PC-ESP-01-010,37,PC-ESP-01-A037,Nonlocal stabilizer entropy of all positive orders for two equal-length blocks,280,282
+PC-ESP-01-011,38,PC-ESP-01-A038,A general error estimate from mixed Pauli moments,283,287
+PC-ESP-01-011,39,PC-ESP-01-A039,An interval certificate for the binary cube at every scale,288,290
+PC-ESP-01-011,40,PC-ESP-01-A040,Five projections and an error bound below one bit,291,296
+PC-ESP-01-011,41,PC-ESP-01-A041,An iterative interval certificate for plane constraints,297,300
+PC-ESP-01-011,42,PC-ESP-01-A042,Anticommuting branches and a proposed ratio bound of 191/100,301,307
+PC-ESP-01-011,43,PC-ESP-01-A043,A five-state count for flat Schmidt spectra,308,310
+PC-ESP-01-011,44,PC-ESP-01-A044,A weighted zero-sum triple bound from six projections,311,314
+PC-ESP-01-011,45,PC-ESP-01-A045,Concavity on rank fibers and a proposed ratio bound of 46/25,315,325
+PC-ESP-01-011,46,PC-ESP-01-A046,Sorting an affine cube sum and comparing its derivatives,326,328
+PC-ESP-01-011,47,PC-ESP-01-A047,A leading-amplitude test for optimal stabilizer purity at any Schmidt rank,329,335
+PC-ESP-01-011,48,PC-ESP-01-A048,Optimal Schmidt matchings and exactly two local Clifford orbits at rank eighteen,336,351
+PC-ESP-01-011,49,PC-ESP-01-A049,A fixed leading Schmidt probability and the exact-rank limit inferior,352,356
+PC-ESP-01-011,50,PC-ESP-01-A050,The worst purity excess near product states and a power bound on convergence,357,369
+PC-ESP-01-011,51,PC-ESP-01-A051,Fourth-power loss and diagonal vertices of affine cubes,370,373
+PC-ESP-01-011,52,PC-ESP-01-A052,A tail-sum criterion and optimal matchings through rank 1475 near product states,374,386
+PC-ESP-01-011,53,PC-ESP-01-A053,A fractional spectral moment bound for off-diagonal cube contributions,387,392
+PC-ESP-01-011,54,PC-ESP-01-A054,Long Schmidt tails and the critical norm exponent four thirds,393,411
+PC-ESP-01-012,55,PC-ESP-01-A055,Two or three exceptional Schmidt amplitudes in larger qubit registers,412,416
+PC-ESP-01-012,56,PC-ESP-01-A056,A logarithmic bound for Schmidt rank eight in arbitrary qubit registers,417,426
+PC-ESP-01-012,57,PC-ESP-01-A057,Integer dual certificates for quartic and cubic occupation inequalities,427,429
+PC-ESP-01-012,58,PC-ESP-01-A058,Local Clifford orbits of minimizing states at Schmidt rank eight,430,443
+PC-ESP-01-012,59,PC-ESP-01-A059,Arithmetic and geometric Schmidt spectra in arbitrary qubit registers,444,450
+PC-ESP-01-012,60,PC-ESP-01-A060,Even multiplicities at rank eight and stability under adding a Bell pair,451,457
+PC-ESP-01-012,61,PC-ESP-01-A061,Perturbations of eight Schmidt amplitudes with an unbounded first ratio,458,464
+PC-ESP-01-012,62,PC-ESP-01-A062,A variable eighth amplitude following a fixed arithmetic progression,465,471
+PC-ESP-01-012,63,PC-ESP-01-A063,Weighted triangles of fourth exterior-power occupations,472,476
+PC-ESP-01-012,64,PC-ESP-01-A064,Rank-eight stabilizer entropy with four equal leading or trailing amplitudes,477,484
+PC-ESP-01-012,65,PC-ESP-01-A065,Occupation in the fourth exterior power and distance to a stabilizer code,485,487
+PC-ESP-01-012,66,PC-ESP-01-A066,A common direction for exterior products in dimension five,488,490
+PC-ESP-01-012,67,PC-ESP-01-A067,One larger and two smaller Schmidt amplitudes at rank eight,491,500
+PC-ESP-01-012,68,PC-ESP-01-A068,Occupation and squared traces at two fixed positions in dimension five,501,505
+PC-ESP-01-012,69,PC-ESP-01-A069,Two analytic ranges for two larger Schmidt amplitudes and one smaller amplitude,506,522
+PC-ESP-01-012,70,PC-ESP-01-A070,Odd-dimensional occupation at two positions and the Pauli deficit,523,526
+PC-ESP-01-012,71,PC-ESP-01-A071,Rank-eight nonlocal stabilizer entropy with five equal amplitudes,527,552
+PC-ESP-01-013,72,PC-ESP-01-A072,The first strict entropy reduction for identical rank-two states,553,560
+PC-ESP-01-013,73,PC-ESP-01-A073,Extremal entropy and purity gains for three qubit pairs,561,570
+PC-ESP-01-013,74,PC-ESP-01-A074,Sorting three qubit pairs and a rotation of two Schmidt vectors,571,580
+PC-ESP-01-014,75,PC-ESP-01-A075,An eight-dimensional obstruction to a fixed-frame relaxation,581,582
+PC-ESP-01-015,76,PC-ESP-01-A076,Regularity of Wiener minimizers among chemical graphs at 27 orders,583,584
+PC-ESP-01-016,77,PC-ESP-01-A077,The first variance bound in high degree,585,589
+PC-ESP-01-016,78,PC-ESP-01-A078,An explicit all-degree estimate for the first variance,590,592
+PC-ESP-01-016,79,PC-ESP-01-A079,A repeated-root argument for the first variance bound,593,596
+PC-ESP-01-016,80,PC-ESP-01-A080,The first variance bound with at most four outliers,597,600
+PC-ESP-01-017,81,PC-ESP-01-A081,Quintic first integrals and the possible root configurations,601,604
+PC-ESP-01-017,82,PC-ESP-01-A082,Polynomial first integrals of doubly periodic Newton equations in one dimension,605,609
+PC-ESP-01-017,83,PC-ESP-01-A083,A family of potentials and the obstruction to algebraic first integrals,610,614
+PC-ESP-01-018,84,PC-ESP-01-A084,Integrability at infinity beyond traveling waves,615,617
+PC-ESP-01-018,85,PC-ESP-01-A085,Countably many resonance bands in Bialy's third problem,618,625
+PC-ESP-01-018,86,PC-ESP-01-A086,Explicit potentials and invariant graphs at high momentum,626,629
+PC-ESP-01-018,87,PC-ESP-01-A087,Partitioning phase space and measuring trajectories with conjugate points,630,635
+PC-ESP-01-018,88,PC-ESP-01-A088,Phase volume of high energy Newtonian trajectories with conjugate points,636,644
+PC-ESP-01-019,89,PC-ESP-01-A089,A threshold for two-color restricted Schur numbers,645,650
+PC-ESP-01-019,90,PC-ESP-01-A090,Two-color restricted Schur numbers and Gaiser's threshold question,651,656
+PC-ESP-01-019,91,PC-ESP-01-A091,A proposed formula for two-color weak Schur numbers,657,660
+PC-ESP-01-019,92,PC-ESP-01-A092,The diagonal case in the two-color Schur argument,661,665
+PC-ESP-01-019,93,PC-ESP-01-A093,Weak Schur numbers with unequal numbers of summands,666,671
+PC-ESP-01-020,94,PC-ESP-01-A094,A proposed exact formula for three-color restricted Schur numbers,672,674
+PC-ESP-01-020,95,PC-ESP-01-A095,Three colors and a prescribed number of distinct summands,675,678
+PC-ESP-01-020,96,PC-ESP-01-A096,A recursive lower bound and a three-term expansion for a fixed number of colors,679,685
+PC-ESP-01-021,97,PC-ESP-01-A097,Output majorization for three depolarizing channels in arbitrary local dimension,686,689
+PC-ESP-01-021,98,PC-ESP-01-A098,Three more parameter regions for majorization in tripartite systems,690,695
+PC-ESP-01-021,99,PC-ESP-01-A099,Two sufficient conditions for majorization of compatible tripartite marginals,696,698
+PC-ESP-01-022,100,PC-ESP-01-A100,Complementary correlations for a qubit and a classical qutrit register,699,702
+PC-ESP-01-023,101,PC-ESP-01-A101,Integer decomposition and quadratic Hilbert basis height for linear ordering polytopes,703,707
+PC-ESP-01-023,102,PC-ESP-01-A102,Markov degree of cubic three-way tables and a lower bound for ranking models,708,712
+PC-ESP-01-024,103,PC-ESP-01-A103,Universality of three-way transportation polytopes with binary line sums,713,717
+PC-ESP-01-024,104,PC-ESP-01-A104,Minimum copy networks for three-layer polytopes with binary line sums,718,722
+PC-ESP-01-025,105,PC-ESP-01-A105,Exponential Markov complexity from three colored forests,723,726
+PC-ESP-01-025,106,PC-ESP-01-A106,Cyclic relations and exponential bounds for the Graver complexity of three-row tables,727,732
+PC-ESP-01-025,107,PC-ESP-01-A107,Markov and Graver complexity of complete bipartite graphs with growing parts,733,738
+PC-ESP-01-025,108,PC-ESP-01-A108,Markov degree of three-way tables with arbitrary side lengths,739,745
+PC-ESP-01-025,109,PC-ESP-01-A109,Degree and type bounds for tables with an equal-sided base,746,750
+PC-ESP-01-025,110,PC-ESP-01-A110,Markov and Graver degrees for prescribed line sums in fixed dimension,751,764
+PC-ESP-01-026,111,PC-ESP-01-A111,Stability of the GAP law under approximate product tests,765,769
+PC-ESP-01-026,112,PC-ESP-01-A112,Qubit bath tests and the stability of recovering GAP mixture weights,770,775
+PC-ESP-01-026,113,PC-ESP-01-A113,Spectral sectors of GAP laws for general rank-one bath measurements,776,782
+PC-ESP-01-026,114,PC-ESP-01-A114,Extending a single spectral weight law under restricted bath tests,783,788
+PC-ESP-01-026,115,PC-ESP-01-A115,Two certificates for a Rado branching problem and a bath overlap estimate,789,792
+PC-ESP-01-026,116,PC-ESP-01-A116,Hereditary covariant sphere laws without prescribed barycenters,793,798
+PC-ESP-01-027,117,PC-ESP-01-A117,Rooted cumulants and pinned phases in Ising double covers with intersecting negative cycles,799,802
+PC-ESP-01-027,118,PC-ESP-01-A118,Cyclic vertex splittings and pinned phases in multisheeted Ising covers,803,807
+PC-ESP-01-027,119,PC-ESP-01-A119,First Lee-Yang zeros under graph suppression and the obstructions at cycle rank five,808,813
+PC-ESP-01-027,120,PC-ESP-01-A120,Repeated marks and degree reduction for rooted Ising cumulants in finite covers,814,816
+PC-ESP-01-027,121,PC-ESP-01-A121,Changing a double cover one block at a time and comparing marked branches,817,821
+PC-ESP-01-027,122,PC-ESP-01-A122,Rooted Ising cumulants through cycle rank three for covers of at most three sheets,822,826
+PC-ESP-01-028,123,PC-ESP-01-A123,Two strict growth results for Lee's Schatten norm problem,827,829
+PC-ESP-01-028,124,PC-ESP-01-A124,A two-matrix reformulation of Lee's question and a lower bound in dimension eight,830,832
+PC-ESP-01-028,125,PC-ESP-01-A125,Branching matrix pairs and a certified lower bound at Schatten exponent 3/2,833,835
+PC-ESP-01-028,126,PC-ESP-01-A126,Attainment by compact operators and normalized spectral blocks,836,843
+PC-ESP-01-028,127,PC-ESP-01-A127,Two-term asymptotics and strict growth in the number of summands,844,848
+PC-ESP-01-028,128,PC-ESP-01-A128,Higher-order asymptotics for Lee's constant with a power bound on the remainder,849,853
+PC-ESP-01-028,129,PC-ESP-01-A129,An algebraic solution for two matrices of order three at exponent 3/2,854,857
+PC-ESP-01-028,130,PC-ESP-01-A130,A finite scalar formula for Lee's constant in order three between exponents one and two,858,862
+PC-ESP-01-028,131,PC-ESP-01-A131,Extremal structure and a finite list of candidates in order four,863,868
+PC-ESP-01-028,132,PC-ESP-01-A132,Lee's constant for two matrices of order four at exponent 3/2,869,875
+PC-ESP-01-028,133,PC-ESP-01-A133,The rank-one gap as the exponent approaches two from below,876,882
+PC-ESP-01-029,134,PC-ESP-01-A134,"Centroid alignment of convex bodies, family size, selection rules and stability",883,890
+PC-ESP-01-029,135,PC-ESP-01-A135,Parallel sections of product bodies and the minimum efficiency of centroid alignment,891,895
+PC-ESP-01-030,136,PC-ESP-01-A136,Prime contributions to index divisibility and reductions to the Skolem problem,896,902
+PC-ESP-01-031,137,PC-ESP-01-A137,The spectrum of index divisibility coefficients and the ternary maximum,903,908
+PC-ESP-01-031,138,PC-ESP-01-A138,Sharp integer zero counts for real exponential sums with prescribed signs,909,912
+PC-ESP-01-031,139,PC-ESP-01-A139,The largest index divisibility coefficient for real roots in order four,913,920
+PC-ESP-01-031,140,PC-ESP-01-A140,The fifth-order maximum for real roots and the effect of consecutive zeros,921,927
+PC-ESP-01-032,141,PC-ESP-01-A141,Five divisors of symmetric ideal Prouhet-Tarry-Escott constants,928,931
+PC-ESP-01-032,142,PC-ESP-01-A142,Local splitting thresholds and simultaneous realization with a fixed difference,932,935
+PC-ESP-01-032,143,PC-ESP-01-A143,The exact dyadic valuation spectrum of ideal Prouhet-Tarry-Escott constants,936,940
+PC-ESP-01-032,144,PC-ESP-01-A144,Symmetric ideal Prouhet-Tarry-Escott pairs over the dyadic integers,941,947
+PC-ESP-01-032,145,PC-ESP-01-A145,Separating repeated roots at fixed levels and testing symmetric dyadic lifts,948,950
+PC-ESP-01-032,146,PC-ESP-01-A146,Minimum valuations for ideal Prouhet-Tarry-Escott constants over the 3-adic integers,951,957
+PC-ESP-01-032,147,PC-ESP-01-A147,Reflection symmetry for ideal Prouhet-Tarry-Escott solutions over the 3-adic integers,958,965
+PC-ESP-01-032,148,PC-ESP-01-A148,A digit criterion for ideal Prouhet-Tarry-Escott constants at primes at least five,966,970
+PC-ESP-01-032,149,PC-ESP-01-A149,A recursive test for symmetric ideal Prouhet-Tarry-Escott pairs at primes at least five,971,977
+PC-ESP-01-032,150,PC-ESP-01-A150,Prescribing the difference in the ideal Prouhet-Tarry-Escott problem,978,982
+PC-ESP-01-032,151,PC-ESP-01-A151,Six-term ideal pairs and the first failure of integral realization,983,987
+PC-ESP-01-032,152,PC-ESP-01-A152,Local and integral ideal Prouhet-Tarry-Escott constants in sizes three through eight,988,995
+PC-ESP-01-032,153,PC-ESP-01-A153,A divisibility interval for ideal Prouhet-Tarry-Escott constants from two derivative identities,996,999
+PC-ESP-01-032,154,PC-ESP-01-A154,A larger divisibility interval by interpolation over finite fields,1000,1004
+PC-ESP-01-032,155,PC-ESP-01-A155,A divisibility interval for ideal Prouhet-Tarry-Escott constants from plane curve bounds,1005,1009
+PC-ESP-01-033,156,PC-ESP-01-A156,A lower bound for the difference and an upper bound for the diameter of integral ideal pairs,1010,1014
+PC-ESP-01-033,157,PC-ESP-01-A157,Asymptotic diameter bounds for integral ideal pairs and a strict gap from degree seven,1015,1021
+PC-ESP-01-034,158,PC-ESP-01-A158,Sampling perfect matchings in arrays with equal row and column products,1022,1025
+PC-ESP-01-034,159,PC-ESP-01-A159,Squarefree congruences and a logarithmic counting exponent for equal products,1026,1029
+PC-ESP-01-034,160,PC-ESP-01-A160,Strong paucity for one omitted power and for the odd powers,1030,1034
+PC-ESP-01-034,161,PC-ESP-01-A161,Lattice indices and a sharper logarithmic exponent for exceptional power sums,1035,1040
+PC-ESP-01-034,162,PC-ESP-01-A162,A uniform saving for sums of powers with one lower degree omitted,1041,1044
+PC-ESP-01-034,163,PC-ESP-01-A163,Surface sections and paucity for arbitrary sets of positive powers,1045,1049
+PC-ESP-01-034,164,PC-ESP-01-A164,Threefold sections for equal power sums with two more terms than equations,1050,1056
+PC-ESP-01-034,165,PC-ESP-01-A165,Taylor coefficients and the degree of curves on sections of equal power sums,1057,1065
+PC-ESP-01-034,166,PC-ESP-01-A166,Two successive linear sections for equal sums of arbitrary powers,1066,1073
+PC-ESP-01-034,167,PC-ESP-01-A167,Hilbert functions and uniform counts for weighted systems of power sums,1074,1088
+PC-ESP-01-034,168,PC-ESP-01-A168,Contact with tangent hyperplanes and a superlinear range for power sums,1089,1104
+PC-ESP-01-035,169,PC-ESP-01-A169,"Polynomial curves, dense sets of parameters and discrete fractional integrals",1105,1121
+PC-ESP-01-035,170,PC-ESP-01-A170,Three polynomial coordinates and the extra term for five weighted moments,1122,1130
+PC-ESP-01-035,171,PC-ESP-01-A171,Five alternating steps on polynomial curves in the plane,1131,1142
+PC-ESP-01-036,172,PC-ESP-01-A172,A nine-qubit state with strong resistance to four losses,1143,1144
+PC-ESP-01-036,173,PC-ESP-01-A173,A quadratic size bound for resistant qubit states with a fixed number of survivors,1145,1149
+PC-ESP-01-036,174,PC-ESP-01-A174,Nonexistence ranges for resistant qubit states and bounds on local dimension,1150,1152
+PC-ESP-01-036,175,PC-ESP-01-A175,Resistance to three and four losses from Mobius ladder graph states,1153,1154
+PC-ESP-01-036,176,PC-ESP-01-A176,Strong resistance of pure qubit stabilizer states and a six-qubit AME check,1155,1157
+PC-ESP-01-036,177,PC-ESP-01-A177,Six surviving qubits and restrictions on symmetric pure states,1158,1162
+PC-ESP-01-036,178,PC-ESP-01-A178,An asymptotic construction for a fixed number of surviving qubits,1163,1165
+PC-ESP-01-036,179,PC-ESP-01-A179,The obstruction to resistance to two losses in seven-qubit pure states,1166,1169
+PC-ESP-01-036,180,PC-ESP-01-A180,Minimum local dimensions for the loss of one or two parties,1170,1181
+PC-ESP-01-036,181,PC-ESP-01-A181,An obstruction on nine qubits and structure at the halfway threshold,1182,1188
+PC-ESP-01-036,182,PC-ESP-01-A182,Pure states at the halfway threshold for odd numbers of qubits,1189,1192
+PC-ESP-01-036,183,PC-ESP-01-A183,Fully separable majority marginals and global product expansions,1193,1197
+PC-ESP-01-036,184,PC-ESP-01-A184,Nine parties and three losses in local dimensions three and four,1198,1203
+PC-ESP-01-036,185,PC-ESP-01-A185,Four types of nine-qutrit graph states and strong resistance among stabilizer states,1204,1206
+PC-ESP-01-036,186,PC-ESP-01-A186,Minimum local dimensions for three losses among ten and eleven parties,1207,1210
+PC-ESP-01-036,187,PC-ESP-01-A187,A one-third bound for separable marginals and negative partial transposes of symmetric pure states,1211,1213
+PC-ESP-01-036,188,PC-ESP-01-A188,An alternative marginal obstruction for eight qubits,1214,1216
+PC-ESP-01-036,189,PC-ESP-01-A189,A qutrit witness for eight parties and three losses under a rectangle condition,1217,1218
+PC-ESP-01-036,190,PC-ESP-01-A190,The partial transpose across general cuts and the Kneser spectrum,1219,1221
+PC-ESP-01-036,191,PC-ESP-01-A191,Five-site permutation symmetries and strong resistance on eight qubits,1222,1225
+PC-ESP-01-036,192,PC-ESP-01-A192,"Sparse supports, half-size marginals and antipodal rectangles",1226,1227
+PC-ESP-01-036,193,PC-ESP-01-A193,Distance-three supports of eight-qubit states and resistance to three losses,1228,1232
+PC-ESP-01-036,194,PC-ESP-01-A194,Spaced Dicke states and a lattice theorem for binomial moments,1233,1238
+PC-ESP-01-037,195,PC-ESP-01-A195,Minimum local dimension under two losses and Armstrong codes,1239,1244
+PC-ESP-01-037,196,PC-ESP-01-A196,Rechecking the dimension under two losses and the associated order-three codes,1245,1250
+PC-ESP-01-038,197,PC-ESP-01-A197,Two small alphabets for order-three Armstrong codes and the loss of two particles,1251,1255
+PC-ESP-01-038,198,PC-ESP-01-A198,A cyclic double covering by triples on 42 points and an Armstrong code over 14 symbols,1256,1258
+PC-ESP-01-038,199,PC-ESP-01-A199,A cubic construction for Armstrong codes of order four with a square-root excess,1259,1262
+PC-ESP-01-038,200,PC-ESP-01-A200,Restrictions on row selection and a second enumeration for the cubic construction,1263,1268
+PC-ESP-01-038,201,PC-ESP-01-A201,A projective square construction and logarithmic gains for higher-order Armstrong codes,1269,1272
+PC-ESP-01-038,202,PC-ESP-01-A202,Local repairs for a ternary obstruction and randomized symbol deletion,1273,1277
+PC-ESP-01-038,203,PC-ESP-01-A203,Semidefinite bounds for Armstrong codes and local nonorthogonality systems,1278,1284
+PC-ESP-01-038,204,PC-ESP-01-A204,Integer Plotkin bounds for Armstrong codes after fixing columns,1285,1286
+PC-ESP-01-038,205,PC-ESP-01-A205,A finite argument for length eight in ternary Armstrong codes of order four,1287,1289
+PC-ESP-01-038,206,PC-ESP-01-A206,A bipartite graph check for ternary Armstrong codes of order four,1290,1292
+PC-ESP-01-038,207,PC-ESP-01-A207,Row bounds for twelve-column quaternary Armstrong codes with cell size at most two,1293,1295
+PC-ESP-01-039,208,PC-ESP-01-A208,Power-law decay in binary cellular automata and a natural boundary for rule 164,1296,1300
+PC-ESP-01-040,209,PC-ESP-01-A209,Exact omission of residue classes under limited independence,1301,1306
+PC-ESP-01-040,210,PC-ESP-01-A210,Character errors under limited independence through the critical window,1307,1315
+PC-ESP-01-040,211,PC-ESP-01-A211,Exact support on one residue class with a logarithmic error in the order of independence,1316,1321
+PC-ESP-01-040,212,PC-ESP-01-A212,Elliptic integrals and forty certified digits for support on one residue class,1322,1330
+PC-ESP-01-040,213,PC-ESP-01-A213,Positive Gaussian quadrature on a lattice and exact binomial support for growing moduli,1331,1338
+PC-ESP-01-040,214,PC-ESP-01-A214,A 62-digit interval certificate for the critical mass of a constrained equilibrium,1339,1342
+PC-ESP-01-041,215,PC-ESP-01-A215,Covering radius under limited independence and the rounded Krawtchouk bound,1343,1346
+PC-ESP-01-041,216,PC-ESP-01-A216,"Certificates for binomial moments, covering radii and residue restrictions",1347,1348
+PC-ESP-01-041,217,PC-ESP-01-A217,Covering radii at prescribed dual distance and a restriction on quadratic centers,1349,1352
+PC-ESP-01-041,218,PC-ESP-01-A218,Biased binomial moments and covering radii over larger alphabets,1353,1358
+PC-ESP-01-041,219,PC-ESP-01-A219,A positive cube-root correction for biased binomial moments and a binary central band,1359,1366
+PC-ESP-01-042,220,PC-ESP-01-A220,Uniqueness and strong convergence for multivariate L1 Nikolskii extremizers,1367,1369
+PC-ESP-01-043,221,PC-ESP-01-A221,A counterexample to alternating Taylor coefficients of extremal trigonometric polynomials,1370,1374
+PC-ESP-01-043,222,PC-ESP-01-A222,Simple real zeros and Taylor signs for derivative extremizers in the convex range,1375,1377
+PC-ESP-01-043,223,PC-ESP-01-A223,A Gaussian limit at small exponents and a failure of Taylor sign alternation,1378,1383
+PC-ESP-01-043,224,PC-ESP-01-A224,"Parity, signs and endpoint stability for Bernstein-Nikolskii extremizers",1384,1391
+PC-ESP-01-044,225,PC-ESP-01-A225,A conformal formula for the small-exponent limit of point evaluation,1392,1397
+PC-ESP-01-044,226,PC-ESP-01-A226,Two-sided integer enclosures for the small-exponent Paley-Wiener limit,1398,1404
+PC-ESP-01-044,227,PC-ESP-01-A227,The quadratic correction to the small-exponent point-evaluation constant,1405,1419
+PC-ESP-01-044,228,PC-ESP-01-A228,Prolate spheroidal waves and the small-exponent constant,1420,1430
+PC-ESP-01-044,229,PC-ESP-01-A229,An integral-free formula for the small-exponent constant and a phase derivative,1431,1440
+PC-ESP-01-045,230,PC-ESP-01-A230,Uniqueness of weighted point-evaluation extremizers under local perturbations,1441,1446
+PC-ESP-01-045,231,PC-ESP-01-A231,A positive series for the logarithmic slope of the point-evaluation constant,1447,1454
+PC-ESP-01-045,232,PC-ESP-01-A232,The optimal linear point-evaluation bound and a weighted entropy inequality,1455,1466
+PC-ESP-01-045,233,PC-ESP-01-A233,A direct first variation and conformal uniqueness for power weights,1467,1471
+PC-ESP-01-046,234,PC-ESP-01-A234,Zero separation and reproducing formulas at all positive exponents,1472,1476
+PC-ESP-01-046,235,PC-ESP-01-A235,Finite-part identities and uniform density of zeros in the nonconvex range,1477,1481
+PC-ESP-01-046,236,PC-ESP-01-A236,Endpoint asymptotics and the velocity of individual Paley-Wiener zeros,1482,1495
+PC-ESP-01-046,237,PC-ESP-01-A237,All-order expansions of weighted extremal zeros and the dimension of vanishing spaces,1496,1506
+PC-ESP-01-046,238,PC-ESP-01-A238,"Gap integrals, edge amplitudes and complete interpolation at small exponents",1507,1516
+PC-ESP-01-046,239,PC-ESP-01-A239,Analytic spectra and the first exterior singularity for power weights,1517,1530
+PC-ESP-01-046,240,PC-ESP-01-A240,Signs of all positive-order spectral derivatives for a range of power weights,1531,1542
+PC-ESP-01-046,241,PC-ESP-01-A241,A linear lower bound for spectral decrease by rotation about a shifted point,1543,1555
+PC-ESP-01-046,242,PC-ESP-01-A242,Positive sine coefficients under strip deformations and monotonicity of the spectrum,1556,1571
+PC-ESP-01-046,243,PC-ESP-01-A243,Strict spectral decrease and a quantitative lower bound for the sinc mixture,1572,1590
+PC-ESP-01-046,244,PC-ESP-01-A244,Motion of individual positive zeros with the exponent,1591,1601
+PC-ESP-01-046,245,PC-ESP-01-A245,Monotone spacing and sharp bounds for the zeros of weighted extremizers,1602,1614
+PC-ESP-01-047,246,PC-ESP-01-A246,Cosine families of elegant joint measurements on odd numbers of qubits,1615,1618
+PC-ESP-01-047,247,PC-ESP-01-A247,Tetrahedral radii of Pauli orbits and asymmetric seeds with matching marginals,1619,1623
+PC-ESP-01-047,248,PC-ESP-01-A248,Straight paths in a second four-qubit family and connections by two segments,1624,1627
+PC-ESP-01-047,249,PC-ESP-01-A249,Cosine paths at maximal tetrahedral radius and an odd-cycle obstruction for five qubits,1628,1634
+PC-ESP-01-047,250,PC-ESP-01-A250,"Straight deformations, phase tables and endpoint entanglement for four qubits",1635,1640
+PC-ESP-01-047,251,PC-ESP-01-A251,An interval certificate for five-qubit cosine families with affine phases,1641,1647
+PC-ESP-01-047,252,PC-ESP-01-A252,An obstruction to affine tuning from cyclic fourth-root seeds on seven qubits,1648,1653
+PC-ESP-01-047,253,PC-ESP-01-A253,Finite-order phases and transitive symmetry at maximal radius on seven qubits,1654,1660
+PC-ESP-01-048,254,PC-ESP-01-A254,Minimum vertex counts for indecomposable polytopes with decomposable three-faces,1661,1670
+PC-ESP-01-048,255,PC-ESP-01-A255,Which face dimensions admit only decomposable faces? A construction by gluing along cube facets,1671,1675
+PC-ESP-01-048,256,PC-ESP-01-A256,Prescribing the dimension of the deformation cone of a cubical polytope,1676,1680
+PC-ESP-01-048,257,PC-ESP-01-A257,Binary words in a construction of indecomposable polytopes and an exact packing number,1681,1685
+PC-ESP-01-048,258,PC-ESP-01-A258,Variable-length words and the sharp leading constant with at most one missing state,1686,1691
+PC-ESP-01-048,259,PC-ESP-01-A259,Several simultaneous omissions in stationary polytopes and the optimal rate for separated binary blocks,1692,1696
+PC-ESP-01-049,260,PC-ESP-01-A260,A quadratic dimension bound for the cube or simplex alternative in simple polytopes,1697,1700
+PC-ESP-01-049,261,PC-ESP-01-A261,Cubical faces and minimal empty intersections in flag simple polytopes,1701,1704
+PC-ESP-01-050,262,PC-ESP-01-A262,Local rigidity in Wang's boundary area conjecture near the Euclidean ball,1705,1710
+PC-ESP-01-050,263,PC-ESP-01-A263,Boundary area density and scalar curvature deficit for conformal balls,1711,1714
+PC-ESP-01-050,264,PC-ESP-01-A264,A boundary pole flux identity for Wang's problem in dimension four,1715,1718
+PC-ESP-01-050,265,PC-ESP-01-A265,Boundary fluxes and higher-order Sobolev area bounds for conformal balls,1719,1723
+PC-ESP-01-050,266,PC-ESP-01-A266,A sharp variational lower bound for flux at a single pole,1724,1727
+PC-ESP-01-050,267,PC-ESP-01-A267,Improving the optimal one-pole bound by using all boundary poles,1728,1732
+PC-ESP-01-050,268,PC-ESP-01-A268,A boundary area ratio below 1.42 for six-dimensional conformal balls by moving weights,1733,1739
+PC-ESP-01-050,269,PC-ESP-01-A269,A boundary area ratio below 1.298 for six-dimensional conformal balls using a sharp centered inequality,1740,1747
+PC-ESP-01-051,270,PC-ESP-01-A270,Outer powers and a comparison of best Sobolev remainders under spherical design constraints,1748,1757
+PC-ESP-01-051,271,PC-ESP-01-A271,Local second moments of near extremizers for a spherical Sobolev inequality,1758,1761
+PC-ESP-01-051,272,PC-ESP-01-A272,Projected induction under spherical moment constraints of arbitrary finite order,1762,1771
+PC-ESP-01-051,273,PC-ESP-01-A273,Fractional powers of local second moments and sharp logarithmic factors on small spherical caps,1772,1777
+PC-ESP-01-051,274,PC-ESP-01-A274,Exact moment checks on eight spherical designs and Sobolev applications,1778,1789
+PC-ESP-01-052,275,PC-ESP-01-A275,Simplex and cross-polytope concentration in dimensions seven and eight,1790,1793
+PC-ESP-01-052,276,PC-ESP-01-A276,Concentration thresholds for Onofri remainders and fourteen cases of attainment,1794,1800
+PC-ESP-01-052,277,PC-ESP-01-A277,Entropy and second moments of stable densities in dimensions three and four,1801,1810
+PC-ESP-01-052,278,PC-ESP-01-A278,A weighted variation bound for maximal directional moments,1811,1815
+PC-ESP-01-052,279,PC-ESP-01-A279,Relative entropy and negative Sobolev norm bounds for the logarithmic HLS deficit,1816,1820
+PC-ESP-01-052,280,PC-ESP-01-A280,Redistribution between hemispheres and exclusion of large directional moments,1821,1828
+PC-ESP-01-052,281,PC-ESP-01-A281,Attainment and strict bounds for Onofri stability on real and CR spheres,1829,1835
+PC-ESP-01-052,282,PC-ESP-01-A282,Logarithmic HLS stability on real and CR spheres and a uniform distance bound,1836,1843
+PC-ESP-01-052,283,PC-ESP-01-A283,Three terms for the sharp logarithmic HLS stability constant at high dimension,1844,1854
+PC-ESP-01-053,284,PC-ESP-01-A284,Sharp first absolute moments of centered gamma sums with and without a linear constraint,1855,1858
+PC-ESP-01-053,285,PC-ESP-01-A285,Optimal spherical cylinders for Heilman's first problem across all volumes,1859,1870
+PC-ESP-01-053,286,PC-ESP-01-A286,Optimal gamma shapes and successive changes of rank in a Gaussian quadratic functional,1871,1883
+PC-ESP-01-053,287,PC-ESP-01-A287,Dimension-free compactness of near extremizers and bounds on the optimal radius,1884,1897
+PC-ESP-01-053,288,PC-ESP-01-A288,Pairing quantiles and excluding mixed signs in the half-measure problem,1898,1919
+PC-ESP-01-053,289,PC-ESP-01-A289,Integrated upper tails of gamma sums and differences at fixed dimension,1920,1929
+PC-ESP-01-053,290,PC-ESP-01-A290,Second moments of Gaussian sets and tail integrals of independent gamma variables,1930,1938
+PC-ESP-01-054,291,PC-ESP-01-A291,Optimal cylinders at low correlation away from half measure,1939,1959
+PC-ESP-01-054,292,PC-ESP-01-A292,The half-measure supremum and dimensional convergence at low correlation,1960,1967
+PC-ESP-01-054,293,PC-ESP-01-A293,Uniqueness of the high-dimensional ball at half measure and the stability exponent,1968,1981
+PC-ESP-01-054,294,PC-ESP-01-A294,Small-correlation cylinders and the first displacement of a switching curve,1982,2004
+PC-ESP-01-054,295,PC-ESP-01-A295,A uniform small-correlation estimate across half measure and rounding the rank,2005,2038
+PC-ESP-01-054,296,PC-ESP-01-A296,Growth of optimal rank and fixed-correlation asymptotics for high-rank cylinders,2039,2072
+PC-ESP-01-054,297,PC-ESP-01-A297,A check of the leading term using negative binomial and Poisson mixtures,2073,2075
+PC-ESP-01-054,298,PC-ESP-01-A298,Dimension dependence of the noise stability of half-measure balls,2076,2080
+PC-ESP-01-054,299,PC-ESP-01-A299,Finite attainment of the optimal cylinder rank and classification near half measure,2081,2091
+PC-ESP-01-054,300,PC-ESP-01-A300,Small interior balls compared with the Gaussian limit,2092,2097
+PC-ESP-01-054,301,PC-ESP-01-A301,Rank-one cylinders at very small volume uniformly in correlation,2098,2106
+PC-ESP-01-054,302,PC-ESP-01-A302,A volume threshold for rank-one cylinders at all correlations,2107,2119
+PC-ESP-01-054,303,PC-ESP-01-A303,Exterior and interior balls of equal rank at small volume,2120,2125
+PC-ESP-01-054,304,PC-ESP-01-A304,Radial Gaussian noise stability and one-dimensional symmetric sets,2126,2133
+PC-ESP-01-055,305,PC-ESP-01-A305,Second eigenvalues of totally positive matrices of order two and spherical kernels,2134,2136
+PC-ESP-01-055,306,PC-ESP-01-A306,A heat equation comparison of interior and exterior tails,2137,2139
+PC-ESP-01-055,307,PC-ESP-01-A307,Second singular values of rectangular kernels with positive minors of order two,2140,2142
+PC-ESP-01-055,308,PC-ESP-01-A308,Extremal radial pairs for Gaussian and bivariate gamma laws,2143,2150
+PC-ESP-01-055,309,PC-ESP-01-A309,Symmetric Gaussian pairs on the line and strict singular value interlacing,2151,2156
+PC-ESP-01-055,310,PC-ESP-01-A310,Dimension dependence of orientation differences and bivariate quantile asymptotics,2157,2162
+PC-ESP-01-055,311,PC-ESP-01-A311,Dimension-free quantitative rigidity for radial pairs and a quadratic exponent,2163,2175
+PC-ESP-01-055,312,PC-ESP-01-A312,Sharp normal bounds for equal-tail widths of chi distributions,2176,2180
+PC-ESP-01-055,313,PC-ESP-01-A313,Attainment across dimensions for radial pairs and the complementary-volume exception,2181,2197
+PC-ESP-01-055,314,PC-ESP-01-A314,Optimal rank and adjacent transitions near complementary volumes,2198,2216
+PC-ESP-01-055,315,PC-ESP-01-A315,Interval checks of joint tail probabilities at complementary volumes,2217,2219
+PC-ESP-01-055,316,PC-ESP-01-A316,An endpoint criterion for second singular values and a boundary variation,2220,2222
+PC-ESP-01-056,317,PC-ESP-01-A317,Radial rearrangement and uniqueness for several events on a Gaussian Markov tree,2223,2233
+PC-ESP-01-056,318,PC-ESP-01-A318,Sharp orientation gaps and products of adjacent edge weights on Gaussian trees,2234,2243
+PC-ESP-01-056,319,PC-ESP-01-A319,Dimension-free stability on radial Gaussian trees with unequal edge strengths,2244,2264
+PC-ESP-01-056,320,PC-ESP-01-A320,Edgewise asymptotics of orientation gaps and the leading term on a three-vertex chain,2265,2277
+PC-ESP-01-056,321,PC-ESP-01-A321,Finite optimal dimension on Gaussian trees and weak correlation on three vertices,2278,2308
+PC-ESP-01-057,322,PC-ESP-01-A322,Dirichlet L-values of matching parity at overlapping moduli,2309,2311
+PC-ESP-01-057,323,PC-ESP-01-A323,Cotangent matrices and an unconditional dimension bound in Baker's problem,2312,2314
+PC-ESP-01-057,324,PC-ESP-01-A324,Certificates for moduli through 8192 and a block criterion in Baker's problem,2315,2317
+PC-ESP-01-057,325,PC-ESP-01-A325,Baker's dimension problem at high powers of a fixed prime,2318,2322
+PC-ESP-01-057,326,PC-ESP-01-A326,Asymptotically full dimension in Baker's problem over all moduli,2323,2330
+PC-ESP-01-057,327,PC-ESP-01-A327,Independence for three classes of prime-square moduli,2331,2334
+PC-ESP-01-057,328,PC-ESP-01-A328,Binary rank tests and logarithmic support bounds for prime squares,2335,2339
+PC-ESP-01-057,329,PC-ESP-01-A329,Independence of eleven columns in the auxiliary matrix for prime squares,2340,2343
+PC-ESP-01-058,330,PC-ESP-01-A330,Constant coverings by six or seven rational Beatty sets,2344,2348
+PC-ESP-01-058,331,PC-ESP-01-A331,A classification of constant coverings by eight rational Beatty sets,2349,2353
+PC-ESP-01-058,332,PC-ESP-01-A332,Nine rational Beatty sets and a phase bound for signed doubling,2354,2359
+PC-ESP-01-058,333,PC-ESP-01-A333,Maximal periods and doubling cycles in the covering conjecture,2360,2364
+PC-ESP-01-058,334,PC-ESP-01-A334,Coverings with a maximal period of multiplicity at most ten,2365,2372
+PC-ESP-01-058,335,PC-ESP-01-A335,Maximal periods with up to fifteen occurrences and counts by covering multiplicity,2373,2384
+PC-ESP-01-058,336,PC-ESP-01-A336,Two finite exclusions for eleven to fifteen inverse classes in Beatty coverings,2385,2390
+PC-ESP-01-058,337,PC-ESP-01-A337,Vanishing Fourier sums and constant Beatty coverings through sixteen terms,2391,2406
+PC-ESP-01-058,338,PC-ESP-01-A338,A bound for the modulus from a longest doubling path,2407,2409
+PC-ESP-01-058,339,PC-ESP-01-A339,Finite exclusions for direct and inverse subset sums,2410,2414
+PC-ESP-01-058,340,PC-ESP-01-A340,Sharp exponential growth for reciprocal sine rows with a missing double,2415,2418
+PC-ESP-01-058,341,PC-ESP-01-A341,Vanishing Fourier sums and constant Beatty coverings through twenty terms,2419,2441
+PC-ESP-01-058,342,PC-ESP-01-A342,Weighted row inequalities for finite searches with seventeen to twenty terms,2442,2449
+PC-ESP-01-059,343,PC-ESP-01-A343,A Fibonacci bound and the two numerator sets in the reciprocal sine problem,2450,2458
+PC-ESP-01-059,344,PC-ESP-01-A344,Two integer searches for a missing doubling successor,2459,2462
+PC-ESP-01-059,345,PC-ESP-01-A345,Subexponential moduli and the small-error growth rate without doubling cycles,2463,2471
+PC-ESP-01-059,346,PC-ESP-01-A346,Multiplicative dependence from congruences and weighted prime heights,2472,2474
+PC-ESP-01-059,347,PC-ESP-01-A347,Lower bounds without a doubling cycle and denominators of constant covers,2475,2487
+PC-ESP-01-059,348,PC-ESP-01-A348,Four approximate reciprocal sine configurations under a numerator sum bound,2488,2495
+PC-ESP-01-059,349,PC-ESP-01-A349,Reciprocal sine inequalities at all moduli with a one-percent margin,2496,2502
+PC-ESP-01-059,350,PC-ESP-01-A350,Two finite searches for reciprocal sine rows with a numerator budget,2503,2510
+PC-ESP-01-059,351,PC-ESP-01-A351,Scaling by units in cancellation identities and constant coverings,2511,2519
+PC-ESP-01-060,352,PC-ESP-01-A352,Doubling cycles with bounded total denominator exponent and Conjecture 5.1,2520,2525
+PC-ESP-01-060,353,PC-ESP-01-A353,Grouping congruence ratios and a uniform tail estimate,2526,2529
+PC-ESP-01-060,354,PC-ESP-01-A354,The two smallest thresholds for sums on doubling cycles,2530,2536
+PC-ESP-01-060,355,PC-ESP-01-A355,Phase classification at one-third of a period and alternating solutions,2537,2547
+PC-ESP-01-060,356,PC-ESP-01-A356,Cycle lengths at one-third of a period and two verification procedures,2548,2552
+PC-ESP-01-060,357,PC-ESP-01-A357,Finite exclusions for original exponents and enumeration of complete cycles,2553,2556
+PC-ESP-01-060,358,PC-ESP-01-A358,A uniform gap of five percent in the sine rows at even moduli,2557,2561
+PC-ESP-01-060,359,PC-ESP-01-A359,Verifying the even modulus bound with interval and integer arithmetic,2562,2567
+PC-ESP-01-060,360,PC-ESP-01-A360,Removing prime factors successively and tracking the 3-adic valuation,2568,2572
+PC-ESP-01-060,361,PC-ESP-01-A361,A quantitative bound for vanishing sums via rational path products,2573,2581
+PC-ESP-01-060,362,PC-ESP-01-A362,Vanishing sums and reciprocal sine classifications for multiples of fifteen,2582,2593
+PC-ESP-01-060,363,PC-ESP-01-A363,Interval and integer checks for moduli divisible by fifteen,2594,2600
+PC-ESP-01-060,364,PC-ESP-01-A364,Two frequency constraints and doubling predecessors for odd moduli,2601,2607
+PC-ESP-01-060,365,PC-ESP-01-A365,Three odd parts in a normalized vanishing sum at multiples of three,2608,2617
+PC-ESP-01-060,366,PC-ESP-01-A366,Grouping moduli divisible by three and verifying two-frequency intervals,2618,2627
+PC-ESP-01-060,367,PC-ESP-01-A367,Vanishing sums at multiples of three and the equality cases of Conjecture 5.1,2628,2645
+PC-ESP-01-060,368,PC-ESP-01-A368,Doubling successors and an inclusive search at odd multiples of three,2646,2659
+PC-ESP-01-060,369,PC-ESP-01-A369,Prime factor multiplicities and divisibility chain height at large moduli,2660,2664
+PC-ESP-01-060,370,PC-ESP-01-A370,Reciprocal sine rows at large moduli via a spanning forest,2665,2673
+PC-ESP-01-060,371,PC-ESP-01-A371,Shared phases at consecutive unit frequencies and a four-frequency bound,2674,2676
+PC-ESP-01-060,372,PC-ESP-01-A372,Vanishing sums through modulus 8192 including the equality case,2677,2683
+PC-ESP-01-061,373,PC-ESP-01-A373,The exact quantum value of the five-setting Bell grid under deletion constraints,2684,2706
+PC-ESP-01-062,374,PC-ESP-01-A374,One-sided Bell facet catalogues and sharp output bounds for two fixed measurements,2707,2740

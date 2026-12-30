@@ -1,0 +1,12 @@
+{
+  "program": "177-joint.cjs",
+  "args": [],
+  "runtime": "v24.12.0",
+  "exit": 0,
+  "script_sha256": "f02c0264672b7acc985ba10530c206d6be83d4e88d559326c817bfca14883818",
+  "stdout_sha256": "46f22e57cf4ce6c48ef54978daaea545d036ee672a1172a0bd2f093efffb4c0f",
+  "stderr_sha256": "135a12da03bf86560ae8a96b9c22e06767c5008bf55aeadb2f395b5bb5e92077",
+  "comparison": "pre-existing JSON",
+  "observation": "one run",
+  "seconds": 482.75
+}

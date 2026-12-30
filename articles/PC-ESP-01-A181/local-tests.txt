@@ -1,0 +1,13 @@
+3 4 []
+3 5 [(15, 126)]
+3 6 [(0, 72), (1, 12)]
+4 4 []
+4 5 [(15, 126)]
+4 6 [(0, 84)]
+Rows 3 split counts [(3, 3, 3)] entangled marginals [9, 9, 3, 0]
+Rows 4 split counts [(3, 3, 3)] entangled marginals [9, 9, 3, 0]
+Each erased block has 31 cuts and one intact block partition.
+Relative moduli (1, 1, 1, 1) genuine six-qubit marginals 0
+Relative moduli (1, 1, 2, 2) genuine six-qubit marginals 1
+Relative moduli (1, 2, 3, 6) genuine six-qubit marginals 2
+Relative moduli (1, 1, 1, 2) genuine six-qubit marginals 3

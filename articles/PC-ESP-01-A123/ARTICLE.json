@@ -1,0 +1,81 @@
+{
+  "id": "PC-ESP-01-A123",
+  "title": "Two strict growth results for Lee's Schatten norm problem",
+  "type": "Research note",
+  "summary": "At fixed order the optimum grows strictly in the number of summands until saturation. A rank-one minimizer argument treats both fields.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Evidence Press. Lee's Schatten-norm constant grows strictly with the dimension when 1 < p < 2",
+      "url": "https://evidencepress.org/releases/schatten-strict-dimension-growth/",
+      "identifier": "releases/schatten-strict-dimension-growth"
+    },
+    {
+      "name": "Jean-Christophe Bourin and Teng Zhang. Matrix Triangle Inequalities. Past, Present, and Future",
+      "url": "https://arxiv.org/pdf/2610.30538#page=17",
+      "identifier": "arXiv 2610.30538"
+    },
+    {
+      "name": "Evidence Press. Sharp constants for sums of matrix moduli when 1 < p < 2",
+      "url": "https://evidencepress.org/releases/schatten-sum-of-moduli-constants/",
+      "identifier": "releases/schatten-sum-of-moduli-constants"
+    },
+    {
+      "name": "Quanyu Tang and Shu Zhang. Generalizing Lee's conjecture on the sum of absolute values of matrices",
+      "url": "https://arxiv.org/abs/2510.16846"
+    },
+    {
+      "name": "Hongsen Qiu. Sharp Quasi-Reverse Minkowski Inequality for Schatten Norms",
+      "url": "https://arxiv.org/abs/2608.17565"
+    },
+    {
+      "name": "Zhekai Pang. Counterexamples to a conjectured Schatten norm inequality",
+      "url": "https://arxiv.org/abs/2608.18112"
+    },
+    {
+      "name": "Zijian Zeng, Houde Liu and Kurunathan Ratnavelu. A counterexample to the Tang Zhang Schatten norm conjecture and sharp positive results",
+      "url": "https://arxiv.org/abs/2608.15558"
+    },
+    {
+      "name": "Scott Schubr. Higher-rank improvement for Schatten sum-of-moduli inequalities below exponent two",
+      "url": "https://research.luminaryoddities.org/LO-2026-0378/v/1"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A127 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A127/paper.md"
+    },
+    {
+      "name": "Hongsen Qiu. Sharp Quasi-Reverse Minkowski Inequality for Schatten Norms",
+      "url": "https://arxiv.org/pdf/2608.17565#page=12",
+      "identifier": "arXiv 2608.17565"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A123/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-028",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "At fixed order the optimum grows strictly in the number of summands until saturation. A rank-one minimizer argument treats both fields."
+    }
+  ],
+  "subjects": [
+    "Sharp Schatten norm comparisons"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O016"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F016"
+  ],
+  "references_path": "articles/PC-ESP-01-A123/references.bib",
+  "proof": "articles/PC-ESP-01-A123/paper.md",
+  "pdf": "articles/PC-ESP-01-A123/article.pdf",
+  "tex": "articles/PC-ESP-01-A123/article.tex",
+  "code": "articles/PC-ESP-01-A123/code/README.md"
+}

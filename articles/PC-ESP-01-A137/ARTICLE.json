@@ -1,0 +1,73 @@
+{
+  "id": "PC-ESP-01-A137",
+  "title": "The spectrum of index divisibility coefficients and the ternary maximum",
+  "type": "Research note",
+  "summary": "The second-order spectrum is zero and the unit fractions. The ternary maximum is 7/4 with an equality classification. All nonnegative rational coefficients occur across orders. The positive-integer-root spectrum has closure of rank equal to the allowed order.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Juan Jose Alba Gonzalez, Florian Luca, Carl Pomerance and Igor E. Shparlinski. On numbers n dividing the nth term of a linear recurrence. DOI 10.1017/S0013091510001355",
+      "url": "https://math.dartmouth.edu/~carlp/nthterm.pdf",
+      "identifier": "~carlp/nthterm.pdf"
+    },
+    {
+      "name": "Jan-Hendrik Evertse, Hans Peter Schlickewei and Wolfgang M. Schmidt. Linear equations in variables which lie in a multiplicative group",
+      "url": "https://arxiv.org/pdf/math/0409604#page=6",
+      "identifier": "arXiv math/0409604"
+    },
+    {
+      "name": "Juan Jose Alba Gonzalez, Florian Luca, Carl Pomerance and Igor E. Shparlinski. On numbers n dividing the nth term of a linear recurrence. DOI 10.1017/S0013091510001355",
+      "url": "https://math.dartmouth.edu/~carlp/nthterm.pdf#page=5"
+    },
+    {
+      "name": "Jesse Thorner and Asif Zaman. A unified and improved Chebotarev density theorem",
+      "url": "https://arxiv.org/pdf/1803.02823#page=1"
+    },
+    {
+      "name": "Frits Beukers. The zero-multiplicity of ternary recurrences. Compositio Mathematica 77, 165-177",
+      "url": "https://numdam.org/item/CM_1991__77_2_165_0.pdf#page=2"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A136 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A136/paper.md"
+    },
+    {
+      "name": "Frits Beukers. The zero-multiplicity of ternary recurrences. Compositio Mathematica 77, 165-177",
+      "url": "https://www.numdam.org/item/CM_1991__77_2_165_0.pdf#page=2",
+      "identifier": "item/CM_1991__77_2_165_0.pdf"
+    },
+    {
+      "name": "Encyclopedia of Mathematics. Chebotarev density theorem",
+      "url": "https://encyclopediaofmath.org/wiki/Chebotarev_density_theorem",
+      "identifier": "wiki/Chebotarev_density_theorem"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A137/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-031",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "The second-order spectrum is zero and the unit fractions. The ternary maximum is 7/4 with an equality classification. All nonnegative rational coefficients occur across orders. The positive-integer-root spectrum has closure of rank equal to the allowed order."
+    }
+  ],
+  "subjects": [
+    "Divisibility and zeros in linear recurrences"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O018"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F018"
+  ],
+  "references_path": "articles/PC-ESP-01-A137/references.bib",
+  "proof": "articles/PC-ESP-01-A137/paper.md",
+  "pdf": "articles/PC-ESP-01-A137/article.pdf",
+  "tex": "articles/PC-ESP-01-A137/article.tex",
+  "code": "articles/PC-ESP-01-A137/code/README.md"
+}

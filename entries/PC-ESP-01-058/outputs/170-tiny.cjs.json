@@ -1,0 +1,12 @@
+{
+  "program": "170-tiny.cjs",
+  "args": [],
+  "runtime": "v24.12.0",
+  "exit": 0,
+  "script_sha256": "46e48fad4d03fad35e68a68e1010228e308baddb0573cb265cb02a6b62606b62",
+  "stdout_sha256": "a72dd262c88eabc06e7ed71a015c67979e6214a3b3c771de5048844c18f821ce",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "comparison": "pre-existing JSON",
+  "observation": "one run",
+  "seconds": 2.64
+}

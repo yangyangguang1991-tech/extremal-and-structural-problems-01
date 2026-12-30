@@ -1,0 +1,12 @@
+{
+  "program": "172-construct.cjs",
+  "args": [],
+  "runtime": "v24.12.0",
+  "exit": 0,
+  "script_sha256": "99eaea7001fd5d061db073d3456db33325b2731c9906800c3e8e67643996cdda",
+  "stdout_sha256": "3c22fda50c64989fe30edd8510995e35968956a072e34ab4a12190d982eace3f",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "comparison": "pre-existing JSON",
+  "observation": "one run",
+  "seconds": 47.02
+}

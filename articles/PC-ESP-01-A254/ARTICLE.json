@@ -1,0 +1,73 @@
+{
+  "id": "PC-ESP-01-A254",
+  "title": "Minimum vertex counts for indecomposable polytopes with decomposable three-faces",
+  "type": "Research note",
+  "summary": "The proposed finite proof gives the exact minimum 13 for the three-face condition in dimension four. A facet lift gives 29 vertices in dimension five and two lifts give 60 in dimension six. The general lower bound is quadratic.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Guillermo Pineda-Villavicencio. Indecomposable polytopes with decomposable faces",
+      "url": "https://arxiv.org/pdf/2612.14887#page=3",
+      "identifier": "arXiv 2612.14887"
+    },
+    {
+      "name": "Guillermo Pineda-Villavicencio. Indecomposable polytopes with decomposable faces",
+      "url": "https://arxiv.org/pdf/2612.14887#page=8",
+      "identifier": "arXiv 2612.14887"
+    },
+    {
+      "name": "Guillermo Pineda-Villavicencio. Indecomposable polytopes with decomposable faces",
+      "url": "https://arxiv.org/pdf/2612.14887#page=9",
+      "identifier": "arXiv 2612.14887"
+    },
+    {
+      "name": "Guillermo Pineda-Villavicencio. Indecomposable polytopes with decomposable faces",
+      "url": "https://arxiv.org/pdf/2612.14887#page=5",
+      "identifier": "arXiv 2612.14887"
+    },
+    {
+      "name": "AE Studio. Smaller indecomposable polytopes whose decomposable faces are exactly the three-faces. Is it solved? Computational preprint",
+      "url": "https://isitsolved.com/journal/2612.01589/smaller-indecomposable-polytopes-whose-decomposable-faces"
+    },
+    {
+      "name": "Y. Shmalo. Indecomposable polytopes whose decomposable faces are exactly the three-faces. As cited by AE Studio",
+      "url": "https://doi.org/10.5281/zenodo.25158596"
+    },
+    {
+      "name": "Guillermo Pineda-Villavicencio. Indecomposable polytopes with decomposable faces",
+      "url": "https://arxiv.org/pdf/2612.14887#page=6"
+    },
+    {
+      "name": "Krzysztof Przeslawski and David Yost. More Indecomposable Polyhedra. Extracta Mathematicae 31, 169-188",
+      "url": "https://matematicas.unex.es/~extracta/Vol-31-2/31J2Przeslawski%28color%29.pdf#page=14"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A254/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-048",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "The proposed finite proof gives the exact minimum 13 for the three-face condition in dimension four. A facet lift gives 29 vertices in dimension five and two lifts give 60 in dimension six. The general lower bound is quadratic."
+    }
+  ],
+  "subjects": [
+    "Minkowski decompositions and face structure"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O026"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F026"
+  ],
+  "code": "articles/PC-ESP-01-A254/code/README.md",
+  "references_path": "articles/PC-ESP-01-A254/references.bib",
+  "proof": "articles/PC-ESP-01-A254/paper.md",
+  "pdf": "articles/PC-ESP-01-A254/article.pdf",
+  "tex": "articles/PC-ESP-01-A254/article.tex"
+}

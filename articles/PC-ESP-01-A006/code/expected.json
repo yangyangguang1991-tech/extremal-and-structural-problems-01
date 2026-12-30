@@ -1,0 +1,6 @@
+{
+  "global_equal_plane": true,
+  "local_proper_subset": true,
+  "free_coordinates_global": 2,
+  "free_coordinates_local": 1
+}

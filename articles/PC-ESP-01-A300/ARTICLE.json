@@ -1,0 +1,67 @@
+{
+  "id": "PC-ESP-01-A300",
+  "title": "Small interior balls compared with the Gaussian limit",
+  "type": "Research note",
+  "summary": "The joint probability for a centered ball of mass at most half is strictly below the normal limit at squared correlation.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Steven Heilman. Research statement, Conjecture 4",
+      "url": "https://stevenheilman.org/~heilman/recentv13.pdf#page=12",
+      "identifier": "~heilman/recentv13.pdf"
+    },
+    {
+      "name": "Steven Heilman. Low correlation noise stability of symmetric sets",
+      "url": "https://arxiv.org/pdf/1511.00382#page=5"
+    },
+    {
+      "name": "Aziz LMoudden and Eric Marchand. Bayesian estimation and prediction for certain type of mixtures, Example 1.1",
+      "url": "https://www.usherbrooke.ca/mathematiques/fileadmin/sites/mathematiques/documents/Recherche/Publications/Rapports_de_recherche/rr171.pdf#page=2"
+    },
+    {
+      "name": "Christian Berg and Henrik L. Pedersen. The Chen-Rubin conjecture in a continuous setting",
+      "url": "https://arxiv.org/pdf/math/0411282#page=2"
+    },
+    {
+      "name": "Christian Berg and Henrik L. Pedersen. Convexity of the median in the gamma distribution",
+      "url": "https://arxiv.org/pdf/math/0609442#page=1"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A299 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A299/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A298 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A298/paper.md"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A300/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-054",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "The joint probability for a centered ball of mass at most half is strictly below the normal limit at squared correlation."
+    }
+  ],
+  "subjects": [
+    "Symmetric Gaussian noise stability"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O029"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F029"
+  ],
+  "code": "articles/PC-ESP-01-A300/code/README.md",
+  "references_path": "articles/PC-ESP-01-A300/references.bib",
+  "proof": "articles/PC-ESP-01-A300/paper.md",
+  "pdf": "articles/PC-ESP-01-A300/article.pdf",
+  "tex": "articles/PC-ESP-01-A300/article.tex"
+}

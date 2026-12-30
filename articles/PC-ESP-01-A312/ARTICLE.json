@@ -1,0 +1,54 @@
+{
+  "id": "PC-ESP-01-A312",
+  "title": "Sharp normal bounds for equal-tail widths of chi distributions",
+  "type": "Research note",
+  "summary": "The derivative of the scaled equal-tail width has sharp constant one over shapes at least one and a sharp median-dependent constant at shape one half.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Christian Berg and Henrik L. Pedersen. The Chen-Rubin conjecture in a continuous setting",
+      "url": "https://arxiv.org/pdf/math/0411282#page=2"
+    },
+    {
+      "name": "Christian Berg and Henrik L. Pedersen. Convexity of the median in the gamma distribution",
+      "url": "https://arxiv.org/pdf/math/0609442#page=1"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A298 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A298/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A313 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A313/paper.md"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A312/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-055",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "The derivative of the scaled equal-tail width has sharp constant one over shapes at least one and a sharp median-dependent constant at shape one half."
+    }
+  ],
+  "subjects": [
+    "Symmetric Gaussian noise stability"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O029"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F029"
+  ],
+  "code": "articles/PC-ESP-01-A312/code/README.md",
+  "proof": "articles/PC-ESP-01-A312/paper.md",
+  "pdf": "articles/PC-ESP-01-A312/article.pdf",
+  "tex": "articles/PC-ESP-01-A312/article.tex",
+  "references_path": "articles/PC-ESP-01-A312/references.bib"
+}

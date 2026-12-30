@@ -1,0 +1,43 @@
+PASS input digests
+PASS mixed theorem and three printed census tables
+PASS all seven-label and eight-label rows in three printed tables
+PASS nine fixed alphabets and the binary circuit overlap
+Effective alphabets of the 450 lifts [((2, 2), 2), ((2, 3), 2), ((2, 4), 6), ((3, 2), 3), ((3, 3), 437)]
+Core, stabilizer, duplication orbits and labeled facets (3, 4, 3, 4) 4 [1, 2, 2, 4] 1492992
+Core, stabilizer, duplication orbits and labeled facets (3, 4, 4, 4) 4 [1, 2] 995328
+Alice copies in (2,3,4,2), including positivity 10 24840
+Alice copies in (2,4,4,2), including positivity 90 10099312
+PASS mixed lift counts
+PASS profiles for 63,704 seven-label and 22,270,302 eight-label classes
+PASS coefficients.json with 768 orbits, 418640 words, 69008 tight
+PASS facets.json with 114 orbits, 55062 words, 8611 tight
+PASS mixed census arithmetic only (1074 rows)
+PASS four mixed witnesses including arity 9 and total arity 28
+PASS 450 reconstructed mixed Alice-copy classes across 41 profiles
+sum3 [6, 6, 7] [2, 2, 3] 329 19
+arity4 [4, 4, 4, 8] [1, 1, 1, 4] 440 20
+sum4 [4, 6, 6, 6] [1, 2, 2, 2] 623 22
+arity5 [4, 4, 4, 4, 7] [1, 1, 1, 1, 3] 936 23
+sum5 [4, 4, 4, 6, 6] [1, 1, 1, 2, 2] 1080 24
+sum6 [4, 4, 4, 4, 4, 6] [1, 1, 1, 1, 1, 2] 2000 26
+example0.json 147456 2704 126 125
+example_last.json 1536 162 48 47
+PASS mixed census arithmetic only (1074 rows)
+Pair of sorted contact masks ((287, 4094), (3823, 4081))
+Pair of sorted contact masks ((319, 1532, 1838, 4008), (2255, 2803, 3655, 3921))
+Pair of sorted contact masks ((319, 1532, 1838, 4008), (2255, 2803, 3921))
+Pair of sorted contact masks ((319, 3580, 3886), (755, 3791, 4049))
+Pair of sorted contact masks ((831, 4092), (3279, 4083))
+Holes 0 connected orbits 1 projective lines 3537 rigid by arity {2: 42, 3: 72, 4: 72} two-setting profiles {(2, 2): 2, (3, 3): 1, (3, 4): 1, (4, 4): 1}
+Holes 1 connected orbits 1 projective lines 217 rigid by arity {2: 20, 3: 24, 4: 18} two-setting profiles {}
+Holes 2 connected orbits 3 projective lines 95 rigid by arity {2: 39, 3: 34, 4: 6} two-setting profiles {}
+Holes 3 connected orbits 5 projective lines 41 rigid by arity {2: 38, 3: 20, 4: 3} two-setting profiles {}
+Holes 4 connected orbits 9 projective lines 26 rigid by arity {2: 40, 3: 10} two-setting profiles {}
+Holes 5 connected orbits 8 projective lines 8 rigid by arity {2: 14, 3: 2} two-setting profiles {}
+PASS local arity bounds and complete two-setting catalogue
+PASS mixed census arithmetic only (1074 rows)
+PASS 5 distinct facets on 2 settings and 4 profile counts
+PASS mixed census arithmetic only (1074 rows)
+PASS all 139 rigid rows for three to seven settings
+PASS input digests
+PASS selected computations

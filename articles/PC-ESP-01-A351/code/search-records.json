@@ -1,0 +1,20 @@
+[
+  {
+    "task": "173-sharp",
+    "name": "173-margin.ps1",
+    "command": "& ./173-margin.ps1 -Sharp",
+    "inputs": {
+      "173-margin.ps1": "40a82416f25bf04565cd14b042100442977aec505adb66dbf214bb5825132f8e",
+      "173-margin.cs": "1955bc43ae7d93a5bfed5b1bf04c9e5380cbd8670784ae1c65cd14947f62d559"
+    },
+    "file": "173-sharp.jsonl",
+    "seconds": 15.25,
+    "count": 2041,
+    "exit": 0,
+    "reference_sha256": "03d38ebf4a0688721bb9d4ca31860afa84f9a5ee53afaa1c13ec7aea8ce4ca32",
+    "generated_sha256": "03d38ebf4a0688721bb9d4ca31860afa84f9a5ee53afaa1c13ec7aea8ce4ca32",
+    "canonical": "4ea811c314e37d74c302ef94dcaba4227c57a26d9b8ee30d80bf58eaac17e074",
+    "equal": true,
+    "runtime": "7.7.0"
+  }
+]

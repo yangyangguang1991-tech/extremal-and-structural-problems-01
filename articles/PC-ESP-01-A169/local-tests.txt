@@ -1,0 +1,14 @@
+Small dimensions and the conjugate endpoint passed
+Four-block tests 715
+Score times 10^12 12 7 428291821613 428291821625
+Last integer passing the score at 1/20 12 7 first failing upper numerator over 10^9 -510603932
+Score times 10^12 16 10 431820653059 431820653076
+Last integer passing the score at 1/20 16 10 first failing upper numerator over 10^9 -425920754
+Score times 10^12 20 13 538034685289 538034685311
+Last integer passing the score at 1/20 20 13 first failing upper numerator over 10^9 -265165183
+Score times 10^12 40 30 436327728391 436327728440
+Last integer passing the score at 1/20 40 30 first failing upper numerator over 10^9 -220396540
+Score times 10^12 100 87 207911079794 207911079930
+Last integer passing the score at 1/20 100 87 first failing upper numerator over 10^9 -318757497
+Score times 10^12 400 411 339848782786 339848783396
+Last integer passing the score at 1/20 400 411 first failing upper numerator over 10^9 -59758844

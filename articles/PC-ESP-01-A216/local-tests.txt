@@ -1,0 +1,2 @@
+Intervals 2048 pairs 2080 endpoint counts [214, 317]
+Residue checks 42 total rows 2090

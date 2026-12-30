@@ -1,0 +1,43 @@
+{
+  "id": "PC-ESP-01-A192",
+  "title": "Sparse supports, half-size marginals and antipodal rectangles",
+  "type": "Research note",
+  "summary": "Half-size marginals with positive partial transposes on a widely spaced binary support are diagonal. At the critical distance the support is an antipodal rectangle.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Wanchen Zhang, Zicheng Han, Fei Shi, Xiande Zhang. New constructions of multipartite entanglement resistant to particle loss (arXiv 2505.06567)",
+      "url": "https://arxiv.org/pdf/2505.06567#page=3",
+      "identifier": "arXiv 2505.06567"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A192/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-036",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "Half-size marginals with positive partial transposes on a widely spaced binary support are diagonal. At the critical distance the support is an antipodal rectangle."
+    }
+  ],
+  "subjects": [
+    "Robustness of multipartite entanglement"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O019"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F019"
+  ],
+  "references_path": "articles/PC-ESP-01-A192/references.bib",
+  "proof": "articles/PC-ESP-01-A192/paper.md",
+  "pdf": "articles/PC-ESP-01-A192/article.pdf",
+  "tex": "articles/PC-ESP-01-A192/article.tex",
+  "code": "articles/PC-ESP-01-A192/code/README.md"
+}

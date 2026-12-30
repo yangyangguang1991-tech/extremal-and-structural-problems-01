@@ -1,0 +1,50 @@
+{
+  "id": "PC-ESP-01-A027",
+  "title": "An additional family of side lengths for odd moduli",
+  "type": "Research note",
+  "summary": "A cyclic coordinate formula and a complementary-list count give balanced triangles for one congruence class of sides at odd moduli.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Jonathan Chappelon. Balanced Steinhaus triangles",
+      "url": "https://arxiv.org/html/2508.05159v1#S3.Thm4",
+      "identifier": "2508.05159"
+    },
+    {
+      "name": "Jonathan Chappelon. Balanced Steinhaus triangles",
+      "url": "https://arxiv.org/html/2508.05159v1#S1"
+    },
+    {
+      "name": "Hanfeng Lin. Molluzzo's Problem for Finite Abelian Groups, Hexagon preprint and electronic supplement",
+      "url": "https://hexagonmath.org/pdf/2612.01894v1"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A027/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-009",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "A cyclic coordinate formula and a complementary-list count give balanced triangles for one congruence class of sides at odd moduli."
+    }
+  ],
+  "subjects": [
+    "Balanced triangles over residue rings"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O006"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F006"
+  ],
+  "references_path": "articles/PC-ESP-01-A027/references.bib",
+  "proof": "articles/PC-ESP-01-A027/paper.md",
+  "pdf": "articles/PC-ESP-01-A027/article.pdf",
+  "tex": "articles/PC-ESP-01-A027/article.tex",
+  "code": "articles/PC-ESP-01-A027/code/README.md"
+}

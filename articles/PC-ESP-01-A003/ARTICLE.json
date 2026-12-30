@@ -1,0 +1,82 @@
+{
+  "id": "PC-ESP-01-A003",
+  "title": "Prescribing all coefficient periods of a convex rational polytope",
+  "type": "Research note",
+  "summary": "The stated divisibilities and the second-leading equality suffice, even with a prescribed finite integral symmetry group.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Tyrrell B. McAllister, Hélène O. Rochais. Periods of Ehrhart coefficients of rational polytopes (arXiv 2601.22992)",
+      "url": "https://arxiv.org/pdf/2601.22992",
+      "identifier": "arXiv 2601.22992"
+    },
+    {
+      "name": "Tyrrell B. McAllister and Helene O. Rochais. Periods of Ehrhart coefficients of rational polytopes. Electronic Journal of Combinatorics 25, P1.64",
+      "url": "https://doi.org/10.37236/6059",
+      "identifier": "DOI 10.37236/6059"
+    },
+    {
+      "name": "Tyrrell B. McAllister, Kevin M. Woods. The Minimum Period of the Ehrhart Quasi-polynomial of a Rational Polytope (arXiv math/0310255)",
+      "url": "https://arxiv.org/pdf/math/0310255",
+      "identifier": "arXiv math/0310255"
+    },
+    {
+      "name": "Matthias Beck, Steven Sam, Kevin Woods. Maximal Periods of (Ehrhart) Quasi-Polynomials (arXiv math/0702242)",
+      "url": "https://arxiv.org/pdf/math/0702242",
+      "identifier": "arXiv math/0702242"
+    },
+    {
+      "name": "Tyrrell B. McAllister. Rational polytopes with Ehrhart coefficients of arbitrary period (arXiv 2002.03257)",
+      "url": "https://arxiv.org/pdf/2002.03257",
+      "identifier": "arXiv 2002.03257"
+    },
+    {
+      "name": "Yangbiao Zhou. Ehrhart Series and Transfer Matrices for Period-Two Polytopes with Consecutive Inequalities (arXiv 2611.15122)",
+      "url": "https://arxiv.org/abs/2611.15122",
+      "identifier": "arXiv 2611.15122"
+    },
+    {
+      "name": "Feihu Liu, Jinlong Tang, Sihao Tao. A polynomial time algorithm for the minimum period of an Ehrhart quasi-polynomial (arXiv 2612.08810)",
+      "url": "https://arxiv.org/abs/2612.08810",
+      "identifier": "arXiv 2612.08810"
+    },
+    {
+      "name": "Oliver Clarke. The equivariant Ehrhart theory of polytopes with order-two symmetries: Part II (arXiv 2610.17988)",
+      "url": "https://arxiv.org/abs/2610.17988",
+      "identifier": "arXiv 2610.17988"
+    },
+    {
+      "name": "Luca Blanchi. Ehrhart Periods and McMullen Indices of Rational Polytopes",
+      "url": "https://hexagonmath.org/2612.03939v1",
+      "identifier": "2612.03939v1"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A003/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-003",
+      "result": "Proposed proof",
+      "location": "Sections 2-5",
+      "note": "The stated divisibilities and the second-leading equality suffice, even with a prescribed finite integral symmetry group."
+    }
+  ],
+  "subjects": [
+    "Prescribed periods in lattice counting"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O003"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F003"
+  ],
+  "proof": "articles/PC-ESP-01-A003/paper.md",
+  "tex": "articles/PC-ESP-01-A003/article.tex",
+  "pdf": "articles/PC-ESP-01-A003/article.pdf",
+  "code": "articles/PC-ESP-01-A003/code/README.md",
+  "references_path": "articles/PC-ESP-01-A003/references.bib"
+}

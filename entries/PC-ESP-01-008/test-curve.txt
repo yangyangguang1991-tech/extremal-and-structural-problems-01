@@ -1,0 +1,12 @@
+field 3 dimensions 1 through 2 hyperplanes 15
+field 5 dimensions 1 through 4 hyperplanes 970
+field 7 dimensions 1 through 5 hyperplanes 22869
+field 8 dimensions 1 through 6 hyperplanes 342384
+dimension 2 codimension 1 T 1
+dimension 3 codimension 12 T 3185
+dimension 7 codimension 7 T 55562
+dimension 7 codimension 8 T 102999
+dimension 8 codimension 7 T 138034
+dimension 8 codimension 8 T 263836
+dimension 12 codimension 3 T 180048
+All affine test checks passed.

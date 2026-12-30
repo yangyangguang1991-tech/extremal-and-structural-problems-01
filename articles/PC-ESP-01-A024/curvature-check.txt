@@ -1,0 +1,4 @@
+Periodic bounds and the two exclusions for Y verified.
+Density, integrated Harnack bound and curvature constant verified.
+Extremizer deficit, truncation and Taylor errors verified.
+Common radius 10^(-150) verified for 1.06 <= p <= 1.963.

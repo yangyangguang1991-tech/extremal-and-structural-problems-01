@@ -1,0 +1,50 @@
+{
+  "constants": [
+    83288438828277883200,
+    1210809600
+  ],
+  "gcd": 302702400,
+  "mod11": {
+    "ordered_profiles_after_square_test": [],
+    "distinct_keys": 43758
+  },
+  "mod13": {
+    "ordered_profiles_after_square_test": [
+      [
+        [
+          1,
+          1,
+          1,
+          1,
+          2,
+          2
+        ],
+        [
+          1,
+          1,
+          2,
+          2,
+          2
+        ]
+      ],
+      [
+        [
+          1,
+          1,
+          2,
+          2,
+          2
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          2,
+          2
+        ]
+      ]
+    ],
+    "distinct_keys": 125970
+  }
+}

@@ -1,0 +1,7 @@
+Degree 3 upper bound 25/27 ceiling 926
+Degree 4 upper bound 958951/1062882 ceiling 903
+Degree 5 upper bound 14181592505/16307453952 ceiling 870
+Degree 6 upper bound 3472/3645 ceiling 953
+Degree 7 upper bound 1816/2187 ceiling 831
+Degree 8 upper bound 33584/45927 ceiling 732
+Degree 9 upper bound 228185869957/330225942528 ceiling 691

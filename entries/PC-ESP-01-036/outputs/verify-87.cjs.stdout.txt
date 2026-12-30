@@ -1,0 +1,1 @@
+Exact checks passed: 126 four-qubit marginals, 126 five-qubit marginals. PT minor -20/296^2.

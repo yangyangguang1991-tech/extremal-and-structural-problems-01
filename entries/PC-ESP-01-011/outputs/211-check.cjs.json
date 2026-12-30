@@ -1,0 +1,14 @@
+{
+  "program": "211-check.cjs",
+  "args": [],
+  "runtime": "v24.12.0",
+  "exit": 0,
+  "script_sha256": "0461f8ad2454e38c07a1dc5f867c7ea92dfa6898fa63a97e515f351d777c3711",
+  "stdout_sha256": "c1a9212478cab26322583a61949258338e95748af956df776933b9e5af7efbc2",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "comparison": "pre-existing JSON",
+  "observation": "isolated repeat matched",
+  "seconds": 32.97,
+  "repeat_seconds": 225.69,
+  "repeat_stdout_sha256": "c1a9212478cab26322583a61949258338e95748af956df776933b9e5af7efbc2"
+}

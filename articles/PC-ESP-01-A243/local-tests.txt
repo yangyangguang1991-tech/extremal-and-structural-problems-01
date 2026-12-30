@@ -1,0 +1,2 @@
+Missing coefficients checked 12291
+Kernel comparisons checked 800

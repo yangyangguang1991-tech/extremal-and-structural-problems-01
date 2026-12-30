@@ -1,0 +1,6 @@
+Slices (2, 4, 2) spaces 35 singletons 384 larger constants 48 uniform 96 empty 312
+Slices (2, 4, 3) spaces 130 singletons 1944 larger constants 72 uniform 216 empty 888
+Slices (3, 5, 2) spaces 155 singletons 3840 larger constants 720 uniform 1500 empty 3240
+Pivot patterns 4072 tests 243714 degree cases 553983
+Angular alphabets with separate translations 108
+Averaging families 16

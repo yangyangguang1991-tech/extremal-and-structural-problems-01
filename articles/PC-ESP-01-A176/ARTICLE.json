@@ -1,0 +1,88 @@
+{
+  "id": "PC-ESP-01-A176",
+  "title": "Strong resistance of pure qubit stabilizer states and a six-qubit AME check",
+  "type": "Research note",
+  "summary": "A binary alternating-form argument restricts strongly resistant pure qubit stabilizer states to the five-cycle class. A symmetric state supplies the six-qubit example.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Wanchen Zhang, Zicheng Han, Fei Shi, Xiande Zhang. New constructions of multipartite entanglement resistant to particle loss (arXiv 2505.06567)",
+      "url": "https://arxiv.org/pdf/2505.06567#page=3",
+      "identifier": "arXiv 2505.06567"
+    },
+    {
+      "name": "Zicheng Han, Wanchen Zhang, Xiande Zhang. A five-qubit 1-resistant graph state and stabilizer marginal certificates (arXiv 2606.08561)",
+      "url": "https://arxiv.org/pdf/2606.08561#page=6",
+      "identifier": "arXiv 2606.08561"
+    },
+    {
+      "name": "Wanchen Zhang, Zicheng Han, Fei Shi, Xiande Zhang. New constructions of multipartite entanglement resistant to particle loss (arXiv 2505.06567)",
+      "url": "https://arxiv.org/pdf/2505.06567v1#page=6",
+      "identifier": "arXiv 2505.06567v1"
+    },
+    {
+      "name": "Eric M. Rains. Quantum codes of minimum distance two (arXiv quant-ph/9704043)",
+      "url": "https://arxiv.org/pdf/quant-ph/9704043#page=8",
+      "identifier": "arXiv quant-ph/9704043"
+    },
+    {
+      "name": "Ian Tan. Classification of five-qubit absolutely maximally entangled states (arXiv 2507.02185)",
+      "url": "https://arxiv.org/pdf/2507.02185#page=6",
+      "identifier": "arXiv 2507.02185"
+    },
+    {
+      "name": "trureturing. The five-cycle graph state is strongly 1-resistant",
+      "url": "https://www.trureturing.org/research/han-zhang-zhang-2026-cycle-five-strong-one-resistance/",
+      "identifier": "research/han-zhang-zhang-2026-cycle-five-strong-one-resistance"
+    },
+    {
+      "name": "Flavio Baccari, Remigiusz Augusiak, Ivan Šupić, Antonio Acín. Device-Independent Certification of Genuinely Entangled Subspaces (arXiv 2003.02285)",
+      "url": "https://arxiv.org/pdf/2003.02285#page=6",
+      "identifier": "arXiv 2003.02285"
+    },
+    {
+      "name": "Wanchen Zhang, Zicheng Han, Fei Shi, Xiande Zhang. New constructions of multipartite entanglement resistant to particle loss (arXiv 2505.06567)",
+      "url": "https://arxiv.org/html/2505.06567v1",
+      "identifier": "2505.06567"
+    },
+    {
+      "name": "trureturing. The six-cycle graph state is not strongly 2-resistant",
+      "url": "https://www.trureturing.org/research/han-zhang-zhang-2026-cycle-six-strong-two-resistance-refutation/",
+      "identifier": "research/han-zhang-zhang-2026-cycle-six-strong-two-resistance-refutation"
+    },
+    {
+      "name": "Zicheng Han, Wanchen Zhang, Xiande Zhang. A five-qubit 1-resistant graph state and stabilizer marginal certificates (arXiv 2606.08561)",
+      "url": "https://arxiv.org/pdf/2606.08561#page=5",
+      "identifier": "arXiv 2606.08561"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A176/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-036",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "A binary alternating-form argument restricts strongly resistant pure qubit stabilizer states to the five-cycle class. A symmetric state supplies the six-qubit example."
+    }
+  ],
+  "subjects": [
+    "Robustness of multipartite entanglement"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O019"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F019"
+  ],
+  "references_path": "articles/PC-ESP-01-A176/references.bib",
+  "proof": "articles/PC-ESP-01-A176/paper.md",
+  "pdf": "articles/PC-ESP-01-A176/article.pdf",
+  "tex": "articles/PC-ESP-01-A176/article.tex",
+  "code": "articles/PC-ESP-01-A176/code/README.md"
+}

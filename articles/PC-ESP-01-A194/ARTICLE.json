@@ -1,0 +1,65 @@
+{
+  "id": "PC-ESP-01-A194",
+  "title": "Spaced Dicke states and a lattice theorem for binomial moments",
+  "type": "Research note",
+  "summary": "For Dicke weights separated by at least r plus one, the least feasible size for the entanglement transition from r to r plus one survivors is asymptotic to half of r squared.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Wanchen Zhang, Zicheng Han, Fei Shi, Xiande Zhang. New constructions of multipartite entanglement resistant to particle loss (arXiv 2505.06567)",
+      "url": "https://arxiv.org/html/2505.06567v1#S3",
+      "identifier": "2505.06567"
+    },
+    {
+      "name": "Gonçalo M. Quinta, Rui André. Genuinely multipartite entangled qudits: one rule to link them all (arXiv 2610.33160)",
+      "url": "https://arxiv.org/pdf/2610.33160#page=7",
+      "identifier": "arXiv 2610.33160"
+    },
+    {
+      "name": "Wanchen Zhang, Zicheng Han, Fei Shi, Xiande Zhang. New constructions of multipartite entanglement resistant to particle loss (arXiv 2505.06567)",
+      "url": "https://arxiv.org/pdf/2505.06567#page=3"
+    },
+    {
+      "name": "E. B. Saff. Logarithmic Potential Theory with Applications to Approximation Theory",
+      "url": "https://arxiv.org/abs/1010.3760"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A173 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A173/paper.md"
+    },
+    {
+      "name": "Edward B. Saff. Logarithmic potential theory with applications to approximation theory",
+      "url": "https://www.math.vanderbilt.edu/saffeb/texts/230.pdf",
+      "identifier": "saffeb/texts/230.pdf"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A194/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-036",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "For Dicke weights separated by at least r plus one, the least feasible size for the entanglement transition from r to r plus one survivors is asymptotic to half of r squared."
+    }
+  ],
+  "subjects": [
+    "Robustness of multipartite entanglement"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O019"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F019"
+  ],
+  "references_path": "articles/PC-ESP-01-A194/references.bib",
+  "proof": "articles/PC-ESP-01-A194/paper.md",
+  "pdf": "articles/PC-ESP-01-A194/article.pdf",
+  "tex": "articles/PC-ESP-01-A194/article.tex",
+  "code": "articles/PC-ESP-01-A194/code/README.md"
+}

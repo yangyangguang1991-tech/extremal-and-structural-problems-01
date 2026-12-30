@@ -1,0 +1,4 @@
+Full and reduced determinants 32 -4
+Tangent, correction, cubic obstruction and both planes verified.
+All purity polynomials verified at both cosine zeros.
+Y minus Z residual as a multiple of the sine constraint -1

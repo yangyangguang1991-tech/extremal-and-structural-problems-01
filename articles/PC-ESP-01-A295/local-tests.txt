@@ -1,0 +1,12 @@
+Sharp offset strictly between the stated 40-place rational endpoints
+Verified the endpoint root and the small-shape comparison
+1/4096 1 107 15
+1 4 64 6
+4 16 129 8
+16 64 512 9
+64 100 512 9
+Total intervals 1324
+Large-shape second derivative bound 2980102558621444436053/3000000000000000000000
+For shapes at least 1/4096, offset strictly below 61005779/100000000
+Integer check of both endpoints passed
+Ternary intervals and maximum depth 2295 14

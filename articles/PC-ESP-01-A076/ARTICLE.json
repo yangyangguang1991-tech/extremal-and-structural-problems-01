@@ -1,0 +1,55 @@
+{
+  "id": "PC-ESP-01-A076",
+  "title": "Regularity of Wiener minimizers among chemical graphs at 27 orders",
+  "type": "Research note",
+  "summary": "At orders 43 through 45 and 69 through 92 every chemical graph minimizing the Wiener index is four-regular. At order 80 the minimum is 9760.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Knor, Skrekovski and Tepeh, Conjecture 2.2",
+      "url": "https://dirros.openscience.si/Dokument.php?id=29457&lang=slv#page=3",
+      "identifier": "Dokument.php"
+    },
+    {
+      "name": "Mark Vladimir Prizmic. A cubic counterexample to the minimum-diameter conjecture for the Wiener index of regular graphs (arXiv 2612.04745)",
+      "url": "https://arxiv.org/abs/2612.04745",
+      "identifier": "arXiv 2612.04745"
+    },
+    {
+      "name": "Tomas Arancibia, Chemical graphs of minimum Wiener index are 4-regular for all orders 5 through 42",
+      "url": "https://doi.org/10.26434/chemrxiv.15013683/v1"
+    },
+    {
+      "name": "Knor, Skrekovski and Tepeh, Chemical graphs with the minimum value of Wiener index, Proposition 6 and Table 2",
+      "url": "https://match.pmf.kg.ac.rs/electronic_versions/Match81/n1/match81n1_119-132.pdf"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A076/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-015",
+      "result": "Regularity at 27 orders",
+      "location": "Main text",
+      "note": "At orders 43 through 45 and 69 through 92 every chemical graph minimizing the Wiener index is four-regular. At order 80 the minimum is 9760."
+    }
+  ],
+  "subjects": [
+    "Distance minimization in chemical graphs"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O008"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F008"
+  ],
+  "code": "articles/PC-ESP-01-A076/code/README.md",
+  "references_path": "articles/PC-ESP-01-A076/references.bib",
+  "proof": "articles/PC-ESP-01-A076/paper.md",
+  "pdf": "articles/PC-ESP-01-A076/article.pdf",
+  "tex": "articles/PC-ESP-01-A076/article.tex"
+}

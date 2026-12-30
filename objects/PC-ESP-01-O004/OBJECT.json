@@ -1,0 +1,361 @@
+{
+  "id": "PC-ESP-01-O004",
+  "title": "A restricted Vinogradov mean value",
+  "summary": "For a finite set E of distinct positive exponents, count ordered pairs of s-tuples of integers in [1,H] with equal sums in each degree in E. Solutions related by permutation give the diagonal contribution.",
+  "type": "Research object",
+  "sources": [
+    {
+      "name": "Stacks Project, Dimension",
+      "url": "https://stacks.math.columbia.edu/tag/0054",
+      "identifier": "tag/0054"
+    },
+    {
+      "name": "Thomas Brazelton, Stephen McKean and Sabrina Pauli. Bezoutians and the A^1-degree",
+      "identifier": "arXiv 2103.16614",
+      "url": "https://arxiv.org/abs/2103.16614"
+    },
+    {
+      "name": "Wouter Castryck, Raf Cluckers, Philip Dittmann and Kien Huu Nguyen. The dimension growth conjecture, polynomial in the degree and without logarithmic factors",
+      "url": "https://arxiv.org/pdf/1904.13109",
+      "identifier": "arXiv 1904.13109"
+    },
+    {
+      "name": "Gal Binyamini, Raf Cluckers and Fumiharu Kato. Sharp bounds for the number of rational points on algebraic curves and dimension growth, over all global fields",
+      "url": "https://arxiv.org/pdf/2401.03982",
+      "identifier": "arXiv 2401.03982"
+    },
+    {
+      "name": "Trevor D. Wooley. Paucity problems and some relatives of Vinogradov's mean value theorem",
+      "url": "https://arxiv.org/pdf/2107.12238#page=1"
+    },
+    {
+      "name": "Morley Davidson and Trevor D. Wooley. Bombieri-Lang and the main conjecture for systems of diagonal equations",
+      "url": "https://hexagonmath.org/pdf/2612.01303v1#page=2"
+    },
+    {
+      "name": "Per Salberger and Trevor D. Wooley. Rational points on complete intersections of higher degree, and mean values of Weyl sums",
+      "url": "https://www.math.purdue.edu/~twooley/publ/hyperqdb.pdf#page=3"
+    },
+    {
+      "name": "Wouter Castryck, Raf Cluckers, Philip Dittmann and Kien Huu Nguyen. The dimension growth conjecture, polynomial in the degree and without logarithmic factors",
+      "url": "https://arxiv.org/pdf/1904.13109#page=17"
+    },
+    {
+      "name": "Marc Chardin and Patrice Philippon. Regularity and interpolation. Section 4",
+      "url": "https://webusers.imj-prg.fr/~marc.chardin/publications/textes/11.RI.pdf#page=6"
+    },
+    {
+      "name": "Gal Binyamini, Raf Cluckers and Fumiharu Kato. Sharp bounds for the number of rational points on algebraic curves and dimension growth, over all global fields",
+      "url": "https://arxiv.org/pdf/2401.03982#page=5"
+    },
+    {
+      "name": "Luca Dehennin. Improved, sublinear projective Schwartz-Zippel and (sub)quadratic dimension growth bounds in arbitrary codimension",
+      "url": "https://arxiv.org/pdf/2602.23942#page=6"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A012 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A012/paper.md"
+    },
+    {
+      "name": "Jean Bourgain, Ciprian Demeter and Larry Guth. Proof of the main conjecture in Vinogradov's mean value theorem for degrees higher than three",
+      "url": "https://arxiv.org/pdf/1512.01565#page=1"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A011 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A011/paper.md"
+    },
+    {
+      "name": "Trevor D. Wooley. Paucity problems and some relatives of Vinogradov's mean value theorem",
+      "url": "https://www.math.purdue.edu/~twooley/publ/20230303svmvt2.pdf",
+      "identifier": "~twooley/publ/20230303svmvt2.pdf"
+    },
+    {
+      "name": "R. C. Vaughan and T. D. Wooley. A special case of Vinogradov's mean value theorem",
+      "url": "https://www.math.purdue.edu/~twooley/publ/1997%20svmt.pdf",
+      "identifier": "~twooley/publ/1997%20svmt.pdf"
+    },
+    {
+      "name": "R. C. Vaughan and T. D. Wooley. A special case of Vinogradov's mean value theorem",
+      "url": "https://www.math.purdue.edu/~twooley/publ/1997%20svmt.pdf#page=1"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A159 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A159/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A160 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A160/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A161 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A161/paper.md"
+    },
+    {
+      "name": "Trevor D. Wooley. Strong paucity in the Brudern-Robert Diophantine system",
+      "url": "https://arxiv.org/pdf/2601.05121#page=3",
+      "identifier": "arXiv 2601.05121"
+    },
+    {
+      "name": "Trevor D. Wooley. Paucity problems and some relatives of Vinogradov's mean value theorem",
+      "url": "https://arxiv.org/pdf/2107.12238#page=2",
+      "identifier": "arXiv 2107.12238"
+    },
+    {
+      "name": "Trevor D. Wooley. Strong paucity in the Brudern-Robert Diophantine system",
+      "url": "https://arxiv.org/pdf/2601.05121#page=2",
+      "identifier": "arXiv 2601.05121"
+    },
+    {
+      "name": "Trevor D. Wooley. The main conjecture for a Vinogradov subsystem",
+      "url": "https://arxiv.org/pdf/2610.05515#page=1"
+    },
+    {
+      "name": "R. C. Vaughan and T. D. Wooley. On a certain nonary cubic form and related equations",
+      "url": "https://www.math.purdue.edu/~twooley/publ/non.pdf#page=4",
+      "identifier": "~twooley/publ/non.pdf"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A163 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A163/paper.md"
+    },
+    {
+      "name": "Trevor D. Wooley. An affine slicing approach to certain paucity problems",
+      "url": "https://www.math.purdue.edu/~twooley/publ/1996%20t32p.pdf#page=1",
+      "identifier": "~twooley/publ/1996%20t32p.pdf"
+    },
+    {
+      "name": "R. C. Vaughan and T. D. Wooley. On a certain nonary cubic form and related equations",
+      "url": "https://www.math.purdue.edu/~twooley/publ/non.pdf#page=3",
+      "identifier": "~twooley/publ/non.pdf"
+    },
+    {
+      "name": "W. Y. Tsui and T. D. Wooley. The paucity problem for simultaneous quadratic and biquadratic equations",
+      "url": "https://www.math.purdue.edu/~twooley/publ/1999%20t42p.pdf#page=2",
+      "identifier": "~twooley/publ/1999%20t42p.pdf"
+    },
+    {
+      "name": "W. Y. Tsui and T. D. Wooley. The paucity problem for simultaneous quadratic and biquadratic equations",
+      "url": "https://www.math.purdue.edu/~twooley/publ/1999%20t42p.pdf#page=1",
+      "identifier": "~twooley/publ/1999%20t42p.pdf"
+    },
+    {
+      "name": "Gal Binyamini, Raf Cluckers and Fumiharu Kato. Sharp bounds for the number of rational points on algebraic curves and dimension growth, over all global fields",
+      "url": "https://arxiv.org/pdf/2401.03982#page=2"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A162 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A162/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A164 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A164/paper.md"
+    },
+    {
+      "name": "Trevor D. Wooley. The paucity problem for certain symmetric Diophantine equations",
+      "url": "https://www.cambridge.org/core/journals/bulletin-of-the-australian-mathematical-society/article/paucity-problem-for-certain-symmetric-diophantine-equations/4BEF9F26069F2FDB193F3AA3DC84111F",
+      "identifier": "l-society/article/paucity-problem-for-certain-symmetric-diophantine-equations/4BEF9F26069F2FDB193F3AA3DC84111F"
+    },
+    {
+      "name": "Enrico Bombieri and Jonathan Pila. The number of integral points on arcs and ovals",
+      "url": "https://people.maths.ox.ac.uk/pila/Ovals.pdf#page=17",
+      "identifier": "pila/Ovals.pdf"
+    },
+    {
+      "name": "Per Salberger and Trevor D. Wooley. Rational points on complete intersections of higher degree, and mean values of Weyl sums",
+      "url": "https://www.math.purdue.edu/~twooley/publ/hyperqdb.pdf#page=9"
+    },
+    {
+      "name": "Jonathan Pila. Density of integer points on plane algebraic curves",
+      "url": "https://people.maths.ox.ac.uk/pila/alcurves.pdf",
+      "identifier": "pila/alcurves.pdf"
+    },
+    {
+      "name": "Sean Cotner and Bogdan Zavyalov. Lefschetz theorems in flat cohomology and applications",
+      "url": "https://www.cambridge.org/core/journals/compositio-mathematica/article/lefschetz-theorems-in-flat-cohomology-and-applications/8556201EDB51D7F2F76F5950A800CD64",
+      "identifier": "io-mathematica/article/lefschetz-theorems-in-flat-cohomology-and-applications/8556201EDB51D7F2F76F5950A800CD64"
+    },
+    {
+      "name": "Oscar Marmon. A generalization of the Bombieri-Pila determinant method",
+      "url": "https://arxiv.org/pdf/0905.4443#page=1"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A166 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A166/paper.md"
+    },
+    {
+      "name": "Trevor D. Wooley. Paucity problems and some relatives of Vinogradov's mean value theorem",
+      "url": "https://www.cambridge.org/core/journals/mathematical-proceedings-of-the-cambridge-philosophical-society/article/paucity-problems-and-some-relatives-of-vinogradovs-mean-value-theorem/31E0991250C222CC9264729F43C29906",
+      "identifier": "article/paucity-problems-and-some-relatives-of-vinogradovs-mean-value-theorem/31E0991250C222CC9264729F43C29906"
+    },
+    {
+      "name": "Oscar Marmon. A generalization of the Bombieri-Pila determinant method",
+      "url": "https://www.mathnet.ru/links/1596db8b7460fef4aa5aa14e9d647969/znsl3815.pdf#page=2",
+      "identifier": "links/1596db8b7460fef4aa5aa14e9d647969/znsl3815.pdf"
+    },
+    {
+      "name": "Trevor D. Wooley. Paucity problems and some relatives of Vinogradov's mean value theorem",
+      "url": "https://arxiv.org/abs/2107.12238",
+      "identifier": "arXiv 2107.12238"
+    },
+    {
+      "name": "Oscar Marmon. A generalization of the Bombieri-Pila determinant method. Journal of Mathematical Sciences",
+      "url": "https://doi.org/10.1007/s10958-010-0178-5",
+      "identifier": "DOI 10.1007/s10958-010-0178-5"
+    },
+    {
+      "name": "Per Salberger and Trevor D. Wooley. Rational points on complete intersections of higher degree, and mean values of Weyl sums",
+      "url": "https://www.math.purdue.edu/~twooley/publ/hyperqdb.pdf#page=17",
+      "identifier": "~twooley/publ/hyperqdb.pdf"
+    },
+    {
+      "name": "Per Salberger and Trevor D. Wooley. Rational points on complete intersections of higher degree, and mean values of Weyl sums",
+      "url": "https://www.math.purdue.edu/~twooley/publ/hyperqdb.pdf",
+      "identifier": "~twooley/publ/hyperqdb.pdf"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A165 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A165/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A167 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A167/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A168 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A168/paper.md"
+    },
+    {
+      "name": "Aurelien Galateau and Cesar Martinez. A bound for the torsion on subvarieties of abelian varieties",
+      "url": "https://arxiv.org/pdf/1710.04577",
+      "identifier": "arXiv 1710.04577"
+    },
+    {
+      "name": "Luca Dehennin. Improved, sublinear projective Schwartz-Zippel and (sub)quadratic dimension growth bounds in arbitrary codimension",
+      "url": "https://arxiv.org/pdf/2602.23942",
+      "identifier": "arXiv 2602.23942"
+    },
+    {
+      "name": "Julia Brandes and Trevor D. Wooley. Structure and paucity in affine diagonal systems, I",
+      "url": "https://arxiv.org/pdf/2602.02911",
+      "identifier": "arXiv 2602.02911"
+    },
+    {
+      "name": "Jacob Glidewell. lp-improving for discrete fractional integrals and averages on the moment curve",
+      "url": "https://arxiv.org/pdf/2611.23137",
+      "identifier": "arXiv 2611.23137"
+    },
+    {
+      "name": "Andrew V. Sutherland. Verification report for Vojta's conjecture and strong Bombieri-Lang",
+      "url": "https://math.mit.edu/~drew/vojta/"
+    },
+    {
+      "name": "Julia Brandes and Trevor D. Wooley. Structure and paucity in affine diagonal systems, I",
+      "url": "https://arxiv.org/pdf/2602.02911#page=1"
+    },
+    {
+      "name": "Spyridon Dendrinos, Kevin Hughes and Marco Vitturi. Some subcritical estimates for the lp-improving problem for discrete curves",
+      "url": "https://arxiv.org/pdf/2012.06247#page=2"
+    },
+    {
+      "name": "Jacob Glidewell. lp-improving for discrete fractional integrals and averages on the moment curve",
+      "url": "https://arxiv.org/pdf/2611.23137#page=2"
+    },
+    {
+      "name": "Aurelien Galateau and Cesar Martinez. A bound for the torsion on subvarieties of abelian varieties",
+      "url": "https://arxiv.org/pdf/1710.04577#page=6"
+    },
+    {
+      "name": "Wouter Castryck, Raf Cluckers, Philip Dittmann and Kien Huu Nguyen. The dimension growth conjecture, polynomial in the degree and without logarithmic factors",
+      "url": "https://arxiv.org/pdf/1904.13109#page=10"
+    },
+    {
+      "name": "The Stacks Project Authors. Formally catenary rings. Tag 0AW1",
+      "url": "https://stacks.math.columbia.edu/tag/0AW1",
+      "identifier": "tag/0AW1"
+    },
+    {
+      "name": "Linquan Ma, Pham Hung Quy, Ilya Smirnov. Colength, multiplicity, and ideal closure operations (arXiv 1907.00951)",
+      "url": "https://arxiv.org/pdf/1907.00951",
+      "identifier": "arXiv 1907.00951"
+    },
+    {
+      "name": "Trevor D. Wooley. The main conjecture for a Vinogradov subsystem",
+      "url": "https://arxiv.org/abs/2610.05515",
+      "identifier": "arXiv 2610.05515"
+    },
+    {
+      "name": "Trevor D. Wooley. Strong paucity in the Brudern-Robert Diophantine system",
+      "url": "https://www.math.purdue.edu/~twooley/publ/20260107brudrob.pdf",
+      "identifier": "~twooley/publ/20260107brudrob.pdf"
+    },
+    {
+      "name": "Spyridon Dendrinos, Kevin Hughes and Marco Vitturi. Some subcritical estimates for the lp-improving problem for discrete curves",
+      "url": "https://arxiv.org/abs/2012.06247",
+      "identifier": "arXiv 2012.06247"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A169 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A169/paper.md"
+    },
+    {
+      "name": "Spyridon Dendrinos, Kevin Hughes and Marco Vitturi. Some subcritical estimates for the lp-improving problem for discrete curves",
+      "url": "https://arxiv.org/pdf/2012.06247",
+      "identifier": "arXiv 2012.06247"
+    },
+    {
+      "name": "Kevin Hughes. Subcritical paucity and lp-improving estimates for finite-type polynomial curves",
+      "url": "https://arxiv.org/pdf/2201.11468",
+      "identifier": "arXiv 2201.11468"
+    },
+    {
+      "name": "Kevin Hughes. Subcritical paucity and lp-improving estimates for finite-type polynomial curves",
+      "url": "https://arxiv.org/pdf/2201.11468#page=2"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A170 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A170/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A171 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A171/paper.md"
+    },
+    {
+      "name": "R. C. Vaughan and T. D. Wooley. On a certain nonary cubic form and related equations",
+      "url": "https://www.math.purdue.edu/~twooley/publ/non.pdf#page=5",
+      "identifier": "~twooley/publ/non.pdf"
+    },
+    {
+      "name": "Spyridon Dendrinos, Kevin Hughes and Marco Vitturi. Some subcritical estimates for the lp-improving problem for discrete curves",
+      "url": "https://arxiv.org/pdf/2012.06247#page=1"
+    },
+    {
+      "name": "Luca Dehennin. Improved, sublinear projective Schwartz-Zippel and (sub)quadratic dimension growth bounds in arbitrary codimension",
+      "url": "https://arxiv.org/pdf/2602.23942#page=7"
+    },
+    {
+      "name": "Michael Christ. Convolution, curvature, and combinatorics: a case study",
+      "url": "https://doi.org/10.1155/S1073792898000610",
+      "identifier": "DOI 10.1155/S1073792898000610"
+    },
+    {
+      "name": "Jongchon Kim. On discrete fractional integral operators and related Diophantine equations",
+      "url": "https://arxiv.org/pdf/1106.0203#page=2",
+      "identifier": "arXiv 1106.0203"
+    },
+    {
+      "name": "Jacob Glidewell. lp-improving for discrete fractional integrals and averages on the moment curve",
+      "url": "https://arxiv.org/pdf/2611.23137#page=1"
+    },
+    {
+      "name": "Wouter Castryck, Raf Cluckers, Philip Dittmann and Kien Huu Nguyen. The dimension growth conjecture, polynomial in the degree and without logarithmic factors",
+      "url": "https://arxiv.org/pdf/1904.13109#page=9"
+    }
+  ],
+  "path": "objects/PC-ESP-01-O004/README.md",
+  "subjects": [
+    "Diagonal asymptotics in systems of powers"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "groups": [
+    {
+      "name": "A",
+      "proofs": 9,
+      "denominator": 800,
+      "ray": false
+    },
+    {
+      "name": "B",
+      "proofs": 9,
+      "denominator": 800,
+      "ray": false
+    },
+    {
+      "name": "C",
+      "proofs": 9,
+      "denominator": 400,
+      "ray": false
+    },
+    {
+      "name": "D",
+      "proofs": 27,
+      "denominator": 400,
+      "ray": true
+    },
+    {
+      "name": "E",
+      "proofs": 27,
+      "denominator": 400,
+      "ray": true
+    },
+    {
+      "name": "F",
+      "proofs": 27,
+      "denominator": 400,
+      "ray": true
+    }
+  ],
+  "proofs": 108,
+  "scalarTerms": 4305,
+  "siteTerms": 3569,
+  "inequalities": 52920,
+  "budgets": 756,
+  "sha256": "9ab2b66c5538b4494623e6698529f3c83090c91b88f35ff961508b7031e5957e"
+}

@@ -1,0 +1,1 @@
+A301. The endpoint bounds and the two sign tests pass at x = 256.

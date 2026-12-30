@@ -1,0 +1,12 @@
+{
+  "program": "139A-verify-short.cjs",
+  "args": [],
+  "runtime": "v24.12.0",
+  "exit": 0,
+  "script_sha256": "f8ff48b96ba4326d433a01286ab41401b90b7beee8d1bc24bfaf9b9192db3cb6",
+  "stdout_sha256": "63bccbe8b4ceeed5ec8338441722649c4d58f36a0242c419da147d1d535ea071",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "comparison": "saved output",
+  "observation": "one run",
+  "seconds": 4.44
+}

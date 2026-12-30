@@ -1,0 +1,93 @@
+{
+  "id": "PC-ESP-01-A127",
+  "title": "Two-term asymptotics and strict growth in the number of summands",
+  "type": "Research note",
+  "summary": "Beyond the known leading equivalent, the next term is determined uniformly for matrix orders at least the summand count. An explicit increment bound gives strict growth of the unrestricted supremum.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Quanyu Tang and Shu Zhang. Generalizing Lee's conjecture on the sum of absolute values of matrices",
+      "url": "https://arxiv.org/abs/2510.16846",
+      "identifier": "arXiv 2510.16846"
+    },
+    {
+      "name": "Hongsen Qiu. Sharp Quasi-Reverse Minkowski Inequality for Schatten Norms",
+      "url": "https://arxiv.org/abs/2608.17565",
+      "identifier": "arXiv 2608.17565"
+    },
+    {
+      "name": "Evidence Press. Sharp constants for sums of matrix moduli when 1 < p < 2",
+      "url": "https://evidencepress.org/releases/schatten-sum-of-moduli-constants/",
+      "identifier": "releases/schatten-sum-of-moduli-constants"
+    },
+    {
+      "name": "Eric Ricard and Quanhua Xu. A noncommutative martingale convexity inequality",
+      "url": "https://arxiv.org/abs/1405.0431",
+      "identifier": "arXiv 1405.0431"
+    },
+    {
+      "name": "Jean-Christophe Bourin and Teng Zhang. Matrix Triangle Inequalities. Past, Present, and Future",
+      "url": "https://arxiv.org/pdf/2610.30538#page=17"
+    },
+    {
+      "name": "Zhekai Pang. Counterexamples to a conjectured Schatten norm inequality",
+      "url": "https://arxiv.org/abs/2608.18112"
+    },
+    {
+      "name": "Zijian Zeng, Houde Liu and Kurunathan Ratnavelu. A counterexample to the Tang Zhang Schatten norm conjecture and sharp positive results",
+      "url": "https://arxiv.org/abs/2608.15558"
+    },
+    {
+      "name": "vv12x. Sharp many-summand asymptotics, uniformly over Schatten exponents",
+      "url": "https://github.com/FlareZ123/sniper/blob/de82a76995239d50c0d7290875f3232014169f38/problems/schatten-moduli-rank-gap/im-results/sharp-large-m-asymptotic-agent7.md"
+    },
+    {
+      "name": "FlareZ123. Sharp uniform large-effective-size asymptotics",
+      "url": "https://github.com/FlareZ123/sniper/blob/d3e4ab7786da9a05a93d362143013f80d23a0e34/problems/schatten-modulus-sums/im-results/uniform-many-summand-agent7.md"
+    },
+    {
+      "name": "Scott Schubr. Sharp asymptotics for sums of matrix moduli below Schatten exponent two",
+      "url": "https://research.luminaryoddities.org/LO-2026-0626/v/4"
+    },
+    {
+      "name": "Keith Ball, Eric Carlen and Elliott Lieb. Sharp uniform convexity and smoothness inequalities for trace norms",
+      "url": "https://doi.org/10.1007/BF01231769"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A128 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A128/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A124 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A124/paper.md"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A127/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-028",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "Beyond the known leading equivalent, the next term is determined uniformly for matrix orders at least the summand count. An explicit increment bound gives strict growth of the unrestricted supremum."
+    }
+  ],
+  "subjects": [
+    "Sharp Schatten norm comparisons"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O016"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F016"
+  ],
+  "references_path": "articles/PC-ESP-01-A127/references.bib",
+  "proof": "articles/PC-ESP-01-A127/paper.md",
+  "pdf": "articles/PC-ESP-01-A127/article.pdf",
+  "tex": "articles/PC-ESP-01-A127/article.tex",
+  "code": "articles/PC-ESP-01-A127/code/README.md"
+}

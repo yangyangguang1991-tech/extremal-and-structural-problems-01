@@ -1,0 +1,12 @@
+{
+  "program": "171-review.cjs",
+  "args": [],
+  "runtime": "v24.12.0",
+  "exit": 0,
+  "script_sha256": "66fca617dbd7e0e6bb30abeafbd879f5797d825fe481b2916bb366c06e5037ac",
+  "stdout_sha256": "44ce661ed520296dd5ca24684ea75f61a571b31655b76d6dd240670342a573b1",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "comparison": "pre-existing JSON",
+  "observation": "one run",
+  "seconds": 27.75
+}

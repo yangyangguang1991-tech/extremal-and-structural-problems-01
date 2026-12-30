@@ -1,0 +1,2 @@
+Verified 330 quartic, 84 cubic and 164 paired certificates.
+Checked 40460 coefficient inequalities and 8092 plane equalities.

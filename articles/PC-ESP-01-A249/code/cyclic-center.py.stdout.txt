@@ -1,0 +1,2 @@
+512 sign patterns. Excluded by size: 296
+Positive definite integer separators: 216 leading minors: 4320

@@ -1,0 +1,7 @@
+Vertices, positive sites, marked bases 6 3 10
+Vertices, positive sites, marked bases 7 3 5
+Vertices, positive sites, marked bases 7 4 0
+Vertices, positive sites, marked bases 8 3 1
+Vertices, positive sites, marked bases 8 4 0
+Vertices, positive sites, marked bases 8 5 0
+Six-site rows ['0110003200', '0110102101', '0110111011', '0110201002', '0200021011', '0200111002', '1100011111', '1100020021', '1100110012', '2000100112']

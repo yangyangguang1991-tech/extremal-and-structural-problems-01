@@ -1,0 +1,72 @@
+{
+  "id": "PC-ESP-01-A308",
+  "title": "Extremal radial pairs for Gaussian and bivariate gamma laws",
+  "type": "Research note",
+  "summary": "All extremal pairs with one radial Gaussian event are classified at every nondegenerate correlation. The proof includes the Kibble law for common shape at least one half.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Steven Heilman. Low correlation noise stability of symmetric sets",
+      "url": "https://arxiv.org/pdf/1511.00382#page=4",
+      "identifier": "arXiv 1511.00382"
+    },
+    {
+      "name": "Steven Heilman. Low correlation noise stability of symmetric sets",
+      "url": "https://arxiv.org/pdf/1511.00382#page=5",
+      "identifier": "arXiv 1511.00382"
+    },
+    {
+      "name": "Aziz LMoudden and Eric Marchand. Bayesian estimation and prediction for certain type of mixtures, Example 1.1",
+      "url": "https://www.usherbrooke.ca/mathematiques/fileadmin/sites/mathematiques/documents/Recherche/Publications/Rapports_de_recherche/rr171.pdf#page=2"
+    },
+    {
+      "name": "Allan Pinkus. Totally positive matrices, chapter 5. Eigenvalues and eigenvectors",
+      "url": "https://www.cambridge.org/core/books/abs/totally-positive-matrices/eigenvalues-and-eigenvectors/934B1F09D83484611D468626096798B9"
+    },
+    {
+      "name": "Javier Segura. Monotonicity properties for ratios and products of modified Bessel functions and sharp trigonometric bounds",
+      "url": "https://arxiv.org/abs/2105.02524"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A306 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A306/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A307 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A307/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A309 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A309/paper.md"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A308/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-055",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "All extremal pairs with one radial Gaussian event are classified at every nondegenerate correlation. The proof includes the Kibble law for common shape at least one half."
+    }
+  ],
+  "subjects": [
+    "Symmetric Gaussian noise stability"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O029"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F029"
+  ],
+  "references_path": "articles/PC-ESP-01-A308/references.bib",
+  "proof": "articles/PC-ESP-01-A308/paper.md",
+  "pdf": "articles/PC-ESP-01-A308/article.pdf",
+  "tex": "articles/PC-ESP-01-A308/article.tex",
+  "code": "articles/PC-ESP-01-A308/code/README.md"
+}

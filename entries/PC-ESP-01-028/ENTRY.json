@@ -1,0 +1,130 @@
+{
+  "id": "PC-ESP-01-028",
+  "title": "Dimension and attainment of Lee's constant",
+  "type": "Question",
+  "summary": "How does the sharp ratio of Schatten norms vary with matrix size, summand count and exponent between one and two? Is the unrestricted supremum attained at any fixed size?",
+  "origin": "Reformulation",
+  "status": "Partially Resolved",
+  "verification": [
+    "Proof Proposed",
+    "Exact Computational Evidence"
+  ],
+  "sources": [
+    {
+      "name": "Evidence Press. Lee's Schatten-norm constant grows strictly with the dimension when 1 < p < 2",
+      "url": "https://evidencepress.org/releases/schatten-strict-dimension-growth/",
+      "identifier": "releases/schatten-strict-dimension-growth"
+    },
+    {
+      "name": "Jean-Christophe Bourin and Teng Zhang. Matrix Triangle Inequalities. Past, Present, and Future",
+      "url": "https://arxiv.org/pdf/2610.30538#page=17",
+      "identifier": "arXiv 2610.30538"
+    },
+    {
+      "name": "Evidence Press. Sharp constants for sums of matrix moduli when 1 < p < 2",
+      "url": "https://evidencepress.org/releases/schatten-sum-of-moduli-constants/",
+      "identifier": "releases/schatten-sum-of-moduli-constants"
+    },
+    {
+      "name": "Quanyu Tang and Shu Zhang. Generalizing Lee's conjecture on the sum of absolute values of matrices",
+      "url": "https://arxiv.org/abs/2510.16846"
+    },
+    {
+      "name": "Hongsen Qiu. Sharp Quasi-Reverse Minkowski Inequality for Schatten Norms",
+      "url": "https://arxiv.org/abs/2608.17565"
+    },
+    {
+      "name": "Zhekai Pang. Counterexamples to a conjectured Schatten norm inequality",
+      "url": "https://arxiv.org/abs/2608.18112"
+    },
+    {
+      "name": "Zijian Zeng, Houde Liu and Kurunathan Ratnavelu. A counterexample to the Tang Zhang Schatten norm conjecture and sharp positive results",
+      "url": "https://arxiv.org/abs/2608.15558"
+    },
+    {
+      "name": "Scott Schubr. Higher-rank improvement for Schatten sum-of-moduli inequalities below exponent two",
+      "url": "https://research.luminaryoddities.org/LO-2026-0378/v/1"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A127 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A127/paper.md"
+    },
+    {
+      "name": "Hongsen Qiu. Sharp Quasi-Reverse Minkowski Inequality for Schatten Norms",
+      "url": "https://arxiv.org/pdf/2608.17565#page=12",
+      "identifier": "arXiv 2608.17565"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A125 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A125/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A124 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A124/paper.md"
+    },
+    {
+      "name": "Eric Ricard and Quanhua Xu. A noncommutative martingale convexity inequality",
+      "url": "https://arxiv.org/abs/1405.0431",
+      "identifier": "arXiv 1405.0431"
+    },
+    {
+      "name": "vv12x. Sharp many-summand asymptotics, uniformly over Schatten exponents",
+      "url": "https://github.com/FlareZ123/sniper/blob/de82a76995239d50c0d7290875f3232014169f38/problems/schatten-moduli-rank-gap/im-results/sharp-large-m-asymptotic-agent7.md"
+    },
+    {
+      "name": "FlareZ123. Sharp uniform large-effective-size asymptotics",
+      "url": "https://github.com/FlareZ123/sniper/blob/d3e4ab7786da9a05a93d362143013f80d23a0e34/problems/schatten-modulus-sums/im-results/uniform-many-summand-agent7.md"
+    },
+    {
+      "name": "Scott Schubr. Sharp asymptotics for sums of matrix moduli below Schatten exponent two",
+      "url": "https://research.luminaryoddities.org/LO-2026-0626/v/4"
+    },
+    {
+      "name": "Keith Ball, Eric Carlen and Elliott Lieb. Sharp uniform convexity and smoothness inequalities for trace norms",
+      "url": "https://doi.org/10.1007/BF01231769"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A128 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A128/paper.md"
+    },
+    {
+      "name": "Keith Ball, Eric A. Carlen and Elliott H. Lieb. Sharp uniform convexity and smoothness inequalities for trace norms",
+      "url": "https://collaborate.princeton.edu/en/publications/sharp-uniform-convexity-and-smoothness-inequalities-for-trace-nor/",
+      "identifier": "en/publications/sharp-uniform-convexity-and-smoothness-inequalities-for-trace-nor"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A130 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A130/paper.md"
+    },
+    {
+      "name": "Alex J. Wilkie. O-minimal structures, Theorem 5.2",
+      "url": "https://smf.emath.fr/system/files/2017-08/smf_ast_326_131-142.pdf#page=11",
+      "identifier": "system/files/2017-08/smf_ast_326_131-142.pdf"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A129 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A129/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A132 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A132/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A131 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A131/paper.md"
+    }
+  ],
+  "path": "entries/PC-ESP-01-028/README.md",
+  "subjects": [
+    "Sharp Schatten norm comparisons"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O016"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F016"
+  ]
+}

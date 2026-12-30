@@ -1,0 +1,12 @@
+{
+  "program": "101-check-Armstrong-k4.cjs",
+  "args": [],
+  "runtime": "v24.12.0",
+  "exit": 0,
+  "script_sha256": "3b0052378ff3bdf59dd2d2fcd7547a79fd15ed31b63c414b04ab081adf296203",
+  "stdout_sha256": "ec45737c35af9aa6fef8214f10064e20eab05822072c022ae86607e518011ac4",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "comparison": "saved output",
+  "observation": "one run",
+  "seconds": 4.23
+}

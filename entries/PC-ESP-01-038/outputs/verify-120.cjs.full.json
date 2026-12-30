@@ -1,0 +1,13 @@
+{
+  "program": "verify-120.cjs.full",
+  "args": [],
+  "runtime": "v24.12.0 with separate V8 replay",
+  "exit": 0,
+  "script_sha256": "48f3462eb2cce4c3245d9597b6b379594a20019dd962fc0a86baba5751f608c2",
+  "stdout_sha256": "fbd49a5f0914c10d0176352bad3e9b0e23b0b923944950a9cf07f74f31d1a47c",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "comparison": "full search totals and transcript",
+  "observation": "full totals confirmed",
+  "method": "Node.js and standalone V8. The same search function processed the ordered classes. The two engines agreed on all 294 additional overlapping records, including the node count and both arrays by depth. The full transcript was assembled in class order.",
+  "seconds": 3206.22
+}

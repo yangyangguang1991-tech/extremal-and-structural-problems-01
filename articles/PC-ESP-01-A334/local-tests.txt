@@ -1,0 +1,9 @@
+Group size and periods surviving an upper bound 3 [7]
+Periods with a strictly feasible example []
+Group size and periods surviving an upper bound 4 [15]
+Periods with a strictly feasible example []
+Group size and periods surviving an upper bound 5 [11, 13, 31]
+Periods with a strictly feasible example [11, 13]
+Modulus 11, four vertices, deficient row upper bound in millionths 967137
+The powers of two at 7, 15 and 31 attain one by telescoping.
+Complete tests with shift of four fixed, hits 14641 0

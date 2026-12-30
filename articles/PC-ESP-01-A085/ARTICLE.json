@@ -1,0 +1,60 @@
+{
+  "id": "PC-ESP-01-A085",
+  "title": "Countably many resonance bands in Bialy's third problem",
+  "type": "Research note",
+  "summary": "A countable family of resonance bands gives a proposed periodic analytic potential with a proper smooth first integral and strictly elliptic fixed points at unbounded momentum.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Michael Bialy. On Newton equations which are totally integrable at infinity (arXiv 1505.07971)",
+      "url": "https://arxiv.org/pdf/1505.07971#page=3",
+      "identifier": "arXiv 1505.07971"
+    },
+    {
+      "name": "Maxim V. Pavlov, Sergey P. Tsarev. Classical Mechanical Systems with one-and-a-half Degrees of Freedom and Vlasov Kinetic Equation (arXiv 1306.3737)",
+      "url": "https://arxiv.org/pdf/1306.3737#page=6",
+      "identifier": "arXiv 1306.3737"
+    },
+    {
+      "name": "Michael Bialy. On Newton equations which are totally integrable at infinity (arXiv 1505.07971)",
+      "url": "https://arxiv.org/pdf/1505.07971#page=2"
+    },
+    {
+      "name": "John Gibbons and Serguei P. Tsarev. Reductions of the Benney equations",
+      "url": "https://www.ma.ic.ac.uk/~jgibbons/PAPER2.PDF"
+    },
+    {
+      "name": "Dave Goel, contributor. The Bolsinov-Kozlov-Fomenko (1995) conjecture on the 2-torus is false. Hexagon 2612.00314, version 3",
+      "url": "https://hexagonmath.org/pdf/2612.00314v3"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A085/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-018",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "A countable family of resonance bands gives a proposed periodic analytic potential with a proper smooth first integral and strictly elliptic fixed points at unbounded momentum."
+    }
+  ],
+  "subjects": [
+    "Integrability on a space-time torus"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O010"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F010"
+  ],
+  "references_path": "articles/PC-ESP-01-A085/references.bib",
+  "proof": "articles/PC-ESP-01-A085/paper.md",
+  "pdf": "articles/PC-ESP-01-A085/article.pdf",
+  "tex": "articles/PC-ESP-01-A085/article.tex",
+  "code": "articles/PC-ESP-01-A085/code/README.md"
+}

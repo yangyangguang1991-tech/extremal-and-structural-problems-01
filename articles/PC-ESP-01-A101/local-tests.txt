@@ -1,0 +1,11 @@
+Verified 40320 five-order witnesses. SHA-256 of concatenated permutations 46b63f515d7e94ba055d480daa62505f54f873fc7b07787fc3fb4ccd78e5d358
+All eight prefixes and six possible mask inequalities passed.
+height 8
+height 32
+height 72
+height 200
+height 968
+length, rank and degree 1 22 72
+length, rank and degree 2 43 204
+length, rank and degree 3 64 468
+length, rank and degree 6 127 4164

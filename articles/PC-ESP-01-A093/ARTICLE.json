@@ -1,0 +1,51 @@
+{
+  "id": "PC-ESP-01-A093",
+  "title": "Weak Schur numbers with unequal numbers of summands",
+  "type": "Research note",
+  "summary": "An eventual formula for two unequal summand counts includes the sufficient range p at least 2000 times the cube of q. The finite program tests 51 pairs.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "T. Ahmed, L. Boza, M. P. Revuelta, M. I. Sanz. Lower bounds and exact values of the 2-color off-diagonal generalized weak Schur numbers",
+      "url": "https://doi.org/10.1016/j.procs.2023.08.261",
+      "identifier": "DOI 10.1016/j.procs.2023.08.261"
+    },
+    {
+      "name": "T. Ahmed, Luis Boza, Maria Pastora Revuelta and Maria Isabel Sanz. Lower bounds and exact values of the 2-color off-diagonal generalized weak Schur numbers. Brief announcement, Procedia Computer Science 223, 403-405",
+      "url": "https://idus.us.es/server/api/core/bitstreams/e7dae811-6f41-4e29-9717-fb95995e2a45/content",
+      "identifier": "server/api/core/bitstreams/e7dae811-6f41-4e29-9717-fb95995e2a45/content"
+    },
+    {
+      "name": "M. P. Revuelta. Off-diagonal generalized weak Schur numbers, slide 49",
+      "url": "https://us.ticmeet.com/assets/archivos/094a99f2-2acc-435d-8458-7a375432b449/Revuelta.pdf#page=49"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A093/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-019",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "An eventual formula for two unequal summand counts includes the sufficient range p at least 2000 times the cube of q. The finite program tests 51 pairs."
+    }
+  ],
+  "subjects": [
+    "Restricted monochromatic sums"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O011"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F011"
+  ],
+  "references_path": "articles/PC-ESP-01-A093/references.bib",
+  "proof": "articles/PC-ESP-01-A093/paper.md",
+  "pdf": "articles/PC-ESP-01-A093/article.pdf",
+  "tex": "articles/PC-ESP-01-A093/article.tex",
+  "code": "articles/PC-ESP-01-A093/code/README.md"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "PC-ESP-01-A018",
+  "title": "A uniform strict bound for small exponents and small scaled heights",
+  "type": "Research note",
+  "summary": "A singular first variation and an average over real projections give a uniform strict bound up to exponent 1/8 and scaled height 0.0015.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Ole Fredrik Brevig, Andres Chirre, Joaquim Ortega-Cerda and Kristian Seip. Point evaluation in Paley-Wiener spaces",
+      "url": "https://arxiv.org/pdf/2210.13922#page=57",
+      "identifier": "arXiv 2210.13922"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A019 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A019/paper.md"
+    },
+    {
+      "name": "Joaquim Ortega-Cerda, Danylo Radchenko and Kristian Seip. Paley-Wiener extremals via conformal maps",
+      "url": "https://arxiv.org/pdf/2612.21879#page=4",
+      "identifier": "arXiv 2612.21879"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A018/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-007",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "A singular first variation and an average over real projections give a uniform strict bound up to exponent 1/8 and scaled height 0.0015."
+    }
+  ],
+  "subjects": [
+    "Point evaluation off the real axis"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O005"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F005"
+  ],
+  "references_path": "articles/PC-ESP-01-A018/references.bib",
+  "proof": "articles/PC-ESP-01-A018/paper.md",
+  "pdf": "articles/PC-ESP-01-A018/article.pdf",
+  "tex": "articles/PC-ESP-01-A018/article.tex",
+  "code": "articles/PC-ESP-01-A018/code/README.md"
+}

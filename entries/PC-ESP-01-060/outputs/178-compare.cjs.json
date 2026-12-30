@@ -1,0 +1,12 @@
+{
+  "program": "178-compare.cjs",
+  "args": [],
+  "runtime": "v24.12.0",
+  "exit": 0,
+  "script_sha256": "d09dd96d2bbbaed5e7383c4d7979d127fa39028e616c9bd6297a73f6b3749268",
+  "stdout_sha256": "a60876b89139a3bba72308b7ab1f8a6a5f38eee2a286814b88e44fc751da450e",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "comparison": "pre-existing JSON",
+  "observation": "one run",
+  "seconds": 1.44
+}

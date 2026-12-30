@@ -1,0 +1,9 @@
+All 448 triple occupancies agree.
+[20, 8, 8, 8, 8, 8, 5, 2] 20210489335/44960303143
+[36, 12, 12, 12, 12, 12, 4, 1] 6919701889537/17082424681921
+[18, 12, 10, 10, 10, 10, 10, 1] 56328957305/97960862169
+[72, 64, 8, 8, 8, 8, 8, 1] 7358843871903745/8497005096998401
+[9, 6, 3, 3, 3, 3, 3, 1] 343982053/705911761
+Bernstein identity on all three subintervals verified by degree.
+All 162 shifted coefficients nonnegative with positive constants.
+All 81 outer coefficients checked by direct multiplication.

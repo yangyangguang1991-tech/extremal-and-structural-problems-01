@@ -1,0 +1,7 @@
+m 2 vertices 15 witness labels 2
+m 4 vertices 35 witness labels 3
+m 8 vertices 99 witness labels 5
+m 16 vertices 323 witness labels 9
+m 32 vertices 1155 witness labels 17
+m 48 vertices 2499 witness labels 25
+families 47 rows 42864

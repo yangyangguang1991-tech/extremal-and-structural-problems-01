@@ -1,0 +1,4 @@
+cut 5 42 164 252
+cut 6 132 628 924
+binomial checks passed
+n=9 exact rational residual and inverse bounds passed

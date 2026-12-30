@@ -1,0 +1,59 @@
+{
+  "id": "PC-ESP-01-A147",
+  "title": "Reflection symmetry for ideal Prouhet-Tarry-Escott solutions over the 3-adic integers",
+  "type": "Research note",
+  "summary": "Reflection at three preserves the full attainable set. The center is treated by its own equations, and ordinary triples by direct coefficient comparison.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "David Niedbala Giraudin. The 2-adic valuation of the constant for symmetric ideal Prouhet-Tarry-Escott solutions",
+      "url": "https://hexagonmath.org/pdf/2611.00057v1",
+      "identifier": "pdf/2611.00057v1"
+    },
+    {
+      "name": "David Niedbala Giraudin. The 2-adic valuation of the symmetric Prouhet-Tarry-Escott constant at sizes 13 and 15",
+      "url": "https://hexagonmath.org/pdf/2611.00571v1",
+      "identifier": "pdf/2611.00571v1"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A146 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A146/paper.md"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A145 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A145/paper.md"
+    },
+    {
+      "name": "Tae Coshida. Exact local minima for the size-eleven ideal Prouhet-Tarry-Escott constant (Hexagon 2612.03780v3)",
+      "url": "https://hexagonmath.org/pdf/2612.03780v3#page=1"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A147/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-032",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "Reflection at three preserves the full attainable set. The center is treated by its own equations, and ordinary triples by direct coefficient comparison."
+    }
+  ],
+  "subjects": [
+    "Ideal solutions of equal power sums"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O002"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F002"
+  ],
+  "references_path": "articles/PC-ESP-01-A147/references.bib",
+  "proof": "articles/PC-ESP-01-A147/paper.md",
+  "pdf": "articles/PC-ESP-01-A147/article.pdf",
+  "tex": "articles/PC-ESP-01-A147/article.tex",
+  "code": "articles/PC-ESP-01-A147/code/README.md"
+}

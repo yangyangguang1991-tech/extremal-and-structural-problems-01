@@ -1,0 +1,24 @@
+{
+  "factor": "63/32",
+  "scale": 512,
+  "roots": 12,
+  "splits": 29271,
+  "rank": 17250,
+  "plane": 12033,
+  "maxDepth": 30,
+  "clamp": 2021,
+  "steps": 32331,
+  "cuts": 85022,
+  "stepHistogram": {
+    "1": 3952,
+    "2": 2387,
+    "3": 2212,
+    "4": 1641,
+    "5": 962,
+    "6": 558,
+    "7": 321
+  },
+  "brute": 330,
+  "calls": 61946,
+  "certificateSHA256": "21890fd3d3957d7d702f6e7002cd39ac843736ab2a95b318f5e8f64bcefce929"
+}

@@ -1,0 +1,4 @@
+Border recurrence verified through dimension 30
+dimension 5 cosets by minimum positive rank [(2, 1)]
+dimension 6 cosets by minimum positive rank [(2, 8)]
+dimension 7 cosets by minimum positive rank [(2, 127), (4, 1)]

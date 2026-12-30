@@ -1,0 +1,12 @@
+Fourth powers 29 23 24
+Fourth powers 53 15 16
+Prime, subgroup size, no trace zero 13 28
+Prime, subgroup size, no trace zero 37 76
+Prime, subgroup size, no trace zero 73 148
+Prime, subgroup size, no trace zero 97 196
+Prime, subgroup size, no trace zero 157 316
+Recurrence 13 363 5082
+Recurrence 13 364 5110
+Recurrence 37 2811 106818
+Reflected 239 4062 34527
+Finite 41 1434 25095

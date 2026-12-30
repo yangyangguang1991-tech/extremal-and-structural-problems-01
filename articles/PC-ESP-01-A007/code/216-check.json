@@ -1,0 +1,12 @@
+{
+  "rationalComparisons": 47,
+  "certificates215": [
+    393216,
+    983040
+  ],
+  "scale": 1000000,
+  "D_lower": 22373,
+  "high_log_margin_lower": 359,
+  "low_power_margin_lower": 24115,
+  "uniform_log_coefficient": 300
+}

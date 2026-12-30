@@ -1,0 +1,2 @@
+ordinary oriented cubic targets modulo 27 81
+symmetric triple tests 1458

@@ -1,0 +1,68 @@
+{
+  "id": "PC-ESP-01-A317",
+  "title": "Radial rearrangement and uniqueness for several events on a Gaussian Markov tree",
+  "type": "Research note",
+  "summary": "Exterior tails maximize the intersection under adjacent mass sums at most one, uniquely on positive-edge components of at least three vertices.",
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "sources": [
+    {
+      "name": "Steven Heilman. Low correlation noise stability of symmetric sets",
+      "url": "https://arxiv.org/pdf/1511.00382#page=4",
+      "identifier": "arXiv 1511.00382"
+    },
+    {
+      "name": "Joe Neeman. A multidimensional version of noise stability",
+      "url": "https://arxiv.org/pdf/1307.8082#page=2",
+      "identifier": "arXiv 1307.8082"
+    },
+    {
+      "name": "Elchanan Mossel and Joe Neeman. Robust optimality of Gaussian noise stability",
+      "url": "https://arxiv.org/pdf/1210.4126#page=4"
+    },
+    {
+      "name": "Aziz LMoudden and Eric Marchand. Bayesian estimation and prediction for certain type of mixtures, Example 1.1",
+      "url": "https://www.usherbrooke.ca/mathematiques/fileadmin/sites/mathematiques/documents/Recherche/Publications/Rapports_de_recherche/rr171.pdf#page=2"
+    },
+    {
+      "name": "Allan Pinkus. Totally positive matrices, chapter 5. Eigenvalues and eigenvectors",
+      "url": "https://www.cambridge.org/core/books/abs/totally-positive-matrices/eigenvalues-and-eigenvectors/934B1F09D83484611D468626096798B9"
+    },
+    {
+      "name": "Javier Segura. Monotonicity properties for ratios and products of modified Bessel functions and sharp trigonometric bounds",
+      "url": "https://arxiv.org/abs/2105.02524"
+    },
+    {
+      "name": "Yang-Guang Yang. PC-ESP-01-A308 (companion article)",
+      "url": "https://github.com/yangyangguang1991-tech/extremal-and-structural-problems-01/blob/main/articles/PC-ESP-01-A308/paper.md"
+    }
+  ],
+  "path": "articles/PC-ESP-01-A317/README.md",
+  "contributions": [
+    {
+      "entry_id": "PC-ESP-01-056",
+      "result": "Proposed argument",
+      "location": "Main text",
+      "note": "Exterior tails maximize the intersection under adjacent mass sums at most one, uniquely on positive-edge components of at least three vertices."
+    }
+  ],
+  "subjects": [
+    "Symmetric Gaussian noise stability"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ],
+  "object_ids": [
+    "PC-ESP-01-O029"
+  ],
+  "family_ids": [
+    "PC-ESP-01-F029"
+  ],
+  "references_path": "articles/PC-ESP-01-A317/references.bib",
+  "proof": "articles/PC-ESP-01-A317/paper.md",
+  "pdf": "articles/PC-ESP-01-A317/article.pdf",
+  "tex": "articles/PC-ESP-01-A317/article.tex",
+  "code": "articles/PC-ESP-01-A317/code/README.md"
+}
